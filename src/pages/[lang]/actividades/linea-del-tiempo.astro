@@ -1,0 +1,54 @@
+---
+// Actividad «La línea del tiempo» en cada idioma (/es/actividades/linea-del-tiempo/…), paso 4 de docs/plan-astro.md.
+// Diseño y mecánica del boceto design-ejemplos/actividad-timeline-boceto.html; el juego está en public/js/actividad-timeline.js,
+// los estilos en public/css/actividad-timeline.css y los datos en public/data/timeline.json.
+import Subpagina from '../../../layouts/Subpagina.astro';
+import RefPie from '../../../components/RefPie.astro';
+import { idiomas, usarTextos } from '../../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = usarTextos(lang);
+const a = (clave: string) => t(`actividadTimeline.${clave}`);
+---
+<Subpagina title={a('tituloPagina')} lang={lang} secciones={['actividadTimeline']} description={a('intro')}>
+  <link slot="head" rel="stylesheet" href="/css/actividad-timeline.css" />
+
+  <Fragment slot="cabecera">
+    <button class="btn-efectos" id="btnEfectos" type="button" aria-pressed="false"></button>
+    <h1 id="titulo">{a('titulo')}</h1>
+  </Fragment>
+
+  <main>
+    <div class="linea" id="linea">
+      <svg class="camino" id="camino" aria-hidden="true"></svg>
+      <svg class="conectores" id="conectores" aria-hidden="true"></svg>
+      <div class="guia" id="guia" hidden><span class="anio" id="guiaAnio"></span></div>
+    </div>
+    <div class="bandeja" id="bandeja"><div class="envoltorio">
+      <div class="zona-cartas"><div class="cartas" id="cartas"></div><div class="texto-sel" id="textoSel"></div></div>
+      <div class="zona-acc"><p class="ronda" id="ronda"></p><div class="res-pin" id="resPin" aria-live="polite"></div><p class="ayuda" id="ayuda"></p><p class="comp" id="comp"></p><div id="acc"></div></div>
+    </div></div>
+    <p class="oculto" id="anuncio" aria-live="polite"></p>
+    <figure class="contexto" id="contexto" hidden><img id="ctxImg" alt=""><span class="rotulo" id="ctxRotulo" hidden></span></figure>
+  </main>
+  <dialog class="info" id="info" aria-labelledby="infoTitulo">
+    <img class="foto" id="infoImg" alt="">
+    <h2 id="infoTitulo"></h2><p class="anios" id="infoAnios"></p><p class="frase" id="infoFrase"></p><p class="nota" id="infoNota"></p>
+    <p class="cierre"><button class="btn" id="infoCerrar" type="button"></button></p>
+  </dialog>
+  <dialog class="intro" id="intro" aria-labelledby="introTitulo">
+    <h2 id="introTitulo"></h2>
+    <img class="corona" src="/img/opt/espiral.webp" alt="" width="700" height="621">
+    <div class="texto-intro" id="introTxt"></div>
+    <button class="btn primario" id="introCerrar" type="button"></button>
+  </dialog>
+  <span class="guia-top" id="guiaTop" hidden aria-hidden="true"></span>
+
+  <RefPie slot="pie" lang={lang} actividad="timeline" />
+
+  <script slot="scripts" is:inline src="/js/actividad-timeline.js"></script>
+</Subpagina>
