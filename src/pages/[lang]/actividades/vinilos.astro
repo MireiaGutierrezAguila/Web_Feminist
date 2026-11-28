@@ -1,0 +1,74 @@
+---
+// Actividad «El Vinilo Crítico» en cada idioma (/es/actividades/vinilos/…), paso 4 de docs/plan-astro.md.
+// Diseño y mecánica del boceto design-ejemplos/actividad-vinilos-boceto.html; el juego está en public/js/actividad-vinilos.js,
+// los estilos en public/css/actividad-vinilos.css y los datos en public/data/vinilos.json (fragmentos elegidos por Mireia).
+import Subpagina from '../../../layouts/Subpagina.astro';
+import RefPie from '../../../components/RefPie.astro';
+import { idiomas, usarTextos } from '../../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = usarTextos(lang);
+const a = (clave: string) => t(`actividadVinilos.${clave}`);
+---
+<Subpagina title={a('tituloPagina')} lang={lang} secciones={['actividadVinilos']} description={a('subtitulo')}>
+  <link slot="head" rel="stylesheet" href="/css/actividad-vinilos.css" />
+
+  <Fragment slot="cabecera">
+    <button class="btn-efectos" id="btnEfectos" type="button" aria-pressed="false"></button>
+    <img class="auris" src="/img/opt/auriculares-vinilos.webp" alt="" width="230" height="218">
+    <h1 id="titulo">{a('titulo')}</h1>
+    <p class="sub" id="subtitulo">{a('subtitulo')}</p>
+  </Fragment>
+
+  <main class="envoltorio">
+    <p class="fuente-pie" id="msgError" role="alert" hidden></p>
+
+    <section class="pantalla" id="pAviso" hidden aria-labelledby="hAviso">
+      <div class="caja-mensaje">
+        <h2 id="hIntro"></h2>
+        <img class="corona" src="/img/opt/espiral.webp" alt="" width="700" height="621">
+        <div class="texto-intro" id="introTxt"></div>
+      </div>
+      <h2 id="hAviso"></h2>
+      <div class="aviso-grid">
+        <div class="caja-aviso" id="cajaAviso"></div>
+        <div class="opciones-pal" role="group" aria-labelledby="hPalabras">
+          <h3 id="hPalabras"></h3>
+          <button type="button" class="opcion-pal recomendada" id="btnEmpezar16"></button>
+          <button type="button" class="opcion-pal" id="btnVerTal"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pantalla" id="pJuego" hidden aria-label={a('juegoAria')}>
+      <div class="marcador"><span id="progreso"></span></div>
+      <div class="zonas" id="zonas"></div>
+      <p class="ayuda" id="ayuda" role="status"></p>
+      <div class="carrusel-caja">
+        <button type="button" class="flecha" id="btnIzq" aria-label={a('anterior')}>‹</button>
+        <div class="carrusel" id="carrusel" role="list" aria-label={a('discosAria')}></div>
+        <button type="button" class="flecha" id="btnDer" aria-label={a('siguiente')}>›</button>
+      </div>
+      <div class="letra" id="letra" aria-live="polite"><blockquote id="letraTxt"></blockquote><p class="letra-mal" id="letraMal" hidden></p></div>
+      <div class="fin" id="fin" hidden><button type="button" class="btn primario" id="btnResumen"></button></div>
+      <dialog class="revelacion" id="dlg" aria-label={a('resultadoAria')}></dialog>
+    </section>
+
+    <section class="pantalla" id="pFinal" hidden aria-labelledby="hFinal">
+      <div class="final">
+        <h2 id="hFinal"></h2>
+        <p class="puntos" id="puntos"></p>
+        <div class="caja-aviso" id="cajaFinal"></div>
+        <button type="button" class="btn primario" id="btnOtra"></button>
+      </div>
+    </section>
+  </main>
+
+  <RefPie slot="pie" lang={lang} actividad="vinilos" />
+
+  <script slot="scripts" is:inline src="/js/actividad-vinilos.js"></script>
+</Subpagina>
