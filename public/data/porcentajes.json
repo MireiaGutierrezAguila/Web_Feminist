@@ -613,7 +613,7 @@
             }
           ],
           "correcta": "ellos",
-          "nota": "Ellas cobran un 24 % menos."
+          "nota": { "es": "Ellas cobran un 24 % menos.", "ca": "Elles cobren un 24 % menys.", "en": "Women earn 24 % less." }
         }
       ]
     },
