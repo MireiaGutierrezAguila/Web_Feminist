@@ -39,6 +39,10 @@
     return +m[3] + ' ' + TXT.mesesCortos[+m[2] - 1] + ' ' + m[1];
   }
   function tipo(clave) { return (TXT.tipos || {})[clave] || clave; }
+  /* País, tema y región del calendario están escritos en castellano; su nombre en ca/en viene de data/calendario-etiquetas.json.
+     Si falta el archivo o la etiqueta, se enseña tal cual. El valor del filtro de región sigue siendo el castellano. */
+  var ETQ = null;
+  function nombreEtq(grupo, valor) { var g = ETQ && ETQ[grupo], v = g && g[valor]; return (v && v[LANG]) || valor; }
   function nombreAct(clave) { return NOMBRES_ACT[clave] || clave; }
 
   /* ---------- Adaptadores: de cada archivo de datos a filas ---------- */
@@ -52,7 +56,7 @@
                             : tipo('calendario') + ' · ' + dia + ' ' + TXT.mesesCortos[mes - 1];
       filas.push({
         donde: { tipo: 'calendario', etiqueta: etiqueta, detalle: '', mes: mes || null, orden: (mes || 13) * 100 + (dia || 0) },
-        dato: e.anio + ': ' + dato(e.texto), sub: [e.pais, e.tema].filter(Boolean).join(' · '), region: e.region || '',
+        dato: e.anio + ': ' + dato(e.texto), sub: [e.pais && nombreEtq('pais', e.pais), e.tema && nombreEtq('tema', e.tema)].filter(Boolean).join(' · '), region: e.region || '',
         fuentes: e.fuentes || [], comprobado: e.comprobado || '', provisional: false,
         interno: { estado: e.estado, calidad: e.calidadFuentes, nota: e.nota, sensible: e.sensible, viva: e.viva, principal: e.principal !== false }
       });
@@ -87,23 +91,23 @@
       if (f.licenciaUrl && f.licenciaUrl !== f.fuenteUrl) { fu.push({ nombre: t('licencia') + f.licencia, url: f.licenciaUrl }); }
       return {
         donde: { tipo: 'imagen', etiqueta: tipo('imagen') + ' · ' + (nombres[slug] || slug), detalle: '', mes: null, orden: 3000 + i },
-        dato: f.creditoCorto, sub: f.credito, region: '', fuentes: fu, comprobado: f.comprobado || '', provisional: false,
+        dato: dato(f.creditoCorto), sub: dato(f.credito), region: '', fuentes: fu, comprobado: f.comprobado || '', provisional: false,
         interno: { estado: 'verificada', nota: f.nota }
       };
     });
   }
   /* data/fuentes-actividades.json: sus etiquetas están escritas en castellano («Actividad · La mujer en el mundo · Mapa»);
-     aquí se cambian el tipo y el nombre de la actividad por los del idioma de la página (el resto de la fila aún no está traducido) */
+     aquí se cambian el tipo y el nombre de la actividad por los del idioma de la página. El dato y su subtítulo traen { es, ca, en }. */
   function deActividades(act) {
     if (!act || !Array.isArray(act.filas)) { return []; }
     return act.filas.map(function (f) {
+      var c = {}; Object.keys(f).forEach(function (k) { c[k] = f[k]; }); c.dato = dato(f.dato); c.sub = dato(f.sub);
       var p = f.donde.etiqueta.split(' · ');
       if (f.donde.actividad && p.length >= 3) {
         p[0] = tipo(f.donde.tipo); p[1] = nombreAct(f.donde.actividad);
-        var d = {}; Object.keys(f.donde).forEach(function (k) { d[k] = f.donde[k]; }); d.etiqueta = p.join(' · ');
-        var c = {}; Object.keys(f).forEach(function (k) { c[k] = f[k]; }); c.donde = d; return c;
+        var d = {}; Object.keys(f.donde).forEach(function (k) { d[k] = f.donde[k]; }); d.etiqueta = p.join(' · '); c.donde = d;
       }
-      return f;
+      return c;
     });
   }
   /* Actividad «El Vinilo Crítico»: una fila por disco, leída de data/vinilos.json. El campo «fuente» de cada disco es un texto con el enlace de Spotify
@@ -140,10 +144,11 @@
       return fs;
     }
     var filas = [], n = 0, lugar = tipo('actividad') + ' · ' + nombreAct('porcentajes');
+    function temaPc(k) { return pc.temas && pc.temas[k] ? dato(pc.temas[k]) : k; }   /* nombre del tema en el idioma de la página («trabajo» → «Feina i diners») */
     (pc.datos || []).forEach(function (d) {
       filas.push({
         donde: { tipo: 'actividad', actividad: 'porcentajes', etiqueta: lugar + ' · ' + t('dato'), detalle: '', mes: null, orden: 6000 + n++ },
-        dato: dato(d.pregunta) + ' → ' + num(d.valor, d.unidad), sub: [d.tema, d.anioDatos ? t('datosDe', { a: d.anioDatos }) : ''].filter(Boolean).join(' · '), region: '',
+        dato: dato(d.pregunta) + ' → ' + num(d.valor, d.unidad), sub: [temaPc(d.tema), d.anioDatos ? t('datosDe', { a: d.anioDatos }) : ''].filter(Boolean).join(' · '), region: '',
         fuentes: fuentesDe(d.id, d.infografia), comprobado: '', provisional: false,
         interno: { estado: d.anioDatos ? 'verificada' : 'parcial', nota: (d.anioDatos ? '' : 'Año de los datos por confirmar. ') + (d.nota || '') }
       });
@@ -155,7 +160,7 @@
       var dudoso = /Revisar/.test(pa.nota || '') || pa.rondas.some(function (r) { return r.opciones.some(function (o) { return o.valor === null; }); });
       filas.push({
         donde: { tipo: 'actividad', actividad: 'porcentajes', etiqueta: lugar + ' · ' + t('caraACara'), detalle: '', mes: null, orden: 6000 + n++ },
-        dato: partes.join(' — '), sub: [pa.tema, pa.anioDatos ? t('datosDe', { a: pa.anioDatos }) : ''].filter(Boolean).join(' · '), region: '',
+        dato: partes.join(' — '), sub: [temaPc(pa.tema), pa.anioDatos ? t('datosDe', { a: pa.anioDatos }) : ''].filter(Boolean).join(' · '), region: '',
         fuentes: fuentesDe(pa.id, pa.infografia), comprobado: '', provisional: dudoso,
         interno: { estado: dudoso ? 'revisar' : (pa.anioDatos ? 'verificada' : 'parcial'), nota: (pa.anioDatos ? '' : 'Año de los datos por confirmar. ') + (pa.nota || '') }
       });
@@ -175,7 +180,7 @@
     (tl.parejas || []).forEach(function (pa) {
       pa.cartas.forEach(function (c) {
         filas.push({ donde: { tipo: 'actividad', actividad: 'timeline', etiqueta: lugar + ' · ' + t('hechoFeminista'), detalle: '', mes: null, orden: 4000 + n++ },
-          dato: dato(c.titulo) + ' (' + (c.anioPin ? dato(c.anioPin) : c.anio) + ')', sub: c.pais, region: '',
+          dato: dato(c.titulo) + ' (' + (c.anioPin ? dato(c.anioPin) : c.anio) + ')', sub: c.pais ? nombreEtq('pais', c.pais) : '', region: '',
           fuentes: c.fuentes || [], comprobado: c.comprobado || '', provisional: c.estado === 'parcial', interno: { estado: c.estado, nota: c.nota || '' } });
       });
     });
@@ -200,7 +205,7 @@
     opciones($('fTipo'), t('todos'), tipos);
     opciones($('fMes'), t('todos'), mesesConDatos());
     var regs = {}; filas.forEach(function (f) { if (f.region) { regs[f.region] = 1; } });
-    opciones($('fRegion'), t('todas'), Object.keys(regs).sort().map(function (r) { return [r, r]; }));
+    opciones($('fRegion'), t('todas'), Object.keys(regs).map(function (r) { return [r, nombreEtq('region', r)]; }).sort(function (a, b) { return a[1].localeCompare(b[1], LANG); }));
     ['fTipo', 'fMes', 'fRegion'].forEach(function (id) { $(id).addEventListener('change', function () {
       var clave = id === 'fMes' && filtros.tipo === 'actividad' ? 'actividad' : id.slice(1).toLowerCase();   /* con «Actividades» elegido, este desplegable es el de actividad */
       if (id === 'fTipo') { filtros.mes = ''; filtros.actividad = ''; filtros.region = ''; $('fRegion').value = ''; }   /* al cambiar de tipo se quitan los filtros que dependían del anterior */
@@ -233,7 +238,7 @@
     if (filtros.actividad && f.donde.actividad !== filtros.actividad) { return false; }
     if (filtros.region && f.region !== filtros.region) { return false; }
     if (filtros.q) {
-      var s = plano([f.donde.etiqueta, f.dato, f.sub, f.region, f.fuentes.map(function (x) { return x.nombre; }).join(' ')].join(' '));
+      var s = plano([f.donde.etiqueta, f.dato, f.sub, f.region, nombreEtq('region', f.region), f.fuentes.map(function (x) { return x.nombre; }).join(' ')].join(' '));
       if (s.indexOf(filtros.q) < 0) { return false; }
     }
     return true;
@@ -294,8 +299,9 @@
 
   /* ---------- Carga ---------- */
   $('cuenta').textContent = t('cargando');
-  Promise.all([json('/data/calendario.json'), json('/data/mujeres.json'), json('/data/fuentes-fichas.json'), json('/data/fotos.json'), json('/data/fuentes-actividades.json', true), json('/data/timeline.json', true), json('/data/vinilos.json', true), json('/data/porcentajes.json', true)])
+  Promise.all([json('/data/calendario.json'), json('/data/mujeres.json'), json('/data/fuentes-fichas.json'), json('/data/fotos.json'), json('/data/fuentes-actividades.json', true), json('/data/timeline.json', true), json('/data/vinilos.json', true), json('/data/porcentajes.json', true), json('/data/calendario-etiquetas.json', true)])
     .then(function (r) {
+      ETQ = r[8];
       filas = deCalendario(r[0]).concat(deFichas(r[1], r[2]), deImagenes(r[3], r[1]), deActividades(r[4]), deLineaTiempo(r[5]), deVinilos(r[6]), dePorcentajes(r[7]))
         .sort(function (a, b) { return a.donde.orden - b.donde.orden; });
       rellenarFiltros();

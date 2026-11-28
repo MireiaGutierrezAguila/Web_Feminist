@@ -264,7 +264,7 @@ F.cargar().then(function () { return F.cargarObjetos(); }).then(function () { re
           var im = F.imagen(F.RUTA + m.slug + '/' + ft.archivo, F.dato(ft.alt), 'foto-dorso');
           im.loading = 'lazy'; im.decoding = 'async';
           a.appendChild(im);
-          a.appendChild(F.el('span', 'foto-credito', ft.creditoCorto));
+          a.appendChild(F.el('span', 'foto-credito', F.dato(ft.creditoCorto)));
         } else {
           a = F.el('span', 'arco reverso');
           a.appendChild(F.el('span', 'icono-espiral'));
