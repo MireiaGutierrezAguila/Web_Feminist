@@ -1,5 +1,5 @@
 {
-  "aviso": "Fuentes de las fichas de las mujeres (sustituyen al [FUENTE PENDIENTE]). Solo incluyen páginas que se abrieron de verdad el 2026-11-13; los textos de las fichas (mujeres.json) son de Mireia y no se han tocado. «provisional»: fuentes solo divulgativas o de comunidades, sin una fuente institucional o académica que respalde lo principal. Las discrepancias entre estas fuentes y los textos de las fichas están anotadas en la lista de tareas y en referencias.md. Los nombres de las fuentes son de redacción propia.",
+  "aviso": "Fuentes de las fichas de las mujeres (sustituyen al [FUENTE PENDIENTE]). Solo incluyen páginas que se abrieron de verdad el 2026-11-13; los textos de las fichas (mujeres.json) son de Mireia y no se han tocado. «provisional»: fuentes solo divulgativas o de comunidades, sin una fuente institucional o académica que respalde lo principal. Las discrepancias entre estas fuentes y los textos de las fichas están anotadas en la lista de tareas y en referencias.md. Los nombres de las fuentes son de redacción propia. Mujeres de hoy (28-11-2026): enlaces de referencia de Mireia, marcados como provisionales hasta comprobarlos.",
   "fichas": {
     "frida-kahlo": {
       "provisional": false,
@@ -91,6 +91,90 @@
         { "nombre": "Museo Nacional del Aire y del Espacio (Smithsonian): GPS, una actriz y un piano mecánico", "url": "https://airandspace.si.edu/stories/editorial/gps-%E2%80%93-hollywood-actress-player-piano-and-hip-hop" },
         { "nombre": "Archivos Nacionales de EE. UU. (blog Prologue): Hedy Lamarr", "url": "https://prologue.blogs.archives.gov/2020/05/26/the-world-war-ii-era-actress-that-invented-wi-fi-hedy-lamarr/" },
         { "nombre": "All About Circuits: Hedy Lamarr y la base de la radiofrecuencia moderna", "url": "https://www.allaboutcircuits.com/news/how-actress-hedy-lamarr-the-mother-of-wi-fi--laid-foundation-for-modern-rf-tech/" }
+      ]
+    },
+    "henar-alvarez": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "20minutos: reconocimiento feminista a Henar Álvarez", "url": "https://www.20minutos.es/gente/henar-alvarez-recibir-un-reconocimiento-feminista-ayer-no-hubo-prime-time-ni-una-mujer-frente-un-programa_7065842_0.html#:~:text=y%20a%20la%20humorista%20y%20presentadora%20Henar,promover%20la%20sensibilizaci%C3%B3n%20contra%20las%20violencias%20machistas." },
+        { "nombre": "Wikipedia: Henar Álvarez", "url": "https://es.wikipedia.org/wiki/Henar_%C3%81lvarez" }
+      ]
+    },
+    "eva-hache": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "Wikipedia: Eva Hache", "url": "https://es.wikipedia.org/wiki/Eva_Hache" },
+        { "nombre": "IMDb: Eva Hache", "url": "https://www.imdb.com/name/nm1549940/" }
+      ]
+    },
+    "leticia-dolera": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "El Periódico: Leticia Dolera y la serie «Vida perfecta»", "url": "https://www.elperiodico.com/es/ocio-y-cultura/20191018/la-actriz-y-directora-leticia-dolera-nos-cuenta-las-anecdotas-de-la-serie-vida-perfecta-7676158" },
+        { "nombre": "elDiario.es (Vertele): crítica de «Vida perfecta»", "url": "https://www.eldiario.es/vertele/noticias/critica-vida-perfecta-serie-leticia-dolera_1_7404608.html" }
+      ]
+    },
+    "raquel-riba-rossy": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "BdV: Raquel Riba Rossy", "url": "https://www.bdv.cat/es/raquel-riba-rossy#:~:text=A%20trav%C3%A9s%20de%20la%20s%C3%A1tira%20y%20la,y%20los%20hombres%20(2019)%20y%20Lola%20Vendetta." },
+        { "nombre": "Wikipedia: Raquel Riba Rossy", "url": "https://es.wikipedia.org/wiki/Raquel_Riba_Rossy#:~:text=Obras%20*%20(2014)%20Ilustraci%C3%B3n%20del%20libro%20de,Vendetta.%20Katanazo%20al%20amor%20rom%C3%A1ntico.%20Parte%202." }
+      ]
+    },
+    "julia-salander": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "EDUCON: Júlia Salander (salander33)", "url": "https://www.edu-con.es/educadores-digitales/salander33" },
+        { "nombre": "Casa del Libro: Júlia Salander", "url": "https://www.casadellibro.com/libros-ebooks/julia-salander/20119399" }
+      ]
+    },
+    "sara-garcia-alonso": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "Wikipedia: Sara García Alonso", "url": "https://es.wikipedia.org/wiki/Sara_Garc%C3%ADa_Alonso" },
+        { "nombre": "Agencia Espacial Europea (ESA): Sara García Alonso", "url": "https://www.esa.int/es/articles/about-us/who-we-are/member-states/spain/sara-garcia-alonso" }
+      ]
+    },
+    "helena-sotoca": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "20minutos: «Ni musas ni sumisas», de Helena Sotoca", "url": "https://www.20minutos.es/noticia/5019339/0/ni-musas-ni-sumisas-helena-sotoca-propone-una-nueva-mirada-sobre-la-historia-del-arte/" },
+        { "nombre": "Penguin Libros: «Ni musas ni sumisas»", "url": "https://www.penguinlibros.com/es/economia-politica-y-actualidad/290235-libro-ni-musas-ni-sumisas-9788402426567" }
+      ]
+    },
+    "ines-hernand": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "Wikipedia: Inés Hernand", "url": "https://es.wikipedia.org/wiki/In%C3%A9s_Hernand" },
+        { "nombre": "HuffPost: Inés Hernand y Nerea Pérez de las Heras", "url": "https://www.huffingtonpost.es/virales/ines-hernand-nerea-perez-heras-explican-que-muchas-mujeres-gimnasio-terreno-hostil.html" }
+      ]
+    },
+    "raquel-corcoles": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "Wikipedia: Raquel Córcoles", "url": "https://es.wikipedia.org/wiki/Raquel_C%C3%B3rcoles" },
+        { "nombre": "Onda Cero: entrevista a Raquel Córcoles (Moderna de Pueblo)", "url": "https://www.ondacero.es/programas/julia-en-la-onda/audios-podcast/entrevistas/raquel-corcoles-moderna-pueblo-habido-despertar-general-feminista_20240416661eafb88e66020001678774.html" }
+      ]
+    },
+    "victoria-martin": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "IMDb: Victoria Martín", "url": "https://www.imdb.com/es-es/name/nm10750726/" },
+        { "nombre": "Wikipedia: Victoria Martín", "url": "https://es.wikipedia.org/wiki/Victoria_Mart%C3%ADn" }
+      ]
+    },
+    "cristina-fallaras": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "Wikipedia: Cristina Fallarás", "url": "https://es.wikipedia.org/wiki/Cristina_Fallar%C3%A1s" },
+        { "nombre": "Público: artículos de Cristina Fallarás", "url": "https://www.publico.es/author/cristina-fallaras" }
+      ]
+    },
+    "rigoberta-bandini": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "Wikipedia: Rigoberta Bandini", "url": "https://es.wikipedia.org/wiki/Rigoberta_Bandini" },
+        { "nombre": "Web oficial de Rigoberta Bandini", "url": "https://rigobertabandini.es/" }
       ]
     }
   }

@@ -33,6 +33,11 @@
     "pista": "Tap a card to flip it and see the real photo, or press “View profile” to open it right here.",
     "carruselAria": "Women carousel"
   },
+  "mujeresHoy": {
+    "titulo": "Women of today",
+    "pista": "Tap a card to flip it and see the real photo, or press “View profile” to open it right here.",
+    "carruselAria": "Carousel of women of today"
+  },
   "juego": {
     "titulo": "The Feminist game",
     "parrafo1": "Besides all the activities on this website, you can also download <strong>FEMINIST</strong>, the video game, on your phone.",
@@ -80,6 +85,7 @@
     "fichaDe": "Profile of {nombre}",
     "cerrarFicha": "Close profile",
     "quienFue": "Who was {nombre}?",
+    "quienEs": "Who is {nombre}?",
     "fuentes": "Sources: ",
     "imagenDorso": "Image on the back: ",
     "origen": "Source",

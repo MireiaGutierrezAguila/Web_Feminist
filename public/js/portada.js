@@ -234,8 +234,9 @@ F.cargar().then(function () { return F.cargarObjetos(); }).then(function () { re
   hero.style.setProperty('--lx', (r.left - h.left + r.width / 2) + 'px');
   hero.style.setProperty('--ly', (r.top - h.top + Math.min(r.height / 2, 160)) + 'px');
 
-  var car = document.getElementById('carrusel');
-  F.mujeres.forEach(function (m, n) {
+  /* Rellena un carrusel de cartas: el de «Mujeres de la historia» y, con el mismo código, el de «Mujeres de hoy» */
+  function pintarCarrusel(car, lista) {
+  lista.forEach(function (m, n) {
     var tarjeta = F.tarjeta(m, n, {
       alVerFicha: function (mm, li) { F.abrirFicha(li, mm); },
       frente: function (cara, m, fig, n) {
@@ -284,7 +285,16 @@ F.cargar().then(function () { return F.cargarObjetos(); }).then(function () { re
     tarjetas[m.slug] = tarjeta;
     car.appendChild(tarjeta);
   });
+  }
+  var car = document.getElementById('carrusel');
+  pintarCarrusel(car, F.mujeres);
   F.pistaGiro(car); // la mano que enseña a girar las cartas, hasta que se gira la primera
+  /* Mujeres de hoy (data/mujeres-hoy.json): la sección solo aparece cuando hay alguna mujer en el archivo */
+  F.cargarHoy().then(function (hoy) {
+    var sec = document.getElementById('mujeres-hoy'), ch = document.getElementById('carruselHoy');
+    if (!hoy.length || !sec || !ch) { return; }
+    pintarCarrusel(ch, hoy); sec.hidden = false;
+  });
 }).catch(F.errorDatos);
 
 // Vídeo del juego: se reproduce solo cuando se ve y los efectos están activados; el botón lo pausa o lo lanza aunque estén desactivados.
