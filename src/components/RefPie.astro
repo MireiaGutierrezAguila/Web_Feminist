@@ -1,0 +1,13 @@
+---
+// Frase del pie de las actividades: «Puedes ver todas las referencias de la web en esta página, filtrando por la actividad.»
+// El enlace va ya filtrado a la actividad y se abre en una pestaña nueva (regla de Mireia, 24-11-2026).
+// «actividad» es la clave que usa la página de fuentes (vinilos, timeline, porcentajes, mapa, frases…).
+import { usarTextos } from '../i18n';
+interface Props {
+  lang: string;
+  actividad: string;
+}
+const { lang, actividad } = Astro.props;
+const t = usarTextos(lang);
+---
+<p class="fuente-pie ref-enlace" id="refEnlace">{t('pie.refAntes')} <a href={`/${lang}/fuentes/?tipo=actividad&actividad=${actividad}`} target="_blank" rel="noopener" aria-label={`${t('pie.refEnlace')} ${t('comun.pestanaNueva')}`}>{t('pie.refEnlace')}</a>{t('pie.refDespues')}</p>
