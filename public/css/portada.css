@@ -137,6 +137,8 @@ body:not(.fx) .fondo-bajo .esp { animation: none; }
 /* Colina desigual: remolino de rayas blancas y negras irregulares, estilo túnel hipnótico */
 .colina { position: absolute; left: -15%; right: -15%; bottom: -14%; height: 46%; border-radius: 50% 50% 0 0; background: var(--remolino) var(--px, 50%) 38% / 170% auto, #F5F5F0; box-shadow: inset 0 6px 0 rgba(255,255,255,.35), inset 0 -10px 18px rgba(0,0,0,.25); }
 .nombre-carta { margin-top: 8px; padding: 8px 6px; text-align: center; font-family: var(--fuente-titulos); font-weight: 700; font-size: .85rem; line-height: 1.2; color: var(--blanco); background: #101010; border: 2px solid var(--oro); border-radius: 6px; }
+.tema-hoy .arco { background: radial-gradient(circle at 50% 62%, var(--v, #C2386Eb3), transparent 68%), linear-gradient(#521845, #150712); }   /* Mujeres de hoy: fondo ciruela (Mireia, 28-11-2026) */
+.tema-hoy .arco.con-foto { background: #101010; }
 .arco.reverso { display: grid; place-content: center; justify-items: center; text-align: center; gap: 14px; padding: 16px; color: var(--blanco); font-size: .95rem; }
 .arco.reverso .icono-espiral { position: static; transform: none; width: 54px; height: 54px; }
 

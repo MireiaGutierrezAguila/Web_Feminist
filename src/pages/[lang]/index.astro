@@ -6,6 +6,7 @@ import Cabecera from '../../components/portada/Cabecera.astro';
 import Hero from '../../components/portada/Hero.astro';
 import FondoBajo from '../../components/portada/FondoBajo.astro';
 import Mujeres from '../../components/portada/Mujeres.astro';
+import MujeresHoy from '../../components/portada/MujeresHoy.astro';
 import Juego from '../../components/portada/Juego.astro';
 import Actividades from '../../components/portada/Actividades.astro';
 import Glosario from '../../components/portada/Glosario.astro';
@@ -30,6 +31,7 @@ const t = usarTextos(lang);
     <FondoBajo />
     <div class="wrap">
       <Mujeres lang={lang} />
+      <MujeresHoy lang={lang} />
       <Juego lang={lang} />
       <Actividades lang={lang} />
       <Glosario lang={lang} />

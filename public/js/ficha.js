@@ -90,7 +90,7 @@
   }
 
   function construir(m, li) {
-    var f = F.el('section', 'fa-ficha');
+    var f = F.el('section', 'fa-ficha' + (m.hoy ? ' tema-hoy' : ''));   // las mujeres de hoy llevan la ficha en color ciruela (css/ficha.css)
     f.id = 'ficha-' + m.slug;
     f.setAttribute('aria-label', F.t('fichaDe', m.nombre));
 
@@ -119,7 +119,7 @@
     var der = F.el('div', 'fa-texto');
     der.appendChild(F.el('p', 'fa-perg', m.logro));
     var q = F.el('div', 'fa-quien');
-    q.appendChild(F.el('h4', '', F.t('quienFue', m.nombre))); // el dato quienTitulo está incompleto («¿Quién fue ?»); no se modifica
+    q.appendChild(F.el('h4', '', F.t(m.hoy ? 'quienEs' : 'quienFue', m.nombre)));   // mujeres de hoy: «¿Quién es…?» // el dato quienTitulo está incompleto («¿Quién fue ?»); no se modifica
     q.appendChild(F.el('p', '', m.quien)); der.appendChild(q);
     var fu = F.el('p', 'fa-fuentes'); fu.appendChild(F.el('strong', '', F.t('fuentes')));
     var lista = fuentesFicha[m.slug]; // data/fuentes-fichas.json; sin ellas se muestra el texto de mujeres.json

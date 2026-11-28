@@ -118,3 +118,6 @@
 .fa-aviso { font-size: .9rem; font-weight: 700; color: var(--fa-oro-claro); overflow-wrap: anywhere; }
 
 .fa-rayas { display: block; width: 100%; height: auto; margin-top: 16px; opacity: .85; }
+
+/* Mujeres de hoy: la ficha va en color ciruela en vez de azul noche (elegido por Mireia el 28-11-2026, tono «B1 · Ciruela») */
+.fa-ficha.tema-hoy { --fa-noche: #22081d; --fa-noche-2: #4f1843; }

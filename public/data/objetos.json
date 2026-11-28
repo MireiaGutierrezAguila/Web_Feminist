@@ -88,6 +88,14 @@
         "ca": "Catalejo de llautó amb el cos de fusta tallada",
         "en": "A brass spyglass with a carved wooden body"
       }
+    },
+    "henar-alvarez": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Sillón rojo de terciopelo con el marco dorado, como el del programa «Al cielo con ella»",
+        "ca": "Butaca vermella de vellut amb el marc daurat, com la del programa «Al cielo con ella»",
+        "en": "A red velvet armchair with a gilded frame, like the one on the show “Al cielo con ella”"
+      }
     }
   }
 }

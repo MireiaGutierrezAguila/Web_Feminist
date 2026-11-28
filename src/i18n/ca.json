@@ -33,6 +33,11 @@
     "pista": "Toca una carta per girar-la i veure la foto real, o prem «Veure fitxa» per obrir-la aquí mateix.",
     "carruselAria": "Carrusel de dones"
   },
+  "mujeresHoy": {
+    "titulo": "Dones d'avui",
+    "pista": "Toca una carta per girar-la i veure la foto real, o prem «Veure fitxa» per obrir-la aquí mateix.",
+    "carruselAria": "Carrusel de dones d'avui"
+  },
   "juego": {
     "titulo": "El joc Feminist",
     "parrafo1": "A més de totes les activitats d'aquest web, també et pots descarregar al mòbil <strong>FEMINIST</strong>, el videojoc.",
@@ -80,6 +85,7 @@
     "fichaDe": "Fitxa de {nombre}",
     "cerrarFicha": "Tancar la fitxa",
     "quienFue": "Qui va ser {nombre}?",
+    "quienEs": "Qui és {nombre}?",
     "fuentes": "Fonts: ",
     "imagenDorso": "Imatge del revers: ",
     "origen": "Origen",

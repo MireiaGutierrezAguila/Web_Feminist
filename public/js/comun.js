@@ -9,7 +9,7 @@
   // La preferencia se guarda como «feminist-sin-efectos» ('1' = quitados), la misma que leen las subpáginas y las actividades
   try { var g = localStorage.getItem('feminist-sin-efectos'); if (g !== null) efectos = g !== '1'; } catch (e) { /* sin almacenamiento: se usa el valor por defecto */ }
 
-  var F = window.F = { RUTA: RUTA, reduce: reduce, mujeres: [] };
+  var F = window.F = { RUTA: RUTA, reduce: reduce, mujeres: [], mujeresHoy: [] };
   F.efectosOn = function () { return efectos; };
 
   /* ---------- Idioma ---------- */
@@ -41,7 +41,7 @@
     if (clase) i.className = clase;
     return i;
   };
-  F.porSlug = function (s) { return F.mujeres.find(function (m) { return m.slug === s; }); };
+  F.porSlug = function (s) { return F.mujeres.concat(F.mujeresHoy).find(function (m) { return m.slug === s; }); };
 
   // Posición de una capa dentro del cuadro de 512 px de la imagen completa (valores medidos en el navegador)
   function colocar(img, c) {
@@ -83,6 +83,7 @@
   F.figura = function (m, n) {
     var fig = F.el('span', 'figura');
     fig.appendChild(F.imagen(RUTA + m.slug + '/completa.png', F.t('dibujoDe', m.nombre), 'completa'));
+    if (!m.capas) { return fig; }   // sin medidas de las capas (cabeza y cuerpo), se queda la imagen completa, quieta
     var capas = F.el('span', 'capas');
     var cu = F.imagen(RUTA + m.slug + '/cuerpo.png', '', 'cuerpo'); colocar(cu, m.capas.cuerpo);
     var ca = F.imagen(RUTA + m.slug + '/cabeza.png', '', 'cabeza'); colocar(ca, m.capas.cabeza);
@@ -161,8 +162,9 @@
   };
 
   /* ---------- Carga de datos ---------- */
-  F.cargar = function () {
-    return fetch('/data/mujeres.json').then(function (r) {
+  /* archivo: data/mujeres.json (mujeres de la historia, por defecto) o data/mujeres-hoy.json (mujeres de hoy, mismo formato) */
+  function leerMujeres(archivo) {
+    return fetch(archivo).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (d) {
@@ -173,8 +175,14 @@
         if (F.lang === 'es' || !tr) return;
         Object.keys(tr).forEach(function (k) { if (typeof tr[k] === 'string' && tr[k]) m[k] = tr[k]; });
       });
-      F.mujeres = d; return d;
+      return d;
     });
+  }
+  F.cargar = function () { return leerMujeres('/data/mujeres.json').then(function (d) { F.mujeres = d; return d; }); };
+  /* Mujeres de hoy: si el archivo falta o está vacío, la sección se queda escondida (no es un error) */
+  F.cargarHoy = function () {
+    return leerMujeres('/data/mujeres-hoy.json').then(function (d) { d.forEach(function (m) { m.hoy = true; }); F.mujeresHoy = d; return d; })
+      .catch(function () { F.mujeresHoy = []; return []; });
   };
   F.errorDatos = function () {
     var cont = document.getElementById('ficha');
