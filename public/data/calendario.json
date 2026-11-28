@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aviso": "Textos en español redactados con palabras propias, pendientes de revisión de Mireia. ca y en: traducciones pendientes. El calendario solo enseña las entradas con estado 'verificada'. calidadFuentes 'basica' = dos páginas abiertas pero sin fuente institucional: repasar antes de publicar. Más datos y dudas en docs/efemerides-noviembre-borrador.md",
+  "aviso": "Textos en español redactados con palabras propias, pendientes de revisión de Mireia. ca y en: traducciones de Claude (la última tanda, 28-11-2026); el catalán, pendiente de revisión de Mireia. El calendario solo enseña las entradas con estado 'verificada'. calidadFuentes 'basica' = dos páginas abiertas pero sin fuente institucional: repasar antes de publicar. Más datos y dudas en docs/efemerides-noviembre-borrador.md",
   "dias": {
     "01-02": [
       {
@@ -805,7 +805,7 @@
     "03-01": [
       {
         "principal": true, "tipo": "hito", "anio": 1919, "pais": "Corea", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Asia", "sensible": true,
-        "texto": { "es": "Comienza en Corea el Movimiento del 1 de Marzo, una oleada de protestas pacíficas contra el dominio japonés.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Comienza en Corea el Movimiento del 1 de Marzo, una oleada de protestas pacíficas contra el dominio japonés.", "ca": "Comença a Corea el Moviment de l'1 de Març, una onada de protestes pacífiques contra el domini japonès.", "en": "The March 1st Movement begins in Korea, a wave of peaceful protests against Japanese rule." },
         "fuentes": [
           { "nombre": "Korean Culture Project: este mes en la historia coreana", "url": "https://koreancultureproject.org/newsletter/this-month-in-korean-history-mar-2026" },
           { "nombre": "The Korea Times: mujeres del movimiento de independencia", "url": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20190303/woman-of-independence-movements" }
@@ -827,7 +827,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 1949, "pais": "India", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Muere Sarojini Naidu, poeta y activista india que presidió el Congreso Nacional Indio en 1925.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Muere Sarojini Naidu, poeta y activista india que presidió el Congreso Nacional Indio en 1925.", "ca": "Mor Sarojini Naidu, poeta i activista índia que va presidir el Congrés Nacional Indi el 1925.", "en": "Sarojini Naidu dies, an Indian poet and activist who presided over the Indian National Congress in 1925." },
         "fuentes": [
           { "nombre": "EBSCO Research Starters: Sarojini Naidu", "url": "https://ebsco.com/research-starters/history/sarojini-naidu" },
           { "nombre": "Congreso Nacional Indio: presidentes anteriores, Sarojini Naidu", "url": "https://inc.in/leadership/past-party-presidents/mrs-sarojini-naidu" }
@@ -980,7 +980,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 1897, "pais": "India", "mujer": null, "tema": "educación", "region": "Asia",
-        "texto": { "es": "Muere Savitribai Phule, maestra india que en 1848 abrió en Pune lo que pudo ser la primera escuela para niñas del país.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Muere Savitribai Phule, maestra india que en 1848 abrió en Pune lo que pudo ser la primera escuela para niñas del país.", "ca": "Mor Savitribai Phule, mestra índia que el 1848 va obrir a Pune el que podria haver estat la primera escola per a nenes del país.", "en": "Savitribai Phule dies, an Indian teacher who in 1848 opened in Pune what may have been the country's first school for girls." },
         "fuentes": [
           { "nombre": "The News Minute: Savitribai Phule", "url": "https://www.thenewsminute.com/news/remembering-savitribai-phule-one-india-s-earliest-women-educators-her-119th-death" },
           { "nombre": "Forward Press: Savitribai Phule", "url": "https://www.forwardpress.in/2021/01/savitribai-not-laxmibai-is-the-great-heroine-of-modern-india/" },
@@ -1104,7 +1104,7 @@
     "03-18": [
       {
         "principal": true, "tipo": "muerte", "anio": 2015, "pais": "Kenia", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Muere Grace Ogot, escritora y política keniana que defendió la educación de las niñas.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Muere Grace Ogot, escritora y política keniana que defendió la educación de las niñas.", "ca": "Mor Grace Ogot, escriptora i política kenyana que va defensar l'educació de les nenes.", "en": "Grace Ogot dies, a Kenyan writer and politician who championed girls' education." },
         "fuentes": [
           { "nombre": "Capital FM (Kenia): muere Grace Ogot", "url": "https://capitalfm.africa/ex-assistant-minister-and-author-grace-ogot-dies/" }
         ],
@@ -1136,7 +1136,7 @@
     "03-20": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1900, "pais": "Bolivia", "mujer": null, "tema": "salud", "region": "América Latina",
-        "texto": { "es": "Nace Amelia Chopitea, primera médica de Bolivia, titulada en 1926 con una tesis sobre mortalidad infantil.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Amelia Chopitea, primera médica de Bolivia, titulada en 1926 con una tesis sobre mortalidad infantil.", "ca": "Neix Amelia Chopitea, primera metgessa de Bolívia, titulada el 1926 amb una tesi sobre mortalitat infantil.", "en": "Amelia Chopitea is born, Bolivia's first woman doctor, who graduated in 1926 with a thesis on infant mortality." },
         "fuentes": [
           { "nombre": "Correo del Sur: Amelia Chopitea", "url": "https://correodelsur.com/ecos/20221009/mujeres-divinas.html" }
         ],
@@ -1166,7 +1166,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 2021, "pais": "Egipto", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Muere Nawal El Saadawi, médica y escritora egipcia, autora de «Mujer en punto cero».", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Muere Nawal El Saadawi, médica y escritora egipcia, autora de «Mujer en punto cero».", "ca": "Mor Nawal El Saadawi, metgessa i escriptora egípcia, autora de «Dona al punt zero».", "en": "Nawal El Saadawi dies, an Egyptian doctor and writer, author of “Woman at Point Zero”." },
         "fuentes": [
           { "nombre": "Egyptian Streets: muere Nawal El Saadawi", "url": "https://egyptianstreets.com/2021/03/21/pioneering-egyptian-feminist-nawal-el-saadawi-dies-aged-89/" }
         ],
@@ -1225,7 +1225,7 @@
     "03-26": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1907, "pais": "India", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Mahadevi Varma, poeta india figura del Chhayavad en la poesía hindi y premio Jnanpith en 1982.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Mahadevi Varma, poeta india figura del Chhayavad en la poesía hindi y premio Jnanpith en 1982.", "ca": "Neix Mahadevi Varma, poeta índia, figura del Chhayavad en la poesia hindi i premi Jnanpith el 1982.", "en": "Mahadevi Varma is born, an Indian poet, a leading figure of Chhayavad in Hindi poetry and Jnanpith Award winner in 1982." },
         "fuentes": [
           { "nombre": "New World Encyclopedia: Mahadevi Varma", "url": "https://www.newworldencyclopedia.org/entry/Mahadevi_Varma" }
         ],
@@ -1257,7 +1257,7 @@
     "03-28": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1886, "pais": "España", "mujer": null, "tema": "educación", "region": "Europa",
-        "texto": { "es": "Nace en Madrid Gloria Giner de los Ríos, profesora vinculada a la Institución Libre de Enseñanza.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace en Madrid Gloria Giner de los Ríos, profesora vinculada a la Institución Libre de Enseñanza.", "ca": "Neix a Madrid Gloria Giner de los Ríos, professora vinculada a la Institución Libre de Enseñanza.", "en": "Gloria Giner de los Ríos is born in Madrid, a teacher linked to the Institución Libre de Enseñanza." },
         "fuentes": [
           { "nombre": "Wikipedia: Gloria Giner de los Ríos García", "url": "https://en.wikipedia.org/wiki/Gloria_Giner_de_los_R%C3%ADos_Garc%C3%ADa" },
           { "nombre": "Ruiz-Manjón, Cuadernos de Historia Contemporánea (UCM, 2007)", "url": "https://revistas.ucm.es/index.php/CHCO/article/view/CHCO0707220265A" }
@@ -1336,7 +1336,7 @@
     "04-02": [
       {
         "principal": true, "tipo": "muerte", "anio": 1930, "pais": "Etiopía", "mujer": null, "tema": "poder político", "region": "África",
-        "texto": { "es": "Muere Zewditu, emperatriz de Etiopía, que reinó de 1916 a 1930.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Muere Zewditu, emperatriz de Etiopía, que reinó de 1916 a 1930.", "ca": "Mor Zewditu, emperadriu d'Etiòpia, que va regnar del 1916 al 1930.", "en": "Zewditu dies, Empress of Ethiopia, who reigned from 1916 to 1930." },
         "fuentes": [
           { "nombre": "HistoryAtlas: Zewditu", "url": "https://www.historyatlas.com/people/zewditu/" },
           { "nombre": "Wikipedia: Zewditu", "url": "https://en.wikipedia.org/wiki/Zewditu" }
@@ -1348,7 +1348,7 @@
     "04-03": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1903, "pais": "India", "mujer": null, "tema": "trabajo y economía", "region": "Asia",
-        "texto": { "es": "Nace Kamaladevi Chattopadhyay, reformadora social india, primera presidenta de la Junta de Artesanías de la India.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Kamaladevi Chattopadhyay, reformadora social india, primera presidenta de la Junta de Artesanías de la India.", "ca": "Neix Kamaladevi Chattopadhyay, reformadora social índia, primera presidenta de la Junta d'Artesania de l'Índia.", "en": "Kamaladevi Chattopadhyay is born, an Indian social reformer and the first chair of the All India Handicrafts Board." },
         "fuentes": [
           { "nombre": "Centro Nacional Indira Gandhi para las Artes (IGNCA): Kamaladevi Chattopadhyay", "url": "https://ignca.gov.in/?p=12991" },
           { "nombre": "The Better India: Kamaladevi Chattopadhyay", "url": "https://www.thebetterindia.com/94158/kamaladevi-chattopadhyay-feminist-freedom-fighter-cooperatives-" }
@@ -1430,7 +1430,7 @@
     "04-11": [
       {
         "principal": true, "tipo": "curiosidad", "anio": 1896, "pais": "Grecia", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Stamata Revithi recorre el trayecto del maratón de Atenas un día después de la prueba masculina, porque no se le permitió competir.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Stamata Revithi recorre el trayecto del maratón de Atenas un día después de la prueba masculina, porque no se le permitió competir.", "ca": "Stamata Revithi fa el recorregut de la marató d'Atenes un dia després de la prova masculina, perquè no la van deixar competir.", "en": "Stamata Revithi runs the Athens marathon route one day after the men's race, because she was not allowed to compete." },
         "fuentes": [
           { "nombre": "Marathons.com: Stamata Revithi", "url": "https://www.marathons.com/en/inspiring-runners/stamata-revithi-the-unsung-pioneer_kp5y" },
           { "nombre": "Olympedia: Stamata Revithi", "url": "https://www.olympedia.org/athletes/1202145" }
@@ -1442,7 +1442,7 @@
     "04-12": [
       {
         "principal": true, "tipo": "hito", "anio": 1898, "pais": "Francia", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Se presenta en la Academia de Ciencias de París la primera nota de Marie Curie sobre la radiactividad del uranio y el torio.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se presenta en la Academia de Ciencias de París la primera nota de Marie Curie sobre la radiactividad del uranio y el torio.", "ca": "Es presenta a l'Acadèmia de Ciències de París la primera nota de Marie Curie sobre la radioactivitat de l'urani i el tori.", "en": "Marie Curie's first note on the radioactivity of uranium and thorium is presented to the Paris Academy of Sciences." },
         "fuentes": [
           { "nombre": "Le Moyne College (Giunta): Elements and Atoms, cap. 18 (Curie)", "url": "https://web.lemoyne.edu/GIUNTA/ea/CURIEann.HTML" }
         ],
@@ -1465,7 +1465,7 @@
     "04-14": [
       {
         "principal": true, "tipo": "hito", "anio": 1869, "pais": "Cuba", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América Latina",
-        "texto": { "es": "Ana Betancourt reclama derechos para las mujeres ante la Asamblea Constituyente de Guáimaro, en Cuba.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Ana Betancourt reclama derechos para las mujeres ante la Asamblea Constituyente de Guáimaro, en Cuba.", "ca": "Ana Betancourt reclama drets per a les dones davant l'Assemblea Constituent de Guáimaro, a Cuba.", "en": "Ana Betancourt demands rights for women before the Constituent Assembly of Guáimaro, in Cuba." },
         "fuentes": [
           { "nombre": "Workers World: Ana Betancourt", "url": "https://www.workers.org/?p=24162" },
           { "nombre": "Diario Las Américas: Ana Betancourt", "url": "https://www.diariolasamericas.com/cultura/ana-betancourt-la-feminista-cubana-que-se-adelanto-un-siglo-su-epoca-n4175514" }
@@ -1704,7 +1704,7 @@
     "05-04": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1744, "pais": "Austria", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Marianna Martines, compositora austriaca. En 1773 fue la primera mujer admitida en la Academia Filarmónica de Bolonia.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Marianna Martines, compositora austriaca. En 1773 fue la primera mujer admitida en la Academia Filarmónica de Bolonia.", "ca": "Neix Marianna Martines, compositora austríaca. El 1773 va ser la primera dona admesa a l'Acadèmia Filharmònica de Bolonya.", "en": "Marianna Martines is born, an Austrian composer. In 1773 she was the first woman admitted to the Accademia Filarmonica of Bologna." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Martines, Marianne", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/martinez-marianne-1744-1812" },
           { "nombre": "Berliner Philharmoniker: Marianna Martines", "url": "https://www.berliner-philharmoniker.de/en/stories/marianna-martines/" }
@@ -1738,7 +1738,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1952, "pais": "Japón", "mujer": null, "tema": "ciencia y exploración", "region": "Asia", "viva": true,
-        "texto": { "es": "Nace Chiaki Mukai, médica y astronauta japonesa. En 1994 fue la primera japonesa en volar al espacio.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Chiaki Mukai, médica y astronauta japonesa. En 1994 fue la primera japonesa en volar al espacio.", "ca": "Neix Chiaki Mukai, metgessa i astronauta japonesa. El 1994 va ser la primera japonesa que va volar a l'espai.", "en": "Chiaki Mukai is born, a Japanese doctor and astronaut. In 1994 she was the first Japanese woman to fly into space." },
         "fuentes": [
           { "nombre": "NASA: Chiaki Mukai (PDF biográfico)", "url": "https://www.nasa.gov/wp-content/uploads/2016/01/mukai.pdf" },
           { "nombre": "Encyclopedia.com: Mukai, Chiaki", "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/mukai-chiaki-1952" }
@@ -1760,7 +1760,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1849, "pais": "India", "mujer": null, "tema": "educación", "region": "Asia",
-        "texto": { "es": "Abre en Calcuta la escuela Bethune, una de las primeras de educación formal para niñas en la India.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Abre en Calcuta la escuela Bethune, una de las primeras de educación formal para niñas en la India.", "ca": "S'obre a Calcuta l'escola Bethune, una de les primeres d'educació formal per a nenes a l'Índia.", "en": "The Bethune School opens in Calcutta, one of the first schools of formal education for girls in India." },
         "fuentes": [
           { "nombre": "Banglapedia: Bethune College", "url": "https://en.banglapedia.org/index.php/Bethune_College" },
           { "nombre": "Banglapedia: John Elliot Drinkwater Bethune", "url": "https://en.banglapedia.org/index.php/Bethune,_John_Elliot_Drinkwater" }
@@ -1796,7 +1796,7 @@
     "05-10": [
       {
         "principal": true, "tipo": "derecho", "anio": 1924, "pais": "Ecuador", "mujer": null, "tema": "voto y derechos políticos", "region": "América Latina",
-        "texto": { "es": "Matilde Hidalgo vota en Ecuador, considerada la primera mujer en votar en unas elecciones de América Latina.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Matilde Hidalgo vota en Ecuador, considerada la primera mujer en votar en unas elecciones de América Latina.", "ca": "Matilde Hidalgo vota a l'Equador; es considera la primera dona que va votar en unes eleccions de l'Amèrica Llatina.", "en": "Matilde Hidalgo votes in Ecuador; she is considered the first woman to vote in an election in Latin America." },
         "fuentes": [
           { "nombre": "Primicias: Matilde Hidalgo y el voto", "url": "https://www.primicias.ec/noticias/politica/maltilde-hidalgo-democracia-voto-historia-aniversario" },
           { "nombre": "KCH Comunicación: 100 años del voto femenino en Ecuador", "url": "https://kchcomunicacion.com/2024/05/10/100-anos-del-voto-femenino-en-ecuador-matilde-hidalgo-marco-la-ruta-de-las-mujeres-en-la-politica/" }
@@ -1854,7 +1854,7 @@
     "05-14": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1900, "pais": "China", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Asia",
-        "texto": { "es": "Nace Cai Chang, activista china. Fue la primera presidenta de la Federación de Mujeres de toda China.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Cai Chang, activista china. Fue la primera presidenta de la Federación de Mujeres de toda China.", "ca": "Neix Cai Chang, activista xinesa. Va ser la primera presidenta de la Federació de Dones de tota la Xina.", "en": "Cai Chang is born, a Chinese activist. She was the first chair of the All-China Women's Federation." },
         "fuentes": [
           { "nombre": "Wikipedia: Cai Chang", "url": "https://en.wikipedia.org/wiki/Cai_Chang" }
         ],
@@ -1901,7 +1901,7 @@
     "05-18": [
       {
         "principal": true, "tipo": "derecho", "anio": 1999, "pais": "España", "mujer": null, "tema": "derechos e igualdad", "region": "Europa",
-        "texto": { "es": "España aprueba la ley del personal militar, que iguala el acceso de mujeres y hombres a las Fuerzas Armadas.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "España aprueba la ley del personal militar, que iguala el acceso de mujeres y hombres a las Fuerzas Armadas.", "ca": "Espanya aprova la llei del personal militar, que iguala l'accés de dones i homes a les Forces Armades.", "en": "Spain passes the military personnel law, which gives women and men equal access to the Armed Forces." },
         "fuentes": [
           { "nombre": "BOE: Ley 17/1999, de 18 de mayo", "url": "https://www.boe.es/eli/es/l/1999/05/18/17" },
           { "nombre": "Congreso de los Diputados: Ley 17/1999", "url": "https://www.congreso.es/constitucion/ficheros/leyes_espa/l_017_1999.pdf" }
@@ -1947,7 +1947,7 @@
       },
       {
         "principal": false, "tipo": "premio", "anio": 2019, "pais": "Omán", "mujer": null, "tema": "arte y literatura", "region": "Asia", "viva": true,
-        "texto": { "es": "Jokha Alharthi gana el Man Booker International por «Celestial Bodies». Es la primera autora traducida del árabe en lograrlo.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Jokha Alharthi gana el Man Booker International por «Celestial Bodies». Es la primera autora traducida del árabe en lograrlo.", "ca": "Jokha Alharthi guanya el Man Booker International per «Celestial Bodies». És la primera autora traduïda de l'àrab que ho aconsegueix.", "en": "Jokha Alharthi wins the Man Booker International for “Celestial Bodies”. She is the first author translated from Arabic to do so." },
         "fuentes": [
           { "nombre": "ArabLit: Jokha Alharthi y Marilyn Booth ganan el Man Booker International", "url": "https://arablit.org/2019/05/21/jokha-al-harthi-and-marilyn-booth-win-2019-man-booker-international-for-celestial-bodies/" },
           { "nombre": "Al Jazeera: Jokha Alharthi gana el Man Booker International", "url": "https://www.aljazeera.com/features/2019/5/22/omani-author-jokha-alharthi-wins-man-booker-international-prize" }
@@ -1969,7 +1969,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1846, "pais": "México", "mujer": null, "tema": "educación", "region": "América Latina",
-        "texto": { "es": "Nace Rita Cetina Gutiérrez, maestra y poeta mexicana. En 1870 funda la revista «La Siempreviva», hecha por y para mujeres.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Rita Cetina Gutiérrez, maestra y poeta mexicana. En 1870 funda la revista «La Siempreviva», hecha por y para mujeres.", "ca": "Neix Rita Cetina Gutiérrez, mestra i poeta mexicana. El 1870 funda la revista «La Siempreviva», feta per dones i per a dones.", "en": "Rita Cetina Gutiérrez is born, a Mexican teacher and poet. In 1870 she founds the magazine “La Siempreviva”, made by and for women." },
         "fuentes": [
           { "nombre": "México Desconocido: Rita Cetina", "url": "https://www.mexicodesconocido.com.mx/rita-cetina.html" },
           { "nombre": "Infinite Women: Rita Cetina Gutiérrez", "url": "https://www.infinite-women.com/women/rita-cetina-y-gutierrez/" }
@@ -2003,7 +2003,7 @@
     "05-24": [
       {
         "principal": true, "tipo": "premio", "anio": 1993, "pais": "Nueva Zelanda", "mujer": null, "tema": "arte y literatura", "region": "Oceanía", "viva": true,
-        "texto": { "es": "Jane Campion gana la Palma de Oro de Cannes por «El piano»: es la primera directora que la recibe.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Jane Campion gana la Palma de Oro de Cannes por «El piano»: es la primera directora que la recibe.", "ca": "Jane Campion guanya la Palma d'Or de Canes per «El piano»: és la primera directora que la rep.", "en": "Jane Campion wins the Palme d'Or at Cannes for “The Piano”: she is the first woman director to receive it." },
         "fuentes": [
           { "nombre": "INA: palmarés del Festival de Cannes 1993", "url": "https://fresques.ina.fr/festival-de-cannes-en/fiche-media/Cannes00271/list-of-winners-of-the-1993-festival.html" },
           { "nombre": "Festival de Cannes: Jane Campion", "url": "https://www.festival-cannes.com/en/p/jane-campion/" }
@@ -2027,7 +2027,7 @@
     "05-26": [
       {
         "principal": true, "tipo": "derecho", "anio": 1978, "pais": "España", "mujer": null, "tema": "justicia y derechos", "region": "Europa",
-        "texto": { "es": "España elimina del Código Penal los delitos de adulterio y amancebamiento.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "España elimina del Código Penal los delitos de adulterio y amancebamiento.", "ca": "Espanya elimina del Codi Penal els delictes d'adulteri i amistançament.", "en": "Spain removes the crimes of adultery and cohabitation from its Penal Code." },
         "fuentes": [
           { "nombre": "BOE: Ley 22/1978, de 26 de mayo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-13822" },
           { "nombre": "BOE: sumario del 30 de mayo de 1978", "url": "https://www.boe.es/boe/dias/1978/05/30/" }
@@ -2110,7 +2110,7 @@
     "06-02": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1868, "pais": "Sierra Leona", "mujer": null, "tema": "educación", "region": "África",
-        "texto": { "es": "Nace Adelaide Casely-Hayford, educadora. En 1923 fundó en Freetown una escuela de formación profesional para niñas.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Adelaide Casely-Hayford, educadora. En 1923 fundó en Freetown una escuela de formación profesional para niñas.", "ca": "Neix Adelaide Casely-Hayford, educadora. El 1923 va fundar a Freetown una escola de formació professional per a nenes.", "en": "Adelaide Casely-Hayford is born, an educator. In 1923 she founded a vocational training school for girls in Freetown." },
         "fuentes": [
           { "nombre": "African American Registry: Adelaide Casely-Hayford", "url": "https://aaregistry.org/story/adelaide-casely-hayford-writer-born/" },
           { "nombre": "Universidad de Glasgow: Casely-Hayford", "url": "https://www.gla.ac.uk/research/az/slavery/news/internationalwomensday2021/headline_779319_en.html" }
@@ -2146,7 +2146,7 @@
     "06-05": [
       {
         "principal": true, "tipo": "hito", "anio": 1977, "pais": "Kenia", "mujer": null, "tema": "medio ambiente y derechos", "region": "África",
-        "texto": { "es": "Wangari Maathai y el Consejo Nacional de Mujeres de Kenia plantan siete árboles en Nairobi: nace el Movimiento Cinturón Verde.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Wangari Maathai y el Consejo Nacional de Mujeres de Kenia plantan siete árboles en Nairobi: nace el Movimiento Cinturón Verde.", "ca": "Wangari Maathai i el Consell Nacional de Dones de Kenya planten set arbres a Nairobi: neix el Moviment Cinturó Verd.", "en": "Wangari Maathai and the National Council of Women of Kenya plant seven trees in Nairobi: the Green Belt Movement is born." },
         "fuentes": [
           { "nombre": "African Feminist Forum: Wangari Muta Maathai", "url": "http://www.africanfeministforum.com/wangari-muta-maathai-kenya/" },
           { "nombre": "Goldman Prize: Green Belt Movement", "url": "https://www.goldmanprize.org/blog/green-belt-movement-wangari-maathai/" }
@@ -2158,7 +2158,7 @@
     "06-06": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1841, "pais": "Polonia", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Eliza Orzeszkowa, escritora polaca que defendió la educación de las mujeres.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Eliza Orzeszkowa, escritora polaca que defendió la educación de las mujeres.", "ca": "Neix Eliza Orzeszkowa, escriptora polonesa que va defensar l'educació de les dones.", "en": "Eliza Orzeszkowa is born, a Polish writer who championed women's education." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Orzeszkowa, Eliza", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/orzeszkowa-eliza-1841-1910" }
         ],
@@ -2241,7 +2241,7 @@
     "06-15": [
       {
         "principal": true, "tipo": "derecho", "anio": 2000, "pais": "Internacional (OIT)", "mujer": null, "tema": "trabajo y economía", "region": "Mundial",
-        "texto": { "es": "La OIT adopta en Ginebra el Convenio 183 sobre la protección de la maternidad.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "La OIT adopta en Ginebra el Convenio 183 sobre la protección de la maternidad.", "ca": "L'OIT adopta a Ginebra el Conveni 183 sobre la protecció de la maternitat.", "en": "The ILO adopts Convention 183 on maternity protection in Geneva." },
         "fuentes": [
           { "nombre": "Tratados de los Países Bajos: Convenio 183", "url": "https://wetten.overheid.nl/BWBV0003153/2010-01-15/0/Verdrag_1" },
           { "nombre": "OIT: 88.ª Conferencia Internacional del Trabajo", "url": "https://webapps.ilo.org/public/english/standards/relm/ilc/ilc88/rep-iv2b.htm" }
@@ -2265,7 +2265,7 @@
     "06-17": [
       {
         "principal": true, "tipo": "hito", "anio": 1733, "pais": "Colombia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América Latina",
-        "texto": { "es": "Se funda la parroquia que dio origen a Cúcuta, sobre tierras donadas por Juana Rangel de Cuéllar.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se funda la parroquia que dio origen a Cúcuta, sobre tierras donadas por Juana Rangel de Cuéllar.", "ca": "Es funda la parròquia que va donar origen a Cúcuta, sobre terres donades per Juana Rangel de Cuéllar.", "en": "The parish that gave rise to Cúcuta is founded, on land donated by Juana Rangel de Cuéllar." },
         "fuentes": [
           { "nombre": "Wikipedia: Juana Rangel de Cuéllar", "url": "https://en.wikipedia.org/wiki/Juana_Rangel_de_Cu%C3%A9llar" }
         ],
@@ -2274,7 +2274,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1945, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Nace en Barcelona Rosa María Calaf, periodista y corresponsal de TVE.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace en Barcelona Rosa María Calaf, periodista y corresponsal de TVE.", "ca": "Neix a Barcelona Rosa María Calaf, periodista i corresponsal de TVE.", "en": "Rosa María Calaf is born in Barcelona, a journalist and foreign correspondent for TVE." },
         "fuentes": [
           { "nombre": "Wikipedia: Rosa María Calaf", "url": "https://es.wikipedia.org/wiki/Rosa_María_Calaf" },
           { "nombre": "Ajuntament de Barcelona: Rosa Maria Calaf i Solé", "url": "https://ajuntament.barcelona.cat/dones/ca/rosa-maria-calaf-sole" }
@@ -2320,7 +2320,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1914, "pais": "Turquía", "mujer": null, "tema": "ciencia", "region": "Asia",
-        "texto": { "es": "Nace Muazzez İlmiye Çığ, sumeróloga turca. Estudió tablillas cuneiformes del museo de Estambul.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Muazzez İlmiye Çığ, sumeróloga turca. Estudió tablillas cuneiformes del museo de Estambul.", "ca": "Neix Muazzez İlmiye Çığ, sumeròloga turca. Va estudiar tauletes cuneïformes del museu d'Istanbul.", "en": "Muazzez İlmiye Çığ is born, a Turkish Sumerologist. She studied cuneiform tablets at the Istanbul museum." },
         "fuentes": [
           { "nombre": "Biyografya: Muazzez İlmiye Çığ", "url": "https://www.biyografya.com/biyografi/16493" },
           { "nombre": "Wikipedia: Muazzez İlmiye Çığ", "url": "https://en.wikipedia.org/wiki/Muazzez_%C4%B0lmiye_%C3%87%C4%B1%C4%9F" }
@@ -2332,7 +2332,7 @@
     "06-21": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1947, "pais": "Irán", "mujer": null, "tema": "justicia y derechos humanos", "region": "Asia", "viva": true,
-        "texto": { "es": "Nace Shirin Ebadi, abogada iraní. En 2003 recibió el Premio Nobel de la Paz.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Shirin Ebadi, abogada iraní. En 2003 recibió el Premio Nobel de la Paz.", "ca": "Neix Shirin Ebadi, advocada iraniana. El 2003 va rebre el Premi Nobel de la Pau.", "en": "Shirin Ebadi is born, an Iranian lawyer. In 2003 she received the Nobel Peace Prize." },
         "fuentes": [
           { "nombre": "Wikipedia: Shirin Ebadi", "url": "https://en.wikipedia.org/wiki/Shirin_Ebadi" },
           { "nombre": "Encyclopaedia Universalis: Shirin Ebadi", "url": "https://www.universalis.fr/encyclopedie/shirin-ebadi/" }
@@ -2342,7 +2342,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1981, "pais": "Latinoamérica", "mujer": null, "tema": "educación", "region": "América Latina",
-        "texto": { "es": "Se celebra el Día Internacional de la Educación No Sexista, impulsado por la Red de Educación Popular entre Mujeres de Latinoamérica y el Caribe (REPEM).", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se celebra el Día Internacional de la Educación No Sexista, impulsado por la Red de Educación Popular entre Mujeres de Latinoamérica y el Caribe (REPEM).", "ca": "Se celebra el Dia Internacional de l'Educació No Sexista, impulsat per la Xarxa d'Educació Popular entre Dones de l'Amèrica Llatina i el Carib (REPEM).", "en": "The International Day of Non-Sexist Education is held, promoted by the Network of Popular Education among Women of Latin America and the Caribbean (REPEM)." },
         "fuentes": [
           { "nombre": "Gobierno de Argentina: Día Internacional por la Educación No Sexista", "url": "https://www.argentina.gob.ar/noticias/21-de-junio-dia-internacional-por-la-educacion-no-sexista" },
           { "nombre": "diainternacionalde.com: Educación No Sexista", "url": "https://www.diainternacionalde.com/ficha/dia-internacional-educacion-no-sexista" }
@@ -2354,7 +2354,7 @@
     "06-22": [
       {
         "principal": true, "tipo": "hito", "anio": 2022, "pais": "Chile", "mujer": null, "tema": "educación", "region": "América Latina", "viva": true,
-        "texto": { "es": "Rosa Devés asume como rectora de la Universidad de Chile, la primera mujer en el cargo.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Rosa Devés asume como rectora de la Universidad de Chile, la primera mujer en el cargo.", "ca": "Rosa Devés assumeix el càrrec de rectora de la Universitat de Xile, la primera dona en el càrrec.", "en": "Rosa Devés takes office as rector of the University of Chile, the first woman in the post." },
         "fuentes": [
           { "nombre": "CNN Chile: Rosa Devés, primera rectora", "url": "https://www.cnnchile.com/pais/rosa-deves-primera-rectora-universidad-de-chile_20220622/" },
           { "nombre": "Universidad de Chile: Rosa Devés Alessandri", "url": "https://uchile.cl/presentacion/historia/rectores-de-la-u-de-chile/rosa-deves-alessandri" }
@@ -2412,7 +2412,7 @@
     "06-26": [
       {
         "principal": true, "tipo": "hito", "anio": 1945, "pais": "Internacional (San Francisco)", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Mundial",
-        "texto": { "es": "Se firma la Carta de la ONU; Minerva Bernardino y Bertha Lutz impulsaron que mencionara la igualdad de mujeres y hombres.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se firma la Carta de la ONU; Minerva Bernardino y Bertha Lutz impulsaron que mencionara la igualdad de mujeres y hombres.", "ca": "Se signa la Carta de l'ONU; Minerva Bernardino i Bertha Lutz van impulsar que esmentés la igualtat de dones i homes.", "en": "The UN Charter is signed; Minerva Bernardino and Bertha Lutz pushed for it to mention the equality of women and men." },
         "fuentes": [
           { "nombre": "ONU: «We the Peoples»", "url": "https://media.un.org/photo/en/photo-essays/we-peoples-united-nations" },
           { "nombre": "Noticias ONU: Bertha Lutz", "url": "https://news.un.org/es/story/2018/05/1434531" }
@@ -2424,7 +2424,7 @@
     "06-27": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1880, "pais": "EE. UU.", "mujer": null, "tema": "educación", "region": "América del Norte",
-        "texto": { "es": "Nace Helen Keller, escritora y activista. Fue la primera persona sordociega de EE. UU. con título universitario.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Helen Keller, escritora y activista. Fue la primera persona sordociega de EE. UU. con título universitario.", "ca": "Neix Helen Keller, escriptora i activista. Va ser la primera persona sordcega dels EUA amb títol universitari.", "en": "Helen Keller is born, a writer and activist. She was the first deafblind person in the US to earn a university degree." },
         "fuentes": [
           { "nombre": "American Foundation for the Blind: Helen Keller", "url": "https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology/biography" },
           { "nombre": "Wikipedia: Helen Keller", "url": "https://en.wikipedia.org/wiki/Helen_Keller" }
@@ -2460,7 +2460,7 @@
     "06-30": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1936, "pais": "Argelia", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Nace Assia Djebar, escritora y cineasta argelina. En 2005 entró en la Academia Francesa.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Assia Djebar, escritora y cineasta argelina. En 2005 entró en la Academia Francesa.", "ca": "Neix Assia Djebar, escriptora i cineasta algeriana. El 2005 va entrar a l'Acadèmia Francesa.", "en": "Assia Djebar is born, an Algerian writer and filmmaker. In 2005 she joined the Académie française." },
         "fuentes": [
           { "nombre": "Encyclopaedia Universalis: Assia Djebar", "url": "https://www.universalis.fr/encyclopedie/assia-djebar/" },
           { "nombre": "Encyclopedia.com: Djebar, Assia", "url": "https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/djebar-assia-1936" }
@@ -2542,7 +2542,7 @@
     "07-06": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1907, "pais": "México", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Nace Frida Kahlo, pintora mexicana. Su obra autobiográfica la convirtió en una de las artistas más reconocidas de México.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Frida Kahlo, pintora mexicana. Su obra autobiográfica la convirtió en una de las artistas más reconocidas de México.", "ca": "Neix Frida Kahlo, pintora mexicana. La seva obra autobiogràfica la va convertir en una de les artistes més reconegudes de Mèxic.", "en": "Frida Kahlo is born, a Mexican painter. Her autobiographical work made her one of Mexico's best-known artists." },
         "fuentes": [
           { "nombre": "La Nación: la historia de Frida Kahlo", "url": "https://www.lanacion.com.ar/lifestyle/la-historia-de-frida-kahlo-en-un-nuevo-aniversario-de-su-nacimiento-nid06072021/" },
           { "nombre": "Banco de México: Frida Kahlo", "url": "https://www.banxico.org.mx/billetes-y-monedas/frida-kahlo-biografia-banco-m.html" }
@@ -2566,7 +2566,7 @@
     "07-08": [
       {
         "principal": true, "tipo": "muerte", "anio": 1998, "pais": "España", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Muere Lilí Álvarez, tenista española. Fue finalista de Wimbledon en 1926 y 1928.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Muere Lilí Álvarez, tenista española. Fue finalista de Wimbledon en 1926 y 1928.", "ca": "Mor Lilí Álvarez, tennista espanyola. Va ser finalista de Wimbledon el 1926 i el 1928.", "en": "Lilí Álvarez dies, a Spanish tennis player. She was a Wimbledon finalist in 1926 and 1928." },
         "fuentes": [
           { "nombre": "Olympedia: Lilí Álvarez", "url": "https://www.olympedia.org/athletes/2410" }
         ],
@@ -2601,7 +2601,7 @@
     "07-11": [
       {
         "principal": true, "tipo": "muerte", "anio": 969, "pais": "Rus de Kiev (actual Ucrania)", "mujer": null, "tema": "poder político", "region": "Europa",
-        "texto": { "es": "Muere Olga de Kiev, gobernante de la Rus de Kiev. Fue regente tras 945 y se la considera la primera gobernante conocida de la Rus.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Muere Olga de Kiev, gobernante de la Rus de Kiev. Fue regente tras 945 y se la considera la primera gobernante conocida de la Rus.", "ca": "Mor Olga de Kíev, governant de la Rus de Kíev. Va ser regent després del 945 i se la considera la primera governant coneguda de la Rus.", "en": "Olga of Kyiv dies, ruler of Kyivan Rus'. She was regent after 945 and is considered the first known ruler of the Rus'." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Olga (c. 890-969)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/olga-c-890-969" }
         ],
@@ -2635,7 +2635,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1976, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Se presenta en Madrid «Vindicación Feminista», revista feminista que se publicó en Barcelona hasta 1979.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se presenta en Madrid «Vindicación Feminista», revista feminista que se publicó en Barcelona hasta 1979.", "ca": "Es presenta a Madrid «Vindicación Feminista», revista feminista que es va publicar a Barcelona fins al 1979.", "en": "“Vindicación Feminista” is launched in Madrid, a feminist magazine published in Barcelona until 1979." },
         "fuentes": [
           { "nombre": "Wikipedia en español: Vindicación Feminista", "url": "https://es.wikipedia.org/wiki/Vindicaci%C3%B3n_Feminista" },
           { "nombre": "People's Archive: Vindicación Feminista, n.º 1", "url": "https://peoplesgdarchive.org/item/18436/vindicacion-feminista-number-1" }
@@ -2691,7 +2691,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1939, "pais": "Liberia", "mujer": null, "tema": "poder político", "region": "África",
-        "texto": { "es": "Nace Ruth Perry, política liberiana. En 1996 fue la primera mujer jefa de Estado en la África contemporánea.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Ruth Perry, política liberiana. En 1996 fue la primera mujer jefa de Estado en la África contemporánea.", "ca": "Neix Ruth Perry, política liberiana. El 1996 va ser la primera dona cap d'Estat a l'Àfrica contemporània.", "en": "Ruth Perry is born, a Liberian politician. In 1996 she became the first woman head of state in modern Africa." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Ruth Perry", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/perry-ruth-1939" },
           { "nombre": "SAHO: Ruth Perry elegida jefa de Estado de Liberia", "url": "https://sahistory.org.za/dated-event/ruth-perry-elected-lead-liberia-thus-becoming-africas-first-female-head-state" }
@@ -2763,7 +2763,7 @@
     "07-23": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1931, "pais": "Nueva Zelanda", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Oceanía",
-        "texto": { "es": "Nace Te Atairangikaahu, reina māori. Lideró el movimiento Kīngitanga durante 40 años, desde 1966.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Te Atairangikaahu, reina māori. Lideró el movimiento Kīngitanga durante 40 años, desde 1966.", "ca": "Neix Te Atairangikaahu, reina maori. Va liderar el moviment Kīngitanga durant 40 anys, des del 1966.", "en": "Te Atairangikaahu is born, a Māori queen. She led the Kīngitanga movement for 40 years, from 1966." },
         "fuentes": [
           { "nombre": "New Zealand Herald: Te Atairangikaahu", "url": "https://nzherald.co.nz/kahu/modest-start-in-life-for-an-inspirational-leader/5VRBZYFTHF7JB76E5Z6MQBZKUE" }
         ],
@@ -2798,7 +2798,7 @@
     "07-26": [
       {
         "principal": true, "tipo": "hito", "anio": 1985, "pais": "Kenia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Termina en Nairobi la III Conferencia Mundial sobre la Mujer, que adopta por consenso estrategias de igualdad hasta el año 2000.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Termina en Nairobi la III Conferencia Mundial sobre la Mujer, que adopta por consenso estrategias de igualdad hasta el año 2000.", "ca": "Acaba a Nairobi la III Conferència Mundial sobre la Dona, que adopta per consens estratègies d'igualtat fins a l'any 2000.", "en": "The Third World Conference on Women ends in Nairobi, adopting by consensus strategies for equality up to the year 2000." },
         "fuentes": [
           { "nombre": "Wikipedia: III Conferencia Mundial sobre la Mujer (Nairobi, 1985)", "url": "https://en.wikipedia.org/wiki/World_Conference_on_Women,_1985" }
         ],
@@ -2809,7 +2809,7 @@
     "07-27": [
       {
         "principal": true, "tipo": "hito", "anio": 2012, "pais": "Reino Unido", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Se inauguran los Juegos de Londres 2012, los primeros en que todos los países participantes inscriben atletas mujeres.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se inauguran los Juegos de Londres 2012, los primeros en que todos los países participantes inscriben atletas mujeres.", "ca": "S'inauguren els Jocs de Londres 2012, els primers en què tots els països participants inscriuen atletes dones.", "en": "The London 2012 Games open, the first in which every participating country enters women athletes." },
         "fuentes": [
           { "nombre": "Guinness World Records: primeros Juegos con atletas mujeres de todos los países", "url": "https://www.guinnessworldrecords.com/world-records/103769-first-olympic-games-to-feature-female-athletes-from-every-participating-nation" },
           { "nombre": "Human Rights Watch: Arabia Saudí y los Juegos de 2012", "url": "https://www.hrw.org/news/2012/05/23/ioc-olympic-hurdles-saudi-women-persist" }
@@ -2857,7 +2857,7 @@
     "07-31": [
       {
         "principal": true, "tipo": "hito", "anio": 1962, "pais": "Tanzania", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Se crea en Dar es Salaam la Unión de Mujeres Africanas, hoy Organización Panafricana de Mujeres.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se crea en Dar es Salaam la Unión de Mujeres Africanas, hoy Organización Panafricana de Mujeres.", "ca": "Es crea a Dar es Salaam la Unió de Dones Africanes, avui Organització Panafricana de Dones.", "en": "The African Women's Union is created in Dar es Salaam, today the Pan-African Women's Organisation." },
         "fuentes": [
           { "nombre": "Gobierno de Sudáfrica: 50.º aniversario de la Organización Panafricana de Mujeres", "url": "https://www.gov.za/news/media-statements/declaration-occassion-celebration-50th-anniversary-pan-african-womens" }
         ],
@@ -2903,7 +2903,7 @@
     "08-04": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1897, "pais": "Líbano", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Asia",
-        "texto": { "es": "Nace Anbara Salam Khalidi, feminista y traductora libanesa. Tradujo al árabe la Odisea y la Eneida.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Anbara Salam Khalidi, feminista y traductora libanesa. Tradujo al árabe la Odisea y la Eneida.", "ca": "Neix Anbara Salam Khalidi, feminista i traductora libanesa. Va traduir a l'àrab l'Odissea i l'Eneida.", "en": "Anbara Salam Khalidi is born, a Lebanese feminist and translator. She translated the Odyssey and the Aeneid into Arabic." },
         "fuentes": [
           { "nombre": "Wikipedia: Anbara Salam Khalidi", "url": "https://en.wikipedia.org/wiki/Anbara_Salam_Khalidi" },
           { "nombre": "Google Doodles: 121.º cumpleaños de Anbara Salam Khalidi", "url": "https://doodles.google/doodle/anbara-salam-khalidis-121st-birthday/" }
@@ -2949,7 +2949,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1972, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Nace en Segovia Eva Hache, humorista y presentadora, una de las primeras mujeres al frente de un late night en España.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace en Segovia Eva Hache, humorista y presentadora, una de las primeras mujeres al frente de un late night en España.", "ca": "Neix a Segòvia Eva Hache, humorista i presentadora, una de les primeres dones al capdavant d'un late night a Espanya.", "en": "Eva Hache is born in Segovia, a comedian and presenter, one of the first women to host a late-night show in Spain." },
         "fuentes": [
           { "nombre": "FormulaTV: Eva Hache", "url": "https://www.formulatv.com/personas/eva-hache/" },
           { "nombre": "FormulaTV: especial sobre Eva Hache (2017)", "url": "https://www.formulatv.com/noticias/70469/especial-facetas-eva-hache-television-rostro-imprescindible/" }
@@ -3018,7 +3018,7 @@
     "08-12": [
       {
         "principal": true, "tipo": "muerte", "anio": 2017, "pais": "Sudán", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Muere Fátima Ahmed Ibrahim, activista sudanesa. Fue la primera mujer elegida diputada en Sudán, en 1965.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Muere Fátima Ahmed Ibrahim, activista sudanesa. Fue la primera mujer elegida diputada en Sudán, en 1965.", "ca": "Mor Fátima Ahmed Ibrahim, activista sudanesa. Va ser la primera dona escollida diputada al Sudan, el 1965.", "en": "Fátima Ahmed Ibrahim dies, a Sudanese activist. She was the first woman elected to parliament in Sudan, in 1965." },
         "fuentes": [
           { "nombre": "Anadolu: fallece la destacada feminista sudanesa", "url": "https://aa.com.tr/en/africa/prominent-sudanese-feminist-passes-away/883084" },
           { "nombre": "Dabanga: Fátima Ahmed Ibrahim", "url": "https://www.dabangasudan.org/en?p=177788" }
@@ -3064,7 +3064,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1947, "pais": "India", "mujer": null, "tema": "poder político", "region": "Asia",
-        "texto": { "es": "Sarojini Naidu asume la gobernación de las Provincias Unidas, hoy Uttar Pradesh, en la India.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Sarojini Naidu asume la gobernación de las Provincias Unidas, hoy Uttar Pradesh, en la India.", "ca": "Sarojini Naidu assumeix el govern de les Províncies Unides, avui Uttar Pradesh, a l'Índia.", "en": "Sarojini Naidu becomes governor of the United Provinces, today Uttar Pradesh, in India." },
         "fuentes": [
           { "nombre": "Vidhan Parishad de Uttar Pradesh: gobernadores", "url": "https://www.vidhanparishadproceedings.up.gov.in/government/page/governor_tenure" },
           { "nombre": "Wikipedia: Sarojini Naidu", "url": "https://en.wikipedia.org/wiki/Sarojini_Naidu" }
@@ -3148,7 +3148,7 @@
     "08-22": [
       {
         "principal": true, "tipo": "hito", "anio": 1907, "pais": "India (acto en Stuttgart, Alemania)", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Asia",
-        "texto": { "es": "Bhikaiji Cama despliega una de las primeras banderas de la India en el Congreso Socialista Internacional de Stuttgart.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Bhikaiji Cama despliega una de las primeras banderas de la India en el Congreso Socialista Internacional de Stuttgart.", "ca": "Bhikaiji Cama desplega una de les primeres banderes de l'Índia al Congrés Socialista Internacional de Stuttgart.", "en": "Bhikaiji Cama unfurls one of the first flags of India at the International Socialist Congress in Stuttgart." },
         "fuentes": [
           { "nombre": "Live History India: la ardiente Madame Cama", "url": "https://livehistoryindia.com/story/herstory/the-fiery-madam-cama" },
           { "nombre": "Wikipedia: Bhikaiji Cama", "url": "https://en.wikipedia.org/wiki/Bhikaiji_Cama" }
@@ -3160,7 +3160,7 @@
     "08-23": [
       {
         "principal": true, "tipo": "hito", "anio": 1920, "pais": "Nueva Zelanda", "mujer": null, "tema": "deporte", "region": "Oceanía",
-        "texto": { "es": "Violet Walrond nada en los Juegos de Amberes y se convierte en la primera mujer olímpica de Nueva Zelanda.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Violet Walrond nada en los Juegos de Amberes y se convierte en la primera mujer olímpica de Nueva Zelanda.", "ca": "Violet Walrond neda als Jocs d'Anvers i es converteix en la primera dona olímpica de Nova Zelanda.", "en": "Violet Walrond swims at the Antwerp Games and becomes New Zealand's first woman Olympian." },
         "fuentes": [
           { "nombre": "Wikipedia: 100 m libres femeninos, Juegos de 1920", "url": "https://en.wikipedia.org/wiki/Swimming_at_the_1920_Summer_Olympics_%E2%80%93_Women%27s_100_metre_freestyle" },
           { "nombre": "Comité Olímpico de Nueva Zelanda: Violet Walrond", "url": "https://olympic.org.nz/news/violet-walrond-nzs-first-female-olympian" }
@@ -3244,7 +3244,7 @@
     "09-01": [
       {
         "principal": true, "tipo": "hito", "anio": 1911, "pais": "Japón", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Sale en Japón el primer número de Seitō, revista literaria de mujeres que abre un espacio feminista.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Sale en Japón el primer número de Seitō, revista literaria de mujeres que abre un espacio feminista.", "ca": "Surt al Japó el primer número de Seitō, revista literària de dones que obre un espai feminista.", "en": "The first issue of Seitō, a women's literary magazine that opens a feminist space, comes out in Japan." },
         "fuentes": [
           { "nombre": "Biblioteca Estatal de Victoria: Seitō, revista de mujeres", "url": "https://www.slv.vic.gov.au/node/4825890" },
           { "nombre": "Wikipedia: Seitō (revista)", "url": "https://en.wikipedia.org/wiki/Seit%C5%8D_(magazine)" }
@@ -3256,7 +3256,7 @@
     "09-02": [
       {
         "principal": true, "tipo": "derecho", "anio": 1910, "pais": "España", "mujer": null, "tema": "educación", "region": "Europa",
-        "texto": { "es": "Se aprueba por Real Orden que las mujeres con título puedan ejercer profesiones y cátedras.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se aprueba por Real Orden que las mujeres con título puedan ejercer profesiones y cátedras.", "ca": "S'aprova per Reial Ordre que les dones amb títol puguin exercir professions i càtedres.", "en": "A Royal Order allows women with degrees to practise professions and hold university chairs." },
         "fuentes": [
           { "nombre": "La Escuela de la República: leyes", "url": "https://laescueladelarepublica.es/leyes" },
           { "nombre": "BOE: Gaceta de Madrid n.º 247, 4-9-1910 (escaneo)", "url": "https://boe.es/gazeta/dias/1910/09/04/pdfs/GMD-1910-247.pdf" }
@@ -3337,7 +3337,7 @@
     "09-08": [
       {
         "principal": true, "tipo": "hito", "anio": 1993, "pais": "China", "mujer": null, "tema": "deporte", "region": "Asia",
-        "texto": { "es": "Wang Junxia corre los 10.000 m en 29:31,78 y bate el récord mundial en los Juegos Nacionales de China.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Wang Junxia corre los 10.000 m en 29:31,78 y bate el récord mundial en los Juegos Nacionales de China.", "ca": "Wang Junxia corre els 10.000 m en 29:31,78 i bat el rècord mundial als Jocs Nacionals de la Xina.", "en": "Wang Junxia runs the 10,000 m in 29:31.78 and breaks the world record at China's National Games." },
         "fuentes": [
           { "nombre": "Deseret News: Wang Junxia pulveriza el récord de 10.000 m", "url": "https://www.deseret.com/1993/9/8/19064991/runner-shatters-10-000m-record/" }
         ],
@@ -3371,7 +3371,7 @@
     "09-11": [
       {
         "principal": true, "tipo": "muerte", "anio": 1990, "pais": "Guatemala", "mujer": null, "tema": "justicia y violencia", "region": "América Latina", "sensible": true,
-        "texto": { "es": "Asesinan en Guatemala a Myrna Mack, antropóloga que estudiaba a la población desplazada por el conflicto armado.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Asesinan en Guatemala a Myrna Mack, antropóloga que estudiaba a la población desplazada por el conflicto armado.", "ca": "Assassinen a Guatemala Myrna Mack, antropòloga que estudiava la població desplaçada pel conflicte armat.", "en": "Myrna Mack is murdered in Guatemala, an anthropologist who studied people displaced by the armed conflict." },
         "fuentes": [
           { "nombre": "Universidad de Minnesota (Biblioteca de Derechos Humanos): Caso Myrna Mack Chang", "url": "https://hrlibrary.umn.edu/iachr/C/101-ing.html" },
           { "nombre": "Derechos.org (Nizkor): caso Myrna Mack", "url": "https://derechos.org/nizkor/guatemala/doc/cidhmack1.html" }
@@ -3521,7 +3521,7 @@
     "09-22": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1939, "pais": "Japón", "mujer": null, "tema": "exploración y aventura", "region": "Asia",
-        "texto": { "es": "Nace Junko Tabei, alpinista japonesa; en 1975 fue la primera mujer en subir al Everest.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Junko Tabei, alpinista japonesa; en 1975 fue la primera mujer en subir al Everest.", "ca": "Neix Junko Tabei, alpinista japonesa; el 1975 va ser la primera dona que va pujar a l'Everest.", "en": "Junko Tabei is born, a Japanese mountaineer; in 1975 she was the first woman to climb Everest." },
         "fuentes": [
           { "nombre": "The Christian Science Monitor: Junko Tabei", "url": "https://www.csmonitor.com/World/2016/1023/Junko-Tabei-the-first-woman-to-climb-Everest-dies-41-years-after-feat" },
           { "nombre": "Google Arts & Culture: Junko Tabei", "url": "https://artsandculture.google.com/story/fQUh_Fty-kST3Q" }
@@ -3566,7 +3566,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2000, "pais": "Australia", "mujer": null, "tema": "deporte", "region": "Oceanía", "viva": true,
-        "texto": { "es": "Cathy Freeman gana la final de 400 m de los Juegos de Sídney 2000 ante unas 110.000 personas.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Cathy Freeman gana la final de 400 m de los Juegos de Sídney 2000 ante unas 110.000 personas.", "ca": "Cathy Freeman guanya la final dels 400 m dels Jocs de Sydney 2000 davant d'unes 110.000 persones.", "en": "Cathy Freeman wins the 400 m final at the Sydney 2000 Games in front of about 110,000 people." },
         "fuentes": [
           { "nombre": "Comité Olímpico Australiano: Sídney 2000, día 10, 25 de septiembre", "url": "https://www.olympics.com.au/news/sydney-2000-relived-day-10-25-september-2000" }
         ],
@@ -3689,7 +3689,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1789, "pais": "Francia", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Europa",
-        "texto": { "es": "Miles de mujeres de los mercados de París marchan sobre Versalles por la escasez de pan.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Miles de mujeres de los mercados de París marchan sobre Versalles por la escasez de pan.", "ca": "Milers de dones dels mercats de París marxen sobre Versalles per l'escassetat de pa.", "en": "Thousands of women from the markets of Paris march on Versailles over the shortage of bread." },
         "fuentes": [
           { "nombre": "World History Encyclopedia: la marcha de las mujeres sobre Versalles", "url": "https://www.worldhistory.org/Women's_March_on_Versailles/" },
           { "nombre": "Universidad de Tréveris (EGO): la marcha de las mujeres sobre Versalles", "url": "https://ego-ploneui.uni-trier.de/en/mediainfo/women2019s-march-on-versailles" }
@@ -3824,7 +3824,7 @@
     "10-16": [
       {
         "principal": true, "tipo": "premio", "anio": 1992, "pais": "Guatemala", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "América Latina", "viva": true,
-        "texto": { "es": "Rigoberta Menchú gana el Nobel de la Paz por su lucha por la justicia social y los derechos de los pueblos indígenas.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Rigoberta Menchú gana el Nobel de la Paz por su lucha por la justicia social y los derechos de los pueblos indígenas.", "ca": "Rigoberta Menchú guanya el Nobel de la Pau per la seva lluita per la justícia social i els drets dels pobles indígenes.", "en": "Rigoberta Menchú wins the Nobel Peace Prize for her struggle for social justice and the rights of Indigenous peoples." },
         "fuentes": [
           { "nombre": "The Christian Science Monitor: Rigoberta Menchú, Nobel de la Paz de 1992", "url": "https://www.csmonitor.com/1992/1019/19032.html" },
           { "nombre": "Nobel Prize: comunicado de prensa de la Paz de 1992", "url": "https://www.nobelprize.org/nobel_prizes/peace/laureates/1992/press.html" }
@@ -3867,7 +3867,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2019, "pais": "EE. UU. (Estación Espacial Internacional)", "mujer": null, "tema": "exploración y aventura", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Christina Koch y Jessica Meir realizan en la Estación Espacial Internacional el primer paseo espacial de dos mujeres solas.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Christina Koch y Jessica Meir realizan en la Estación Espacial Internacional el primer paseo espacial de dos mujeres solas.", "ca": "Christina Koch i Jessica Meir fan a l'Estació Espacial Internacional el primer passeig espacial de dues dones soles.", "en": "Christina Koch and Jessica Meir carry out the first all-woman spacewalk at the International Space Station." },
         "fuentes": [
           { "nombre": "Guinness World Records: primer paseo espacial íntegramente femenino", "url": "https://www.guinnessworldrecords.com/world-records/601706-first-all-female-spacewalk" }
         ],
@@ -3914,7 +3914,7 @@
     "10-22": [
       {
         "principal": true, "tipo": "derecho", "anio": 2019, "pais": "Reino Unido (Irlanda del Norte)", "mujer": null, "tema": "salud y derechos reproductivos", "region": "Europa",
-        "texto": { "es": "Deja de ser delito el aborto en Irlanda del Norte, al entrar en vigor el cambio de ley aprobado en Westminster.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Deja de ser delito el aborto en Irlanda del Norte, al entrar en vigor el cambio de ley aprobado en Westminster.", "ca": "L'avortament deixa de ser delicte a Irlanda del Nord, en entrar en vigor el canvi de llei aprovat a Westminster.", "en": "Abortion stops being a crime in Northern Ireland, as the change in the law passed at Westminster comes into force." },
         "fuentes": [
           { "nombre": "ITV News: entra en vigor el cambio de ley que despenaliza el aborto en Irlanda del Norte", "url": "https://www.itv.com/news/2019-10-22/law-change-decriminalising-abortion-in-northern-ireland-comes-into-effect" },
           { "nombre": "BMJ: despenalización del aborto en Irlanda del Norte", "url": "https://www.bmj.com/content/367/bmj.l6145.full" }
@@ -3924,7 +3924,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1977, "pais": "Argentina", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "América Latina",
-        "texto": { "es": "Se funda en Buenos Aires la asociación Abuelas de Plaza de Mayo, que busca a las nietas y nietos desaparecidos.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Se funda en Buenos Aires la asociación Abuelas de Plaza de Mayo, que busca a las nietas y nietos desaparecidos.", "ca": "Es funda a Buenos Aires l'associació Àvies de la Plaça de Maig, que busca les nétes i els néts desapareguts.", "en": "The Grandmothers of the Plaza de Mayo association is founded in Buenos Aires, searching for their disappeared grandchildren." },
         "fuentes": [
           { "nombre": "Página/12: Abuelas de Plaza de Mayo cumplen 25 años", "url": "https://www.pagina12.com.ar/diario/elpais/1-11842-2002-10-22.html" }
         ],
@@ -3945,7 +3945,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1964, "pais": "Japón", "mujer": null, "tema": "deporte", "region": "Asia",
-        "texto": { "es": "El equipo femenino de voleibol de Japón gana el oro olímpico en Tokio al vencer 3-0 a la URSS.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "El equipo femenino de voleibol de Japón gana el oro olímpico en Tokio al vencer 3-0 a la URSS.", "ca": "L'equip femení de voleibol del Japó guanya l'or olímpic a Tòquio en vèncer 3-0 la URSS.", "en": "Japan's women's volleyball team wins Olympic gold in Tokyo, beating the USSR 3-0." },
         "fuentes": [
           { "nombre": "Comité Olímpico Japonés: los Juegos de Tokio 1964", "url": "https://joc.or.jp/english/historyjapan/tokyo1964.html" },
           { "nombre": "Olympics.com: Japón y el voleibol en Tokio 1964", "url": "https://olympics.com/en/news/olympic-history-21-27-october-japan-perfection-volleyball-victory-tokyo-1964" }
@@ -4015,7 +4015,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1958, "pais": "EE. UU.", "mujer": null, "tema": "trabajo y economía", "region": "América del Norte",
-        "texto": { "es": "Mary Roebling es elegida gobernadora de la Bolsa Americana, la primera mujer en ese cargo.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Mary Roebling es elegida gobernadora de la Bolsa Americana, la primera mujer en ese cargo.", "ca": "Mary Roebling és escollida governadora de la Borsa Americana, la primera dona en aquest càrrec.", "en": "Mary Roebling is elected a governor of the American Stock Exchange, the first woman in that post." },
         "fuentes": [
           { "nombre": "Rutgers (Archivos Especiales): Mary Roebling", "url": "https://www.libraries.rutgers.edu/scua/roebling" }
         ],
@@ -4333,7 +4333,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2017, "pais": "España", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa",
-        "texto": { "es": "Empieza en Madrid el I Congreso de Feminismo Romaní, organizado por la asociación Gitanas Feministas por la Diversidad.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Empieza en Madrid el I Congreso de Feminismo Romaní, organizado por la asociación Gitanas Feministas por la Diversidad.", "ca": "Comença a Madrid el I Congrés de Feminisme Romaní, organitzat per l'associació Gitanas Feministas por la Diversidad.", "en": "The 1st Congress of Romani Feminism begins in Madrid, organised by the association Gitanas Feministas por la Diversidad." },
         "fuentes": [
           { "nombre": "El Salto: Madrid acoge el primer congreso de feminismo romaní", "url": "https://www.elsaltodiario.com/feminismos/madrid-acoge-el-primer-congreso-de-feminismo-romani-" },
           { "nombre": "Ayuntamiento de Madrid: inauguración del congreso (no abierta)", "url": "https://diario.madrid.es/blog/notas-de-prensa/mayer-en-la-inauguracion-del-primer-congreso-de-feminismo-romani/" }
@@ -4377,7 +4377,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2026, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Henar Álvarez anuncia el final de «Al cielo con ella», su programa de humor en RTVE centrado en las mujeres.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Henar Álvarez anuncia el final de «Al cielo con ella», su programa de humor en RTVE centrado en las mujeres.", "ca": "Henar Álvarez anuncia el final d'«Al cielo con ella», el seu programa d'humor a RTVE centrat en les dones.", "en": "Henar Álvarez announces the end of “Al cielo con ella”, her comedy show on RTVE focused on women." },
         "fuentes": [
           { "nombre": "elDiario.es / Vertele: Henar Álvarez anuncia el final", "url": "https://www.eldiario.es/vertele/noticias/henar-alvarez-anuncia-cancelacion-sorpresa-al-cielo-con-ella-rtve-no-ver-elecciones-derecha_1_13679064.html" },
           { "nombre": "FormulaTV: RTVE cancela «Al cielo con ella»", "url": "https://www.formulatv.com/noticias/rtve-cancela-cielo-ella-henar-alvarez-138807/" }
@@ -4448,7 +4448,7 @@
       {
         "principal": true, "tipo": "hito", "anio": 1810, "pais": "Reino Unido", "mujer": null, "tema": "justicia y colonialismo", "region": "África",
         "texto": { "es": "Llega a los tribunales de Londres el caso de Sarah Baartman, mujer khoikhoi exhibida como atracción. Un caso de gran simbolismo en la historia del racismo colonial.", "ca": "Arriba als tribunals de Londres el cas de Sarah Baartman, dona khoikhoi exhibida com a atracció. Un cas de gran simbolisme en la història del racisme colonial.", "en": "The case of Sarah Baartman, a Khoikhoi woman exhibited as an attraction, reaches the courts of London. A case of great symbolism in the history of colonial racism." },
-        "descripcion": { "es": "Sarah Baartman, mujer khoikhoi de Sudáfrica, fue exhibida como atracción en Londres. En noviembre de 1810, activistas contra la esclavitud llevaron el caso a un tribunal. Ella dijo estar allí por voluntad propia y el caso se cerró, aunque hoy se duda de que pudiera hablar con libertad. Sus restos volvieron a Sudáfrica y fueron enterrados el 9 de agosto de 2002.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "descripcion": { "es": "Sarah Baartman, mujer khoikhoi de Sudáfrica, fue exhibida como atracción en Londres. En noviembre de 1810, activistas contra la esclavitud llevaron el caso a un tribunal. Ella dijo estar allí por voluntad propia y el caso se cerró, aunque hoy se duda de que pudiera hablar con libertad. Sus restos volvieron a Sudáfrica y fueron enterrados el 9 de agosto de 2002.", "ca": "Sarah Baartman, dona khoikhoi de Sud-àfrica, va ser exhibida com a atracció a Londres. El novembre del 1810, activistes contra l'esclavitud van portar el cas a un tribunal. Ella va dir que hi era per voluntat pròpia i el cas es va tancar, tot i que avui es dubta que pogués parlar amb llibertat. Les seves restes van tornar a Sud-àfrica i van ser enterrades el 9 d'agost del 2002.", "en": "Sarah Baartman, a Khoikhoi woman from South Africa, was exhibited as an attraction in London. In November 1810, anti-slavery activists took the case to court. She said she was there of her own free will and the case was closed, although today it is doubted that she could speak freely. Her remains were returned to South Africa and buried on 9 August 2002." },
         "fuentes": [
           { "nombre": "Royal Collection Trust: Sarah Baartman (1789-1815)", "url": "https://col.rct.uk/collection/661166/sarah-baartman-1789-1815" },
           { "nombre": "Scully y Crais, Journal of British Studies (Cambridge)", "url": "https://www.cambridge.org/core/product/73FB7C2017BE1A35CBCCF458443AD1A4/core-reader" },
@@ -4496,7 +4496,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1970, "pais": "Corea del Sur", "mujer": null, "tema": "arte y literatura", "region": "Asia", "viva": true,
-        "texto": { "es": "Nace Han Kang, escritora surcoreana. En 2024 recibió el Nobel de Literatura.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace Han Kang, escritora surcoreana. En 2024 recibió el Nobel de Literatura.", "ca": "Neix Han Kang, escriptora sud-coreana. El 2024 va rebre el Nobel de Literatura.", "en": "Han Kang is born, a South Korean writer. In 2024 she received the Nobel Prize in Literature." },
         "fuentes": [
           { "nombre": "Lex (Den Store Danske): Han Kang", "url": "https://lex.dk/Han_Kang" },
           { "nombre": "Encyclopaedia Universalis: Han Kang", "url": "https://www.universalis.fr/encyclopedie/han-kang-1970/" }
@@ -4530,7 +4530,7 @@
     "11-29": [
       {
         "principal": true, "tipo": "derecho", "anio": 2019, "pais": "Sudán", "mujer": null, "tema": "derechos y libertades", "region": "África",
-        "texto": { "es": "Sudán anuncia la derogación de la ley de orden público que controlaba cómo se vestían y se movían las mujeres.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Sudán anuncia la derogación de la ley de orden público que controlaba cómo se vestían y se movían las mujeres.", "ca": "El Sudan anuncia la derogació de la llei d'ordre públic que controlava com es vestien i es movien les dones.", "en": "Sudan announces the repeal of the public order law that controlled how women dressed and moved about." },
         "fuentes": [
           { "nombre": "Africanews", "url": "https://www.africanews.com/2019/11/29/sudan-disbands-ex-ruling-party-abolishes-public-order-act/" },
           { "nombre": "The Irish Times", "url": "https://www.irishtimes.com/news/world/africa/sudan-repeals-public-order-law-restricting-women-s-behaviour-1.4099134" },
@@ -4588,7 +4588,7 @@
     "12-02": [
       {
         "principal": true, "tipo": "hito", "anio": 1988, "pais": "Pakistán", "mujer": null, "tema": "voto y derechos políticos", "region": "Asia",
-        "texto": { "es": "Benazir Bhutto jura como primera ministra de Pakistán, la primera mujer al frente del gobierno de un país de mayoría musulmana.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Benazir Bhutto jura como primera ministra de Pakistán, la primera mujer al frente del gobierno de un país de mayoría musulmana.", "ca": "Benazir Bhutto jura com a primera ministra del Pakistan, la primera dona al capdavant del govern d'un país de majoria musulmana.", "en": "Benazir Bhutto is sworn in as prime minister of Pakistan, the first woman to lead the government of a Muslim-majority country." },
         "fuentes": [
           { "nombre": "Express Tribune: Benazir Bhutto jura como primera ministra", "url": "https://tribune.com.pk/story/1574158/today-history-benazir-bhutto-takes-oath-first-muslim-prime-minister?amp=1" },
           { "nombre": "New World Encyclopedia: Benazir Bhutto", "url": "https://www.newworldencyclopedia.org/entry/Benazir_Bhutto" }
@@ -4754,7 +4754,7 @@
     "12-15": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1877, "pais": "Portugal", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace en Lamego (Portugal) Emília de Sousa Costa, maestra, escritora y feminista, pionera de la literatura infantil portuguesa.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]" },
+        "texto": { "es": "Nace en Lamego (Portugal) Emília de Sousa Costa, maestra, escritora y feminista, pionera de la literatura infantil portuguesa.", "ca": "Neix a Lamego (Portugal) Emília de Sousa Costa, mestra, escriptora i feminista, pionera de la literatura infantil portuguesa.", "en": "Emília de Sousa Costa is born in Lamego (Portugal), a teacher, writer and feminist, a pioneer of Portuguese children's literature." },
         "fuentes": [
           { "nombre": "Wikipedia: Emília de Sousa Costa", "url": "https://en.wikipedia.org/wiki/Em%C3%ADlia_de_Sousa_Costa" },
           { "nombre": "Revistas de Ideias e Cultura: Emília de Sousa Costa", "url": "https://pt.revistasdeideias.net/en-gb/a-aguia/index/aut_0000015768" }
@@ -4965,5 +4965,5 @@
       }
     ]
   },
-  "sinDia": [{"mes": null, "anio": 1872, "pais": "España", "tema": "educación", "region": "Europa", "ancla": true, "precision": "anio", "texto": {"es": "María Elena Maseras se matricula en Medicina en la Universitat de Barcelona (curso 1872-73), considerada la primera universitaria de España.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Universitat de Barcelona: 575 aniversario (1872-1900)", "url": "https://www.ub.edu/575aniversari/en/history/1837-1900-the-restored-university/1872-1900"}, {"nombre": "Universitat de Barcelona: «Maseras, la primera de muchas»", "url": "https://web.ub.edu/en/web/actualitat/w/maseras-la-primera-de-moltes"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla propuesta por Mireia. Sin día ni mes en fuentes abiertas (un diario dice septiembre de 1872 y una Real Orden de Amadeo I; sin abrir). Las dos fuentes son de la UB. «Primera» lo afirma la UB; hay debate con Dolors Aleu (1874). No pudo asistir a clase hasta tres años después; terminó en 1878. Mireia decide cómo mostrar las entradas sin día."}, {"mes": null, "anio": 1848, "pais": "India", "tema": "educación", "region": "Asia", "ancla": true, "precision": "anio", "texto": {"es": "Savitribai Phule y Jyotirao Phule abren en Pune una escuela para niñas, un paso importante para la educación femenina en la India.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Universidad de Pune: vida y obra de Mahatma Phule", "url": "https://www.unipune.ac.in/chairs/mahatma_phule_chair/mphule_webfiles/Life_%20&amp;%20_Work.htm"}, {"nombre": "DD News (radiotelevisión pública de la India): homenaje a Savitribai Phule", "url": "https://ddnews.gov.in/en/pm-modi-pays-homage-to-savitribai-phule-on-her-birth-anniversary/"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Solo se confirma el año (1848). El 1 ene 1848 lo da únicamente el Free Press Journal (prensa, sin fuente) y una página de NCERT (no abierta) apuntaría a agosto de 1848: día discutido. «Primera» (las dos fuentes institucionales dicen first school for girls) está matizado por otras fuentes (misioneros, o «una de las primeras dirigidas por indios»): no afirmar «primera». Nacimiento de Savitribai: 3 ene 1831 (de memoria, sin verificar)."}, {"mes": null, "anio": 1792, "tipo": "hito", "pais": "Reino Unido", "tema": "arte y literatura", "region": "Europa", "ancla": true, "precision": "anio", "texto": {"es": "Se publica en Londres la «Vindicación de los derechos de la mujer», obra de la escritora Mary Wollstonecraft.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Duke University: Vindication of the Rights of Woman (1792)", "url": "https://exhibits.library.duke.edu/exhibits/show/baskin/item/4065"}, {"nombre": "Encyclopedia.com: Vindication of the Rights of Woman", "url": "https://www.encyclopedia.com/arts/applied-and-social-sciences-magazines/vindication-rights-woman"}], "estado": "verificada", "comprobado": "2026-11-11", "nota": "Ancla. Solo se confirma el año: ninguna fuente abierta da el mes (hubo segunda edición ese mismo año). «Enero» solo está en Wikipedia; un anticuario da 28 feb (sin verificar)."}, {"mes": 9, "anio": 1791, "tipo": "hito", "pais": "Francia", "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "mes", "texto": {"es": "Olympe de Gouges publica la «Declaración de los derechos de la mujer y de la ciudadana», un folleto dirigido a la reina María Antonieta.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Centro de Historia y Nuevos Medios (George Mason y CUNY): Declaración de Olympe de Gouges", "url": "https://revolution.chnm.org/d/293"}, {"nombre": "Consejo Internacional de Archivos: Declaración de los derechos de la mujer", "url": "https://rightsandrecords.ica.org/bib/8KE7ZV7I"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Septiembre de 1791. Las dos fuentes NO son independientes (la segunda remite a la primera). El día es dudoso: 14 sep (Asamblea Nacional francesa, PDF no abierto) o 5 sep (Univ. de Bari, solo en búsqueda). Su muerte (3 nov 1793) ya está en el calendario. Cuenta para la cuota de voto y política."}, {"mes": null, "anio": 1949, "tipo": "hito", "pais": "Francia", "tema": "arte y literatura", "region": "Europa", "ancla": true, "precision": "anio", "texto": {"es": "Se publica en Francia «El segundo sexo», de Simone de Beauvoir, en dos volúmenes.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Stanford Encyclopedia of Philosophy: Simone de Beauvoir", "url": "https://plato.stanford.edu/entries/beauvoir/"}, {"nombre": "Fabula: edición de «Le Deuxième sexe» en la Bibliothèque de la Pléiade", "url": "https://www.fabula.org/actualites/133488/simone-de-beauvoir-le-deuxieme-sexe-ed-e-demoulin-bibliotheque-de-la-pleiade.html"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Solo se confirma el año. «Junio y noviembre» NO está confirmado: el catálogo de Gallimard (solo en búsqueda) apuntaría a 24 may y 28 oct 1949; otra fuente dice «junio» para el tomo I. [VERIFICAR] con BnF o Gallimard. Fabula es un aviso editorial, fuente débil."}, {"mes": 2, "anio": 1963, "tipo": "hito", "pais": "EE. UU.", "tema": "arte y literatura", "region": "América del Norte", "ancla": true, "precision": "mes", "texto": {"es": "Se publica en Estados Unidos «La mística de la feminidad», de Betty Friedan.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Ohio State University, Origins: La mística de la feminidad", "url": "https://origins.osu.edu/read/feminine-mystique"}, {"nombre": "Annenberg Classroom (Univ. de Pensilvania): se publica La mística de la feminidad", "url": "https://www.annenbergclassroom.org/timeline_event/feminine-mystique-published/"}], "estado": "verificada", "comprobado": "2026-11-11", "nota": "Ancla. Febrero de 1963 (Ohio State). El día 19 solo aparece como metadato de Annenberg y en Wikipedia/History.com; el Jewish Women's Archive da el 17 (solo en búsqueda): [VERIFICAR] el día. Apoyo: Columbia (año)."}, {"mes": null, "anio": 1989, "tipo": "hito", "pais": "EE. UU.", "tema": "movimientos sociales y derechos", "region": "América del Norte", "ancla": true, "precision": "anio", "texto": {"es": "Kimberlé Crenshaw publica un artículo jurídico sobre la discriminación hacia las mujeres negras, origen del concepto de «interseccionalidad».", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "University of Chicago Legal Forum: «Demarginalizing the Intersection of Race and Sex» (1989)", "url": "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/"}, {"nombre": "Columbia Law School: Kimberlé Crenshaw sobre la interseccionalidad", "url": "https://scholarship.law.columbia.edu/books/255/"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Cita confirmada: University of Chicago Legal Forum, vol. 1989, nº 1, p. 139. No se pudo comprobar que la palabra «interseccionalidad» aparezca en ese artículo (Columbia dice que ella acuñó el término), por eso se redacta «origen del concepto» y no «acuña el término». [VERIFICAR]."}, {"mes": 11, "anio": 1929, "tipo": "hito", "pais": "Nigeria", "tema": "movimientos sociales y derechos", "region": "África", "ancla": true, "precision": "mes", "texto": {"es": "Comienza en el sureste de Nigeria la «Guerra de las Mujeres»: mujeres igbo protestan contra la administración colonial británica.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Encyclopedia.com: la Guerra de las Mujeres igbo", "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/igbo-womens-war"}, {"nombre": "Universidad de Kent: la Guerra de las Mujeres de 1929", "url": "https://blogs.kent.ac.uk/history/?p=732"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Noviembre de 1929; sin día: Encyclopedia.com dice 18 nov en Oloko, History Today (no abierta) dice 23 nov y que lo ocurrido ese día es «contested»; la AHA solo dice «finales de 1929» y que se extendió en la segunda semana de diciembre. Los británicos la llamaron «Aba Women's Riots»; las mujeres igbo, «Women's War» (nombre a usar). Sin cifras de muertes (varían). [VERIFICAR] el día."}, {"mes": null, "anio": 1906, "tipo": "derecho", "pais": "Finlandia", "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "anio", "texto": {"es": "Finlandia aprueba el sufragio de hombres y mujeres; en 1907 son elegidas 19 mujeres para el primer Parlamento.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Finland 100: la Dieta y el Parlamento de Finlandia, 1863-1919", "url": "https://finland100.fi/2017/09/11/the-diet-of-finland-and-parliament-1863-1919/"}, {"nombre": "Yle (radiotelevisión pública de Finlandia): el sufragio universal", "url": "https://yle.fi/a/3-5225942"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Solo se confirma el año 1906; el día NO: Yle habla de «junio de 1906»; resúmenes de búsqueda no abiertos dan 1 jun, 20 jun, 20 jul o 18 sep (Finlex) y no coinciden. La cifra de 19 mujeres elegidas en 1907 la da finland100.fi. No decir «primer país europeo» (Nueva Zelanda 1893 y Australia 1902 concedieron el voto antes; finland100.fi dice «for the first time in the world», pero conviene no afirmarlo). Edad de voto: 24 años. Cuenta para la cuota de voto."}, {"mes": 10, "anio": 1929, "tipo": "hito", "pais": "Reino Unido", "tema": "arte y literatura", "region": "Europa", "ancla": true, "precision": "mes", "texto": {"es": "Se publica «Una habitación propia», de Virginia Woolf, un ensayo sobre las mujeres y la escritura, en la editorial Hogarth Press.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Smith College: «A Room of One's Own», Hogarth Press, 1929", "url": "https://www.smith.edu/libraries/libs/rarebook/exhibitions/conway/room.htm"}, {"nombre": "Biblioteca del Congreso de EE. UU.: obras de 1929 en dominio público", "url": "https://blogs.loc.gov/copyright/2025/01/lifecycle-of-copyright-1929-works-in-the-public-domain/"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. [VERIFICAR] El 24 oct no está confirmado: Smith College solo da el año y la LOC dice «registrada en el Copyright Office en octubre de 1929». Hay discrepancia con fuentes no abiertas (septiembre u octubre). Por eso va como «Este mes» (octubre)."}, {"mes": null, "anio": 1985, "tipo": "hito", "pais": "EE. UU.", "tema": "movimientos sociales y derechos", "region": "América del Norte", "precision": "anio", "texto": {"es": "Donna Haraway publica el «Manifiesto cíborg» en la revista Socialist Review, un texto clave del ciberfeminismo.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Repositorio CETAPS (Univ. de Oporto): «A Manifesto for Cyborgs», Socialist Review 15.80 (1985)", "url": "https://cetapsrepository.letras.up.pt/items/ad64a138-02b0-423d-bb0b-c24e4d809f43/full"}, {"nombre": "Wikipedia: A Cyborg Manifesto", "url": "https://en.wikipedia.org/wiki/A_Cyborg_Manifesto"}], "estado": "verificada", "comprobado": "2026-11-27", "nota": "Propuesta de Mireia (27-11-2026). La pista daba 2 de abril: ninguna fuente da día ni mes."}, {"mes": null, "anio": 1364, "tipo": "nacimiento", "pais": "Italia", "tema": "arte y literatura", "region": "Europa", "precision": "anio", "texto": {"es": "Nace en Venecia Christine de Pizan, escritora.", "ca": "[TRADUCCIÓN PENDIENTE]", "en": "[TRADUCCIÓN PENDIENTE]"}, "fuentes": [{"nombre": "Johns Hopkins University (Digital Scriptorium): ¿quién es Christine de Pizan?", "url": "https://dlmm.library.jhu.edu/en/christine-de-pizan-digital-scriptorium/who-is-christine-de-pizan"}, {"nombre": "Wikipedia: Christine de Pizan", "url": "https://en.wikipedia.org/wiki/Christine_de_Pizan"}], "estado": "parcial", "comprobado": "2026-11-27", "nota": "Propuesta de Mireia (27-11-2026). La pista daba 11 de septiembre: solo Spartacus Educational da ese día, sin fuente. Año confirmado (JHU). Texto mínimo: ampliar solo con fuente."}]
+  "sinDia": [{"mes": null, "anio": 1872, "pais": "España", "tema": "educación", "region": "Europa", "ancla": true, "precision": "anio", "texto": {"es": "María Elena Maseras se matricula en Medicina en la Universitat de Barcelona (curso 1872-73), considerada la primera universitaria de España.", "ca": "María Elena Maseras es matricula a Medicina a la Universitat de Barcelona (curs 1872-73); es considera la primera universitària d'Espanya.", "en": "María Elena Maseras enrols in Medicine at the University of Barcelona (1872-73 academic year); she is considered Spain's first woman university student."}, "fuentes": [{"nombre": "Universitat de Barcelona: 575 aniversario (1872-1900)", "url": "https://www.ub.edu/575aniversari/en/history/1837-1900-the-restored-university/1872-1900"}, {"nombre": "Universitat de Barcelona: «Maseras, la primera de muchas»", "url": "https://web.ub.edu/en/web/actualitat/w/maseras-la-primera-de-moltes"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla propuesta por Mireia. Sin día ni mes en fuentes abiertas (un diario dice septiembre de 1872 y una Real Orden de Amadeo I; sin abrir). Las dos fuentes son de la UB. «Primera» lo afirma la UB; hay debate con Dolors Aleu (1874). No pudo asistir a clase hasta tres años después; terminó en 1878. Mireia decide cómo mostrar las entradas sin día."}, {"mes": null, "anio": 1848, "pais": "India", "tema": "educación", "region": "Asia", "ancla": true, "precision": "anio", "texto": {"es": "Savitribai Phule y Jyotirao Phule abren en Pune una escuela para niñas, un paso importante para la educación femenina en la India.", "ca": "Savitribai Phule i Jyotirao Phule obren a Pune una escola per a nenes, un pas important per a l'educació femenina a l'Índia.", "en": "Savitribai Phule and Jyotirao Phule open a school for girls in Pune, an important step for women's education in India."}, "fuentes": [{"nombre": "Universidad de Pune: vida y obra de Mahatma Phule", "url": "https://www.unipune.ac.in/chairs/mahatma_phule_chair/mphule_webfiles/Life_%20&amp;%20_Work.htm"}, {"nombre": "DD News (radiotelevisión pública de la India): homenaje a Savitribai Phule", "url": "https://ddnews.gov.in/en/pm-modi-pays-homage-to-savitribai-phule-on-her-birth-anniversary/"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Solo se confirma el año (1848). El 1 ene 1848 lo da únicamente el Free Press Journal (prensa, sin fuente) y una página de NCERT (no abierta) apuntaría a agosto de 1848: día discutido. «Primera» (las dos fuentes institucionales dicen first school for girls) está matizado por otras fuentes (misioneros, o «una de las primeras dirigidas por indios»): no afirmar «primera». Nacimiento de Savitribai: 3 ene 1831 (de memoria, sin verificar)."}, {"mes": null, "anio": 1792, "tipo": "hito", "pais": "Reino Unido", "tema": "arte y literatura", "region": "Europa", "ancla": true, "precision": "anio", "texto": {"es": "Se publica en Londres la «Vindicación de los derechos de la mujer», obra de la escritora Mary Wollstonecraft.", "ca": "Es publica a Londres la «Vindicació dels drets de la dona», obra de l'escriptora Mary Wollstonecraft.", "en": "“A Vindication of the Rights of Woman”, by the writer Mary Wollstonecraft, is published in London."}, "fuentes": [{"nombre": "Duke University: Vindication of the Rights of Woman (1792)", "url": "https://exhibits.library.duke.edu/exhibits/show/baskin/item/4065"}, {"nombre": "Encyclopedia.com: Vindication of the Rights of Woman", "url": "https://www.encyclopedia.com/arts/applied-and-social-sciences-magazines/vindication-rights-woman"}], "estado": "verificada", "comprobado": "2026-11-11", "nota": "Ancla. Solo se confirma el año: ninguna fuente abierta da el mes (hubo segunda edición ese mismo año). «Enero» solo está en Wikipedia; un anticuario da 28 feb (sin verificar)."}, {"mes": 9, "anio": 1791, "tipo": "hito", "pais": "Francia", "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "mes", "texto": {"es": "Olympe de Gouges publica la «Declaración de los derechos de la mujer y de la ciudadana», un folleto dirigido a la reina María Antonieta.", "ca": "Olympe de Gouges publica la «Declaració dels drets de la dona i de la ciutadana», un fullet adreçat a la reina Maria Antonieta.", "en": "Olympe de Gouges publishes the “Declaration of the Rights of Woman and of the Female Citizen”, a pamphlet addressed to Queen Marie Antoinette."}, "fuentes": [{"nombre": "Centro de Historia y Nuevos Medios (George Mason y CUNY): Declaración de Olympe de Gouges", "url": "https://revolution.chnm.org/d/293"}, {"nombre": "Consejo Internacional de Archivos: Declaración de los derechos de la mujer", "url": "https://rightsandrecords.ica.org/bib/8KE7ZV7I"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Septiembre de 1791. Las dos fuentes NO son independientes (la segunda remite a la primera). El día es dudoso: 14 sep (Asamblea Nacional francesa, PDF no abierto) o 5 sep (Univ. de Bari, solo en búsqueda). Su muerte (3 nov 1793) ya está en el calendario. Cuenta para la cuota de voto y política."}, {"mes": null, "anio": 1949, "tipo": "hito", "pais": "Francia", "tema": "arte y literatura", "region": "Europa", "ancla": true, "precision": "anio", "texto": {"es": "Se publica en Francia «El segundo sexo», de Simone de Beauvoir, en dos volúmenes.", "ca": "Es publica a França «El segon sexe», de Simone de Beauvoir, en dos volums.", "en": "“The Second Sex”, by Simone de Beauvoir, is published in France in two volumes."}, "fuentes": [{"nombre": "Stanford Encyclopedia of Philosophy: Simone de Beauvoir", "url": "https://plato.stanford.edu/entries/beauvoir/"}, {"nombre": "Fabula: edición de «Le Deuxième sexe» en la Bibliothèque de la Pléiade", "url": "https://www.fabula.org/actualites/133488/simone-de-beauvoir-le-deuxieme-sexe-ed-e-demoulin-bibliotheque-de-la-pleiade.html"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Solo se confirma el año. «Junio y noviembre» NO está confirmado: el catálogo de Gallimard (solo en búsqueda) apuntaría a 24 may y 28 oct 1949; otra fuente dice «junio» para el tomo I. [VERIFICAR] con BnF o Gallimard. Fabula es un aviso editorial, fuente débil."}, {"mes": 2, "anio": 1963, "tipo": "hito", "pais": "EE. UU.", "tema": "arte y literatura", "region": "América del Norte", "ancla": true, "precision": "mes", "texto": {"es": "Se publica en Estados Unidos «La mística de la feminidad», de Betty Friedan.", "ca": "Es publica als Estats Units «La mística de la feminitat», de Betty Friedan.", "en": "“The Feminine Mystique”, by Betty Friedan, is published in the United States."}, "fuentes": [{"nombre": "Ohio State University, Origins: La mística de la feminidad", "url": "https://origins.osu.edu/read/feminine-mystique"}, {"nombre": "Annenberg Classroom (Univ. de Pensilvania): se publica La mística de la feminidad", "url": "https://www.annenbergclassroom.org/timeline_event/feminine-mystique-published/"}], "estado": "verificada", "comprobado": "2026-11-11", "nota": "Ancla. Febrero de 1963 (Ohio State). El día 19 solo aparece como metadato de Annenberg y en Wikipedia/History.com; el Jewish Women's Archive da el 17 (solo en búsqueda): [VERIFICAR] el día. Apoyo: Columbia (año)."}, {"mes": null, "anio": 1989, "tipo": "hito", "pais": "EE. UU.", "tema": "movimientos sociales y derechos", "region": "América del Norte", "ancla": true, "precision": "anio", "texto": {"es": "Kimberlé Crenshaw publica un artículo jurídico sobre la discriminación hacia las mujeres negras, origen del concepto de «interseccionalidad».", "ca": "Kimberlé Crenshaw publica un article jurídic sobre la discriminació cap a les dones negres, origen del concepte d'«interseccionalitat».", "en": "Kimberlé Crenshaw publishes a legal article on discrimination against Black women, the origin of the concept of “intersectionality”."}, "fuentes": [{"nombre": "University of Chicago Legal Forum: «Demarginalizing the Intersection of Race and Sex» (1989)", "url": "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/"}, {"nombre": "Columbia Law School: Kimberlé Crenshaw sobre la interseccionalidad", "url": "https://scholarship.law.columbia.edu/books/255/"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Cita confirmada: University of Chicago Legal Forum, vol. 1989, nº 1, p. 139. No se pudo comprobar que la palabra «interseccionalidad» aparezca en ese artículo (Columbia dice que ella acuñó el término), por eso se redacta «origen del concepto» y no «acuña el término». [VERIFICAR]."}, {"mes": 11, "anio": 1929, "tipo": "hito", "pais": "Nigeria", "tema": "movimientos sociales y derechos", "region": "África", "ancla": true, "precision": "mes", "texto": {"es": "Comienza en el sureste de Nigeria la «Guerra de las Mujeres»: mujeres igbo protestan contra la administración colonial británica.", "ca": "Comença al sud-est de Nigèria la «Guerra de les Dones»: dones igbo protesten contra l'administració colonial britànica.", "en": "The “Women's War” begins in south-eastern Nigeria: Igbo women protest against the British colonial administration."}, "fuentes": [{"nombre": "Encyclopedia.com: la Guerra de las Mujeres igbo", "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/igbo-womens-war"}, {"nombre": "Universidad de Kent: la Guerra de las Mujeres de 1929", "url": "https://blogs.kent.ac.uk/history/?p=732"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Noviembre de 1929; sin día: Encyclopedia.com dice 18 nov en Oloko, History Today (no abierta) dice 23 nov y que lo ocurrido ese día es «contested»; la AHA solo dice «finales de 1929» y que se extendió en la segunda semana de diciembre. Los británicos la llamaron «Aba Women's Riots»; las mujeres igbo, «Women's War» (nombre a usar). Sin cifras de muertes (varían). [VERIFICAR] el día."}, {"mes": null, "anio": 1906, "tipo": "derecho", "pais": "Finlandia", "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "anio", "texto": {"es": "Finlandia aprueba el sufragio de hombres y mujeres; en 1907 son elegidas 19 mujeres para el primer Parlamento.", "ca": "Finlàndia aprova el sufragi d'homes i dones; el 1907 són escollides 19 dones per al primer Parlament.", "en": "Finland approves suffrage for men and women; in 1907, 19 women are elected to the first Parliament."}, "fuentes": [{"nombre": "Finland 100: la Dieta y el Parlamento de Finlandia, 1863-1919", "url": "https://finland100.fi/2017/09/11/the-diet-of-finland-and-parliament-1863-1919/"}, {"nombre": "Yle (radiotelevisión pública de Finlandia): el sufragio universal", "url": "https://yle.fi/a/3-5225942"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. Solo se confirma el año 1906; el día NO: Yle habla de «junio de 1906»; resúmenes de búsqueda no abiertos dan 1 jun, 20 jun, 20 jul o 18 sep (Finlex) y no coinciden. La cifra de 19 mujeres elegidas en 1907 la da finland100.fi. No decir «primer país europeo» (Nueva Zelanda 1893 y Australia 1902 concedieron el voto antes; finland100.fi dice «for the first time in the world», pero conviene no afirmarlo). Edad de voto: 24 años. Cuenta para la cuota de voto."}, {"mes": 10, "anio": 1929, "tipo": "hito", "pais": "Reino Unido", "tema": "arte y literatura", "region": "Europa", "ancla": true, "precision": "mes", "texto": {"es": "Se publica «Una habitación propia», de Virginia Woolf, un ensayo sobre las mujeres y la escritura, en la editorial Hogarth Press.", "ca": "Es publica «Una cambra pròpia», de Virginia Woolf, un assaig sobre les dones i l'escriptura, a l'editorial Hogarth Press.", "en": "“A Room of One's Own”, by Virginia Woolf, an essay on women and writing, is published by Hogarth Press."}, "fuentes": [{"nombre": "Smith College: «A Room of One's Own», Hogarth Press, 1929", "url": "https://www.smith.edu/libraries/libs/rarebook/exhibitions/conway/room.htm"}, {"nombre": "Biblioteca del Congreso de EE. UU.: obras de 1929 en dominio público", "url": "https://blogs.loc.gov/copyright/2025/01/lifecycle-of-copyright-1929-works-in-the-public-domain/"}], "estado": "parcial", "comprobado": "2026-11-11", "nota": "Ancla. [VERIFICAR] El 24 oct no está confirmado: Smith College solo da el año y la LOC dice «registrada en el Copyright Office en octubre de 1929». Hay discrepancia con fuentes no abiertas (septiembre u octubre). Por eso va como «Este mes» (octubre)."}, {"mes": null, "anio": 1985, "tipo": "hito", "pais": "EE. UU.", "tema": "movimientos sociales y derechos", "region": "América del Norte", "precision": "anio", "texto": {"es": "Donna Haraway publica el «Manifiesto cíborg» en la revista Socialist Review, un texto clave del ciberfeminismo.", "ca": "Donna Haraway publica el «Manifest cíborg» a la revista Socialist Review, un text clau del ciberfeminisme.", "en": "Donna Haraway publishes “A Cyborg Manifesto” in the journal Socialist Review, a key text of cyberfeminism."}, "fuentes": [{"nombre": "Repositorio CETAPS (Univ. de Oporto): «A Manifesto for Cyborgs», Socialist Review 15.80 (1985)", "url": "https://cetapsrepository.letras.up.pt/items/ad64a138-02b0-423d-bb0b-c24e4d809f43/full"}, {"nombre": "Wikipedia: A Cyborg Manifesto", "url": "https://en.wikipedia.org/wiki/A_Cyborg_Manifesto"}], "estado": "verificada", "comprobado": "2026-11-27", "nota": "Propuesta de Mireia (27-11-2026). La pista daba 2 de abril: ninguna fuente da día ni mes."}, {"mes": null, "anio": 1364, "tipo": "nacimiento", "pais": "Italia", "tema": "arte y literatura", "region": "Europa", "precision": "anio", "texto": {"es": "Nace en Venecia Christine de Pizan, escritora.", "ca": "Neix a Venècia Christine de Pizan, escriptora.", "en": "Christine de Pizan, a writer, is born in Venice."}, "fuentes": [{"nombre": "Johns Hopkins University (Digital Scriptorium): ¿quién es Christine de Pizan?", "url": "https://dlmm.library.jhu.edu/en/christine-de-pizan-digital-scriptorium/who-is-christine-de-pizan"}, {"nombre": "Wikipedia: Christine de Pizan", "url": "https://en.wikipedia.org/wiki/Christine_de_Pizan"}], "estado": "parcial", "comprobado": "2026-11-27", "nota": "Propuesta de Mireia (27-11-2026). La pista daba 11 de septiembre: solo Spartacus Educational da ese día, sin fuente. Año confirmado (JHU). Texto mínimo: ampliar solo con fuente."}]
 }
