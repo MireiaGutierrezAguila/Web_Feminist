@@ -179,6 +179,8 @@
   @media (min-width: 1820px) {
     .bandeja .envoltorio { position: relative; }
     .res-pin { position: absolute; top: 50%; transform: translateY(-50%); margin: 0; left: calc((100% - 274px) / 2 + 505px); width: calc((100% - 274px) / 2 - 515px); }
+    /* Con la explicación las tarjetas pasan de 470 a 520 px y la segunda pisaba la lista (aviso de Mireia, 28-11-2026): la lista se aparta 50 px más */
+    body[data-fase="explicado"] .res-pin { left: calc((100% - 274px) / 2 + 555px); width: calc((100% - 274px) / 2 - 565px); }
   }
   @keyframes aparece { from { opacity: 0; margin-top: 8px; } to { opacity: 1; margin-top: 0; } }
   body.sin-efectos .pin.auto, body.sin-efectos .pin.vuela, body.sin-efectos .pin-giro, body.sin-efectos .pin-b, body.sin-efectos .btn.brilla, body.sin-efectos .dif, body.sin-efectos .res-item { transition: none !important; animation: none !important; }
