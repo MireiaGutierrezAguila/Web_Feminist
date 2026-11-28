@@ -1,0 +1,113 @@
+---
+// Actividad «Crea tu pancarta o camiseta» en cada idioma (/es/actividades/pancarta/…), paso 4 de docs/plan-astro.md.
+// Diseño y mecánica del boceto design-ejemplos/actividad-pancarta-boceto.html; el editor está en public/js/actividad-pancarta.js,
+// los estilos en public/css/actividad-pancarta.css y los datos en public/data/pancarta*.json.
+// Konva.js (copia local en public/lib/, MIT) y las letras de las frases solo se cargan en esta página.
+// Sin frase de referencias en el pie: esta actividad no lleva referencias (decisión de Mireia, 25-11-2026).
+import Subpagina from '../../../layouts/Subpagina.astro';
+import { idiomas, usarTextos } from '../../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = usarTextos(lang);
+const a = (clave: string) => t(`actividadPancarta.${clave}`);
+---
+<Subpagina title={a('tituloPagina')} lang={lang} secciones={['actividadPancarta']} description={a('subtitulo')}>
+  <Fragment slot="head">
+    <!-- letras para las frases del diseño (las de la web ya las carga la plantilla) -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Permanent+Marker&family=Pacifico&family=Caveat:wght@700&family=Playfair+Display:wght@800&family=Abril+Fatface&family=Special+Elite&family=Bangers&family=Sedgwick+Ave+Display&family=Rock+Salt&family=Rubik+Spray+Paint&family=Shadows+Into+Light&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/actividad-pancarta.css" />
+  </Fragment>
+
+  <Fragment slot="cabecera">
+    <h1 id="titulo">{a('titulo')}</h1>
+    <p class="sub" id="subtitulo">{a('subtitulo')}</p>
+    <div class="desc-cab"><button class="btn" id="btnDescargar" type="button" disabled></button><p class="desc-aviso" id="descAviso"></p></div>
+  </Fragment>
+
+  <main class="envoltorio">
+    <div class="editor">
+      <div class="izq">
+        <div class="lienzo-caja">
+          <button type="button" class="btn-sec primaria btn-desc-m" id="btnDescargarM" disabled></button>
+          <button type="button" class="btn-info" id="btnInfo">i</button>
+          <div id="lienzo" role="group" tabindex="0"></div>
+        </div>
+        <div class="barra-pieza" id="barraPieza">
+          <p class="ayuda" id="ayudaPieza"></p>
+          <div class="herr" id="herr"></div>
+        </div>
+      </div>
+
+      <section class="panel" aria-label={a('opcionesAria')}>
+        <details class="bloque" open>
+          <summary id="sModelo"></summary>
+          <ul class="modelos" id="modelos"></ul>
+          <ul class="colores" id="colores"></ul>
+          <p class="nombre-color" id="nombreColor" aria-live="polite"></p>
+          <label class="libre"><input type="color" id="colorLibre" value="#7b3fa0"><span id="rotLibre"></span></label>
+        </details>
+        <details class="bloque" open>
+          <summary id="sImagenes"></summary>
+          <ul class="chips" id="chips"></ul>
+          <ul class="galeria" id="galeria"></ul>
+        </details>
+        <details class="bloque" open>
+          <summary id="sTexto"></summary>
+          <div class="bot-frases"><button type="button" class="btn-sec primaria" id="btnElegir"></button><button type="button" class="btn-sec" id="btnPropia"></button></div>
+          <fieldset class="texto-ed" id="textoEd" disabled>
+            <legend class="oculto" id="rotEditar"></legend>
+            <p class="ayuda-ed" id="ayudaTexto"></p>
+            <label class="campo"><span id="rotTexto"></span><textarea id="tTexto" rows="3" maxlength="240"></textarea></label>
+            <div class="campo"><span id="rotFuente"></span><ul class="fuentes" id="tFuente" aria-labelledby="rotFuente"></ul></div>
+            <label class="campo rango"><span id="rotTam"></span><input type="range" id="tTam" min="2" max="60" step="1"><output id="oTam"></output></label>
+            <label class="campo rango"><span id="rotCurva"></span><input type="range" id="tCurva" min="-100" max="100" step="1" value="0"><output id="oCurva"></output></label>
+            <p class="rot-color" id="rotColorTexto"></p>
+            <ul class="colores colores-texto" id="tColores"></ul>
+            <label class="libre"><input type="color" id="tColorLibre" value="#1b1b1f"><span id="rotLibre2"></span></label>
+          </fieldset>
+        </details>
+        <p class="error" id="msgError" role="alert" hidden></p>
+      </section>
+    </div>
+    <p class="oculto" id="anuncio" aria-live="polite"></p>
+  </main>
+
+  <dialog class="intro" id="intro" aria-labelledby="introTitulo">
+    <h2 id="introTitulo"></h2>
+    <img class="corona" src="/img/opt/espiral.webp" alt="" width="700" height="621">
+    <div class="texto-intro" id="introTxt"></div>
+    <button class="btn" id="introCerrar" type="button"></button>
+  </dialog>
+
+  <dialog class="desc" id="popDescarga" aria-labelledby="descTit">
+    <button type="button" class="desc-x" id="descCerrar">✕</button>
+    <h2 id="descTit"></h2>
+    <fieldset class="opc"><legend id="descLegTipo"></legend>
+      <label><input type="radio" name="tipoPng" value="diseno" checked><span><b id="tDisenoT"></b><small id="tDisenoD"></small></span></label>
+      <label><input type="radio" name="tipoPng" value="modelo"><span><b id="tModeloT"></b><small id="tModeloD"></small></span></label>
+    </fieldset>
+    <fieldset class="opc"><legend id="descLegTam"></legend>
+      <label><input type="radio" name="tamPng" value="3000" checked><span><b id="tGrandeT"></b></span></label>
+      <label><input type="radio" name="tamPng" value="1500"><span><b id="tNormalT"></b></span></label>
+    </fieldset>
+    <div class="desc-vista" id="descVista" hidden><img id="descImg" alt=""><p id="descInfo"></p><a class="btn-sec primaria" id="descEnlace" download="mi-diseno.png"></a></div>
+    <p class="error" id="descError" role="alert" hidden></p>
+    <div class="desc-bot"><button type="button" class="btn" id="descCrear"></button></div>
+  </dialog>
+
+  <dialog class="pop" id="popFrases" aria-labelledby="popTit">
+    <div class="pop-cab"><h2 id="popTit"></h2><button type="button" class="pop-x" id="popX"></button></div>
+    <p class="pop-ayuda" id="popAyuda"></p>
+    <div class="pestanas" id="pestanas" role="tablist"></div>
+    <ul class="pared" id="tarjetas" role="tabpanel"></ul>
+  </dialog>
+
+  <Fragment slot="scripts">
+    <script is:inline src="/lib/konva.min.js"></script>
+    <script is:inline src="/js/actividad-pancarta.js"></script>
+  </Fragment>
+</Subpagina>

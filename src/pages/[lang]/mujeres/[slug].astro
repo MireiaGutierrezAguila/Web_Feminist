@@ -77,7 +77,7 @@ const nombre = (s: string) => s.replace('{nombre}', m.nombre);
           {foto && (
             <figure class="fa-foto">
               <img src={RUTA + foto.archivo} alt={enIdioma(foto.alt, lang)} loading="lazy" decoding="async" />
-              <figcaption class="fa-credito"><strong>{t('fichaPagina.imagen')}</strong>{foto.credito} <a href={foto.fuenteUrl} target="_blank" rel="noopener noreferrer">{t('scripts.origen')}</a> · <a href={foto.licenciaUrl} target="_blank" rel="noopener noreferrer">{t('scripts.licencia')}</a></figcaption>
+              <figcaption class="fa-credito"><strong>{t('fichaPagina.imagen')}</strong>{enIdioma(foto.credito, lang)} <a href={foto.fuenteUrl} target="_blank" rel="noopener noreferrer">{t('scripts.origen')}</a> · <a href={foto.licenciaUrl} target="_blank" rel="noopener noreferrer">{t('scripts.licencia')}</a></figcaption>
             </figure>
           )}
           {!foto && sinImagen && <p class="fa-credito">{enIdioma(sinImagen as Texto, lang)}</p>}

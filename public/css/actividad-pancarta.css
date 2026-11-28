@@ -1,0 +1,180 @@
+/* Actividad «Crea tu pancarta o camiseta»: estilos propios (copiados de design-ejemplos/actividad-pancarta-boceto.html, con las rutas de las imágenes desde la raíz).
+   Esta actividad lleva todos sus estilos aquí (no usa actividad.css). Lo común de las subpáginas (espirales del fondo, logo, firma) está en subpagina.css. */
+:root {
+  --negro: #101010; --blanco: #F5F5F0; --morado: #6B2D8C; --oro: #C9A24B; --oro-claro: #E8CE86; --rosa: #C2386E;
+  --fondo: #101010; --panel: #17121f; --linea: rgba(201, 162, 75, .35); --suave: #b9b1c9;
+  --fuente-titulos: "Cinzel Decorative", Georgia, serif; --fuente-nombres: "Cinzel", Georgia, serif;
+  --fuente-texto: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --mesa: #6f6580;   /* fondo del lienzo: un gris lila medio, para que se vean tanto la camiseta blanca como la negra */
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--fondo); color: var(--blanco); font-family: var(--fuente-texto); font-size: 1rem; line-height: 1.5; }
+/* Mireia (25-11-2026): nada de cuadrados para marcar lo elegido o enfocado; en su lugar, un brillo dorado por detrás */
+html :focus-visible { outline: none; box-shadow: 0 0 14px 4px rgba(232, 206, 134, .85); }   /* «html» delante para ganar a las sombras propias de cada botón */
+html .btn:focus-visible { box-shadow: none; filter: drop-shadow(0 0 8px rgba(232, 206, 134, .95)) drop-shadow(0 0 16px rgba(232, 206, 134, .5)); }   /* la pastilla es una imagen: el brillo la sigue, sin rectángulo */
+html input[type=range]:focus-visible { box-shadow: none; filter: drop-shadow(0 0 6px rgba(232, 206, 134, .95)); }
+a { color: var(--oro-claro); }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.envoltorio { width: min(1180px, 100% - 32px); margin-inline: auto; }
+header.cab { padding: 18px 0 4px; }
+.logo { display: block; width: fit-content; font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.4rem; color: var(--blanco); text-decoration: none; }
+h1 { display: inline-block; margin: 22px 0 8px; padding: .25em .7em; background: var(--morado); color: var(--blanco); transform: rotate(-1.2deg); box-shadow: 5px 5px 0 var(--blanco);
+  font-family: var(--fuente-titulos); font-weight: 700; font-size: clamp(1.4rem, 5vw, 2.2rem); line-height: 1.25; }
+.sub { max-width: 62ch; color: #e6e0f0; margin: 6px 0 0; }
+h2 { font-family: var(--fuente-nombres); font-weight: 700; font-size: 1.15rem; margin: 0 0 10px; color: var(--oro-claro); }
+/* botón de pastilla rayada de la UI del videojuego */
+.btn { font: inherit; font-family: var(--fuente-nombres); font-weight: 700; letter-spacing: .04em; cursor: pointer; min-height: 64px; min-width: 130px; padding: 0 6px; color: #2b1805; text-shadow: 0 1px 0 rgba(255, 255, 255, .35);
+  border: 20px solid transparent; border-width: 20px 24px; background: none; border-image: url("/img/opt/boton-naranja.webp") 30% 26% fill / 20px 24px stretch; transition: filter .15s, transform .1s; }
+.btn:hover { filter: brightness(1.15); } .btn:active { transform: translateY(2px) scale(.97); filter: brightness(.85); } .btn:disabled { filter: grayscale(.85) brightness(.65); cursor: default; }
+
+/* ---------- Editor: lienzo a la izquierda y panel con todos los bloques a la vez a la derecha ---------- */
+/* botón «Descargar»: en escritorio, arriba a la derecha junto al título (más visible); en móvil, dentro del lienzo fijo. Apagado mientras no haya nada creado. */
+header.cab .envoltorio { position: relative; }
+.desc-cab { position: absolute; top: 84px; right: 0; display: grid; justify-items: center; gap: 2px; }
+.desc-cab .btn { min-height: 64px; min-width: 190px; }
+.desc-aviso { margin: 0; max-width: 220px; text-align: center; font-size: .78rem; line-height: 1.25; color: var(--suave); }
+.desc-aviso:empty { display: none; }
+html .btn-sec.btn-desc-m { display: none; position: absolute; left: 10px; top: 10px; z-index: 3; padding: 8px 14px; font-size: .85rem; box-shadow: 0 2px 8px rgba(0, 0, 0, .5); }
+.btn-desc-m:disabled { opacity: .5; cursor: default; filter: grayscale(.6); }
+@media (max-width: 899px) { .desc-cab { display: none; } html .btn-sec.btn-desc-m { display: inline-block; } }
+main { padding: 18px 0 26px; }
+.editor { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 900px) {
+  .editor { grid-template-columns: minmax(0, 1fr) 420px; gap: 18px; }
+  .izq, .panel { position: sticky; top: 10px; }
+  .panel { max-height: calc(100vh - 20px); overflow-y: auto; }
+}
+/* en móvil el lienzo se queda fijo arriba mientras se desplazan las opciones, para ver los cambios al momento */
+@media (max-width: 899px) { .izq { position: sticky; top: 0; z-index: 20; background: var(--fondo); padding: 6px 0 8px; } }
+.lienzo-caja { position: relative; border: 2px solid rgba(185, 177, 201, .45); border-radius: 16px; background: var(--mesa); padding: 8px; }
+#lienzo { width: 100%; margin-inline: auto; line-height: 0; }
+#lienzo canvas { max-width: 100%; touch-action: none; }   /* sin esto, arrastrar con el dedo desplazaría la página en vez de mover la imagen */
+#lienzo .konvajs-content { margin-inline: auto; }
+.btn-info { position: absolute; right: 10px; top: 10px; z-index: 3; width: 38px; height: 38px; padding: 0; border-radius: 50%; border: 2px solid rgba(185, 177, 201, .55); background: rgba(23, 18, 31, .9); color: var(--oro-claro);
+  font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; font-size: 1.3rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(0, 0, 0, .5); }
+.btn-info:hover { border-color: var(--oro-claro); }
+/* barra de la imagen elegida, siempre visible bajo el lienzo */
+.barra-pieza { margin-top: 8px; padding: 8px 10px; border: 2px solid var(--linea); border-radius: 12px; background: var(--panel); }
+.barra-pieza .ayuda { margin: 0 0 6px; font-size: .85rem; color: var(--suave); min-height: 1.3em; }
+.herr { display: flex; flex-wrap: wrap; gap: 6px; }
+.herr button { font: inherit; font-size: .85rem; font-weight: 700; min-height: 38px; min-width: 38px; padding: 4px 10px; border-radius: 10px; border: 1px solid rgba(185, 177, 201, .55); background: #0f0b16; color: var(--blanco); cursor: pointer; }
+.herr button.icono { padding: 4px 8px; display: inline-flex; align-items: center; justify-content: center; }
+.herr button:hover:not(:disabled) { border-color: var(--oro-claro); color: var(--oro-claro); }
+.herr button:disabled { opacity: .4; cursor: default; }
+@media (max-width: 899px) {
+  .barra-pieza { padding: 6px 8px; } .barra-pieza .ayuda { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px; }
+  .herr { flex-wrap: nowrap; overflow-x: auto; padding: 10px 12px; margin: -6px -6px; } .herr button { flex: 0 0 auto; min-height: 36px; }
+}
+.panel { border: 2px solid var(--linea); border-radius: 16px; background: var(--panel); padding: 10px 20px 16px; }
+details.bloque { border-bottom: 1px solid rgba(185, 177, 201, .25); padding: 8px 0 10px; }
+details.bloque:last-of-type { border-bottom: 0; }
+details.bloque > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; padding: 6px 0; font-family: var(--fuente-nombres); font-weight: 700; font-size: 1.1rem; color: var(--oro-claro); }
+details.bloque > summary::-webkit-details-marker { display: none; }
+details.bloque > summary::after { content: ""; width: 10px; height: 10px; border-right: 3px solid var(--oro-claro); border-bottom: 3px solid var(--oro-claro); transform: rotate(45deg); margin-right: 4px; transition: transform .15s; }
+details.bloque[open] > summary::after { transform: rotate(-135deg); }
+.modelos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 6px 0 12px; padding: 0; list-style: none; }
+.modelo { width: 100%; display: grid; justify-items: center; gap: 4px; padding: 6px 4px 8px; font: inherit; font-size: .78rem; font-weight: 700; color: var(--blanco); text-align: center; cursor: pointer; border: 2px solid rgba(185, 177, 201, .4); border-radius: 12px; background: #0f0b16; transition: border-color .15s, background .15s; }
+.modelo:hover { border-color: var(--oro); }
+.modelo[aria-pressed="true"] { border-color: rgba(232, 206, 134, .55); background: #231a33; box-shadow: 0 0 16px 3px rgba(232, 206, 134, .6), 0 0 34px 8px rgba(232, 206, 134, .25); }
+.modelo canvas { width: 100%; max-width: 104px; height: 60px; object-fit: contain; border-radius: 8px; background: var(--mesa); }
+.colores { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; padding: 0; list-style: none; }
+.color { width: 36px; height: 36px; padding: 0; border-radius: 50%; cursor: pointer; border: 2px solid rgba(255, 255, 255, .55); box-shadow: 0 1px 4px rgba(0, 0, 0, .5); }
+.color[aria-pressed="true"] { border-color: #fff; box-shadow: 0 0 12px 4px rgba(232, 206, 134, .95), 0 0 26px 8px rgba(232, 206, 134, .4); }
+.color.original { background: conic-gradient(from 45deg, #fff 0 25%, #cfc8dc 0 50%, #fff 0 75%, #cfc8dc 0); }
+.libre { display: flex; align-items: center; gap: 10px; font-size: .9rem; color: var(--suave); }
+.libre input { width: 44px; height: 34px; padding: 0; border: 2px solid rgba(255, 255, 255, .55); border-radius: 8px; background: none; cursor: pointer; }
+.nombre-color { margin: 0 0 8px; color: var(--suave); font-size: .85rem; min-height: 1.3em; }
+/* galería de imágenes */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; padding: 0; list-style: none; }
+.chip { font: inherit; font-size: .8rem; font-weight: 700; padding: 5px 11px; border-radius: 99px; border: 1px solid rgba(185, 177, 201, .5); background: transparent; color: var(--suave); cursor: pointer; }
+.chip:hover { border-color: var(--oro-claro); color: var(--oro-claro); }
+.chip[aria-pressed="true"] { background: var(--oro); border-color: var(--oro); color: #2b1805; box-shadow: 0 0 12px 2px rgba(232, 206, 134, .55); }
+.galeria { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0; list-style: none; max-height: 340px; overflow-y: auto; padding: 8px 10px; }
+.deco { width: 100%; aspect-ratio: 1; padding: 3px; cursor: pointer; border: 1px solid rgba(185, 177, 201, .3); border-radius: 10px; background: repeating-conic-gradient(#2b2338 0 25%, #362e47 0 50%) 0 0 / 14px 14px; }
+.deco:hover { border-color: var(--oro-claro); }
+.deco img { width: 100%; height: 100%; object-fit: contain; display: block; pointer-events: none; }
+.campo { display: grid; gap: 4px; margin: 8px 0; font-size: .85rem; color: var(--suave); }
+.campo select, .campo textarea { font: inherit; font-size: .95rem; color: var(--blanco); background: #0f0b16; border: 1px solid rgba(185, 177, 201, .5); border-radius: 10px; padding: 8px 10px; width: 100%; }
+.campo textarea { resize: vertical; min-height: 64px; }
+.rango { grid-template-columns: 1fr auto; align-items: center; } .rango span { grid-column: 1 / -1; } .rango input { width: 100%; accent-color: var(--oro); } .rango output { min-width: 3.2em; text-align: right; color: var(--blanco); }
+.btn-sec { font: inherit; font-weight: 700; font-size: .9rem; padding: 9px 14px; border-radius: 99px; border: 1px solid var(--oro); background: transparent; color: var(--oro-claro); cursor: pointer; }
+.btn-sec:hover { background: rgba(201, 162, 75, .15); }
+.btn-sec.primaria { background: var(--oro); color: #2b1805; border-color: var(--oro); } .btn-sec.primaria:hover { filter: brightness(1.1); background: var(--oro); }
+.bot-frases { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+/* ventana «Descargar tu diseño» */
+dialog.desc { width: min(560px, calc(100% - 24px)); max-height: calc(100vh - 24px); overflow-y: auto; padding: 20px 22px 18px; color: var(--blanco); border: 2px solid rgba(185, 177, 201, .55); border-radius: 18px; background: linear-gradient(180deg, #1b1426, #120d1a); box-shadow: 0 20px 60px rgba(0, 0, 0, .7); }
+dialog.desc::backdrop { background: rgba(0, 0, 0, .8); } dialog.desc h2 { margin: 0 0 8px; padding-right: 48px; font-size: 1.3rem; }
+.desc-x { position: absolute; top: 12px; right: 12px; width: 38px; height: 38px; padding: 0; font: inherit; font-size: 1.1rem; font-weight: 700; line-height: 1; border-radius: 50%; border: 1px solid rgba(185, 177, 201, .6); background: #0f0b16; color: var(--blanco); cursor: pointer; }
+.desc-x:hover { border-color: var(--oro-claro); color: var(--oro-claro); }
+fieldset.opc { margin: 10px 0; padding: 8px 12px 10px; border: 1px solid rgba(185, 177, 201, .3); border-radius: 12px; }
+fieldset.opc legend { padding: 0 6px; font-size: .85rem; color: var(--suave); }
+fieldset.opc label { display: flex; gap: 10px; align-items: flex-start; padding: 6px 2px; cursor: pointer; }
+/* círculos propios: gris si no está elegido; punto dorado con brillo si lo está */
+fieldset.opc input { appearance: none; -webkit-appearance: none; margin: 3px 0 0; width: 22px; height: 22px; flex: none; border-radius: 50%; border: 2px solid #6d6779; background: #2a2433; cursor: pointer; }
+fieldset.opc input:checked { border-color: var(--oro-claro); background: radial-gradient(circle, var(--oro) 0 42%, #2a2433 48%); box-shadow: 0 0 10px 2px rgba(232, 206, 134, .7); }
+fieldset.opc label:has(input:not(:checked)) b { color: #9b95a8; } fieldset.opc label:has(input:not(:checked)) small { color: #77717f; }   /* lo no elegido, en gris */
+fieldset.opc b { display: block; font-size: .95rem; color: var(--blanco); } fieldset.opc small { display: block; color: var(--suave); font-size: .82rem; line-height: 1.3; }
+.desc-vista { margin: 12px 0 0; text-align: center; } .desc-vista[hidden] { display: none; }
+.desc-vista img { max-width: 100%; max-height: 240px; border-radius: 10px; background: repeating-conic-gradient(#4b4558 0 25%, #6f6580 0 50%) 0 0 / 18px 18px; }
+.desc-vista p { margin: 6px 0; font-size: .85rem; color: var(--suave); }
+.btn-sec.primaria { display: inline-block; text-decoration: none; }
+.desc-bot { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-top: 12px; }
+.desc-bot .btn { min-height: 56px; }
+/* popup «Elegir frase»: casi a pantalla completa, con pestañas por temática y una tarjeta por frase que ya la muestra con su letra, curvatura, color y modelo */
+dialog.pop { width: min(1120px, calc(100% - 20px)); height: min(90vh, 920px); max-height: none; padding: 0; color: var(--blanco); border: 2px solid rgba(185, 177, 201, .55); border-radius: 18px; overflow: hidden;
+  background: linear-gradient(180deg, #1b1426, #120d1a); box-shadow: 0 20px 60px rgba(0, 0, 0, .7); }
+dialog.pop[open] { display: flex; flex-direction: column; }
+dialog.pop::backdrop { background: rgba(0, 0, 0, .8); }
+.pop-cab { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 18px 4px; }
+.pop-cab h2 { margin: 0; font-size: clamp(1.2rem, 4vw, 1.5rem); }
+.pop-x { flex: none; min-width: 44px; height: 44px; padding: 0 12px; font: inherit; font-weight: 700; border-radius: 99px; border: 1px solid rgba(185, 177, 201, .6); background: #0f0b16; color: var(--blanco); cursor: pointer; }
+.pop-x:hover { border-color: var(--oro-claro); color: var(--oro-claro); }
+.pop-ayuda { margin: 0; padding: 0 18px 8px; font-size: .88rem; color: var(--suave); }
+.pestanas { display: flex; gap: 8px; padding: 12px 22px 16px; overflow-x: auto; flex: none; scrollbar-width: thin; }
+.pestana { flex: none; font: inherit; font-size: .88rem; font-weight: 700; padding: 8px 14px; border-radius: 99px; border: 1px solid rgba(185, 177, 201, .5); background: transparent; color: var(--suave); cursor: pointer; white-space: nowrap; }
+.pestana:hover { border-color: var(--oro-claro); color: var(--oro-claro); }
+.pestana[aria-selected="true"] { background: var(--oro); border-color: var(--oro); color: #2b1805; box-shadow: 0 0 12px 2px rgba(232, 206, 134, .55); }
+/* la «pared»: un gran fondo lila (el mismo del lienzo) lleno de frases sueltas, cada una con su letra, tamaño, color, giro y curvatura, algo solapadas y sin orden */
+.pared { flex: 1; min-height: 0; overflow-y: auto; margin: 0; padding: 26px 22px 40px; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start; align-items: center; gap: 0 0; border-top: 1px solid rgba(185, 177, 201, .35); --esc: 1; --k: 1;
+  background-color: #0b0b0d; background-image: radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, .06), transparent 55%), radial-gradient(ellipse at 75% 80%, rgba(150, 110, 230, .07), transparent 55%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>"); }   /* pared negra, como la puerta de un baño de sala de conciertos: pintura mate con un poco de grano */
+.pared li { display: block; margin: 10px 8px; }   /* cada frase tiene su aire; las más giradas llevan más (se pone en el JS) para que no se pisen y se lean todas */
+.frase-pared { display: block; padding: 6px; border: 0; background: transparent; cursor: pointer; width: calc(var(--ancho) * 1px * var(--esc)); max-width: 92%; transform: translate(calc(var(--dx) * var(--k) * 1px), calc(var(--dy) * var(--k) * 1px)) rotate(calc(var(--giro) * 1deg)); transition: transform .18s, filter .18s; position: relative; }
+.frase-pared canvas { display: block; width: 100%; height: auto; }
+.frase-pared:hover, .frase-pared:focus-visible { transform: translate(calc(var(--dx) * var(--k) * 1px), calc(var(--dy) * var(--k) * 1px)) rotate(calc(var(--giro) * .4deg)) scale(1.1); z-index: 5; filter: drop-shadow(0 0 10px rgba(255, 255, 255, .35)); }
+.frase-pared:focus-visible { box-shadow: none; }   /* en la pared, el brillo del foco ya lo da el filtro de la regla anterior */
+.pared .cargando { color: var(--blanco); opacity: .7; font-size: .9rem; padding: 20px; }
+@media (max-width: 640px) {
+  dialog.pop { width: 100%; max-width: 100%; height: 100%; max-height: 100%; margin: 0; border-radius: 0; border-width: 0; }
+  .pared { --esc: .72; --k: .3; padding: 14px 6px 30px; } .pared li { margin: 6px 0; } .pestanas { padding: 4px 12px 10px; } .pop-cab { padding: 12px 12px 4px; } .pop-ayuda { padding: 0 12px 8px; }
+}
+fieldset.texto-ed { margin: 12px 0 0; padding: 8px 12px 12px; border: 1px solid rgba(185, 177, 201, .25); border-radius: 12px; min-width: 0; }
+fieldset.texto-ed:disabled { opacity: .5; }
+.ayuda-ed { margin: 4px 0 0; font-size: .85rem; color: var(--suave); }
+.rot-color { margin: 10px 0 6px; font-size: .85rem; color: var(--suave); }
+.colores-texto .color { width: 30px; height: 30px; }
+.fuentes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 0; padding: 0; list-style: none; }
+.fuente-btn { width: 100%; font-size: 1.05rem; line-height: 1.2; color: var(--blanco); padding: 8px 6px; border: 1px solid rgba(185, 177, 201, .4); border-radius: 10px; background: #0f0b16; cursor: pointer; text-align: center; }
+.fuente-btn:hover { border-color: var(--oro-claro); } .fuente-btn[aria-pressed="true"] { border-color: rgba(232, 206, 134, .55); background: #231a33; box-shadow: 0 0 14px 3px rgba(232, 206, 134, .6), 0 0 28px 6px rgba(232, 206, 134, .25); }
+.error { color: #e0524b; }
+
+/* ventana «Cómo funciona»: la misma caja con la corona de rosas que en las demás actividades */
+dialog.intro { width: min(760px, calc(100% - 28px)); max-height: calc(100vh - 20px); overflow-y: auto; padding: 22px 30px; color: var(--blanco); border: 2px solid rgba(185, 177, 201, .55); border-radius: 18px;
+  background: linear-gradient(180deg, #1b1426, #120d1a); box-shadow: inset 0 0 0 5px #120d1a, inset 0 0 0 6px rgba(185, 177, 201, .25), 0 20px 60px rgba(0, 0, 0, .7); }
+dialog.intro::backdrop { background: rgba(0, 0, 0, .75); }
+dialog.intro[open] { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto 1fr auto; grid-template-areas: "corona titulo" "corona texto" "boton boton"; gap: 2px 32px; align-items: center; }
+dialog.intro .corona { grid-area: corona; width: clamp(110px, 24vw, 190px); height: auto; display: block; filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .6)); }
+dialog.intro h2 { grid-area: titulo; align-self: end; margin: 0; font-size: clamp(1.35rem, 4vw, 1.6rem); }
+dialog.intro h2::after { content: ""; display: block; height: 26px; width: min(220px, 70%); background: url("/img/opt/adorno-dorado-2.webp") left center / contain no-repeat; }
+dialog.intro .texto-intro { grid-area: texto; align-self: start; }
+dialog.intro p { margin: 0 0 8px; font-size: clamp(1rem, 3.3vw, 1.15rem); line-height: 1.45; } dialog.intro p:last-child { margin: 0; }
+dialog.intro .btn { grid-area: boton; justify-self: center; margin-top: 12px; }
+@media (max-width: 560px) {
+  dialog.intro[open] { grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "titulo" "corona" "texto" "boton"; justify-items: center; text-align: center; }
+  dialog.intro .corona { width: 130px; } dialog.intro h2 { align-self: auto; } dialog.intro h2::after { margin-inline: auto; background-position: center; width: min(220px, 100%); }
+}
+footer { margin-top: auto; background: #000; border-top: 2px solid rgba(185, 177, 201, .35); }
+footer .envoltorio { padding: 20px 0 26px; }
+.firma { margin: 0; font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.05rem; color: var(--oro-claro); }
+.fuente-pie { margin: 10px 0 0; font-size: .85rem; color: var(--suave); }
+header.cab, main, footer { position: relative; z-index: 1; }

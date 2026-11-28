@@ -139,7 +139,7 @@
     var ft = F.foto(m.slug);
     if (ft) { // crédito completo de la imagen del dorso, con enlaces al origen y a la licencia
       var cr = F.el('p', 'fa-credito'); cr.appendChild(F.el('strong', '', F.t('imagenDorso')));
-      cr.appendChild(document.createTextNode(ft.credito + ' '));
+      cr.appendChild(document.createTextNode(F.dato(ft.credito) + ' '));
       cr.appendChild(enlace(F.t('origen'), ft.fuenteUrl)); cr.appendChild(document.createTextNode(' · '));
       cr.appendChild(enlace(F.t('licencia'), ft.licenciaUrl)); pie.appendChild(cr);
     }

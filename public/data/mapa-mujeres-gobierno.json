@@ -153,129 +153,257 @@
     "ARG": {
       "cat": "B",
       "mujeres": [
-        "Isabel Perón, presidenta (1974-1976)",
-        "Cristina Fernández de Kirchner, presidenta (2007-2015)"
+        {
+          "es": "Isabel Perón, presidenta (1974-1976)",
+          "ca": "Isabel Perón, presidenta (1974-1976)",
+          "en": "Isabel Perón, president (1974-1976)"
+        },
+        {
+          "es": "Cristina Fernández de Kirchner, presidenta (2007-2015)",
+          "ca": "Cristina Fernández de Kirchner, presidenta (2007-2015)",
+          "en": "Cristina Fernández de Kirchner, president (2007-2015)"
+        }
       ]
     },
     "BRB": {
       "cat": "A",
       "mujeres": [
-        "Mia Mottley, primera ministra (desde 2018)"
+        {
+          "es": "Mia Mottley, primera ministra (desde 2018)",
+          "ca": "Mia Mottley, primera ministra (des del 2018)",
+          "en": "Mia Mottley, prime minister (since 2018)"
+        }
       ]
     },
     "BOL": {
       "cat": "B",
       "mujeres": [
-        "Lidia Gueiler Tejada, presidenta (interina, 1979-1980)",
-        "Jeanine Áñez, presidenta (interina, 2019-2020)"
+        {
+          "es": "Lidia Gueiler Tejada, presidenta (interina, 1979-1980)",
+          "ca": "Lidia Gueiler Tejada, presidenta (interina, 1979-1980)",
+          "en": "Lidia Gueiler Tejada, president (interim, 1979-1980)"
+        },
+        {
+          "es": "Jeanine Áñez, presidenta (interina, 2019-2020)",
+          "ca": "Jeanine Áñez, presidenta (interina, 2019-2020)",
+          "en": "Jeanine Áñez, president (interim, 2019-2020)"
+        }
       ],
-      "nota": "Las dos presidieron el país de forma interina durante varios meses."
+      "nota": {
+        "es": "Las dos presidieron el país de forma interina durante varios meses.",
+        "ca": "Totes dues van presidir el país de manera interina durant uns quants mesos.",
+        "en": "Both led the country on an interim basis for several months."
+      }
     },
     "BRA": {
       "cat": "B",
       "mujeres": [
-        "Dilma Rousseff, presidenta (2011-2016)"
+        {
+          "es": "Dilma Rousseff, presidenta (2011-2016)",
+          "ca": "Dilma Rousseff, presidenta (2011-2016)",
+          "en": "Dilma Rousseff, president (2011-2016)"
+        }
       ]
     },
     "CAN": {
       "cat": "B",
       "mujeres": [
-        "Kim Campbell, primera ministra (1993)"
+        {
+          "es": "Kim Campbell, primera ministra (1993)",
+          "ca": "Kim Campbell, primera ministra (1993)",
+          "en": "Kim Campbell, prime minister (1993)"
+        }
       ]
     },
     "CHL": {
       "cat": "B",
       "mujeres": [
-        "Michelle Bachelet, presidenta (2006-2010 y 2014-2018)"
+        {
+          "es": "Michelle Bachelet, presidenta (2006-2010 y 2014-2018)",
+          "ca": "Michelle Bachelet, presidenta (2006-2010 i 2014-2018)",
+          "en": "Michelle Bachelet, president (2006-2010 and 2014-2018)"
+        }
       ]
     },
     "CRI": {
       "cat": "A",
       "mujeres": [
-        "Laura Fernández Delgado, presidenta (desde mayo de 2026)",
-        "Laura Chinchilla, presidenta (2010-2014)"
+        {
+          "es": "Laura Fernández Delgado, presidenta (desde mayo de 2026)",
+          "ca": "Laura Fernández Delgado, presidenta (des del maig del 2026)",
+          "en": "Laura Fernández Delgado, president (since May 2026)"
+        },
+        {
+          "es": "Laura Chinchilla, presidenta (2010-2014)",
+          "ca": "Laura Chinchilla, presidenta (2010-2014)",
+          "en": "Laura Chinchilla, president (2010-2014)"
+        }
       ]
     },
     "DMA": {
       "cat": "B",
       "mujeres": [
-        "Eugenia Charles, primera ministra (1980-1995)"
+        {
+          "es": "Eugenia Charles, primera ministra (1980-1995)",
+          "ca": "Eugenia Charles, primera ministra (1980-1995)",
+          "en": "Eugenia Charles, prime minister (1980-1995)"
+        }
       ]
     },
     "GUY": {
       "cat": "B",
       "mujeres": [
-        "Janet Jagan, primera ministra y luego presidenta (1997-1999)"
+        {
+          "es": "Janet Jagan, primera ministra y luego presidenta (1997-1999)",
+          "ca": "Janet Jagan, primera ministra i després presidenta (1997-1999)",
+          "en": "Janet Jagan, prime minister and then president (1997-1999)"
+        }
       ]
     },
     "HTI": {
       "cat": "C",
       "mujeres": [
-        "Ertha Pascal-Trouillot, presidenta provisional (1990-1991)",
-        "Claudette Werleigh, primera ministra (1995-1996)",
-        "Michèle Pierre-Louis, primera ministra (2008-2009)"
+        {
+          "es": "Ertha Pascal-Trouillot, presidenta provisional (1990-1991)",
+          "ca": "Ertha Pascal-Trouillot, presidenta provisional (1990-1991)",
+          "en": "Ertha Pascal-Trouillot, provisional president (1990-1991)"
+        },
+        {
+          "es": "Claudette Werleigh, primera ministra (1995-1996)",
+          "ca": "Claudette Werleigh, primera ministra (1995-1996)",
+          "en": "Claudette Werleigh, prime minister (1995-1996)"
+        },
+        {
+          "es": "Michèle Pierre-Louis, primera ministra (2008-2009)",
+          "ca": "Michèle Pierre-Louis, primera ministra (2008-2009)",
+          "en": "Michèle Pierre-Louis, prime minister (2008-2009)"
+        }
       ],
-      "nota": "Haití ha tenido presidentes provisionales, primeros ministros y consejos de transición, y el poder real ha cambiado de manos. Las fechas exactas de Werleigh y Pierre-Louis no están confirmadas."
+      "nota": {
+        "es": "Haití ha tenido presidentes provisionales, primeros ministros y consejos de transición, y el poder real ha cambiado de manos. Las fechas exactas de Werleigh y Pierre-Louis no están confirmadas.",
+        "ca": "Haití ha tingut presidents provisionals, primers ministres i consells de transició, i el poder real ha canviat de mans. Les dates exactes de Werleigh i Pierre-Louis no estan confirmades.",
+        "en": "Haiti has had provisional presidents, prime ministers and transition councils, and real power has changed hands. The exact dates for Werleigh and Pierre-Louis are not confirmed."
+      }
     },
     "HND": {
       "cat": "B",
       "mujeres": [
-        "Xiomara Castro, presidenta (2022-2026)"
+        {
+          "es": "Xiomara Castro, presidenta (2022-2026)",
+          "ca": "Xiomara Castro, presidenta (2022-2026)",
+          "en": "Xiomara Castro, president (2022-2026)"
+        }
       ]
     },
     "JAM": {
       "cat": "B",
       "mujeres": [
-        "Portia Simpson-Miller, primera ministra (2006-2007 y 2012-2016)"
+        {
+          "es": "Portia Simpson-Miller, primera ministra (2006-2007 y 2012-2016)",
+          "ca": "Portia Simpson-Miller, primera ministra (2006-2007 i 2012-2016)",
+          "en": "Portia Simpson-Miller, prime minister (2006-2007 and 2012-2016)"
+        }
       ]
     },
     "MEX": {
       "cat": "A",
       "mujeres": [
-        "Claudia Sheinbaum, presidenta (desde octubre de 2024)"
+        {
+          "es": "Claudia Sheinbaum, presidenta (desde octubre de 2024)",
+          "ca": "Claudia Sheinbaum, presidenta (des de l'octubre del 2024)",
+          "en": "Claudia Sheinbaum, president (since October 2024)"
+        }
       ]
     },
     "NIC": {
       "cat": "C",
       "mujeres": [
-        "Violeta Chamorro, presidenta (1990-1997)",
-        "Rosario Murillo, copresidenta junto a Daniel Ortega (desde 2025)"
+        {
+          "es": "Violeta Chamorro, presidenta (1990-1997)",
+          "ca": "Violeta Chamorro, presidenta (1990-1997)",
+          "en": "Violeta Chamorro, president (1990-1997)"
+        },
+        {
+          "es": "Rosario Murillo, copresidenta junto a Daniel Ortega (desde 2025)",
+          "ca": "Rosario Murillo, copresidenta al costat de Daniel Ortega (des del 2025)",
+          "en": "Rosario Murillo, co-president alongside Daniel Ortega (since 2025)"
+        }
       ],
-      "nota": "Desde 2025 el cargo más alto lo comparten dos personas (copresidencia)."
+      "nota": {
+        "es": "Desde 2025 el cargo más alto lo comparten dos personas (copresidencia).",
+        "ca": "Des del 2025 el càrrec més alt el comparteixen dues persones (copresidència).",
+        "en": "Since 2025 the highest office has been shared by two people (co-presidency)."
+      }
     },
     "PAN": {
       "cat": "B",
       "mujeres": [
-        "Mireya Moscoso, presidenta (1999-2004)"
+        {
+          "es": "Mireya Moscoso, presidenta (1999-2004)",
+          "ca": "Mireya Moscoso, presidenta (1999-2004)",
+          "en": "Mireya Moscoso, president (1999-2004)"
+        }
       ]
     },
     "PER": {
       "cat": "A",
       "mujeres": [
-        "Keiko Fujimori, presidenta (desde julio de 2026)",
-        "Dina Boluarte, presidenta (2022-2025)"
+        {
+          "es": "Keiko Fujimori, presidenta (desde julio de 2026)",
+          "ca": "Keiko Fujimori, presidenta (des del juliol del 2026)",
+          "en": "Keiko Fujimori, president (since July 2026)"
+        },
+        {
+          "es": "Dina Boluarte, presidenta (2022-2025)",
+          "ca": "Dina Boluarte, presidenta (2022-2025)",
+          "en": "Dina Boluarte, president (2022-2025)"
+        }
       ],
-      "nota": "En Perú manda el presidente; también ha habido varias mujeres primeras ministras, que no se cuentan aquí."
+      "nota": {
+        "es": "En Perú manda el presidente; también ha habido varias mujeres primeras ministras, que no se cuentan aquí.",
+        "ca": "Al Perú mana el president; també hi ha hagut diverses dones primeres ministres, que aquí no es compten.",
+        "en": "In Peru the president is in charge; there have also been several women prime ministers, who are not counted here."
+      }
     },
     "SUR": {
       "cat": "A",
       "mujeres": [
-        "Jennifer Geerlings-Simons, presidenta (desde julio de 2025)"
+        {
+          "es": "Jennifer Geerlings-Simons, presidenta (desde julio de 2025)",
+          "ca": "Jennifer Geerlings-Simons, presidenta (des del juliol del 2025)",
+          "en": "Jennifer Geerlings-Simons, president (since July 2025)"
+        }
       ]
     },
     "TTO": {
       "cat": "A",
       "mujeres": [
-        "Kamla Persad-Bissessar, primera ministra (2010-2015 y desde 2025)"
+        {
+          "es": "Kamla Persad-Bissessar, primera ministra (2010-2015 y desde 2025)",
+          "ca": "Kamla Persad-Bissessar, primera ministra (2010-2015 i des del 2025)",
+          "en": "Kamla Persad-Bissessar, prime minister (2010-2015 and since 2025)"
+        }
       ],
-      "nota": "La presidenta del país (Christine Kangaloo) tiene un cargo ceremonial."
+      "nota": {
+        "es": "La presidenta del país (Christine Kangaloo) tiene un cargo ceremonial.",
+        "ca": "La presidenta del país (Christine Kangaloo) té un càrrec cerimonial.",
+        "en": "The country's president (Christine Kangaloo) holds a ceremonial office."
+      }
     },
     "VEN": {
       "cat": "A",
       "mujeres": [
-        "Delcy Rodríguez, presidenta encargada (desde enero de 2026)"
+        {
+          "es": "Delcy Rodríguez, presidenta encargada (desde enero de 2026)",
+          "ca": "Delcy Rodríguez, presidenta encarregada (des del gener del 2026)",
+          "en": "Delcy Rodríguez, acting president (since January 2026)"
+        }
       ],
-      "nota": "Es presidenta encargada (interina) y su situación legal es discutida."
+      "nota": {
+        "es": "Es presidenta encargada (interina) y su situación legal es discutida.",
+        "ca": "És presidenta encarregada (interina) i la seva situació legal és discutida.",
+        "en": "She is acting (interim) president and her legal status is disputed."
+      }
     },
     "ATG": {
       "cat": "D"
@@ -315,242 +443,538 @@
     },
     "USA": {
       "cat": "D",
-      "nota": "Kamala Harris estuvo unos 85 minutos como presidenta en funciones en 2021: no cuenta."
+      "nota": {
+        "es": "Kamala Harris estuvo unos 85 minutos como presidenta en funciones en 2021: no cuenta.",
+        "ca": "Kamala Harris va ser uns 85 minuts presidenta en funcions el 2021: no compta.",
+        "en": "Kamala Harris was acting president for about 85 minutes in 2021: it doesn't count."
+      }
     },
     "BHS": {
       "cat": "D",
-      "nota": "Cynthia Pratt fue primera ministra en funciones unas siete semanas en 2005, mientras el titular estaba enfermo: no cuenta."
+      "nota": {
+        "es": "Cynthia Pratt fue primera ministra en funciones unas siete semanas en 2005, mientras el titular estaba enfermo: no cuenta.",
+        "ca": "Cynthia Pratt va ser primera ministra en funcions unes set setmanes el 2005, mentre el titular estava malalt: no compta.",
+        "en": "Cynthia Pratt was acting prime minister for about seven weeks in 2005, while the office holder was ill: it doesn't count."
+      }
     },
     "ECU": {
       "cat": "D",
-      "nota": "Rosalía Arteaga fue presidenta solo dos días en 1997: no cuenta."
+      "nota": {
+        "es": "Rosalía Arteaga fue presidenta solo dos días en 1997: no cuenta.",
+        "ca": "Rosalía Arteaga va ser presidenta només dos dies el 1997: no compta.",
+        "en": "Rosalía Arteaga was president for only two days in 1997: it doesn't count."
+      }
     },
     "SLV": {
       "cat": "D",
-      "nota": "Claudia Rodríguez de Guevara fue presidenta en funciones unos meses en 2023-2024 mientras el titular pedía licencia: no se cuenta."
+      "nota": {
+        "es": "Claudia Rodríguez de Guevara fue presidenta en funciones unos meses en 2023-2024 mientras el titular pedía licencia: no se cuenta.",
+        "ca": "Claudia Rodríguez de Guevara va ser presidenta en funcions uns mesos el 2023-2024 mentre el titular demanava llicència: no es compta.",
+        "en": "Claudia Rodríguez de Guevara was acting president for a few months in 2023-2024 while the office holder was on leave: it isn't counted."
+      }
     },
     "DEU": {
       "cat": "B",
       "mujeres": [
-        "Angela Merkel, canciller (2005-2021)"
+        {
+          "es": "Angela Merkel, canciller (2005-2021)",
+          "ca": "Angela Merkel, cancellera (2005-2021)",
+          "en": "Angela Merkel, chancellor (2005-2021)"
+        }
       ]
     },
     "AUT": {
       "cat": "B",
       "mujeres": [
-        "Brigitte Bierlein, canciller (2019-2020)"
+        {
+          "es": "Brigitte Bierlein, canciller (2019-2020)",
+          "ca": "Brigitte Bierlein, cancellera (2019-2020)",
+          "en": "Brigitte Bierlein, chancellor (2019-2020)"
+        }
       ],
-      "nota": "Dirigió un gobierno de expertos de transición."
+      "nota": {
+        "es": "Dirigió un gobierno de expertos de transición.",
+        "ca": "Va dirigir un govern d'experts de transició.",
+        "en": "She led a transitional government of experts."
+      }
     },
     "BGR": {
       "cat": "B",
       "mujeres": [
-        "Reneta Indzhova, primera ministra de un gobierno de transición (1994-1995)"
+        {
+          "es": "Reneta Indzhova, primera ministra de un gobierno de transición (1994-1995)",
+          "ca": "Reneta Indzhova, primera ministra d'un govern de transició (1994-1995)",
+          "en": "Reneta Indzhova, prime minister of a transitional government (1994-1995)"
+        }
       ],
-      "nota": "Dirigió el gobierno unos tres meses."
+      "nota": {
+        "es": "Dirigió el gobierno unos tres meses.",
+        "ca": "Va dirigir el govern uns tres mesos.",
+        "en": "She led the government for about three months."
+      }
     },
     "BEL": {
       "cat": "B",
       "mujeres": [
-        "Sophie Wilmès, primera ministra (2019-2020)"
+        {
+          "es": "Sophie Wilmès, primera ministra (2019-2020)",
+          "ca": "Sophie Wilmès, primera ministra (2019-2020)",
+          "en": "Sophie Wilmès, prime minister (2019-2020)"
+        }
       ],
-      "nota": "Solo una fuente abierta."
+      "nota": {
+        "es": "Solo una fuente abierta.",
+        "ca": "Només una font oberta.",
+        "en": "Only one open source."
+      }
     },
     "HRV": {
       "cat": "B",
       "mujeres": [
-        "Jadranka Kosor, primera ministra (2009-2011)"
+        {
+          "es": "Jadranka Kosor, primera ministra (2009-2011)",
+          "ca": "Jadranka Kosor, primera ministra (2009-2011)",
+          "en": "Jadranka Kosor, prime minister (2009-2011)"
+        }
       ]
     },
     "DNK": {
       "cat": "A",
       "mujeres": [
-        "Mette Frederiksen, primera ministra (desde 2019)",
-        "Helle Thorning-Schmidt, primera ministra (2011-2015)"
+        {
+          "es": "Mette Frederiksen, primera ministra (desde 2019)",
+          "ca": "Mette Frederiksen, primera ministra (des del 2019)",
+          "en": "Mette Frederiksen, prime minister (since 2019)"
+        },
+        {
+          "es": "Helle Thorning-Schmidt, primera ministra (2011-2015)",
+          "ca": "Helle Thorning-Schmidt, primera ministra (2011-2015)",
+          "en": "Helle Thorning-Schmidt, prime minister (2011-2015)"
+        }
       ]
     },
     "SVK": {
       "cat": "B",
       "mujeres": [
-        "Iveta Radičová, primera ministra (2010-2012)"
+        {
+          "es": "Iveta Radičová, primera ministra (2010-2012)",
+          "ca": "Iveta Radičová, primera ministra (2010-2012)",
+          "en": "Iveta Radičová, prime minister (2010-2012)"
+        }
       ],
-      "nota": "Solo una fuente abierta."
+      "nota": {
+        "es": "Solo una fuente abierta.",
+        "ca": "Només una font oberta.",
+        "en": "Only one open source."
+      }
     },
     "SVN": {
       "cat": "B",
       "mujeres": [
-        "Alenka Bratušek, primera ministra (2013-2014)"
+        {
+          "es": "Alenka Bratušek, primera ministra (2013-2014)",
+          "ca": "Alenka Bratušek, primera ministra (2013-2014)",
+          "en": "Alenka Bratušek, prime minister (2013-2014)"
+        }
       ],
-      "nota": "Anunció su dimisión el 5-5-2014 y siguió en funciones hasta que se formó el nuevo gobierno."
+      "nota": {
+        "es": "Anunció su dimisión el 5-5-2014 y siguió en funciones hasta que se formó el nuevo gobierno.",
+        "ca": "Va anunciar la seva dimissió el 5-5-2014 i va continuar en funcions fins que es va formar el nou govern.",
+        "en": "She announced her resignation on 5-5-2014 and stayed on as caretaker until the new government was formed."
+      }
     },
     "EST": {
       "cat": "B",
       "mujeres": [
-        "Kaja Kallas, primera ministra (2021-2024)"
+        {
+          "es": "Kaja Kallas, primera ministra (2021-2024)",
+          "ca": "Kaja Kallas, primera ministra (2021-2024)",
+          "en": "Kaja Kallas, prime minister (2021-2024)"
+        }
       ]
     },
     "FIN": {
       "cat": "B",
       "mujeres": [
-        "Anneli Jäätteenmäki, primera ministra (2003)",
-        "Mari Kiviniemi, primera ministra (2010-2011)",
-        "Sanna Marin, primera ministra (2019-2023)"
+        {
+          "es": "Anneli Jäätteenmäki, primera ministra (2003)",
+          "ca": "Anneli Jäätteenmäki, primera ministra (2003)",
+          "en": "Anneli Jäätteenmäki, prime minister (2003)"
+        },
+        {
+          "es": "Mari Kiviniemi, primera ministra (2010-2011)",
+          "ca": "Mari Kiviniemi, primera ministra (2010-2011)",
+          "en": "Mari Kiviniemi, prime minister (2010-2011)"
+        },
+        {
+          "es": "Sanna Marin, primera ministra (2019-2023)",
+          "ca": "Sanna Marin, primera ministra (2019-2023)",
+          "en": "Sanna Marin, prime minister (2019-2023)"
+        }
       ]
     },
     "ISL": {
       "cat": "A",
       "mujeres": [
-        "Kristrún Frostadóttir, primera ministra (desde diciembre de 2024)",
-        "Jóhanna Sigurðardóttir, primera ministra (2009-2013)",
-        "Katrín Jakobsdóttir, primera ministra (2017-2024)"
+        {
+          "es": "Kristrún Frostadóttir, primera ministra (desde diciembre de 2024)",
+          "ca": "Kristrún Frostadóttir, primera ministra (des del desembre del 2024)",
+          "en": "Kristrún Frostadóttir, prime minister (since December 2024)"
+        },
+        {
+          "es": "Jóhanna Sigurðardóttir, primera ministra (2009-2013)",
+          "ca": "Jóhanna Sigurðardóttir, primera ministra (2009-2013)",
+          "en": "Jóhanna Sigurðardóttir, prime minister (2009-2013)"
+        },
+        {
+          "es": "Katrín Jakobsdóttir, primera ministra (2017-2024)",
+          "ca": "Katrín Jakobsdóttir, primera ministra (2017-2024)",
+          "en": "Katrín Jakobsdóttir, prime minister (2017-2024)"
+        }
       ],
-      "nota": "La presidenta de Islandia tiene un cargo ceremonial; manda la primera ministra."
+      "nota": {
+        "es": "La presidenta de Islandia tiene un cargo ceremonial; manda la primera ministra.",
+        "ca": "La presidenta d'Islàndia té un càrrec cerimonial; mana la primera ministra.",
+        "en": "Iceland's president holds a ceremonial office; the prime minister is in charge."
+      }
     },
     "ITA": {
       "cat": "A",
       "mujeres": [
-        "Giorgia Meloni, presidenta del Consejo de Ministros (desde 2022)"
+        {
+          "es": "Giorgia Meloni, presidenta del Consejo de Ministros (desde 2022)",
+          "ca": "Giorgia Meloni, presidenta del Consell de Ministres (des del 2022)",
+          "en": "Giorgia Meloni, President of the Council of Ministers (since 2022)"
+        }
       ]
     },
     "LVA": {
       "cat": "B",
       "mujeres": [
-        "Laimdota Straujuma, primera ministra (2014-2016)",
-        "Evika Siliņa, primera ministra (2023-2026)"
+        {
+          "es": "Laimdota Straujuma, primera ministra (2014-2016)",
+          "ca": "Laimdota Straujuma, primera ministra (2014-2016)",
+          "en": "Laimdota Straujuma, prime minister (2014-2016)"
+        },
+        {
+          "es": "Evika Siliņa, primera ministra (2023-2026)",
+          "ca": "Evika Siliņa, primera ministra (2023-2026)",
+          "en": "Evika Siliņa, prime minister (2023-2026)"
+        }
       ]
     },
     "MKD": {
       "cat": "D",
-      "nota": "Radmila Šekerinska fue primera ministra en funciones menos de un mes en dos ocasiones en 2004 (mayo-junio y noviembre-diciembre): no cuenta."
+      "nota": {
+        "es": "Radmila Šekerinska fue primera ministra en funciones menos de un mes en dos ocasiones en 2004 (mayo-junio y noviembre-diciembre): no cuenta.",
+        "ca": "Radmila Šekerinska va ser primera ministra en funcions menys d'un mes en dues ocasions el 2004 (maig-juny i novembre-desembre): no compta.",
+        "en": "Radmila Šekerinska was acting prime minister for less than a month on two occasions in 2004 (May-June and November-December): it doesn't count."
+      }
     },
     "NOR": {
       "cat": "B",
       "mujeres": [
-        "Gro Harlem Brundtland, primera ministra (1981, 1986-1989 y 1990-1996)",
-        "Erna Solberg, primera ministra (2013-2021)"
+        {
+          "es": "Gro Harlem Brundtland, primera ministra (1981, 1986-1989 y 1990-1996)",
+          "ca": "Gro Harlem Brundtland, primera ministra (1981, 1986-1989 i 1990-1996)",
+          "en": "Gro Harlem Brundtland, prime minister (1981, 1986-1989 and 1990-1996)"
+        },
+        {
+          "es": "Erna Solberg, primera ministra (2013-2021)",
+          "ca": "Erna Solberg, primera ministra (2013-2021)",
+          "en": "Erna Solberg, prime minister (2013-2021)"
+        }
       ]
     },
     "GBR": {
       "cat": "B",
       "mujeres": [
-        "Margaret Thatcher, primera ministra (1979-1990)",
-        "Theresa May, primera ministra (2016-2019)",
-        "Liz Truss, primera ministra (2022)"
+        {
+          "es": "Margaret Thatcher, primera ministra (1979-1990)",
+          "ca": "Margaret Thatcher, primera ministra (1979-1990)",
+          "en": "Margaret Thatcher, prime minister (1979-1990)"
+        },
+        {
+          "es": "Theresa May, primera ministra (2016-2019)",
+          "ca": "Theresa May, primera ministra (2016-2019)",
+          "en": "Theresa May, prime minister (2016-2019)"
+        },
+        {
+          "es": "Liz Truss, primera ministra (2022)",
+          "ca": "Liz Truss, primera ministra (2022)",
+          "en": "Liz Truss, prime minister (2022)"
+        }
       ]
     },
     "SWE": {
       "cat": "B",
       "mujeres": [
-        "Magdalena Andersson, primera ministra (2021-2022)"
+        {
+          "es": "Magdalena Andersson, primera ministra (2021-2022)",
+          "ca": "Magdalena Andersson, primera ministra (2021-2022)",
+          "en": "Magdalena Andersson, prime minister (2021-2022)"
+        }
       ],
-      "nota": "En noviembre de 2026 el gobierno sueco está en funciones y puede cambiar en pocas semanas."
+      "nota": {
+        "es": "En noviembre de 2026 el gobierno sueco está en funciones y puede cambiar en pocas semanas.",
+        "ca": "El novembre del 2026 el govern suec està en funcions i pot canviar en poques setmanes.",
+        "en": "In November 2026 the Swedish government is a caretaker government and may change within a few weeks."
+      }
     },
     "FRA": {
       "cat": "C",
       "mujeres": [
-        "Édith Cresson, primera ministra (1991-1992)",
-        "Élisabeth Borne, primera ministra (2022-2024)"
+        {
+          "es": "Édith Cresson, primera ministra (1991-1992)",
+          "ca": "Édith Cresson, primera ministra (1991-1992)",
+          "en": "Édith Cresson, prime minister (1991-1992)"
+        },
+        {
+          "es": "Élisabeth Borne, primera ministra (2022-2024)",
+          "ca": "Élisabeth Borne, primera ministra (2022-2024)",
+          "en": "Élisabeth Borne, prime minister (2022-2024)"
+        }
       ],
-      "nota": "En Francia el poder lo comparten el presidente y el primer ministro. Nunca ha habido una presidenta."
+      "nota": {
+        "es": "En Francia el poder lo comparten el presidente y el primer ministro. Nunca ha habido una presidenta.",
+        "ca": "A França el poder el comparteixen el president i el primer ministre. Mai no hi ha hagut cap presidenta.",
+        "en": "In France power is shared between the president and the prime minister. There has never been a woman president."
+      }
     },
     "LTU": {
       "cat": "C",
       "mujeres": [
-        "Kazimira Prunskienė, primera ministra (1990-1991)",
-        "Ingrida Šimonytė, primera ministra (2020-2024)",
-        "Inga Ruginienė, primera ministra (2025-2026)",
-        "Dalia Grybauskaitė, presidenta (2009-2019)"
+        {
+          "es": "Kazimira Prunskienė, primera ministra (1990-1991)",
+          "ca": "Kazimira Prunskienė, primera ministra (1990-1991)",
+          "en": "Kazimira Prunskienė, prime minister (1990-1991)"
+        },
+        {
+          "es": "Ingrida Šimonytė, primera ministra (2020-2024)",
+          "ca": "Ingrida Šimonytė, primera ministra (2020-2024)",
+          "en": "Ingrida Šimonytė, prime minister (2020-2024)"
+        },
+        {
+          "es": "Inga Ruginienė, primera ministra (2025-2026)",
+          "ca": "Inga Ruginienė, primera ministra (2025-2026)",
+          "en": "Inga Ruginienė, prime minister (2025-2026)"
+        },
+        {
+          "es": "Dalia Grybauskaitė, presidenta (2009-2019)",
+          "ca": "Dalia Grybauskaitė, presidenta (2009-2019)",
+          "en": "Dalia Grybauskaitė, president (2009-2019)"
+        }
       ],
-      "nota": "Lituania reparte el poder entre la presidencia y la primera ministra."
+      "nota": {
+        "es": "Lituania reparte el poder entre la presidencia y la primera ministra.",
+        "ca": "Lituània reparteix el poder entre la presidència i la primera ministra.",
+        "en": "Lithuania divides power between the presidency and the prime minister."
+      }
     },
     "MDA": {
       "cat": "C",
       "mujeres": [
-        "Maia Sandu, presidenta (desde 2020) y antes primera ministra (2019)",
-        "Zinaida Greceanîi, primera ministra (2008-2009)",
-        "Natalia Gavrilița, primera ministra (2021-2023)"
+        {
+          "es": "Maia Sandu, presidenta (desde 2020) y antes primera ministra (2019)",
+          "ca": "Maia Sandu, presidenta (des del 2020) i abans primera ministra (2019)",
+          "en": "Maia Sandu, president (since 2020) and before that prime minister (2019)"
+        },
+        {
+          "es": "Zinaida Greceanîi, primera ministra (2008-2009)",
+          "ca": "Zinaida Greceanîi, primera ministra (2008-2009)",
+          "en": "Zinaida Greceanîi, prime minister (2008-2009)"
+        },
+        {
+          "es": "Natalia Gavrilița, primera ministra (2021-2023)",
+          "ca": "Natalia Gavrilița, primera ministra (2021-2023)",
+          "en": "Natalia Gavrilița, prime minister (2021-2023)"
+        }
       ],
-      "nota": "En Moldavia el poder se reparte entre la presidenta y el primer ministro."
+      "nota": {
+        "es": "En Moldavia el poder se reparte entre la presidenta y el primer ministro.",
+        "ca": "A Moldàvia el poder es reparteix entre la presidenta i el primer ministre.",
+        "en": "In Moldova power is divided between the president and the prime minister."
+      }
     },
     "LIE": {
       "cat": "C",
       "mujeres": [
-        "Brigitte Haas, jefa del gobierno (desde abril de 2025)"
+        {
+          "es": "Brigitte Haas, jefa del gobierno (desde abril de 2025)",
+          "ca": "Brigitte Haas, cap del govern (des de l'abril del 2025)",
+          "en": "Brigitte Haas, head of government (since April 2025)"
+        }
       ],
-      "nota": "El príncipe conserva gran parte del poder real."
+      "nota": {
+        "es": "El príncipe conserva gran parte del poder real.",
+        "ca": "El príncep conserva gran part del poder real.",
+        "en": "The prince keeps much of the real power."
+      }
     },
     "BIH": {
       "cat": "C",
       "mujeres": [
-        "Borjana Krišto, presidenta del Consejo de Ministros (desde 2023)"
+        {
+          "es": "Borjana Krišto, presidenta del Consejo de Ministros (desde 2023)",
+          "ca": "Borjana Krišto, presidenta del Consell de Ministres (des del 2023)",
+          "en": "Borjana Krišto, Chair of the Council of Ministers (since 2023)"
+        }
       ],
-      "nota": "El país lo dirige una presidencia de tres personas, con un alto representante internacional."
+      "nota": {
+        "es": "El país lo dirige una presidencia de tres personas, con un alto representante internacional.",
+        "ca": "El país el dirigeix una presidència de tres persones, amb un alt representant internacional.",
+        "en": "The country is led by a three-member presidency, with an international High Representative."
+      }
     },
     "SRB": {
       "cat": "C",
       "mujeres": [
-        "Ana Brnabić, primera ministra (2017-2024) y presidenta interina (2026)"
+        {
+          "es": "Ana Brnabić, primera ministra (2017-2024) y presidenta interina (2026)",
+          "ca": "Ana Brnabić, primera ministra (2017-2024) i presidenta interina (2026)",
+          "en": "Ana Brnabić, prime minister (2017-2024) and interim president (2026)"
+        }
       ],
-      "nota": "En Serbia el poder se reparte entre el presidente y la primera ministra."
+      "nota": {
+        "es": "En Serbia el poder se reparte entre el presidente y la primera ministra.",
+        "ca": "A Sèrbia el poder es reparteix entre el president i la primera ministra.",
+        "en": "In Serbia power is divided between the president and the prime minister."
+      }
     },
     "UKR": {
       "cat": "C",
       "mujeres": [
-        "Yulia Tymoshenko, primera ministra (2005 y 2007-2010)",
-        "Yulia Svyrydenko, primera ministra (2025-2026)"
+        {
+          "es": "Yulia Tymoshenko, primera ministra (2005 y 2007-2010)",
+          "ca": "Yulia Tymoshenko, primera ministra (2005 i 2007-2010)",
+          "en": "Yulia Tymoshenko, prime minister (2005 and 2007-2010)"
+        },
+        {
+          "es": "Yulia Svyrydenko, primera ministra (2025-2026)",
+          "ca": "Yulia Svyrydenko, primera ministra (2025-2026)",
+          "en": "Yulia Svyrydenko, prime minister (2025-2026)"
+        }
       ],
-      "nota": "En Ucrania el poder se reparte entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Ucrania el poder se reparte entre el presidente y el primer ministro.",
+        "ca": "A Ucraïna el poder es reparteix entre el president i el primer ministre.",
+        "en": "In Ukraine power is divided between the president and the prime minister."
+      }
     },
     "PRT": {
       "cat": "C",
       "mujeres": [
-        "Maria de Lourdes Pintasilgo, primera ministra (1979-1980)"
+        {
+          "es": "Maria de Lourdes Pintasilgo, primera ministra (1979-1980)",
+          "ca": "Maria de Lourdes Pintasilgo, primera ministra (1979-1980)",
+          "en": "Maria de Lourdes Pintasilgo, prime minister (1979-1980)"
+        }
       ],
-      "nota": "En Portugal el poder se reparte entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Portugal el poder se reparte entre el presidente y el primer ministro.",
+        "ca": "A Portugal el poder es reparteix entre el president i el primer ministre.",
+        "en": "In Portugal power is divided between the president and the prime minister."
+      }
     },
     "POL": {
       "cat": "C",
       "mujeres": [
-        "Hanna Suchocka, primera ministra (1992-1993)",
-        "Ewa Kopacz, primera ministra (2014-2015)",
-        "Beata Szydło, primera ministra (2015-2017)"
+        {
+          "es": "Hanna Suchocka, primera ministra (1992-1993)",
+          "ca": "Hanna Suchocka, primera ministra (1992-1993)",
+          "en": "Hanna Suchocka, prime minister (1992-1993)"
+        },
+        {
+          "es": "Ewa Kopacz, primera ministra (2014-2015)",
+          "ca": "Ewa Kopacz, primera ministra (2014-2015)",
+          "en": "Ewa Kopacz, prime minister (2014-2015)"
+        },
+        {
+          "es": "Beata Szydło, primera ministra (2015-2017)",
+          "ca": "Beata Szydło, primera ministra (2015-2017)",
+          "en": "Beata Szydło, prime minister (2015-2017)"
+        }
       ],
-      "nota": "En Polonia el poder se reparte entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Polonia el poder se reparte entre el presidente y el primer ministro.",
+        "ca": "A Polònia el poder es reparteix entre el president i el primer ministre.",
+        "en": "In Poland power is divided between the president and the prime minister."
+      }
     },
     "ROU": {
       "cat": "C",
       "mujeres": [
-        "Viorica Dăncilă, primera ministra (2018-2019)"
+        {
+          "es": "Viorica Dăncilă, primera ministra (2018-2019)",
+          "ca": "Viorica Dăncilă, primera ministra (2018-2019)",
+          "en": "Viorica Dăncilă, prime minister (2018-2019)"
+        }
       ],
-      "nota": "En Rumanía el poder se reparte entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Rumanía el poder se reparte entre el presidente y el primer ministro.",
+        "ca": "A Romania el poder es reparteix entre el president i el primer ministre.",
+        "en": "In Romania power is divided between the president and the prime minister."
+      }
     },
     "CHE": {
       "cat": "C",
       "mujeres": [
-        "Varias mujeres han presidido la Confederación Suiza (por turnos de un año), entre ellas Ruth Dreifuss (1999), Doris Leuthard (2010 y 2017), Simonetta Sommaruga (2015 y 2020) y Karin Keller-Sutter (2025)"
+        {
+          "es": "Varias mujeres han presidido la Confederación Suiza (por turnos de un año), entre ellas Ruth Dreifuss (1999), Doris Leuthard (2010 y 2017), Simonetta Sommaruga (2015 y 2020) y Karin Keller-Sutter (2025)",
+          "ca": "Diverses dones han presidit la Confederació Suïssa (per torns d'un any), entre les quals Ruth Dreifuss (1999), Doris Leuthard (2010 i 2017), Simonetta Sommaruga (2015 i 2020) i Karin Keller-Sutter (2025)",
+          "en": "Several women have been President of the Swiss Confederation (in one-year turns), among them Ruth Dreifuss (1999), Doris Leuthard (2010 and 2017), Simonetta Sommaruga (2015 and 2020) and Karin Keller-Sutter (2025)"
+        }
       ],
-      "nota": "Suiza la gobierna un consejo de siete personas; la presidencia rota cada año."
+      "nota": {
+        "es": "Suiza la gobierna un consejo de siete personas; la presidencia rota cada año.",
+        "ca": "Suïssa la governa un consell de set persones; la presidència canvia cada any.",
+        "en": "Switzerland is governed by a council of seven people; the presidency rotates every year."
+      }
     },
     "SMR": {
       "cat": "C",
       "mujeres": [
-        "Desde 1981 ha habido capitanas regentes (el cargo lo ocupan dos personas durante seis meses)"
+        {
+          "es": "Desde 1981 ha habido capitanas regentes (el cargo lo ocupan dos personas durante seis meses)",
+          "ca": "Des del 1981 hi ha hagut capitanes regents (el càrrec l'ocupen dues persones durant sis mesos)",
+          "en": "Since 1981 there have been women Captains Regent (the office is held by two people for six months)"
+        }
       ],
-      "nota": "San Marino tiene dos jefes de Estado a la vez, que cambian cada seis meses."
+      "nota": {
+        "es": "San Marino tiene dos jefes de Estado a la vez, que cambian cada seis meses.",
+        "ca": "San Marino té dos caps d'Estat alhora, que canvien cada sis mesos.",
+        "en": "San Marino has two heads of state at the same time, who change every six months."
+      }
     },
     "VAT": {
       "cat": "C",
       "mujeres": [
-        "Raffaella Petrini, presidenta de la Gobernación (desde 2025)"
+        {
+          "es": "Raffaella Petrini, presidenta de la Gobernación (desde 2025)",
+          "ca": "Raffaella Petrini, presidenta de la Governació (des del 2025)",
+          "en": "Raffaella Petrini, President of the Governorate (since 2025)"
+        }
       ],
-      "nota": "En el Vaticano el poder lo tiene el papa."
+      "nota": {
+        "es": "En el Vaticano el poder lo tiene el papa.",
+        "ca": "Al Vaticà el poder el té el papa.",
+        "en": "In the Vatican, power lies with the Pope."
+      }
     },
     "MCO": {
       "cat": "C",
       "mujeres": [
-        "Isabelle Berro-Amadeï, ministra de Estado en funciones (2025)"
+        {
+          "es": "Isabelle Berro-Amadeï, ministra de Estado en funciones (2025)",
+          "ca": "Isabelle Berro-Amadeï, ministra d'Estat en funcions (2025)",
+          "en": "Isabelle Berro-Amadeï, acting Minister of State (2025)"
+        }
       ],
-      "nota": "En Mónaco el príncipe conserva el poder real. Ocupó el cargo en funciones desde el 10-1-2025, cuando el ministro de Estado fue hospitalizado, hasta el 21-7-2025."
+      "nota": {
+        "es": "En Mónaco el príncipe conserva el poder real. Ocupó el cargo en funciones desde el 10-1-2025, cuando el ministro de Estado fue hospitalizado, hasta el 21-7-2025.",
+        "ca": "A Mònaco el príncep conserva el poder real. Va ocupar el càrrec en funcions des del 10-1-2025, quan el ministre d'Estat va ser hospitalitzat, fins al 21-7-2025.",
+        "en": "In Monaco the prince keeps the real power. She held the office in an acting capacity from 10-1-2025, when the Minister of State was taken to hospital, until 21-7-2025."
+      }
     },
     "ALB": {
       "cat": "D"
@@ -566,18 +990,30 @@
     },
     "HUN": {
       "cat": "D",
-      "nota": "Katalin Novák (presidenta, 2022-2024) tuvo un cargo ceremonial."
+      "nota": {
+        "es": "Katalin Novák (presidenta, 2022-2024) tuvo un cargo ceremonial.",
+        "ca": "Katalin Novák (presidenta, 2022-2024) va tenir un càrrec cerimonial.",
+        "en": "Katalin Novák (president, 2022-2024) held a ceremonial office."
+      }
     },
     "IRL": {
       "cat": "D",
-      "nota": "Las presidentas de Irlanda tienen un cargo ceremonial."
+      "nota": {
+        "es": "Las presidentas de Irlanda tienen un cargo ceremonial.",
+        "ca": "Les presidentes d'Irlanda tenen un càrrec cerimonial.",
+        "en": "Ireland's women presidents hold a ceremonial office."
+      }
     },
     "LUX": {
       "cat": "D"
     },
     "MLT": {
       "cat": "D",
-      "nota": "Las presidentas de Malta tienen un cargo ceremonial."
+      "nota": {
+        "es": "Las presidentas de Malta tienen un cargo ceremonial.",
+        "ca": "Les presidentes de Malta tenen un càrrec cerimonial.",
+        "en": "Malta's women presidents hold a ceremonial office."
+      }
     },
     "MNE": {
       "cat": "D"
@@ -593,114 +1029,226 @@
     },
     "GRC": {
       "cat": "D",
-      "nota": "Vasiliki Thanou-Christophilou dirigió un gobierno de transición menos de un mes en 2015 y la presidenta Sakellaropoulou tiene un cargo ceremonial: no cuentan."
+      "nota": {
+        "es": "Vasiliki Thanou-Christophilou dirigió un gobierno de transición menos de un mes en 2015 y la presidenta Sakellaropoulou tiene un cargo ceremonial: no cuentan.",
+        "ca": "Vasiliki Thanou-Christophilou va dirigir un govern de transició menys d'un mes el 2015 i la presidenta Sakellaropoulou té un càrrec cerimonial: no compten.",
+        "en": "Vasiliki Thanou-Christophilou led a transitional government for less than a month in 2015, and President Sakellaropoulou holds a ceremonial office: they don't count."
+      }
     },
     "BGD": {
       "cat": "B",
       "mujeres": [
-        "Khaleda Zia, primera ministra (1991-1996 y 2001-2006)",
-        "Sheikh Hasina, primera ministra (1996-2001 y 2009-2024)"
+        {
+          "es": "Khaleda Zia, primera ministra (1991-1996 y 2001-2006)",
+          "ca": "Khaleda Zia, primera ministra (1991-1996 i 2001-2006)",
+          "en": "Khaleda Zia, prime minister (1991-1996 and 2001-2006)"
+        },
+        {
+          "es": "Sheikh Hasina, primera ministra (1996-2001 y 2009-2024)",
+          "ca": "Sheikh Hasina, primera ministra (1996-2001 i 2009-2024)",
+          "en": "Sheikh Hasina, prime minister (1996-2001 and 2009-2024)"
+        }
       ]
     },
     "IDN": {
       "cat": "B",
       "mujeres": [
-        "Megawati Sukarnoputri, presidenta (2001-2004)"
+        {
+          "es": "Megawati Sukarnoputri, presidenta (2001-2004)",
+          "ca": "Megawati Sukarnoputri, presidenta (2001-2004)",
+          "en": "Megawati Sukarnoputri, president (2001-2004)"
+        }
       ]
     },
     "IND": {
       "cat": "B",
       "mujeres": [
-        "Indira Gandhi, primera ministra (1966-1977 y 1980-1984)"
+        {
+          "es": "Indira Gandhi, primera ministra (1966-1977 y 1980-1984)",
+          "ca": "Indira Gandhi, primera ministra (1966-1977 i 1980-1984)",
+          "en": "Indira Gandhi, prime minister (1966-1977 and 1980-1984)"
+        }
       ],
-      "nota": "La presidenta de la India (Droupadi Murmu) tiene un cargo ceremonial; manda el primer ministro."
+      "nota": {
+        "es": "La presidenta de la India (Droupadi Murmu) tiene un cargo ceremonial; manda el primer ministro.",
+        "ca": "La presidenta de l'Índia (Droupadi Murmu) té un càrrec cerimonial; mana el primer ministre.",
+        "en": "India's president (Droupadi Murmu) holds a ceremonial office; the prime minister is in charge."
+      }
     },
     "ISR": {
       "cat": "B",
       "mujeres": [
-        "Golda Meir, primera ministra (1969-1974)"
+        {
+          "es": "Golda Meir, primera ministra (1969-1974)",
+          "ca": "Golda Meir, primera ministra (1969-1974)",
+          "en": "Golda Meir, prime minister (1969-1974)"
+        }
       ]
     },
     "JPN": {
       "cat": "A",
       "mujeres": [
-        "Sanae Takaichi, primera ministra (desde octubre de 2025)"
+        {
+          "es": "Sanae Takaichi, primera ministra (desde octubre de 2025)",
+          "ca": "Sanae Takaichi, primera ministra (des de l'octubre del 2025)",
+          "en": "Sanae Takaichi, prime minister (since October 2025)"
+        }
       ]
     },
     "KOR": {
       "cat": "B",
       "mujeres": [
-        "Park Geun-hye, presidenta (2013-2017)"
+        {
+          "es": "Park Geun-hye, presidenta (2013-2017)",
+          "ca": "Park Geun-hye, presidenta (2013-2017)",
+          "en": "Park Geun-hye, president (2013-2017)"
+        }
       ]
     },
     "LKA": {
       "cat": "B",
       "mujeres": [
-        "Sirimavo Bandaranaike, primera ministra (1960-1965 y 1970-1977)",
-        "Chandrika Kumaratunga, presidenta (1994-2005)"
+        {
+          "es": "Sirimavo Bandaranaike, primera ministra (1960-1965 y 1970-1977)",
+          "ca": "Sirimavo Bandaranaike, primera ministra (1960-1965 i 1970-1977)",
+          "en": "Sirimavo Bandaranaike, prime minister (1960-1965 and 1970-1977)"
+        },
+        {
+          "es": "Chandrika Kumaratunga, presidenta (1994-2005)",
+          "ca": "Chandrika Kumaratunga, presidenta (1994-2005)",
+          "en": "Chandrika Kumaratunga, president (1994-2005)"
+        }
       ],
-      "nota": "Sirimavo Bandaranaike fue la primera mujer del mundo primera ministra (1960)."
+      "nota": {
+        "es": "Sirimavo Bandaranaike fue la primera mujer del mundo primera ministra (1960).",
+        "ca": "Sirimavo Bandaranaike va ser la primera dona del món primera ministra (1960).",
+        "en": "Sirimavo Bandaranaike was the world's first woman prime minister (1960)."
+      }
     },
     "MMR": {
       "cat": "B",
       "mujeres": [
-        "Aung San Suu Kyi, consejera de Estado y jefa de facto del gobierno (2016-2021)"
+        {
+          "es": "Aung San Suu Kyi, consejera de Estado y jefa de facto del gobierno (2016-2021)",
+          "ca": "Aung San Suu Kyi, consellera d'Estat i cap de facto del govern (2016-2021)",
+          "en": "Aung San Suu Kyi, State Counsellor and de facto head of government (2016-2021)"
+        }
       ],
-      "nota": "Se creó para ella el cargo de consejera de Estado."
+      "nota": {
+        "es": "Se creó para ella el cargo de consejera de Estado.",
+        "ca": "Es va crear per a ella el càrrec de consellera d'Estat.",
+        "en": "The office of State Counsellor was created for her."
+      }
     },
     "NPL": {
       "cat": "B",
       "mujeres": [
-        "Sushila Karki, primera ministra de un gobierno interino (2025-2026)"
+        {
+          "es": "Sushila Karki, primera ministra de un gobierno interino (2025-2026)",
+          "ca": "Sushila Karki, primera ministra d'un govern interí (2025-2026)",
+          "en": "Sushila Karki, prime minister of an interim government (2025-2026)"
+        }
       ],
-      "nota": "Dirigió unos seis meses el gobierno interino que convocó elecciones."
+      "nota": {
+        "es": "Dirigió unos seis meses el gobierno interino que convocó elecciones.",
+        "ca": "Va dirigir uns sis mesos el govern interí que va convocar eleccions.",
+        "en": "She led the interim government that called elections for about six months."
+      }
     },
     "PAK": {
       "cat": "B",
       "mujeres": [
-        "Benazir Bhutto, primera ministra (1988-1990 y 1993-1996)"
+        {
+          "es": "Benazir Bhutto, primera ministra (1988-1990 y 1993-1996)",
+          "ca": "Benazir Bhutto, primera ministra (1988-1990 i 1993-1996)",
+          "en": "Benazir Bhutto, prime minister (1988-1990 and 1993-1996)"
+        }
       ]
     },
     "PHL": {
       "cat": "B",
       "mujeres": [
-        "Corazon Aquino, presidenta (1986-1992)",
-        "Gloria Macapagal Arroyo, presidenta (2001-2010)"
+        {
+          "es": "Corazon Aquino, presidenta (1986-1992)",
+          "ca": "Corazon Aquino, presidenta (1986-1992)",
+          "en": "Corazon Aquino, president (1986-1992)"
+        },
+        {
+          "es": "Gloria Macapagal Arroyo, presidenta (2001-2010)",
+          "ca": "Gloria Macapagal Arroyo, presidenta (2001-2010)",
+          "en": "Gloria Macapagal Arroyo, president (2001-2010)"
+        }
       ]
     },
     "THA": {
       "cat": "B",
       "mujeres": [
-        "Yingluck Shinawatra, primera ministra (2011-2014)",
-        "Paetongtarn Shinawatra, primera ministra (2024-2025)"
+        {
+          "es": "Yingluck Shinawatra, primera ministra (2011-2014)",
+          "ca": "Yingluck Shinawatra, primera ministra (2011-2014)",
+          "en": "Yingluck Shinawatra, prime minister (2011-2014)"
+        },
+        {
+          "es": "Paetongtarn Shinawatra, primera ministra (2024-2025)",
+          "ca": "Paetongtarn Shinawatra, primera ministra (2024-2025)",
+          "en": "Paetongtarn Shinawatra, prime minister (2024-2025)"
+        }
       ]
     },
     "TUR": {
       "cat": "B",
       "mujeres": [
-        "Tansu Çiller, primera ministra (1993-1996)"
+        {
+          "es": "Tansu Çiller, primera ministra (1993-1996)",
+          "ca": "Tansu Çiller, primera ministra (1993-1996)",
+          "en": "Tansu Çiller, prime minister (1993-1996)"
+        }
       ]
     },
     "GEO": {
       "cat": "C",
       "mujeres": [
-        "Nino Burjanadze, presidenta interina (2003-2004 y 2007-2008)"
+        {
+          "es": "Nino Burjanadze, presidenta interina (2003-2004 y 2007-2008)",
+          "ca": "Nino Burjanadze, presidenta interina (2003-2004 i 2007-2008)",
+          "en": "Nino Burjanadze, interim president (2003-2004 and 2007-2008)"
+        }
       ],
-      "nota": "Georgia cambió de sistema de gobierno y sus presidentas interinas lo fueron solo unos meses."
+      "nota": {
+        "es": "Georgia cambió de sistema de gobierno y sus presidentas interinas lo fueron solo unos meses.",
+        "ca": "Geòrgia va canviar de sistema de govern i les seves presidentes interines ho van ser només uns mesos.",
+        "en": "Georgia changed its system of government, and its interim women presidents held office for only a few months."
+      }
     },
     "KGZ": {
       "cat": "C",
       "mujeres": [
-        "Roza Otunbayeva, presidenta (interina, 2010-2011)"
+        {
+          "es": "Roza Otunbayeva, presidenta (interina, 2010-2011)",
+          "ca": "Roza Otunbayeva, presidenta (interina, 2010-2011)",
+          "en": "Roza Otunbayeva, president (interim, 2010-2011)"
+        }
       ],
-      "nota": "Durante su mandato el poder pasó de la presidencia al gobierno."
+      "nota": {
+        "es": "Durante su mandato el poder pasó de la presidencia al gobierno.",
+        "ca": "Durant el seu mandat el poder va passar de la presidència al govern.",
+        "en": "During her term, power passed from the presidency to the government."
+      }
     },
     "TWN": {
       "cat": "C",
       "mujeres": [
-        "Tsai Ing-wen, presidenta (2016-2024)"
+        {
+          "es": "Tsai Ing-wen, presidenta (2016-2024)",
+          "ca": "Tsai Ing-wen, presidenta (2016-2024)",
+          "en": "Tsai Ing-wen, president (2016-2024)"
+        }
       ],
-      "nota": "En Taiwán el poder se reparte entre la presidencia y el primer ministro (nunca una mujer en este cargo)."
+      "nota": {
+        "es": "En Taiwán el poder se reparte entre la presidencia y el primer ministro (nunca una mujer en este cargo).",
+        "ca": "A Taiwan el poder es reparteix entre la presidència i el primer ministre (mai una dona en aquest càrrec).",
+        "en": "In Taiwan power is divided between the presidency and the premier (never a woman in this office)."
+      }
     },
     "AFG": {
       "cat": "D"
@@ -725,7 +1273,11 @@
     },
     "CHN": {
       "cat": "D",
-      "nota": "Soong Ching-ling fue presidenta honoraria, un cargo ceremonial."
+      "nota": {
+        "es": "Soong Ching-ling fue presidenta honoraria, un cargo ceremonial.",
+        "ca": "Soong Ching-ling va ser presidenta honorària, un càrrec cerimonial.",
+        "en": "Soong Ching-ling was honorary president, a ceremonial office."
+      }
     },
     "CYP": {
       "cat": "D"
@@ -771,7 +1323,11 @@
     },
     "SGP": {
       "cat": "D",
-      "nota": "Halimah Yacob (presidenta 2017-2023) tuvo un cargo ceremonial."
+      "nota": {
+        "es": "Halimah Yacob (presidenta 2017-2023) tuvo un cargo ceremonial.",
+        "ca": "Halimah Yacob (presidenta 2017-2023) va tenir un càrrec cerimonial.",
+        "en": "Halimah Yacob (president 2017-2023) held a ceremonial office."
+      }
     },
     "SYR": {
       "cat": "D"
@@ -799,152 +1355,320 @@
     },
     "MNG": {
       "cat": "D",
-      "nota": "Nyam-Osoryn Tuyaa fue primera ministra en funciones solo ocho días en 1999: no cuenta."
+      "nota": {
+        "es": "Nyam-Osoryn Tuyaa fue primera ministra en funciones solo ocho días en 1999: no cuenta.",
+        "ca": "Nyam-Osoryn Tuyaa va ser primera ministra en funcions només vuit dies el 1999: no compta.",
+        "en": "Nyam-Osoryn Tuyaa was acting prime minister for only eight days in 1999: it doesn't count."
+      }
     },
     "BDI": {
       "cat": "B",
       "mujeres": [
-        "Sylvie Kinigi, primera ministra (1993-1994), asumió el control del gobierno tras el asesinato del presidente"
+        {
+          "es": "Sylvie Kinigi, primera ministra (1993-1994), asumió el control del gobierno tras el asesinato del presidente",
+          "ca": "Sylvie Kinigi, primera ministra (1993-1994), va assumir el control del govern després de l'assassinat del president",
+          "en": "Sylvie Kinigi, prime minister (1993-1994), took control of the government after the president's assassination"
+        }
       ],
-      "nota": "Dirigió el país unos meses tras el asesinato del presidente Ndadaye (octubre de 1993)."
+      "nota": {
+        "es": "Dirigió el país unos meses tras el asesinato del presidente Ndadaye (octubre de 1993).",
+        "ca": "Va dirigir el país uns mesos després de l'assassinat del president Ndadaye (octubre del 1993).",
+        "en": "She led the country for a few months after the assassination of President Ndadaye (October 1993)."
+      }
     },
     "GAB": {
       "cat": "B",
       "mujeres": [
-        "Rose Francine Rogombé, presidenta interina (2009)"
+        {
+          "es": "Rose Francine Rogombé, presidenta interina (2009)",
+          "ca": "Rose Francine Rogombé, presidenta interina (2009)",
+          "en": "Rose Francine Rogombé, interim president (2009)"
+        }
       ],
-      "nota": "Presidió la transición unos cuatro meses."
+      "nota": {
+        "es": "Presidió la transición unos cuatro meses.",
+        "ca": "Va presidir la transició uns quatre mesos.",
+        "en": "She presided over the transition for about four months."
+      }
     },
     "LBR": {
       "cat": "B",
       "mujeres": [
-        "Ellen Johnson Sirleaf, presidenta (2006-2018)",
-        "Ruth Perry, presidenta del Consejo de Estado (1996-1997)"
+        {
+          "es": "Ellen Johnson Sirleaf, presidenta (2006-2018)",
+          "ca": "Ellen Johnson Sirleaf, presidenta (2006-2018)",
+          "en": "Ellen Johnson Sirleaf, president (2006-2018)"
+        },
+        {
+          "es": "Ruth Perry, presidenta del Consejo de Estado (1996-1997)",
+          "ca": "Ruth Perry, presidenta del Consell d'Estat (1996-1997)",
+          "en": "Ruth Perry, Chair of the Council of State (1996-1997)"
+        }
       ],
-      "nota": "Ellen Johnson Sirleaf fue la primera mujer elegida presidenta en África."
+      "nota": {
+        "es": "Ellen Johnson Sirleaf fue la primera mujer elegida presidenta en África.",
+        "ca": "Ellen Johnson Sirleaf va ser la primera dona escollida presidenta a l'Àfrica.",
+        "en": "Ellen Johnson Sirleaf was the first woman elected president in Africa."
+      }
     },
     "MWI": {
       "cat": "B",
       "mujeres": [
-        "Joyce Banda, presidenta (2012-2014)"
+        {
+          "es": "Joyce Banda, presidenta (2012-2014)",
+          "ca": "Joyce Banda, presidenta (2012-2014)",
+          "en": "Joyce Banda, president (2012-2014)"
+        }
       ]
     },
     "CAF": {
       "cat": "B",
       "mujeres": [
-        "Catherine Samba-Panza, presidenta de la transición (2014-2016)"
+        {
+          "es": "Catherine Samba-Panza, presidenta de la transición (2014-2016)",
+          "ca": "Catherine Samba-Panza, presidenta de la transició (2014-2016)",
+          "en": "Catherine Samba-Panza, transitional president (2014-2016)"
+        }
       ]
     },
     "NAM": {
       "cat": "A",
       "mujeres": [
-        "Netumbo Nandi-Ndaitwah, presidenta (desde marzo de 2025)"
+        {
+          "es": "Netumbo Nandi-Ndaitwah, presidenta (desde marzo de 2025)",
+          "ca": "Netumbo Nandi-Ndaitwah, presidenta (des del març del 2025)",
+          "en": "Netumbo Nandi-Ndaitwah, president (since March 2025)"
+        }
       ]
     },
     "TZA": {
       "cat": "A",
       "mujeres": [
-        "Samia Suluhu Hassan, presidenta (desde marzo de 2021)"
+        {
+          "es": "Samia Suluhu Hassan, presidenta (desde marzo de 2021)",
+          "ca": "Samia Suluhu Hassan, presidenta (des del març del 2021)",
+          "en": "Samia Suluhu Hassan, president (since March 2021)"
+        }
       ],
-      "nota": "Su reelección de 2025 fue discutida."
+      "nota": {
+        "es": "Su reelección de 2025 fue discutida.",
+        "ca": "La seva reelecció del 2025 va ser discutida.",
+        "en": "Her 2025 re-election was disputed."
+      }
     },
     "MAR": {
       "cat": "C",
       "mujeres": [
-        "Fatima Ezzahra El Mansouri, primera ministra (desde septiembre de 2026)"
+        {
+          "es": "Fatima Ezzahra El Mansouri, primera ministra (desde septiembre de 2026)",
+          "ca": "Fatima Ezzahra El Mansouri, primera ministra (des del setembre del 2026)",
+          "en": "Fatima Ezzahra El Mansouri, prime minister (since September 2026)"
+        }
       ],
-      "nota": "En Marruecos el rey es la máxima autoridad y nombra a la primera ministra."
+      "nota": {
+        "es": "En Marruecos el rey es la máxima autoridad y nombra a la primera ministra.",
+        "ca": "Al Marroc el rei és la màxima autoritat i nomena la primera ministra.",
+        "en": "In Morocco the king is the highest authority and appoints the prime minister."
+      }
     },
     "CPV": {
       "cat": "C",
       "mujeres": [
-        "Janira Hopffer Almada, presidenta interina (septiembre-noviembre de 2026)"
+        {
+          "es": "Janira Hopffer Almada, presidenta interina (septiembre-noviembre de 2026)",
+          "ca": "Janira Hopffer Almada, presidenta interina (setembre-novembre del 2026)",
+          "en": "Janira Hopffer Almada, interim president (September-November 2026)"
+        }
       ],
-      "nota": "En Cabo Verde el poder se reparte entre la presidencia y el primer ministro."
+      "nota": {
+        "es": "En Cabo Verde el poder se reparte entre la presidencia y el primer ministro.",
+        "ca": "A Cap Verd el poder es reparteix entre la presidència i el primer ministre.",
+        "en": "In Cape Verde power is divided between the presidency and the prime minister."
+      }
     },
     "MLI": {
       "cat": "C",
       "mujeres": [
-        "Cissé Mariam Kaïdama Sidibé, primera ministra (2011-2012)"
+        {
+          "es": "Cissé Mariam Kaïdama Sidibé, primera ministra (2011-2012)",
+          "ca": "Cissé Mariam Kaïdama Sidibé, primera ministra (2011-2012)",
+          "en": "Cissé Mariam Kaïdama Sidibé, prime minister (2011-2012)"
+        }
       ],
-      "nota": "En Malí el poder se ha repartido entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Malí el poder se ha repartido entre el presidente y el primer ministro.",
+        "ca": "A Mali el poder s'ha repartit entre el president i el primer ministre.",
+        "en": "In Mali power has been divided between the president and the prime minister."
+      }
     },
     "COD": {
       "cat": "C",
       "mujeres": [
-        "Judith Suminwa Tuluka, primera ministra (desde 2024)"
+        {
+          "es": "Judith Suminwa Tuluka, primera ministra (desde 2024)",
+          "ca": "Judith Suminwa Tuluka, primera ministra (des del 2024)",
+          "en": "Judith Suminwa Tuluka, prime minister (since 2024)"
+        }
       ],
-      "nota": "En la República Democrática del Congo el poder se reparte entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En la República Democrática del Congo el poder se reparte entre el presidente y el primer ministro.",
+        "ca": "A la República Democràtica del Congo el poder es reparteix entre el president i el primer ministre.",
+        "en": "In the Democratic Republic of the Congo power is divided between the president and the prime minister."
+      }
     },
     "RWA": {
       "cat": "C",
       "mujeres": [
-        "Agathe Uwilingiyimana, primera ministra (1993-1994)"
+        {
+          "es": "Agathe Uwilingiyimana, primera ministra (1993-1994)",
+          "ca": "Agathe Uwilingiyimana, primera ministra (1993-1994)",
+          "en": "Agathe Uwilingiyimana, prime minister (1993-1994)"
+        }
       ],
-      "nota": "En Ruanda el poder se repartía entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Ruanda el poder se repartía entre el presidente y el primer ministro.",
+        "ca": "A Ruanda el poder es repartia entre el president i el primer ministre.",
+        "en": "In Rwanda power was divided between the president and the prime minister."
+      }
     },
     "STP": {
       "cat": "C",
       "mujeres": [
-        "Maria das Neves, primera ministra (2002-2004)",
-        "Maria do Carmo Silveira, primera ministra (2005-2006)"
+        {
+          "es": "Maria das Neves, primera ministra (2002-2004)",
+          "ca": "Maria das Neves, primera ministra (2002-2004)",
+          "en": "Maria das Neves, prime minister (2002-2004)"
+        },
+        {
+          "es": "Maria do Carmo Silveira, primera ministra (2005-2006)",
+          "ca": "Maria do Carmo Silveira, primera ministra (2005-2006)",
+          "en": "Maria do Carmo Silveira, prime minister (2005-2006)"
+        }
       ],
-      "nota": "En Santo Tomé y Príncipe el poder se reparte entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Santo Tomé y Príncipe el poder se reparte entre el presidente y el primer ministro.",
+        "ca": "A São Tomé i Príncipe el poder es reparteix entre el president i el primer ministre.",
+        "en": "In São Tomé and Príncipe power is divided between the president and the prime minister."
+      }
     },
     "SEN": {
       "cat": "C",
       "mujeres": [
-        "Mame Madior Boye, primera ministra (2001-2002)",
-        "Aminata Touré, primera ministra (2013-2014)"
+        {
+          "es": "Mame Madior Boye, primera ministra (2001-2002)",
+          "ca": "Mame Madior Boye, primera ministra (2001-2002)",
+          "en": "Mame Madior Boye, prime minister (2001-2002)"
+        },
+        {
+          "es": "Aminata Touré, primera ministra (2013-2014)",
+          "ca": "Aminata Touré, primera ministra (2013-2014)",
+          "en": "Aminata Touré, prime minister (2013-2014)"
+        }
       ],
-      "nota": "En Senegal el poder se reparte entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Senegal el poder se reparte entre el presidente y el primer ministro.",
+        "ca": "Al Senegal el poder es reparteix entre el president i el primer ministre.",
+        "en": "In Senegal power is divided between the president and the prime minister."
+      }
     },
     "TGO": {
       "cat": "C",
       "mujeres": [
-        "Victoire Tomegah Dogbé, primera ministra (2020-2025)"
+        {
+          "es": "Victoire Tomegah Dogbé, primera ministra (2020-2025)",
+          "ca": "Victoire Tomegah Dogbé, primera ministra (2020-2025)",
+          "en": "Victoire Tomegah Dogbé, prime minister (2020-2025)"
+        }
       ],
-      "nota": "Togo cambió su sistema de gobierno en 2025: hoy manda el presidente del Consejo de Ministros. La primera ministra dimitió el 2-5-2025."
+      "nota": {
+        "es": "Togo cambió su sistema de gobierno en 2025: hoy manda el presidente del Consejo de Ministros. La primera ministra dimitió el 2-5-2025.",
+        "ca": "Togo va canviar el seu sistema de govern el 2025: avui mana el president del Consell de Ministres. La primera ministra va dimitir el 2-5-2025.",
+        "en": "Togo changed its system of government in 2025: today the President of the Council of Ministers is in charge. The prime minister resigned on 2-5-2025."
+      }
     },
     "GNB": {
       "cat": "C",
       "mujeres": [
-        "Adiato Djaló Nandigna, primera ministra en funciones (2012)",
-        "Carmen Pereira, presidenta en funciones dos días (1984)"
+        {
+          "es": "Adiato Djaló Nandigna, primera ministra en funciones (2012)",
+          "ca": "Adiato Djaló Nandigna, primera ministra en funcions (2012)",
+          "en": "Adiato Djaló Nandigna, acting prime minister (2012)"
+        },
+        {
+          "es": "Carmen Pereira, presidenta en funciones dos días (1984)",
+          "ca": "Carmen Pereira, presidenta en funcions dos dies (1984)",
+          "en": "Carmen Pereira, acting president for two days (1984)"
+        }
       ],
-      "nota": "En Guinea-Bisáu el poder se reparte entre el presidente y el primer ministro."
+      "nota": {
+        "es": "En Guinea-Bisáu el poder se reparte entre el presidente y el primer ministro.",
+        "ca": "A Guinea Bissau el poder es reparteix entre el president i el primer ministre.",
+        "en": "In Guinea-Bissau power is divided between the president and the prime minister."
+      }
     },
     "GNQ": {
       "cat": "D",
-      "nota": "Manuela Roka Botey fue primera ministra (2023-2024), pero en Guinea Ecuatorial manda el presidente."
+      "nota": {
+        "es": "Manuela Roka Botey fue primera ministra (2023-2024), pero en Guinea Ecuatorial manda el presidente.",
+        "ca": "Manuela Roka Botey va ser primera ministra (2023-2024), però a Guinea Equatorial mana el president.",
+        "en": "Manuela Roka Botey was prime minister (2023-2024), but in Equatorial Guinea the president is in charge."
+      }
     },
     "MOZ": {
       "cat": "D",
-      "nota": "Luísa Dias Diogo y Maria Benvinda Levi fueron primeras ministras, pero en Mozambique manda el presidente."
+      "nota": {
+        "es": "Luísa Dias Diogo y Maria Benvinda Levi fueron primeras ministras, pero en Mozambique manda el presidente.",
+        "ca": "Luísa Dias Diogo i Maria Benvinda Levi van ser primeres ministres, però a Moçambic mana el president.",
+        "en": "Luísa Dias Diogo and Maria Benvinda Levi were prime ministers, but in Mozambique the president is in charge."
+      }
     },
     "TUN": {
       "cat": "D",
-      "nota": "Najla Bouden y Sara Zaafarani han sido primeras ministras, pero en Túnez manda el presidente."
+      "nota": {
+        "es": "Najla Bouden y Sara Zaafarani han sido primeras ministras, pero en Túnez manda el presidente.",
+        "ca": "Najla Bouden i Sara Zaafarani han estat primeres ministres, però a Tunísia mana el president.",
+        "en": "Najla Bouden and Sara Zaafarani have been prime ministers, but in Tunisia the president is in charge."
+      }
     },
     "UGA": {
       "cat": "D",
-      "nota": "Robinah Nabbanja es primera ministra, pero en Uganda manda el presidente."
+      "nota": {
+        "es": "Robinah Nabbanja es primera ministra, pero en Uganda manda el presidente.",
+        "ca": "Robinah Nabbanja és primera ministra, però a Uganda mana el president.",
+        "en": "Robinah Nabbanja is prime minister, but in Uganda the president is in charge."
+      }
     },
     "ZAF": {
       "cat": "D",
-      "nota": "Ivy Matsepe-Casaburri fue presidenta en funciones unas horas en 2005: no cuenta."
+      "nota": {
+        "es": "Ivy Matsepe-Casaburri fue presidenta en funciones unas horas en 2005: no cuenta.",
+        "ca": "Ivy Matsepe-Casaburri va ser presidenta en funcions unes hores el 2005: no compta.",
+        "en": "Ivy Matsepe-Casaburri was acting president for a few hours in 2005: it doesn't count."
+      }
     },
     "MDG": {
       "cat": "D",
-      "nota": "Cécile Manorohanta fue primera ministra en funciones dos días en 2009: no cuenta."
+      "nota": {
+        "es": "Cécile Manorohanta fue primera ministra en funciones dos días en 2009: no cuenta.",
+        "ca": "Cécile Manorohanta va ser primera ministra en funcions dos dies el 2009: no compta.",
+        "en": "Cécile Manorohanta was acting prime minister for two days in 2009: it doesn't count."
+      }
     },
     "SDN": {
       "cat": "D",
-      "nota": "Hay mujeres en el Consejo Soberano (jefatura de varias personas), pero no dirigen el gobierno."
+      "nota": {
+        "es": "Hay mujeres en el Consejo Soberano (jefatura de varias personas), pero no dirigen el gobierno.",
+        "ca": "Hi ha dones al Consell Sobirà (direcció de diverses persones), però no dirigeixen el govern.",
+        "en": "There are women on the Sovereignty Council (a collective leadership), but they don't lead the government."
+      }
     },
     "ETH": {
       "cat": "D",
-      "nota": "Sahle-Work Zewde (presidenta 2018-2024) tuvo un cargo ceremonial."
+      "nota": {
+        "es": "Sahle-Work Zewde (presidenta 2018-2024) tuvo un cargo ceremonial.",
+        "ca": "Sahle-Work Zewde (presidenta 2018-2024) va tenir un càrrec cerimonial.",
+        "en": "Sahle-Work Zewde (president 2018-2024) held a ceremonial office."
+      }
     },
     "AGO": {
       "cat": "D"
@@ -1036,27 +1760,51 @@
     "AUS": {
       "cat": "B",
       "mujeres": [
-        "Julia Gillard, primera ministra (2010-2013)"
+        {
+          "es": "Julia Gillard, primera ministra (2010-2013)",
+          "ca": "Julia Gillard, primera ministra (2010-2013)",
+          "en": "Julia Gillard, prime minister (2010-2013)"
+        }
       ]
     },
     "NZL": {
       "cat": "B",
       "mujeres": [
-        "Jenny Shipley, primera ministra (1997-1999)",
-        "Helen Clark, primera ministra (1999-2008)",
-        "Jacinda Ardern, primera ministra (2017-2023)"
+        {
+          "es": "Jenny Shipley, primera ministra (1997-1999)",
+          "ca": "Jenny Shipley, primera ministra (1997-1999)",
+          "en": "Jenny Shipley, prime minister (1997-1999)"
+        },
+        {
+          "es": "Helen Clark, primera ministra (1999-2008)",
+          "ca": "Helen Clark, primera ministra (1999-2008)",
+          "en": "Helen Clark, prime minister (1999-2008)"
+        },
+        {
+          "es": "Jacinda Ardern, primera ministra (2017-2023)",
+          "ca": "Jacinda Ardern, primera ministra (2017-2023)",
+          "en": "Jacinda Ardern, prime minister (2017-2023)"
+        }
       ]
     },
     "MHL": {
       "cat": "A",
       "mujeres": [
-        "Hilda Heine, presidenta (2016-2020 y desde 2024)"
+        {
+          "es": "Hilda Heine, presidenta (2016-2020 y desde 2024)",
+          "ca": "Hilda Heine, presidenta (2016-2020 i des del 2024)",
+          "en": "Hilda Heine, president (2016-2020 and since 2024)"
+        }
       ]
     },
     "WSM": {
       "cat": "B",
       "mujeres": [
-        "Fiamē Naomi Mataʻafa, primera ministra (2021-2025)"
+        {
+          "es": "Fiamē Naomi Mataʻafa, primera ministra (2021-2025)",
+          "ca": "Fiamē Naomi Mataʻafa, primera ministra (2021-2025)",
+          "en": "Fiamē Naomi Mataʻafa, prime minister (2021-2025)"
+        }
       ]
     },
     "FJI": {
@@ -1091,7 +1839,11 @@
     },
     "MUS": {
       "cat": "D",
-      "nota": "Las presidentas de Mauricio (Ameenah Gurib-Fakim, 2015-2018) tuvieron un cargo ceremonial."
+      "nota": {
+        "es": "Las presidentas de Mauricio (Ameenah Gurib-Fakim, 2015-2018) tuvieron un cargo ceremonial.",
+        "ca": "Les presidentes de Maurici (Ameenah Gurib-Fakim, 2015-2018) van tenir un càrrec cerimonial.",
+        "en": "Mauritius's women presidents (Ameenah Gurib-Fakim, 2015-2018) held a ceremonial office."
+      }
     },
     "SYC": {
       "cat": "D"
@@ -1101,7 +1853,11 @@
     },
     "KOS": {
       "cat": "D",
-      "nota": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) y Justina Shiroka Pula (desde octubre de 2026) han sido presidentas con poderes limitados. Manda el primer ministro, y nunca lo ha sido una mujer."
+      "nota": {
+        "es": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) y Justina Shiroka Pula (desde octubre de 2026) han sido presidentas con poderes limitados. Manda el primer ministro, y nunca lo ha sido una mujer.",
+        "ca": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) i Justina Shiroka Pula (des de l'octubre del 2026) han estat presidentes amb poders limitats. Mana el primer ministre, i mai no ho ha estat cap dona.",
+        "en": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) and Justina Shiroka Pula (since October 2026) have been presidents with limited powers. The prime minister is in charge, and no woman has ever held that office."
+      }
     }
   }
 }
