@@ -1,0 +1,73 @@
+---
+// Actividad «La mujer en el mundo» en cada idioma (/es/actividades/mapa/…), paso 4 de docs/plan-astro.md.
+// Diseño y mecánica del boceto design-ejemplos/actividad-mapa-boceto.html; el mapa está en public/js/actividad-mapa.js,
+// los estilos en public/css/actividad-mapa.css y los datos en public/data/mapa-*.json (países de Natural Earth y un archivo por tema).
+// El mapa y sus datos solo se cargan en esta página.
+import Subpagina from '../../../layouts/Subpagina.astro';
+import RefPie from '../../../components/RefPie.astro';
+import { idiomas, usarTextos } from '../../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = usarTextos(lang);
+const a = (clave: string) => t(`actividadMapa.${clave}`);
+---
+<Subpagina title={a('tituloPagina')} lang={lang} secciones={['actividadMapa']} description={a('subtitulo')}>
+  <link slot="head" rel="stylesheet" href="/css/actividad-mapa.css" />
+
+  <Fragment slot="cabecera">
+    <button class="btn-efectos" id="btnEfectos" type="button" aria-pressed="false"></button>
+    <h1 id="titulo">{a('titulo')}</h1>
+    <p class="sub" id="subtitulo">{a('subtitulo')}</p>
+  </Fragment>
+
+  <main class="envoltorio">
+    <div class="controles" id="controles" role="group">
+      <label class="buscador"><span class="rotulo" id="rotDemo"></span><select id="selTema"></select></label>
+      <label class="buscador"><span class="rotulo" id="rotBuscar"></span><select id="selPais"></select></label>
+    </div>
+
+    <div class="tema-cab" id="temaCab" hidden><h2 id="temaTit"></h2><p id="temaSub"></p></div>
+
+    <div class="panel-tema" id="panelTema">
+      <div class="juego" id="juego" hidden aria-live="polite"></div>
+      <div class="leyenda-caja" id="leyendaCaja" hidden><div class="leyenda-cab"><h3 id="leyendaTit"></h3><span id="leyendaGen"></span></div><div class="leyenda" id="leyenda"></div></div>
+    </div>
+
+    <div class="tablero">
+      <div class="mapa-caja" id="mapaCaja">
+        <svg id="mapa" role="img" aria-labelledby="mapaTit"><title id="mapaTit"></title><g id="paises"></g><g id="etiquetas" aria-hidden="true"></g></svg>
+        <!-- botón «i» (vuelve a abrir la introducción) y botones de zoom, flotando sobre el mapa -->
+        <button type="button" class="btn-info" id="btnInfo">i</button>
+        <div class="zoom-flot" role="group" id="zoomGrupo"><button type="button" id="zMas">+</button><button type="button" id="zMenos">−</button><button type="button" id="zReset"></button></div>
+      </div>
+    </div>
+
+    <!-- debajo del mapa: a la izquierda la ficha del país tocado y a la derecha los avisos, la fuente y la ayuda -->
+    <div class="bajo-mapa">
+      <div class="ficha" id="ficha" aria-live="polite"></div>
+      <div class="notas-mapa">
+        <div class="aviso-tema" id="avisoTema" hidden></div>
+        <p class="fuente-tema" id="fuenteTema" hidden></p>
+        <p class="ayuda-mapa" id="ayudaMapa"></p>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="intro" id="intro" aria-labelledby="introTitulo">
+    <h2 id="introTitulo"></h2>
+    <img class="corona" src="/img/opt/espiral.webp" alt="" width="700" height="621">
+    <div class="texto-intro" id="introTxt"></div>
+    <button class="btn" id="introCerrar" type="button"></button>
+  </dialog>
+
+  <Fragment slot="pie">
+    <p class="fuente-pie" id="fuentePie">{a('fuentePie')}</p>
+    <RefPie lang={lang} actividad="mapa" />
+  </Fragment>
+
+  <script slot="scripts" is:inline src="/js/actividad-mapa.js"></script>
+</Subpagina>
