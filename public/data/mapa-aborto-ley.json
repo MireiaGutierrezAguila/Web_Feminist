@@ -292,7 +292,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Madagascar",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "MWI": {
       "cat": "R",
@@ -332,7 +336,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Mozambique",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "RWA": {
       "cat": "S",
@@ -372,7 +380,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Somalia",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "SDS": {
       "cat": "R",
@@ -425,7 +437,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Zambia",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note)."
+      }
     },
     "ZWE": {
       "cat": "S",
@@ -452,7 +468,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Angola",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "CMR": {
       "cat": "S",
@@ -505,7 +525,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Congo",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "COD": {
       "cat": "R",
@@ -545,7 +569,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Gabon",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "STP": {
       "cat": "P",
@@ -559,7 +587,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Sao Tome and Principe",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "DZA": {
       "cat": "S",
@@ -573,7 +605,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Algeria",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "EGY": {
       "cat": "S",
@@ -600,7 +636,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Libya",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "MAR": {
       "cat": "S",
@@ -614,7 +654,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Morocco",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "SDN": {
       "cat": "R",
@@ -641,7 +685,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Tunisia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "BWA": {
       "cat": "S",
@@ -707,7 +755,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "South Africa",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "BEN": {
       "cat": "S",
@@ -734,7 +786,11 @@
       "padres": null,
       "marido": false,
       "nombreONU": "Burkina Faso",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "CPV": {
       "cat": "P",
@@ -748,7 +804,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Cabo Verde",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "CIV": {
       "cat": "S",
@@ -775,7 +835,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Gambia",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "GHA": {
       "cat": "S",
@@ -789,7 +853,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Ghana",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "GIN": {
       "cat": "S",
@@ -803,7 +871,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Guinea",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "GNB": {
       "cat": "R",
@@ -817,7 +889,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Guinea-Bissau",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "LBR": {
       "cat": "S",
@@ -831,7 +907,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Liberia",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "MLI": {
       "cat": "R",
@@ -845,7 +925,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Mali",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note). Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "MRT": {
       "cat": "R",
@@ -859,7 +943,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Mauritania",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "NER": {
       "cat": "S",
@@ -873,7 +961,11 @@
       "padres": null,
       "marido": true,
       "nombreONU": "Niger",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "NGA": {
       "cat": "S",
@@ -887,7 +979,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Nigeria",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note)."
+      }
     },
     "SEN": {
       "cat": "R",
@@ -901,7 +997,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Senegal",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "SLE": {
       "cat": "S",
@@ -915,7 +1015,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Sierra Leone",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "TGO": {
       "cat": "S",
@@ -929,7 +1033,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Togo",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "KAZ": {
       "cat": "P",
@@ -943,7 +1051,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Kazakhstan",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "KGZ": {
       "cat": "P",
@@ -957,7 +1069,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Kyrgyzstan",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "TJK": {
       "cat": "P",
@@ -971,7 +1087,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Tajikistan",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "TKM": {
       "cat": "P",
@@ -985,7 +1105,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Turkmenistan",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "UZB": {
       "cat": "P",
@@ -999,7 +1123,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Uzbekistan",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "CHN": {
       "cat": "P",
@@ -1013,7 +1141,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "China",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "PRK": {
       "cat": "P",
@@ -1027,7 +1159,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Dem. People's Republic of Korea",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "JPN": {
       "cat": "E",
@@ -1041,7 +1177,11 @@
       "padres": false,
       "marido": true,
       "nombreONU": "Japan",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "MNG": {
       "cat": "P",
@@ -1055,7 +1195,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Mongolia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "KOR": {
       "cat": "S",
@@ -1095,7 +1239,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Cambodia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "IDN": {
       "cat": "R",
@@ -1122,7 +1270,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Lao People's Democratic Republic",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "MYS": {
       "cat": "S",
@@ -1136,7 +1288,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Malaysia",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note)."
+      }
     },
     "MMR": {
       "cat": "R",
@@ -1163,7 +1319,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Philippines",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "SGP": {
       "cat": "P",
@@ -1177,7 +1337,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Singapore",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "THA": {
       "cat": "S",
@@ -1217,7 +1381,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Viet Nam",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "AFG": {
       "cat": "R",
@@ -1244,7 +1412,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Bangladesh",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note)."
+      }
     },
     "BTN": {
       "cat": "S",
@@ -1271,7 +1443,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "India",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "IRN": {
       "cat": "S",
@@ -1285,7 +1461,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Iran (Islamic Republic of)",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "MDV": {
       "cat": "R",
@@ -1312,7 +1492,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Nepal",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "PAK": {
       "cat": "R",
@@ -1326,7 +1510,11 @@
       "padres": null,
       "marido": true,
       "nombreONU": "Pakistan",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note)."
+      }
     },
     "LKA": {
       "cat": "R",
@@ -1353,7 +1541,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Armenia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "AZE": {
       "cat": "P",
@@ -1367,7 +1559,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Azerbaijan",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "BHR": {
       "cat": "P",
@@ -1381,7 +1577,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Bahrain",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "CYP": {
       "cat": "P",
@@ -1395,7 +1595,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Cyprus",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "GEO": {
       "cat": "P",
@@ -1409,7 +1613,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Georgia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "IRQ": {
       "cat": "R",
@@ -1423,7 +1631,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Iraq",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "ISR": {
       "cat": "S",
@@ -1528,7 +1740,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "State of Palestine",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note)."
+      }
     },
     "SYR": {
       "cat": "R",
@@ -1542,7 +1758,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Syrian Arab Republic",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note)."
+      }
     },
     "TUR": {
       "cat": "P",
@@ -1556,7 +1776,11 @@
       "padres": true,
       "marido": true,
       "nombreONU": "Turkey",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "ARE": {
       "cat": "R",
@@ -1596,7 +1820,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Belarus",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "BGR": {
       "cat": "P",
@@ -1610,7 +1838,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Bulgaria",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "CZE": {
       "cat": "P",
@@ -1624,7 +1856,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Czechia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "HUN": {
       "cat": "P",
@@ -1638,7 +1874,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Hungary",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "POL": {
       "cat": "S",
@@ -1665,7 +1905,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Republic of Moldova",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "ROU": {
       "cat": "P",
@@ -1679,7 +1923,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Romania",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "RUS": {
       "cat": "P",
@@ -1693,7 +1941,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Russian Federation",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "SVK": {
       "cat": "P",
@@ -1707,7 +1959,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Slovakia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "UKR": {
       "cat": "P",
@@ -1721,7 +1977,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Ukraine",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "DNK": {
       "cat": "P",
@@ -1735,7 +1995,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Denmark",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "EST": {
       "cat": "P",
@@ -1749,7 +2013,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Estonia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "FIN": {
       "cat": "E",
@@ -1763,7 +2031,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Finland",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "ISL": {
       "cat": "P",
@@ -1777,7 +2049,11 @@
       "padres": false,
       "marido": null,
       "nombreONU": "Iceland",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "IRL": {
       "cat": "P",
@@ -1791,7 +2067,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Ireland",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "LVA": {
       "cat": "P",
@@ -1805,7 +2085,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Latvia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "LTU": {
       "cat": "P",
@@ -1819,7 +2103,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Lithuania",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "NOR": {
       "cat": "P",
@@ -1833,7 +2121,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Norway",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "SWE": {
       "cat": "P",
@@ -1847,7 +2139,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Sweden",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "GBR": {
       "cat": "E",
@@ -1861,7 +2157,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "United Kingdom",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "ALB": {
       "cat": "P",
@@ -1875,7 +2175,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Albania",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "AND": {
       "cat": "R",
@@ -1889,7 +2193,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Andorra",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "BIH": {
       "cat": "P",
@@ -1903,7 +2211,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Bosnia and Herzegovina",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "HRV": {
       "cat": "P",
@@ -1917,7 +2229,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Croatia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "GRC": {
       "cat": "P",
@@ -1931,7 +2247,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Greece",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "VAT": {
       "cat": "R",
@@ -1958,7 +2278,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Italy",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "MLT": {
       "cat": "R",
@@ -1985,7 +2309,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Montenegro",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "MKD": {
       "cat": "P",
@@ -1999,7 +2327,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "North Macedonia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "PRT": {
       "cat": "P",
@@ -2013,7 +2345,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Portugal",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "SMR": {
       "cat": "R",
@@ -2027,7 +2363,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "San Marino",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "SRB": {
       "cat": "P",
@@ -2041,7 +2381,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Serbia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "SVN": {
       "cat": "P",
@@ -2055,7 +2399,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Slovenia",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "ESP": {
       "cat": "P",
@@ -2069,7 +2417,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Spain",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "AUT": {
       "cat": "P",
@@ -2083,7 +2435,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Austria",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "BEL": {
       "cat": "P",
@@ -2097,7 +2453,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Belgium",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "FRA": {
       "cat": "P",
@@ -2111,7 +2471,11 @@
       "padres": false,
       "marido": null,
       "nombreONU": "France",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "DEU": {
       "cat": "P",
@@ -2125,7 +2489,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Germany",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "LIE": {
       "cat": "S",
@@ -2152,7 +2520,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Luxembourg",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "MCO": {
       "cat": "S",
@@ -2179,7 +2551,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Netherlands",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "CHE": {
       "cat": "P",
@@ -2193,7 +2569,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Switzerland",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "ATG": {
       "cat": "R",
@@ -2233,7 +2613,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Barbados",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "CUB": {
       "cat": "P",
@@ -2247,7 +2631,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Cuba",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "DMA": {
       "cat": "R",
@@ -2261,7 +2649,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Dominica",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "DOM": {
       "cat": "R",
@@ -2275,7 +2667,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Dominican Republic",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "GRD": {
       "cat": "S",
@@ -2302,7 +2698,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Haiti",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "JAM": {
       "cat": "R",
@@ -2381,7 +2781,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Belize",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "CRI": {
       "cat": "S",
@@ -2421,7 +2825,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Guatemala",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "HND": {
       "cat": "S",
@@ -2448,7 +2856,11 @@
       "padres": true,
       "marido": null,
       "nombreONU": "Mexico",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "NIC": {
       "cat": "R",
@@ -2488,7 +2900,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Argentina",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU)."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "en": "The law may differ depending on the region or state of the country (UN note)."
+      }
     },
     "BOL": {
       "cat": "S",
@@ -2567,7 +2983,11 @@
       "padres": true,
       "marido": false,
       "nombreONU": "Guyana",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "PRY": {
       "cat": "R",
@@ -2607,7 +3027,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Suriname",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "URY": {
       "cat": "P",
@@ -2621,7 +3045,11 @@
       "padres": false,
       "marido": false,
       "nombreONU": "Uruguay",
-      "nota": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "VEN": {
       "cat": "R",
@@ -2635,7 +3063,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Venezuela (Bolivarian Republic of)",
-      "nota": "El aborto se permite con fines terapéuticos (nota de la ONU)."
+      "nota": {
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+      }
     },
     "CAN": {
       "cat": "P",
@@ -2649,7 +3081,11 @@
       "padres": null,
       "marido": false,
       "nombreONU": "Canada",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "USA": {
       "cat": "P",
@@ -2663,7 +3099,11 @@
       "padres": null,
       "marido": false,
       "nombreONU": "United States of America",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "AUS": {
       "cat": "P",
@@ -2677,7 +3117,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Australia",
-      "nota": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge."
+      "nota": {
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+      }
     },
     "NZL": {
       "cat": "S",
@@ -2769,7 +3213,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Marshall Islands",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "FSM": {
       "cat": "R",
@@ -2783,7 +3231,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Micronesia (Fed. States of)",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "NRU": {
       "cat": "S",
@@ -2810,7 +3262,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Palau",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "COK": {
       "cat": "S",
@@ -2863,7 +3319,11 @@
       "padres": null,
       "marido": null,
       "nombreONU": "Tonga",
-      "nota": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU)."
+      "nota": {
+        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
+        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+      }
     },
     "TUV": {
       "cat": "R",

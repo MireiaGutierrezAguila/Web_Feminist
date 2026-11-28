@@ -2,7 +2,7 @@
    Mapamundi en proyección Equal Earth con los países de Natural Earth (/data/mapa-paises.json) y un archivo por tema (/data/mapa-*.json).
    Cambios respecto al boceto: textos desde src/i18n/ (window.TXT), nombres de países y datos de los temas en el idioma de la página (L()),
    rutas desde la raíz y enlaces a la página de referencias del idioma; el título, el pie y las espirales de fondo los pone la página.
-   Pendiente: las notas y los cargos de algunos temas todavía solo están en castellano (salen así en ca/en hasta traducirlos). */
+   Las notas y los cargos de los temas tienen versión ca/en (traducción de Claude, 28-11-2026; el catalán, pendiente de revisión de Mireia). */
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
@@ -13,7 +13,7 @@
   var LANG = window.IDIOMA || 'es', T0 = window.TXT || {};
   function tt(clave, datos) { var s = T0[clave]; if (s === undefined) { return clave; } Object.keys(datos || {}).forEach(function (k) { s = s.split('{' + k + '}').join(datos[k]); }); return s; }
   /* Dato con un campo por idioma ({ es, ca, en }): el del idioma de la página o, si falta o está sin traducir, el castellano.
-     Algunos textos de los temas (notas y cargos) todavía son solo una cadena en castellano: se muestran tal cual. */
+     Si un texto es solo una cadena (sin idiomas), se muestra tal cual. */
   function L(o) { if (!o) { return ''; } if (typeof o === 'string') { return o; } var v = o[LANG]; return (typeof v === 'string' && v && v.indexOf('PENDIENTE]') === -1) ? v : (o.es || ''); }
   var FUENTES_MAPA = '/' + LANG + '/fuentes/?tipo=actividad&actividad=mapa';   // página de referencias, ya filtrada por esta actividad
   /* elemento con el texto de una categoría y, delante, su emoticono en grande (si lo tiene) */
