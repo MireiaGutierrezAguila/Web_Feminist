@@ -100,7 +100,10 @@
     "compartir": "Compartir",
     "compartirAria": "Compartir la fitxa de {nombre}",
     "enlaceCopiado": "Enllaç copiat",
-    "copiaEnlace": "Copia aquest enllaç: "
+    "copiaEnlace": "Copia aquest enllaç: ",
+    "susRedes": "Les seves xarxes",
+    "redDe": "{red} de {nombre} (s'obre en una pestanya nova)",
+    "salirWeb": "Enllaços als seus perfils oficials: s'obren fora d'aquest web."
   },
   "glosarioPagina": {
     "tituloPagina": "Glossari feminista · Feminist",

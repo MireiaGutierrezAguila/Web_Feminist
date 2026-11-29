@@ -100,7 +100,10 @@
     "compartir": "Share",
     "compartirAria": "Share {nombre}'s profile",
     "enlaceCopiado": "Link copied",
-    "copiaEnlace": "Copy this link: "
+    "copiaEnlace": "Copy this link: ",
+    "susRedes": "Her social media",
+    "redDe": "{nombre} on {red} (opens in a new tab)",
+    "salirWeb": "Links to her official profiles: they open outside this website."
   },
   "glosarioPagina": {
     "tituloPagina": "Feminist glossary · Feminist",

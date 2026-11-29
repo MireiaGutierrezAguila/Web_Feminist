@@ -99,7 +99,10 @@
     "compartir": "Compartir",
     "compartirAria": "Compartir la ficha de {nombre}",
     "enlaceCopiado": "Enlace copiado",
-    "copiaEnlace": "Copia este enlace: "
+    "copiaEnlace": "Copia este enlace: ",
+    "susRedes": "Sus redes",
+    "redDe": "{red} de {nombre} (se abre en una pestaña nueva)",
+    "salirWeb": "Enlaces a sus perfiles oficiales: se abren fuera de esta web."
   },
   "glosarioPagina": {
     "tituloPagina": "Glosario feminista · Feminist",

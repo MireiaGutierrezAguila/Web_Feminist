@@ -117,6 +117,18 @@
 .btn-compartir:focus-visible { box-shadow: 0 0 12px 3px rgba(240, 213, 138, .65); }
 .fa-aviso { font-size: .9rem; font-weight: 700; color: var(--fa-oro-claro); overflow-wrap: anywhere; }
 
+/* Redes sociales de las mujeres de hoy (js/ficha.js): botones redondos con el icono oficial en dorado.
+   El icono es una máscara (el SVG de /img/redes/ da la forma y el color sale de background) */
+.fa-redes { margin-top: 18px; }
+.fa-redes-tit { margin: 0 0 8px; font-family: var(--fa-fuente-nombres); font-weight: 800; color: var(--fa-oro-claro); }
+.fa-redes-lista { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.fa-red { display: grid; place-items: center; width: 48px; height: 48px; border: 2px solid var(--fa-oro); border-radius: 50%; background: rgba(217, 178, 95, .1); }
+.fa-red-icono { width: 24px; height: 24px; background: var(--fa-oro-claro); -webkit-mask: var(--icono) center / contain no-repeat; mask: var(--icono) center / contain no-repeat; }
+.fa-red:hover { background: rgba(217, 178, 95, .22); }
+.fa-red:hover .fa-red-icono { background: #fff; }
+.fa-red:focus-visible { outline: none; box-shadow: 0 0 12px 3px rgba(240, 213, 138, .65); }
+.fa-redes-aviso { margin: 8px 0 0; font-size: .8rem; opacity: .85; }
+
 .fa-rayas { display: block; width: 100%; height: auto; margin-top: 16px; opacity: .85; }
 
 /* Mujeres de hoy: la ficha va en color ciruela en vez de azul noche (elegido por Mireia el 28-11-2026, tono «B1 · Ciruela») */

@@ -8,6 +8,16 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Henar Álvarez es una humorista, guionista y comunicadora española que ha aportado una mirada fresca, directa y sin filtros al feminismo contemporáneo. A diferencia de referentes más formales o alejados de lo cotidiano, su tono descarado, irónico y con un lenguaje muy de calle ha conectado con chicas y mujeres que antes no se veían reflejadas en el discurso feminista tradicional.\nCon su humor sin pelos en la lengua y su forma de romper moldes, ha abierto espacio a un feminismo más cercano y transgresor. A través de su humor irreverente rompe moldes en proyectos como los pódcast Dos rubias muy legales y El Olimpo de las diosas, o programas como Buenismo bien, Estirando el chicle, Las que faltaban y Al cielo con ella (RTVE).",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/henarconh_/"
+      },
+      {
+        "red": "x",
+        "url": "https://x.com/henarconh"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.63,
@@ -30,6 +40,12 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Eva Hache es una humorista, actriz y presentadora española que marcó un antes y un después en la tele y la comedia. Rompió moldes en un espacio que casi siempre ocupaban los hombres al ponerse al frente de Noche Hache, siendo la primera mujer en presentar y dirigir un late night nacional y abriendo camino a las cómicas que vinieron después.\nCon su humor irónico, afilado y su estilo propio, se ganó a pulso su sitio presentando El Club de la Comedia o conduciendo dos galas de los Premios Goya.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "x",
+        "url": "https://x.com/eva_hache"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.61,
@@ -52,6 +68,20 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Leticia Dolera es una actriz, directora y escritora española que lleva el feminismo y los tabúes sociales tanto a la pantalla como a los libros. Debutó dirigiendo Requisitos para ser una persona normal (nominada al Goya) y publicó Morder la manzana, un libro súper directo sobre feminismo y todo lo que nos han enseñado a callar.\nEn series como Vida perfecta cuestiona la idea idealizada de la maternidad y rompe prejuicios sobre la discapacidad intelectual, mientras que en Pubertat aborda el acoso y la violencia sexual de forma sincera y cercana para mostrar cómo marcan a distintas generaciones.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/leticiadoleraoficial/"
+      },
+      {
+        "red": "x",
+        "url": "https://x.com/LeticiaDolera"
+      },
+      {
+        "red": "facebook",
+        "url": "https://www.facebook.com/leticiadolera"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.62,
@@ -74,6 +104,12 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Raquel Riba Rossy es una ilustradora y autora de cómic española, creadora de Lola Vendetta. A través de viñetas directas, sátira y humor gráfico, habla de pareja, roles de género, maternidad y autocuidado sin rodeos. Conecta con miles de chicas porque retrata situaciones del día a día y te ayuda a detectar y plantar cara a micromachismos —y a actitudes nada micro— que a menudo pasan desapercibidos.\nCon libros como Más vale Lola que mal acompañada, ¿Qué pacha, mama? o Katanazo al amor romántico —además de sus charlas y talleres—, se ha ganado un sitio clave dentro de la viñeta reivindicativa actual.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/mossa.lola/"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.56,
@@ -96,6 +132,12 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Júlia Salander es una politóloga, analista de datos y divulgadora española que analiza la política, las desigualdades y los temas sociales con rigor estadístico. Nada de tonos fríos: habla desde el enfado y la indignación legítima, convencida de que lo que hay detrás de las cifras exige incomodar y señalar sin medias tintas.\nHa publicado ensayos como Tu argumentario feminista en datos y Fuego al machismo moderno, y ahora da el salto a la ficción con su primera novela, Uñas sucias, un thriller de novela negra sobre la impunidad, el silencio y la venganza ante las agresiones sexuales.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/salander33/"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.74,
@@ -118,6 +160,16 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Sara García Alonso es una bióloga molecular, investigadora oncológica y astronauta española que representa un hito histórico para la ciencia en España. Elegida entre más de 22.500 candidaturas por la Agencia Espacial Europea (ESA), es la primera mujer española en integrar su cuerpo de astronautas (como miembro de la reserva) y en entrenar oficialmente para viajar al espacio.\nParalelamente a su preparación espacial, desarrolla su labor científica en el Centro Nacional de Investigaciones Oncológicas (CNIO), dentro del equipo del doctor Mariano Barbacid, donde lidera proyectos para descubrir nuevos tratamientos contra el cáncer de pulmón y de páncreas. Gracias a su cercanía, su excelencia académica y su intensa labor de divulgación, se ha consolidado como un referente fundamental para inspirar a niñas y jóvenes hacia las carreras científicas y tecnológicas (STEM).",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/astro_sarag/"
+      },
+      {
+        "red": "x",
+        "url": "https://x.com/astro_sarag"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.65,
@@ -140,6 +192,12 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Helena Sotoca es una historiadora del arte, comunicadora y divulgadora española, conocida en redes como @femme.sapiens. Desde 2020 analiza la historia del arte con mirada feminista: investiga y comenta imágenes para mostrar cómo las cuestiones de género han marcado tanto la representación de las mujeres como la vida de las artistas dejadas fuera del canon oficial.\nCon un tono irónico, sagaz y muy accesible, llevó esa misma mirada a su libro Ni musas ni sumisas, donde revisa el arte occidental, cuestiona los relatos heredados y pone sobre la mesa la poca presencia real de las mujeres en los museos.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/femmesapiens/"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.79,
@@ -162,6 +220,20 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Inés Hernand es una abogada, presentadora y comunicadora española que ha hecho de la divulgación social y el feminismo el centro de su trabajo en tele, redes y pódcast. En espacios como Saldremos Mejores (con Nerea Pérez de las Heras), en televisión o en su canal Inés responde, analiza la actualidad con mirada de género y señala tanto las desigualdades estructurales como los machismos del día a día.\n\nCon un estilo directo, irónico y sin filtros que conecta mucho con la gente joven, tira de su formación jurídica y de su altavoz mediático para defender la igualdad, la justicia social y los derechos LGTBIQ+. En 2025 recibió el premio «8M. 8 Mujeres, 8 Motivos» por su labor visibilizando a las mujeres.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/ineshernand/"
+      },
+      {
+        "red": "tiktok",
+        "url": "https://www.tiktok.com/@ineshernand"
+      },
+      {
+        "red": "x",
+        "url": "https://x.com/InesRisotas"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.56,
@@ -184,6 +256,16 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Raquel Córcoles es una ilustradora y autora de cómic española, aunque seguro que la conoces mejor como Moderna de Pueblo. Desde que creó el personaje en 2010, retrata con mucho humor e ironía las situaciones del día a día, los dramas de la vida adulta, las relaciones de pareja, la presión estética y todos esos mandatos de género con los que crecemos las mujeres.\nCon libros súper directos como Los capullos no regalan flores, Idiotizadas: de cuento de hadas a empoderhadas o Coñodramas —además de proyectos como ImPerfectas—, consigue que te rías de situaciones que seguro has vivido mientras te hace replantearte el mito del amor romántico y los micromachismos de siempre.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/modernadepueblo/"
+      },
+      {
+        "red": "x",
+        "url": "https://x.com/raquelcorcoles"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.71,
@@ -206,6 +288,16 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Victoria Martín es una cómica, guionista y comunicadora española que ha cambiado las reglas del humor en nuestro país. Seguro que la conoces por crear y copresentar Estirando el chicle (junto a Carolina Iglesias), el pódcast ganador de un Premio Ondas que llenó el WiZink Center con 12.000 personas, demostrando que las mujeres lideran la comedia actual.\nCon un humor ácido y sin filtros —presente en sus monólogos, guiones y libros como Se tiene que morir mucha gente—, habla de tú a tú sobre la presión estética, la salud mental y los roles de género, conectando con toda una generación al cuestionar los tabúes que siguen pesando sobre las mujeres.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/livingpostureo/"
+      },
+      {
+        "red": "x",
+        "url": "https://x.com/livingpostureo"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.86,
@@ -228,6 +320,16 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Cristina Fallarás es una periodista, escritora y activista feminista española que utiliza su voz y las redes sociales como herramientas de denuncia social. Si algo define su trabajo es que no se calla ni una: tanto en sus libros y columnas como en su perfil de Instagram o X, señala sin rodeos las violencias machistas y las desigualdades que muchas veces se intentan tapar.\nAdemás de su trayectoria como periodista y novelista, ha creado espacios seguros en internet donde miles de mujeres comparten sus testimonios de abusos y agresiones de forma anónima, demostrando que el problema no son casos aislados, sino algo estructural. Su forma directa y valiente de comunicar ayuda a que muchas jóvenes identifiquen situaciones de violencia y entiendan la fuerza de apoyarse unas a otras.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/cfallaras/"
+      },
+      {
+        "red": "x",
+        "url": "https://x.com/lafallaras"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.72,
@@ -250,6 +352,20 @@
     "quienTitulo": "¿Quién es ?",
     "quien": "Rigoberta Bandini (nombre artístico de Paula Ribó) es una cantante, compositora, actriz y escritora española que ha dado la vuelta al pop nacional con letras súper directas, irónicas y cargadas de mensaje. Con canciones como Ay mamá, Pamela, Perra o In Spain We Call It Soledad, rompe tabúes sobre el cuerpo de la mujer, la maternidad, la sexualidad y las exigencias sociales sin perder ni una pizca de humor ni de energía festiva.\nAdemás de llenar escenarios y convertirse en un referente musical para toda una generación, también refleja esa mirada libre y sin complejos en proyectos como su novela Vértigo. Su música conecta de tú a tú porque transforma experiencias íntimas y cotidianas de las mujeres en auténticos himnos colectivos.",
     "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/rigobertabandini/"
+      },
+      {
+        "red": "x",
+        "url": "https://x.com/rigobandini"
+      },
+      {
+        "red": "youtube",
+        "url": "https://www.youtube.com/channel/UCaJimA2MVhvTOyTVcvUdzSg"
+      }
+    ],
     "capas": {
       "cabeza": {
         "s": 0.84,
