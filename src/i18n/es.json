@@ -69,7 +69,8 @@
     "conoceSuHistoria": "Conoce su historia",
     "refAntes": "Puedes ver todas las referencias de la web en",
     "refEnlace": "esta página",
-    "refDespues": ", filtrando por la actividad."
+    "refDespues": ", filtrando por la actividad.",
+    "anuncios": "¿Por qué hay anuncios en esta web?"
   },
   "scripts": {
     "fecha": "es-ES",
@@ -566,5 +567,13 @@
     "borrada": "Imagen borrada",
     "volteada": "Imagen volteada",
     "carga": "No se han podido cargar los datos. Prueba a recargar la página."
+  },
+  "anunciosPagina": {
+    "tituloPagina": "¿Por qué hay anuncios? · Feminist",
+    "titulo": "¿Por qué hay anuncios?",
+    "descripcion": "Por qué la web Feminist tiene publicidad, explicado por su autora, Mireia Gutiérrez.",
+    "p1": "Seguramente te hayas fijado en que esta web tiene anuncios. Y quiero contarte por qué: durante demasiado tiempo, a las mujeres se nos ha pedido que hagamos las cosas \"por amor al arte\", por vocación o de forma altruista, asumiendo que nuestro tiempo y nuestro esfuerzo no tienen por qué pagarse.",
+    "p2": "Aunque me ha encantado crear este proyecto y su objetivo principal no es hacerme rica, como feminista tengo claro que el trabajo bien hecho merece ser remunerado. Poner publicidad aquí es una forma justa y honesta de sostener este espacio y de poner en valor las horas, la investigación y el cariño que hay detrás.",
+    "p3": "Pero no solo vamos a poner anuncios y ya está: la idea es convertirlos en una herramienta para desarrollar una mirada crítica. Vamos a analizarlos y a preguntarnos por qué nos aparecen y qué mensaje nos lanzan, tanto a simple vista como lo que se esconde detrás. La publicidad forma parte de nuestra sociedad e ignorarla no sirve de nada; al contrario, hay que evitar el consumo por inercia, entender qué implica cada anuncio y ver por qué lo que te sale a ti no es lo mismo que le sale a otra persona."
   }
 }

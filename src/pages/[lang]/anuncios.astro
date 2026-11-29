@@ -1,0 +1,36 @@
+---
+// Página «¿Por qué hay anuncios?» en cada idioma (/es/anuncios/, /ca/anuncios/, /en/anuncios/).
+// El texto es de Mireia (29-11-2026) y no se cambia; se enlaza desde el pie de todas las páginas (EnlaceAnuncios.astro).
+// Usa la caja de introducción de las actividades (corona de rosas), sin título dentro: el título ya está arriba.
+import Subpagina from '../../layouts/Subpagina.astro';
+import { idiomas, usarTextos } from '../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = usarTextos(lang);
+const a = (clave: string) => t(`anunciosPagina.${clave}`);
+---
+<Subpagina title={a('tituloPagina')} lang={lang} description={a('descripcion')}>
+  <Fragment slot="head">
+    <link rel="stylesheet" href="/css/actividad.css" />
+    <link rel="stylesheet" href="/css/anuncios.css" />
+  </Fragment>
+
+  <Fragment slot="cabecera">
+    <h1>{a('titulo')}</h1>
+  </Fragment>
+
+  <main class="envoltorio">
+    <div class="caja-mensaje caja-anuncios">
+      <img class="corona" src="/img/opt/espiral.webp" alt="" width="700" height="621">
+      <div class="texto-anuncios">
+        <p>{a('p1')}</p>
+        <p>{a('p2')}</p>
+        <p>{a('p3')}</p>
+      </div>
+    </div>
+  </main>
+</Subpagina>

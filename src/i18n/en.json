@@ -70,7 +70,8 @@
     "conoceSuHistoria": "Discover her story",
     "refAntes": "You can see all the website's references on",
     "refEnlace": "this page",
-    "refDespues": ", filtered by activity."
+    "refDespues": ", filtered by activity.",
+    "anuncios": "Why are there ads on this website?"
   },
   "scripts": {
     "fecha": "en-GB",
@@ -567,5 +568,13 @@
     "borrada": "Picture deleted",
     "volteada": "Picture flipped",
     "carga": "The data could not be loaded. Try reloading the page."
+  },
+  "anunciosPagina": {
+    "tituloPagina": "Why are there ads? · Feminist",
+    "titulo": "Why are there ads?",
+    "descripcion": "Why the Feminist website shows ads, explained by its creator, Mireia Gutiérrez.",
+    "p1": "You've probably noticed that this website has ads, and I want to tell you why: for far too long, women have been asked to do things \"for the love of it\", out of vocation or for free, on the assumption that our time and effort don't need to be paid for.",
+    "p2": "Although I've loved creating this project and its main goal isn't to make me rich, as a feminist I'm clear that good work deserves to be paid. Showing ads here is a fair and honest way to keep this space going and to value the hours, the research and the care behind it.",
+    "p3": "But we're not just going to show ads and leave it at that: the idea is to turn them into a tool for developing a critical eye. We'll analyse them and ask ourselves why they appear and what message they send us, both at first glance and underneath. Advertising is part of our society and ignoring it gets us nowhere; on the contrary, we need to avoid buying out of habit, understand what each ad implies and see why what you're shown isn't the same as what someone else is shown."
   }
 }

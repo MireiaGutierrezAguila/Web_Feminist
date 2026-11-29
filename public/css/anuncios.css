@@ -1,0 +1,11 @@
+/* Página «¿Por qué hay anuncios?»: la caja de introducción de las actividades (actividad.css) sin título dentro.
+   El texto es largo (3 párrafos), así que en el móvil va alineado a la izquierda para leerlo mejor. */
+main { padding-block: 18px 40px; }
+.caja-anuncios { grid-template-rows: auto; grid-template-areas: "corona texto"; align-items: start; }
+.caja-anuncios .texto-anuncios { grid-area: texto; max-width: 65ch; }
+.caja-anuncios .corona { position: sticky; top: 20px; }
+@media (max-width: 560px) {
+  .caja-anuncios { grid-template-areas: "corona" "texto"; padding: 20px 18px; }
+  .caja-anuncios .corona { position: static; }
+  .caja-anuncios .texto-anuncios { text-align: left; }
+}

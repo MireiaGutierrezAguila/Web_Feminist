@@ -3,6 +3,7 @@
 // logo que vuelve a la portada del mismo idioma, contenido, pie con encaje y firma, y la estela del puntero.
 // Cada página añade sus estilos (slot "head"), su cabecera (slot "cabecera"), su línea del pie (slot "pie") y sus scripts.
 import Firma from '../components/Firma.astro';
+import EnlaceAnuncios from '../components/EnlaceAnuncios.astro';
 import TextosScripts from '../components/TextosScripts.astro';
 
 interface Props {
@@ -40,6 +41,7 @@ const { title, lang, secciones = [], description } = Astro.props;
     <footer><div class="envoltorio">
       <Firma lang={lang} />
       <slot name="pie" />
+      <EnlaceAnuncios lang={lang} />
     </div></footer>
 
     <TextosScripts lang={lang} secciones={secciones} />

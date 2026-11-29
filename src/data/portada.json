@@ -60,6 +60,16 @@
         "ca": "El Vinil Crític",
         "en": "The Critical Vinyl"
       }
+    },
+    {
+      "ruta": "anuncios",
+      "imagen": "anuncios",
+      "tinta": "#D6E4FF",
+      "titulo": {
+        "es": "¿Qué anuncios te salen?",
+        "ca": "Quins anuncis et surten?",
+        "en": "What ads do you get?"
+      }
     }
   ],
   "glosario": [

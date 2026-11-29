@@ -1,5 +1,5 @@
 {
-  "_nota": "Textos de interfaz en catalán. Traducción de Claude (28-11-2026), revisada por Mireia el 28-11-2026 (también «scripts», salvo sus 4 textos de compartir), salvo las secciones «glosarioPagina», «fuentesPagina», «fichaPagina», «actividadFrases», «actividadTimeline», «actividadPorcentajes», «actividadVinilos», «actividadMapa» y «actividadPancarta» (pendientes de revisión).",
+  "_nota": "Textos de interfaz en catalán. Traducción de Claude (28-11-2026), revisada por Mireia el 28-11-2026 (también «scripts», salvo sus 4 textos de compartir), salvo las secciones «glosarioPagina», «fuentesPagina», «fichaPagina», «actividadFrases», «actividadTimeline», «actividadPorcentajes», «actividadVinilos», «actividadMapa», «actividadPancarta» y «anunciosPagina», más «pie.anuncios» (pendientes de revisión).",
   "_revisada": true,
   "meta": {
     "tituloPortada": "Feminist · Dones que van fer història"
@@ -70,7 +70,8 @@
     "conoceSuHistoria": "Coneix la seva història",
     "refAntes": "Pots veure totes les referències del web en",
     "refEnlace": "aquesta pàgina",
-    "refDespues": ", filtrant per l'activitat."
+    "refDespues": ", filtrant per l'activitat.",
+    "anuncios": "Per què hi ha anuncis en aquest web?"
   },
   "scripts": {
     "fecha": "ca-ES",
@@ -567,5 +568,13 @@
     "borrada": "Imatge esborrada",
     "volteada": "Imatge capgirada",
     "carga": "No s'han pogut carregar les dades. Prova de tornar a carregar la pàgina."
+  },
+  "anunciosPagina": {
+    "tituloPagina": "Per què hi ha anuncis? · Feminist",
+    "titulo": "Per què hi ha anuncis?",
+    "descripcion": "Per què el web Feminist té publicitat, explicat per la seva autora, Mireia Gutiérrez.",
+    "p1": "Segurament t'hauràs fixat que aquest web té anuncis. I et vull explicar per què: durant massa temps, a les dones se'ns ha demanat que fem les coses \"per amor a l'art\", per vocació o de manera altruista, donant per fet que el nostre temps i el nostre esforç no s'han de pagar.",
+    "p2": "Tot i que m'ha encantat crear aquest projecte i el seu objectiu principal no és fer-me rica, com a feminista tinc clar que la feina ben feta mereix ser remunerada. Posar publicitat aquí és una manera justa i honesta de sostenir aquest espai i de posar en valor les hores, la recerca i l'estima que hi ha al darrere.",
+    "p3": "Però no ens limitarem a posar anuncis i prou: la idea és convertir-los en una eina per desenvolupar una mirada crítica. Els analitzarem i ens preguntarem per què ens apareixen i quin missatge ens transmeten, tant a primera vista com allò que s'amaga al darrere. La publicitat forma part de la nostra societat i ignorar-la no serveix de res; al contrari, cal evitar el consum per inèrcia, entendre què implica cada anunci i veure per què el que et surt a tu no és el mateix que li surt a una altra persona."
   }
 }
