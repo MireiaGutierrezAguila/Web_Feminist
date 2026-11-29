@@ -608,6 +608,25 @@
     "minutos": "{n} min",
     "minutosAria": "{n} minutes",
     "empezarReloj": "Start",
-    "tiempoFin": "Time's up!"
+    "tiempoFin": "Time's up!",
+    "resTit": "Results",
+    "resNota": "Each column is the percentage of that phone's ads with that topic. An ad can have several tags, so they don't add up to 100.",
+    "resTotales": "Ads with tags: their phone, {a}; your phone, {b}.",
+    "resValor": "{p}% ({n} of {t})",
+    "resMasEl": "Shows up more on their phone: {x}.",
+    "resMasTu": "Shows up more on your phone: {x}.",
+    "resVacio": "You haven't marked any tags. Go back to the phones and mark what each ad is about.",
+    "resGuardado": "Your results are only saved in this browser.",
+    "preguntasTit": "Something to reflect on",
+    "preg1": "What differences do you see between the two results? Do you think they follow a pattern?",
+    "preg2": "What do you think the algorithm knows about you to decide to show you exactly those ads and not others? Do you think your gender influences its decision?",
+    "preg3": "Would you like to get different ads? Which ones?",
+    "volver": "Back to your phone",
+    "deNuevo": "Start again",
+    "deNuevoSeguro": "Are you sure? Everything will be deleted. Press again.",
+    "verNumeros": "See the numbers",
+    "tema": "Topic",
+    "descargarGrafico": "Download chart",
+    "archivoGrafico": "ads-results"
   }
 }

@@ -108,6 +108,46 @@ const moviles = [
         </div>
       </div>
     </section>
+
+    <!-- Resultados: columnas agrupadas por tema (su móvil en morado, tu móvil en dorado), primero los temas que la sociedad
+         suele asociar a mujeres, luego a hombres y luego el resto. Los números completos, en la tabla «Ver los números». -->
+    <section class="pantalla" id="pResultados" hidden aria-labelledby="hRes">
+      <h2 class="res-tit" id="hRes" tabindex="-1">{a('resTit')}</h2>
+      <div class="res-leyenda" aria-hidden="true">
+        <span><i class="res-color el"></i>{a('movilEl')}</span>
+        <span><i class="res-color tu"></i>{a('movilTu')}</span>
+      </div>
+      <p class="res-totales" id="resTotales"></p>
+      <p class="res-mas" id="resMas"></p>
+      <!-- Gráfico de columnas agrupadas (diseño de Mireia). Es solo visual: los números completos están en la tabla de debajo -->
+      <div class="graf-envoltorio">
+        <div class="graf-caja" id="resGraf" aria-hidden="true"></div>
+        <div class="graf-tip" id="resTip" aria-hidden="true" hidden></div>
+      </div>
+      <p class="res-descargar"><button class="btn-pant dorado" id="btnDescargar" type="button">{a('descargarGrafico')}</button></p>
+      <details class="res-tabla">
+        <summary>{a('verNumeros')}</summary>
+        <table>
+          <thead><tr><th scope="col">{a('tema')}</th><th scope="col">{a('movilEl')}</th><th scope="col">{a('movilTu')}</th></tr></thead>
+          <tbody id="resTabla"></tbody>
+        </table>
+      </details>
+      <p class="res-vacio" id="resVacio" hidden>{a('resVacio')}</p>
+      <p class="res-nota">{a('resNota')}</p>
+
+      <div class="res-preguntas">
+        <h3>{a('preguntasTit')}</h3>
+        <ul>
+          {['preg1', 'preg2', 'preg3'].map((k) => <li>{a(k)}</li>)}
+        </ul>
+      </div>
+
+      <div class="res-botones">
+        <button class="btn" id="btnVolver" type="button">{a('volver')}</button>
+        <button class="btn primario" id="btnDeNuevo" type="button">{a('deNuevo')}</button>
+      </div>
+      <p class="res-nota">{a('resGuardado')}</p>
+    </section>
   </main>
 
   <script slot="scripts" is:inline src="/js/actividad-anuncios.js"></script>

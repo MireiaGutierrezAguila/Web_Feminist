@@ -607,6 +607,25 @@
     "minutos": "{n} min",
     "minutosAria": "{n} minutos",
     "empezarReloj": "Empezar",
-    "tiempoFin": "¡Tiempo!"
+    "tiempoFin": "¡Tiempo!",
+    "resTit": "Resultados",
+    "resNota": "Cada columna es el porcentaje de anuncios de ese móvil que tienen ese tema. Un anuncio puede tener varias etiquetas, así que no suman 100.",
+    "resTotales": "Anuncios con etiquetas: su móvil, {a}; tu móvil, {b}.",
+    "resValor": "{p} % ({n} de {t})",
+    "resMasEl": "Sale más en su móvil: {x}.",
+    "resMasTu": "Sale más en tu móvil: {x}.",
+    "resVacio": "No has marcado ninguna etiqueta. Vuelve a los móviles y marca de qué trata cada anuncio.",
+    "resGuardado": "Tus resultados solo se guardan en este navegador.",
+    "preguntasTit": "Para reflexionar",
+    "preg1": "¿Qué diferencias ves entre los dos resultados? ¿Crees que siguen un patrón?",
+    "preg2": "¿Qué crees que sabe el algoritmo de ti para decidir enseñarte justo esos anuncios y no otros? ¿Crees que tu género influye en su decisión?",
+    "preg3": "¿Te gustaría que te salieran otros anuncios? ¿Cuáles?",
+    "volver": "Volver a tu móvil",
+    "deNuevo": "Empezar de nuevo",
+    "deNuevoSeguro": "¿Seguro? Se borrará todo. Pulsa otra vez.",
+    "verNumeros": "Ver los números",
+    "tema": "Tema",
+    "descargarGrafico": "Descargar gráfico",
+    "archivoGrafico": "anuncios-resultados"
   }
 }

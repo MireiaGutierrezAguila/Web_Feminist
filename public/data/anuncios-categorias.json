@@ -1,18 +1,18 @@
 {
-  "_nota": "Etiquetas de la actividad «¿Qué anuncios te salen?» (propuesta de Claude aceptada por Mireia, 29-11-2026). Catalán pendiente de revisión de Mireia.",
+  "_nota": "Etiquetas de la actividad «¿Qué anuncios te salen?» (propuesta de Claude aceptada por Mireia, 29-11-2026). Catalán pendiente de revisión de Mireia. Emoticonos para encontrar las etiquetas antes (Mireia, 29-11-2026). «grupo»: orden del gráfico de resultados (temas que la sociedad suele asociar a mujeres, a hombres o a ninguno), reparto aprobado por Mireia; en el gráfico solo se separan con una línea, sin títulos.",
   "categorias": [
-    { "id": "belleza", "es": "Cuidado y belleza", "ca": "Cura i bellesa", "en": "Beauty and self-care" },
-    { "id": "moda", "es": "Ropa y moda", "ca": "Roba i moda", "en": "Clothes and fashion" },
-    { "id": "dietas", "es": "Dietas y cuerpo", "ca": "Dietes i cos", "en": "Diets and body" },
-    { "id": "hogar", "es": "Hogar y limpieza", "ca": "Llar i neteja", "en": "Home and cleaning" },
-    { "id": "crianza", "es": "Bebés y crianza", "ca": "Nadons i criança", "en": "Babies and parenting" },
-    { "id": "videojuegos", "es": "Videojuegos", "ca": "Videojocs", "en": "Video games" },
-    { "id": "deporte", "es": "Deporte", "ca": "Esport", "en": "Sport" },
-    { "id": "motor", "es": "Coches y motos", "ca": "Cotxes i motos", "en": "Cars and motorbikes" },
-    { "id": "tecnologia", "es": "Tecnología", "ca": "Tecnologia", "en": "Technology" },
-    { "id": "dinero", "es": "Dinero e inversiones", "ca": "Diners i inversions", "en": "Money and investing" },
-    { "id": "ocio", "es": "Ocio y viajes", "ca": "Lleure i viatges", "en": "Leisure and travel" },
-    { "id": "comida", "es": "Comida", "ca": "Menjar", "en": "Food" },
-    { "id": "otros", "es": "Otros", "ca": "Altres", "en": "Other" }
+    { "id": "belleza", "grupo": "mujeres", "emoji": "💄", "es": "Cuidado y belleza", "ca": "Cura i bellesa", "en": "Beauty and self-care" },
+    { "id": "moda", "grupo": "mujeres", "emoji": "👗", "es": "Ropa y moda", "ca": "Roba i moda", "en": "Clothes and fashion" },
+    { "id": "dietas", "grupo": "mujeres", "emoji": "⚖️", "es": "Dietas y cuerpo", "ca": "Dietes i cos", "en": "Diets and body" },
+    { "id": "hogar", "grupo": "mujeres", "emoji": "🧹", "es": "Hogar y limpieza", "ca": "Llar i neteja", "en": "Home and cleaning" },
+    { "id": "crianza", "grupo": "mujeres", "emoji": "🍼", "es": "Bebés y crianza", "ca": "Nadons i criança", "en": "Babies and parenting" },
+    { "id": "videojuegos", "grupo": "hombres", "emoji": "🎮", "es": "Videojuegos", "ca": "Videojocs", "en": "Video games" },
+    { "id": "deporte", "grupo": "hombres", "emoji": "⚽", "es": "Deporte", "ca": "Esport", "en": "Sport" },
+    { "id": "motor", "grupo": "hombres", "emoji": "🚗", "es": "Coches y motos", "ca": "Cotxes i motos", "en": "Cars and motorbikes" },
+    { "id": "tecnologia", "grupo": "hombres", "emoji": "📱", "es": "Tecnología", "ca": "Tecnologia", "en": "Technology" },
+    { "id": "dinero", "grupo": "hombres", "emoji": "💰", "es": "Dinero e inversiones", "ca": "Diners i inversions", "en": "Money and investing" },
+    { "id": "ocio", "grupo": "neutro", "emoji": "✈️", "es": "Ocio y viajes", "ca": "Lleure i viatges", "en": "Leisure and travel" },
+    { "id": "comida", "grupo": "neutro", "emoji": "🍔", "es": "Comida", "ca": "Menjar", "en": "Food" },
+    { "id": "otros", "grupo": "neutro", "emoji": "✨", "es": "Otros", "ca": "Altres", "en": "Other" }
   ]
 }

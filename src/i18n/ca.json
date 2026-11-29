@@ -608,6 +608,25 @@
     "minutos": "{n} min",
     "minutosAria": "{n} minuts",
     "empezarReloj": "Començar",
-    "tiempoFin": "Temps!"
+    "tiempoFin": "Temps!",
+    "resTit": "Resultats",
+    "resNota": "Cada columna és el percentatge d'anuncis d'aquest mòbil que tenen aquest tema. Un anunci pot tenir diverses etiquetes, així que no sumen 100.",
+    "resTotales": "Anuncis amb etiquetes: el seu mòbil, {a}; el teu mòbil, {b}.",
+    "resValor": "{p} % ({n} de {t})",
+    "resMasEl": "Surt més al seu mòbil: {x}.",
+    "resMasTu": "Surt més al teu mòbil: {x}.",
+    "resVacio": "No has marcat cap etiqueta. Torna als mòbils i marca de què tracta cada anunci.",
+    "resGuardado": "Els teus resultats només es desen en aquest navegador.",
+    "preguntasTit": "Per reflexionar",
+    "preg1": "Quines diferències veus entre els dos resultats? Creus que segueixen un patró?",
+    "preg2": "Què creus que sap l'algoritme de tu per decidir ensenyar-te just aquests anuncis i no uns altres? Creus que el teu gènere influeix en la seva decisió?",
+    "preg3": "T'agradaria que et sortissin altres anuncis? Quins?",
+    "volver": "Tornar al teu mòbil",
+    "deNuevo": "Tornar a començar",
+    "deNuevoSeguro": "Segur? S'esborrarà tot. Prem-ho una altra vegada.",
+    "verNumeros": "Veure els números",
+    "tema": "Tema",
+    "descargarGrafico": "Descarregar el gràfic",
+    "archivoGrafico": "anuncis-resultats"
   }
 }
