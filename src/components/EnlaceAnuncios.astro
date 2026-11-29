@@ -1,0 +1,11 @@
+---
+// Enlace «¿Por qué hay anuncios en esta web?» en el pie de todas las páginas (decisión de Mireia, 29-11-2026).
+// Lo usan Pie.astro (portada) y el molde Subpagina.astro. Se abre en pestaña nueva, como el resto de enlaces del pie.
+import { usarTextos } from '../i18n';
+interface Props {
+  lang?: string;
+}
+const { lang = 'es' } = Astro.props;
+const t = usarTextos(lang);
+---
+<p class="fuente-pie enlace-anuncios"><a href={`/${lang}/anuncios/`} target="_blank" rel="noopener" aria-label={`${t('pie.anuncios')} ${t('comun.pestanaNueva')}`}>{t('pie.anuncios')}</a></p>

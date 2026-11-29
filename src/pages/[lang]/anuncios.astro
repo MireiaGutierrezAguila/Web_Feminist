@@ -1,0 +1,34 @@
+---
+// Página «¿Por qué hay anuncios?» en cada idioma (/es/anuncios/, /ca/anuncios/, /en/anuncios/).
+// El texto es de Mireia (29-11-2026) y no se cambia; se enlaza desde el pie de todas las páginas (EnlaceAnuncios.astro).
+// Caja sencilla de borde dorado fino, como «Para reflexionar» de la actividad de anuncios (Mireia: sin la caja con
+// corona de las actividades, para que ocupe menos de alto).
+import Subpagina from '../../layouts/Subpagina.astro';
+import { idiomas, usarTextos } from '../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = usarTextos(lang);
+const a = (clave: string) => t(`anunciosPagina.${clave}`);
+---
+<Subpagina title={a('tituloPagina')} lang={lang} description={a('descripcion')}>
+  <Fragment slot="head">
+    <link rel="stylesheet" href="/css/actividad.css" />
+    <link rel="stylesheet" href="/css/anuncios.css" />
+  </Fragment>
+
+  <Fragment slot="cabecera">
+    <h1>{a('titulo')}</h1>
+  </Fragment>
+
+  <main class="envoltorio">
+    <div class="caja-anuncios">
+      <p>{a('p1')}</p>
+      <p>{a('p2')}</p>
+      <p>{a('p3')}</p>
+    </div>
+  </main>
+</Subpagina>

@@ -147,9 +147,10 @@ body:not(.fx) .fondo-bajo .esp { animation: none; }
 
 /* ---------- Actividades (iconos en espiral) y glosario ---------- */
 /* Tarjetas de actividades: imagen cuadrada de Mireia con el título en el hueco de arriba. 3 columnas en ordenador, 2 en tableta, 1 en móvil */
-.act-tarjetas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 22px; }
+.act-tarjetas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 10px; }   /* poca separación para que las tarjetas sean más grandes (Mireia, 29-11-2026) */
 @media (min-width: 560px) { .act-tarjetas { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 960px) { .act-tarjetas { grid-template-columns: repeat(3, 1fr); } }
+/* 7 actividades: 4 arriba y 3 abajo en ordenador; el orden de src/data/portada.json lo eligió Mireia para que los fondos combinen (29-11-2026) */
+@media (min-width: 960px) { .act-tarjetas { grid-template-columns: repeat(4, 1fr); } }
 .act-tarjeta { position: relative; display: block; container-type: inline-size; aspect-ratio: 1; overflow: hidden; border-radius: 18px; border: 3px solid var(--oro); background: #101010; text-decoration: none; box-shadow: 0 8px 18px rgba(0,0,0,.5); }
 .act-tarjeta img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease, filter .3s; }
 /* velo oscuro suave arriba para que el título se lea sobre cualquier fondo */
