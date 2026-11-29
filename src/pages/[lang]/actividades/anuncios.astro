@@ -1,0 +1,101 @@
+---
+// Actividad «¿Qué anuncios te salen?» (/es/actividades/anuncios/…), idea de Mireia (29-11-2026).
+// Se intercambia el móvil con una persona de otro género, se apuntan los anuncios de su red social y después los del móvil propio, y se comparan.
+// Diseño de Mireia: dos móviles dibujados (en su pantalla se apuntan los anuncios) y un reloj de arena de 1, 2 o 3 minutos.
+// Las etiquetas están en public/data/anuncios-categorias.json; el funcionamiento en public/js/actividad-anuncios.js.
+// No se envía nada: lo apuntado solo se queda en el navegador.
+import Subpagina from '../../../layouts/Subpagina.astro';
+import { idiomas, usarTextos } from '../../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = usarTextos(lang);
+const a = (clave: string) => t(`actividadAnuncios.${clave}`);
+// Los dos móviles: la carcasa (imagen de Mireia) y el hueco de su pantalla, donde se apuntan los anuncios
+const moviles = [
+  { n: 1, clase: 'cuero', img: 'movil-cuero', ancho: 704, titulo: a('movilEl') },
+  { n: 2, clase: 'encaje', img: 'movil-encaje', ancho: 671, titulo: a('movilTu') },
+];
+---
+<Subpagina title={a('tituloPagina')} lang={lang} secciones={['actividadAnuncios']} description={a('subtitulo')}>
+  <Fragment slot="head">
+    <link rel="stylesheet" href="/css/actividad.css" />
+    <link rel="stylesheet" href="/css/actividad-anuncios.css" />
+  </Fragment>
+
+  <Fragment slot="cabecera">
+    <h1 id="titulo">{a('titulo')}</h1>
+    <p class="sub" id="subtitulo">{a('subtitulo')}</p>
+  </Fragment>
+
+  <main class="envoltorio">
+    <section class="pantalla" id="pIntro" aria-labelledby="hIntro">
+      <div class="caja-mensaje">
+        <h2 id="hIntro">{a('introTit')}</h2>
+        <img class="corona" src="/img/opt/espiral.webp" alt="" width="700" height="621">
+        <div id="introTxt">
+          <p>{a('intro1')}</p>
+          <p>{a('intro2')}</p>
+          <ul class="avisos">
+            <li>{a('aviso1')}</li>
+            <li>{a('aviso2')}</li>
+            <li>{a('aviso3')}</li>
+          </ul>
+        </div>
+      </div>
+      <button class="btn primario" id="btnEmpezar" type="button" disabled>{a('cargando')}</button>
+      <p class="error" id="msgError" role="alert" hidden></p>
+    </section>
+
+    <section class="pantalla" id="pJuego" hidden aria-label={a('juegoAria')}>
+      <div class="mesa">
+        {moviles.map((m) => (
+          <div class={`movil ${m.clase}${m.n === 2 ? ' espera' : ''}`} id={`movil${m.n}`}>
+            <img class="carcasa" src={`/img/opt/${m.img}.webp`} alt="" width={m.ancho} height="1100">
+            <div class="pant">
+              <h2 class="pant-tit">{m.titulo}</h2>
+              <p class="pant-ronda">{a('ronda').replace('{n}', String(m.n))}</p>
+              <ol class="lista-anuncios" id={`lista${m.n}`}></ol>
+              <div class="pant-botones">
+                <button class="btn-pant" id={`nuevo${m.n}`} type="button">{a('nuevo')}</button>
+                <button class="btn-pant completar" id={`completar${m.n}`} type="button">{a('completar')}</button>
+              </div>
+              {m.n === 2 && <p class="pant-espera">{a('esperaRonda')}</p>}
+            </div>
+          </div>
+        ))}
+
+        <div class="reloj" id="reloj">
+          <p class="reloj-tit">{a('relojTit')}</p>
+          <div class="reloj-fig">
+            <img src="/img/opt/reloj-arena.webp" alt="" width="573" height="900">
+            <!-- Arena dibujada encima del cristal (mismas coordenadas que la imagen recortada, 849×1333) -->
+            <svg viewBox="0 0 849 1333" aria-hidden="true" preserveAspectRatio="none">
+              <defs>
+                <clipPath id="bulboArriba"><path d="M200,215 C190,260 180,290 185,330 C195,430 260,520 340,590 C365,615 378,635 385,650 C392,635 405,615 430,590 C510,520 575,430 585,330 C590,290 580,260 570,215 Z"/></clipPath>
+                <clipPath id="bulboAbajo"><path d="M385,665 C378,690 360,710 330,740 C250,810 185,880 182,960 C182,1030 210,1080 250,1095 L520,1095 C560,1080 590,1030 588,960 C585,880 520,810 440,740 C410,710 392,690 385,665 Z"/></clipPath>
+                <linearGradient id="arenaColor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dc9a"/><stop offset="1" stop-color="#c9973c"/></linearGradient>
+              </defs>
+              <g clip-path="url(#bulboArriba)"><rect class="arena-arriba" x="150" y="300" width="480" height="360" fill="url(#arenaColor)"/></g>
+              <rect class="chorro" x="381" y="645" width="8" height="450" fill="url(#arenaColor)"/>
+              <g clip-path="url(#bulboAbajo)"><rect class="arena-abajo" x="150" y="840" width="480" height="260" fill="url(#arenaColor)"/></g>
+            </svg>
+          </div>
+          <p class="reloj-num" id="relojNum" aria-live="polite">1:00</p>
+          <p class="reloj-pide" id="relojPide">{a('elegirTiempo')}</p>
+          <div class="tiempos" role="group" aria-labelledby="relojPide">
+            {[1, 2, 3].map((n) => (
+              <button class="btn-tiempo" type="button" data-min={n} aria-pressed={n === 1 ? 'true' : 'false'} aria-label={a('minutosAria').replace('{n}', String(n))}>{a('minutos').replace('{n}', String(n))}</button>
+            ))}
+          </div>
+          <button class="btn-pant reloj-empezar" id="btnReloj" type="button">{a('empezarReloj')}</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script slot="scripts" is:inline src="/js/actividad-anuncios.js"></script>
+</Subpagina>
