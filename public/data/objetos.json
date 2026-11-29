@@ -96,6 +96,103 @@
         "ca": "Butaca vermella de vellut amb el marc daurat, com la del programa «Al cielo con ella»",
         "en": "A red velvet armchair with a gilded frame, like the one on the show “Al cielo con ella”"
       }
+    },
+    "sara-garcia-alonso": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Casco de astronauta dibujado, con la Tierra reflejada en el visor",
+        "ca": "Casc d'astronauta dibuixat, amb la Terra reflectida a la visera",
+        "en": "A drawn astronaut helmet with the Earth reflected in its visor"
+      }
+    },
+    "eva-hache": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Micrófono de mano gris y negro",
+        "ca": "Micròfon de mà gris i negre",
+        "en": "A grey and black handheld microphone"
+      }
+    },
+    "raquel-riba-rossy": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Libro rojo cerrado con un punto de libro amarillo",
+        "ca": "Llibre vermell tancat amb un punt de llibre groc",
+        "en": "A closed red book with a yellow bookmark"
+      }
+    },
+    "julia-salander": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Gráficos de barras, líneas y quesitos de cristal sobre una bandeja",
+        "ca": "Gràfics de barres, línies i formatgets de vidre sobre una safata",
+        "en": "Glass bar, line and pie charts on a tray"
+      }
+    },
+    "helena-sotoca": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Libro morado cerrado con un punto de libro amarillo",
+        "ca": "Llibre lila tancat amb un punt de llibre groc",
+        "en": "A closed purple book with a yellow bookmark"
+      }
+    },
+    "raquel-corcoles": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Libro naranja cerrado con un punto de libro amarillo",
+        "ca": "Llibre taronja tancat amb un punt de llibre groc",
+        "en": "A closed orange book with a yellow bookmark"
+      }
+    },
+    "victoria-martin": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Libro azul cerrado con un punto de libro amarillo",
+        "ca": "Llibre blau tancat amb un punt de llibre groc",
+        "en": "A closed blue book with a yellow bookmark"
+      }
+    },
+    "cristina-fallaras": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Megáfono gris",
+        "ca": "Megàfon gris",
+        "en": "A grey megaphone"
+      }
+    },
+    "leticia-dolera": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Claqueta de cine negra con rayas blancas",
+        "ca": "Claqueta de cinema negra amb ratlles blanques",
+        "en": "A black film clapperboard with white stripes"
+      }
+    },
+    "ines-hernand": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Micrófono de mano gris y negro",
+        "ca": "Micròfon de mà gris i negre",
+        "en": "A grey and black handheld microphone"
+      }
+    },
+    "rigoberta-bandini": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Micrófono de mano gris y negro",
+        "ca": "Micròfon de mà gris i negre",
+        "en": "A grey and black handheld microphone"
+      }
+    },
+    "rocio-vidal": {
+      "imagen": "objeto.png",
+      "grande": true,
+      "alt": {
+        "es": "Doble hélice de ADN de colores",
+        "ca": "Doble hèlix d'ADN de colors",
+        "en": "A colourful DNA double helix"
+      }
     }
   }
 }

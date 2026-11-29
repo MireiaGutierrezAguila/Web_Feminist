@@ -4,6 +4,8 @@
 (function () {
   var F = window.F;
   var RUTA_J = '/images/juego/';
+  // Nombres de las redes sociales (son marcas: no se traducen). Los iconos están en /img/redes/ (Simple Icons, CC0)
+  var NOMBRE_RED = { instagram: 'Instagram', tiktok: 'TikTok', x: 'X (Twitter)', youtube: 'YouTube', facebook: 'Facebook', bluesky: 'Bluesky', threads: 'Threads', vimeo: 'Vimeo' };
   // Los textos de interfaz salen de src/i18n/ (sección «scripts») a través de F.t(), definido en comun.js
   var objetos = {};
   var abierta = null;
@@ -100,7 +102,7 @@
 
     var cab = F.el('div', 'fa-cab');
     var ob = objetos[m.slug];
-    if (ob) { cab.appendChild(F.imagen(F.RUTA + m.slug + '/' + ob.imagen, F.dato(ob.alt), 'fa-objeto')); }
+    if (ob) { cab.appendChild(F.imagen(F.RUTA + m.slug + '/' + ob.imagen, F.dato(ob.alt), 'fa-objeto' + (ob.grande ? ' grande' : ''))); }   // «grande»: objetos estrechos que se verían pequeños
     var cartel = F.el('div', 'fa-cartel');
     var h = F.el('h3', '', m.nombre); h.tabIndex = -1;
     cartel.appendChild(h); cab.appendChild(cartel); f.appendChild(cab);
@@ -147,6 +149,27 @@
     if (window.botonCompartir) {
       var url = location.origin + '/' + F.lang + '/mujeres/' + m.slug + '/';
       der.appendChild(window.botonCompartir(url, m.nombre + ' · Feminist', m.nombre));
+    }
+    // Redes sociales oficiales (solo mujeres de hoy, idea de Mireia 29-11-2026): enlaces normales, sin incrustar nada,
+    // para que no se cargue ningún rastreo de las redes hasta que alguien los toque. Se abren en una pestaña nueva.
+    if (m.redes && m.redes.length) {
+      var rs = F.el('div', 'fa-redes');
+      rs.appendChild(F.el('p', 'fa-redes-tit', F.t('susRedes')));
+      var ul = F.el('ul', 'fa-redes-lista');
+      m.redes.forEach(function (r) {
+        var nombreRed = NOMBRE_RED[r.red] || r.red;
+        var a = F.el('a', 'fa-red');
+        a.href = r.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        a.setAttribute('aria-label', F.t('redDe', m.nombre).replace('{red}', nombreRed));
+        a.title = nombreRed;
+        var ic = F.el('span', 'fa-red-icono'); ic.style.setProperty('--icono', 'url(/img/redes/' + r.red + '.svg)');
+        ic.setAttribute('aria-hidden', 'true');
+        a.appendChild(ic);
+        var li2 = F.el('li'); li2.appendChild(a); ul.appendChild(li2);
+      });
+      rs.appendChild(ul);
+      rs.appendChild(F.el('p', 'fa-redes-aviso', F.t('salirWeb')));
+      der.appendChild(rs);
     }
     der.appendChild(F.imagen(RUTA_J + 'adornos/separador-rayas.png', '', 'fa-rayas'));
     cont.appendChild(der); f.appendChild(cont); f.appendChild(pie);

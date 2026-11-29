@@ -139,6 +139,9 @@ body:not(.fx) .fondo-bajo .esp { animation: none; }
 .nombre-carta { margin-top: 8px; padding: 8px 6px; text-align: center; font-family: var(--fuente-titulos); font-weight: 700; font-size: .85rem; line-height: 1.2; color: var(--blanco); background: #101010; border: 2px solid var(--oro); border-radius: 6px; }
 .tema-hoy .arco { background: radial-gradient(circle at 50% 62%, var(--v, #C2386Eb3), transparent 68%), linear-gradient(#521845, #150712); }   /* Mujeres de hoy: fondo ciruela (Mireia, 28-11-2026) */
 .tema-hoy .arco.con-foto { background: #101010; }
+#mujeres-hoy { padding-top: 0; margin-top: -40px; }   /* Pegada a «Mujeres de la historia» para ver las dos filas a la vez (Mireia, 29-11-2026) */
+#mujeres h2, #mujeres-hoy h2 { margin-bottom: 6px; }   /* Sin la frase de pista, las cartas van más cerca del título */
+#mujeres .carrusel, #mujeres-hoy .carrusel { padding-top: 14px; }
 .arco.reverso { display: grid; place-content: center; justify-items: center; text-align: center; gap: 14px; padding: 16px; color: var(--blanco); font-size: .95rem; }
 .arco.reverso .icono-espiral { position: static; transform: none; width: 54px; height: 54px; }
 
