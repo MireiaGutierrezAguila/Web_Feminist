@@ -54,16 +54,23 @@ const moviles = [
       <div class="mesa">
         {moviles.map((m) => (
           <div class={`movil ${m.clase}${m.n === 2 ? ' espera' : ''}`} id={`movil${m.n}`}>
+            <!-- caja con la carcasa y la pantalla: la pantalla se mide en % de esta caja (sin contar el botón de debajo) -->
+            <div class="movil-caja">
             <img class="carcasa" src={`/img/opt/${m.img}.webp`} alt="" width={m.ancho} height="1100">
             <div class="pant">
-              <h2 class="pant-tit">{m.titulo}</h2>
+              <h2 class="pant-tit" id={`tit${m.n}`} tabindex="-1">{m.titulo}</h2>
               <p class="pant-ronda">{a('ronda').replace('{n}', String(m.n))}</p>
               <ol class="lista-anuncios" id={`lista${m.n}`}></ol>
               <div class="pant-botones">
                 <button class="btn-pant" id={`nuevo${m.n}`} type="button">{a('nuevo')}</button>
-                <button class="btn-pant completar" id={`completar${m.n}`} type="button">{a('completar')}</button>
               </div>
               {m.n === 2 && <p class="pant-espera">{a('esperaRonda')}</p>}
+            </div>
+            </div>
+            <!-- Guardar va fuera de la pantalla (dentro parecía «terminar este anuncio») y se activa al acabar el tiempo (Mireia) -->
+            <div class="movil-pie">
+              <button class="btn primario" id={`completar${m.n}`} type="button" disabled aria-describedby={`nota${m.n}`}>{a(`guardar${m.n}`)}</button>
+              <p class="movil-nota" id={`nota${m.n}`}>{a('guardarNota')}</p>
             </div>
           </div>
         ))}
@@ -84,14 +91,20 @@ const moviles = [
               <g clip-path="url(#bulboAbajo)"><rect class="arena-abajo" x="150" y="840" width="480" height="260" fill="url(#arenaColor)"/></g>
             </svg>
           </div>
-          <p class="reloj-num" id="relojNum" aria-live="polite">1:00</p>
+          <!-- Los segundos no se anuncian (serían 60 avisos); solo se anuncia «¡Tiempo!» al acabar -->
+          <p class="reloj-num" id="relojNum">1:00</p>
+          <p class="reloj-aviso" id="relojAviso" role="status"></p>
           <p class="reloj-pide" id="relojPide">{a('elegirTiempo')}</p>
           <div class="tiempos" role="group" aria-labelledby="relojPide">
             {[1, 2, 3].map((n) => (
               <button class="btn-tiempo" type="button" data-min={n} aria-pressed={n === 1 ? 'true' : 'false'} aria-label={a('minutosAria').replace('{n}', String(n))}>{a('minutos').replace('{n}', String(n))}</button>
             ))}
           </div>
-          <button class="btn-pant reloj-empezar" id="btnReloj" type="button">{a('empezarReloj')}</button>
+          <!-- «Terminar el tiempo»: para quien apunta en papel o quiere parar antes; activa el botón de guardar -->
+          <div class="reloj-botones">
+            <button class="btn-pant reloj-empezar" id="btnReloj" type="button">{a('empezarReloj')}</button>
+            <button class="btn-pant" id="btnTerminar" type="button">{a('terminarReloj')}</button>
+          </div>
         </div>
       </div>
     </section>

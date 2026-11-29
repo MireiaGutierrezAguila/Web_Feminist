@@ -10,7 +10,8 @@
 .reloj { grid-area: reloj; }
 
 /* ---------- Cada móvil: la imagen de la carcasa y, encima, el hueco de la pantalla (medido sobre la imagen) ---------- */
-.movil { position: relative; width: min(330px, 86vw); }
+.movil { width: min(330px, 86vw); }
+.movil-caja { position: relative; }
 .movil .carcasa { display: block; width: 100%; height: auto; }
 .pant { position: absolute; display: flex; flex-direction: column; padding: 9% 6% 15%; overflow: hidden; color: var(--blanco); }
 .cuero .pant { left: 27.35%; top: 2.8%; width: 69%; height: 94.4%; border-radius: 6% / 3.5%; }
@@ -37,14 +38,25 @@
 /* Botones dentro de la pantalla y del reloj: pastillas pequeñas (los del videojuego no caben) */
 .btn-pant { font: inherit; font-family: var(--fuente-nombres); font-weight: 700; font-size: .8rem; min-height: 38px; padding: 6px 12px; border-radius: 999px; border: 2px solid var(--oro); background: rgba(16, 16, 16, .6); color: var(--oro-claro); cursor: pointer; }
 .btn-pant:hover { background: rgba(201, 162, 75, .2); }
-.btn-pant.completar, .btn-pant.reloj-empezar { background: var(--oro); color: #2b1805; }
-.btn-pant.completar:hover, .btn-pant.reloj-empezar:hover { filter: brightness(1.12); }
+.btn-pant.reloj-empezar { background: var(--oro); color: #2b1805; }
+.btn-pant.reloj-empezar:hover { filter: brightness(1.12); }
+
+/* Debajo de cada móvil: «Guardar resultados…» (apagado hasta que acaba el tiempo) y la nota que lo explica */
+.movil-pie { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 10px; text-align: center; }
+.movil-pie .btn { font-size: .9rem; }
+.movil-pie .btn:disabled { filter: grayscale(.8) brightness(.6); cursor: not-allowed; }
+.movil-nota { margin: 0; font-size: .85rem; color: var(--suave); }
+.movil.espera .movil-pie, .movil.hecho .movil-pie { display: none; }
 
 /* El móvil que aún no toca: apagado y sin poder tocarlo (en el móvil, escondido) */
 .pant-espera { display: none; }
 .movil.espera .pant > :not(.pant-espera) { visibility: hidden; }
 .movil.espera .pant-espera { display: block; margin: auto 0; text-align: center; font-size: .9rem; color: var(--suave); }
 .movil.espera .carcasa { filter: brightness(.6) saturate(.6); }
+/* El móvil ya completado: se sigue viendo lo apuntado, pero sin botones (en el móvil, escondido para dejar sitio al siguiente) */
+.movil.hecho .pant-botones { visibility: hidden; }
+.movil.hecho .carcasa { filter: brightness(.8); }
+.pant-tit:focus { outline: none; }
 
 /* ---------- Reloj de arena: imagen de Mireia y arena dibujada encima, que baja durante el tiempo elegido ---------- */
 .reloj { width: 200px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
@@ -58,10 +70,16 @@
 .chorro { opacity: 0; }
 .reloj.corriendo .arena-arriba, .reloj.corriendo .arena-abajo { animation-play-state: running; }
 .reloj.corriendo .chorro { opacity: .85; }
+/* tiempo acabado (o «Terminar el tiempo»): toda la arena abajo, al momento */
+.reloj.acabado .arena-arriba { animation: none; transform: scaleY(0); }
+.reloj.acabado .arena-abajo { animation: none; transform: scaleY(1); }
+.reloj-botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
 @keyframes vaciar { from { transform: scaleY(1); } to { transform: scaleY(0); } }
 @keyframes llenar { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 .reloj-num { margin: 0; font-family: var(--fuente-nombres); font-weight: 700; font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.reloj-aviso { margin: 0; min-height: 1.4em; font-family: var(--fuente-nombres); font-weight: 700; font-size: 1.1rem; color: var(--oro-claro); }
 .reloj-pide { margin: 4px 0 0; font-size: .9rem; color: #e6e0f0; }
+.btn-tiempo:disabled, .btn-pant:disabled { opacity: .45; cursor: not-allowed; }
 .tiempos { display: flex; gap: 6px; }
 .btn-tiempo { font: inherit; font-weight: 700; font-size: .85rem; min-width: 52px; min-height: 40px; border-radius: 10px; border: 2px solid rgba(185, 177, 201, .55); background: transparent; color: #e6e0f0; cursor: pointer; }
 .btn-tiempo[aria-pressed="true"] { background: var(--morado); border-color: var(--oro-claro); color: #fff; }
@@ -70,9 +88,9 @@
 @media (max-width: 899px) {
   .mesa { grid-template-columns: 1fr; grid-template-areas: "reloj" "m1" "m2"; justify-items: center; }
   #movil1, #movil2 { justify-self: center; }
-  .movil.espera { display: none; }
-  .reloj { width: 100%; max-width: 420px; display: grid; grid-template-columns: 110px 1fr; grid-template-areas: "fig tit" "fig num" "fig pide" "fig tiempos" "fig empezar"; column-gap: 14px; row-gap: 4px; align-items: center; justify-items: center; }
-  .reloj-fig { grid-area: fig; } .reloj-tit { grid-area: tit; } .reloj-num { grid-area: num; } .reloj-pide { grid-area: pide; } .tiempos { grid-area: tiempos; } .reloj-empezar { grid-area: empezar; }
+  .movil.espera, .movil.hecho { display: none; }
+  .reloj { width: 100%; max-width: 420px; display: grid; grid-template-columns: 110px 1fr; grid-template-areas: "fig tit" "fig num" "fig aviso" "fig pide" "fig tiempos" "fig empezar"; column-gap: 14px; row-gap: 4px; align-items: center; justify-items: center; }
+  .reloj-fig { grid-area: fig; } .reloj-tit { grid-area: tit; } .reloj-num { grid-area: num; } .reloj-aviso { grid-area: aviso; } .reloj-pide { grid-area: pide; } .tiempos { grid-area: tiempos; } .reloj-botones { grid-area: empezar; }
 }
 @media (prefers-reduced-motion: reduce) {
   /* sin arena animada: solo cuentan los números */
