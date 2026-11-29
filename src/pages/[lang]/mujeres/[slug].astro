@@ -62,7 +62,7 @@ const redes: { red: string; url: string }[] = hoy && Array.isArray(m.redes) ? m.
   <main class="envoltorio">
     <article class:list={['fa-ficha', 'fa-sola', { 'tema-hoy': hoy }]} aria-label={nombre(t('scripts.fichaDe'))}>
       <div class="fa-cab">
-        {objeto && <img class="fa-objeto" src={RUTA + objeto.imagen} alt={enIdioma(objeto.alt, lang)} />}
+        {objeto && <img class:list={['fa-objeto', { grande: objeto.grande }]} src={RUTA + objeto.imagen} alt={enIdioma(objeto.alt, lang)} />}
         <div class="fa-cartel"><h1 id="nombreFicha">{m.nombre}</h1></div>
       </div>
 

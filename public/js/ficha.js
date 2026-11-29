@@ -102,7 +102,7 @@
 
     var cab = F.el('div', 'fa-cab');
     var ob = objetos[m.slug];
-    if (ob) { cab.appendChild(F.imagen(F.RUTA + m.slug + '/' + ob.imagen, F.dato(ob.alt), 'fa-objeto')); }
+    if (ob) { cab.appendChild(F.imagen(F.RUTA + m.slug + '/' + ob.imagen, F.dato(ob.alt), 'fa-objeto' + (ob.grande ? ' grande' : ''))); }   // «grande»: objetos estrechos que se verían pequeños
     var cartel = F.el('div', 'fa-cartel');
     var h = F.el('h3', '', m.nombre); h.tabIndex = -1;
     cartel.appendChild(h); cab.appendChild(cartel); f.appendChild(cab);

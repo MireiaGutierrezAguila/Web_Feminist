@@ -370,5 +370,37 @@
         "dy": 102
       }
     }
+  },
+  {
+    "slug": "rocio-vidal",
+    "nombre": "Rocío Vidal",
+    "cabecera": "Rocío Vidal",
+    "profesionLugar": "Periodista y divulgadora científica - España",
+    "logro": "Revoluciona la divulgación científica en español con La gata de Schrödinger, desmontando bulos, pseudociencias y sesgos de género con pensamiento crítico y mucho humor.",
+    "quienTitulo": "¿Quién es ?",
+    "quien": "Rocío Vidal es una periodista y divulgadora científica española a la que seguro conoces por su canal La gata de Schrödinger. A través de sus vídeos, charlas y libros como ¡Que le den a la ciencia! o Eureka, acerca el pensamiento crítico a millones de personas, desenmascarando estafas, sectas, pseudoterapias y teorías conspiranoicas con datos y sin rodeos.\nAdemás, pone el foco en el feminismo dentro y fuera del laboratorio: señala los sesgos machistas que aún existen en la ciencia y la medicina, visibiliza a las mujeres científicas y cuestiona el mito del amor romántico y la presión estética desde la evidencia y un tono súper cercano, irónico y directo.",
+    "fuentes": "[FUENTE PENDIENTE]",
+    "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/lagatadeschrodinger/"
+      },
+      {
+        "red": "youtube",
+        "url": "https://www.youtube.com/@LaGataDeSchr%C3%B6dinger"
+      }
+    ],
+    "capas": {
+      "cabeza": {
+        "s": 0.67,
+        "dx": 88,
+        "dy": -17
+      },
+      "cuerpo": {
+        "s": 0.85,
+        "dx": 33,
+        "dy": 123
+      }
+    }
   }
 ]

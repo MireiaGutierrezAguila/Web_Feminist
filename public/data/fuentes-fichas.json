@@ -176,6 +176,13 @@
         { "nombre": "Wikipedia: Rigoberta Bandini", "url": "https://es.wikipedia.org/wiki/Rigoberta_Bandini" },
         { "nombre": "Web oficial de Rigoberta Bandini", "url": "https://rigobertabandini.es/" }
       ]
+    },
+    "rocio-vidal": {
+      "provisional": true,
+      "fuentes": [
+        { "nombre": "Wikipedia: Rocío Vidal Menacho", "url": "https://es.wikipedia.org/wiki/Roc%C3%ADo_Vidal_Menacho" },
+        { "nombre": "YouTube: La gata de Schrödinger", "url": "https://www.youtube.com/@LaGataDeSchr%C3%B6dinger" }
+      ]
     }
   }
 }
