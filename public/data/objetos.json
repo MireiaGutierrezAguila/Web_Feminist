@@ -96,6 +96,14 @@
         "ca": "Butaca vermella de vellut amb el marc daurat, com la del programa «Al cielo con ella»",
         "en": "A red velvet armchair with a gilded frame, like the one on the show “Al cielo con ella”"
       }
+    },
+    "sara-garcia-alonso": {
+      "imagen": "objeto.png",
+      "alt": {
+        "es": "Casco de astronauta dibujado, con la Tierra reflejada en el visor",
+        "ca": "Casc d'astronauta dibuixat, amb la Terra reflectida a la visera",
+        "en": "A drawn astronaut helmet with the Earth reflected in its visor"
+      }
     }
   }
 }
