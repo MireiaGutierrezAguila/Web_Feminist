@@ -14,8 +14,8 @@
         "url": "https://www.instagram.com/henarconh_/"
       },
       {
-        "red": "x",
-        "url": "https://x.com/henarconh"
+        "red": "tiktok",
+        "url": "https://www.tiktok.com/@henarconh_"
       }
     ],
     "capas": {
@@ -41,6 +41,10 @@
     "quien": "Eva Hache es una humorista, actriz y presentadora española que marcó un antes y un después en la tele y la comedia. Rompió moldes en un espacio que casi siempre ocupaban los hombres al ponerse al frente de Noche Hache, siendo la primera mujer en presentar y dirigir un late night nacional y abriendo camino a las cómicas que vinieron después.\nCon su humor irónico, afilado y su estilo propio, se ganó a pulso su sitio presentando El Club de la Comedia o conduciendo dos galas de los Premios Goya.",
     "fuentes": "[FUENTE PENDIENTE]",
     "redes": [
+      {
+        "red": "instagram",
+        "url": "https://www.instagram.com/eva_hache/"
+      },
       {
         "red": "x",
         "url": "https://x.com/eva_hache"
@@ -74,12 +78,8 @@
         "url": "https://www.instagram.com/leticiadoleraoficial/"
       },
       {
-        "red": "x",
-        "url": "https://x.com/LeticiaDolera"
-      },
-      {
-        "red": "facebook",
-        "url": "https://www.facebook.com/leticiadolera"
+        "red": "vimeo",
+        "url": "https://vimeo.com/leticiadolera"
       }
     ],
     "capas": {
@@ -107,7 +107,7 @@
     "redes": [
       {
         "red": "instagram",
-        "url": "https://www.instagram.com/mossa.lola/"
+        "url": "https://www.instagram.com/lola.vendetta/"
       }
     ],
     "capas": {
@@ -195,7 +195,7 @@
     "redes": [
       {
         "red": "instagram",
-        "url": "https://www.instagram.com/femmesapiens/"
+        "url": "https://www.instagram.com/femme.sapiens/"
       }
     ],
     "capas": {
@@ -260,10 +260,6 @@
       {
         "red": "instagram",
         "url": "https://www.instagram.com/modernadepueblo/"
-      },
-      {
-        "red": "x",
-        "url": "https://x.com/raquelcorcoles"
       }
     ],
     "capas": {
@@ -294,8 +290,8 @@
         "url": "https://www.instagram.com/livingpostureo/"
       },
       {
-        "red": "x",
-        "url": "https://x.com/livingpostureo"
+        "red": "youtube",
+        "url": "https://www.youtube.com/@Estirandoelchicle"
       }
     ],
     "capas": {
@@ -324,10 +320,6 @@
       {
         "red": "instagram",
         "url": "https://www.instagram.com/cfallaras/"
-      },
-      {
-        "red": "x",
-        "url": "https://x.com/lafallaras"
       }
     ],
     "capas": {

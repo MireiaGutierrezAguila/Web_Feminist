@@ -225,6 +225,7 @@
   },
   "fichaPagina": {
     "tituloPagina": "{nombre} · Women of history · Feminist",
+    "tituloPaginaHoy": "{nombre} · Women of today · Feminist",
     "navAria": "Other women",
     "anterior": "Previous",
     "siguiente": "Next",

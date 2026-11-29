@@ -6,6 +6,8 @@
 import Subpagina from '../../../layouts/Subpagina.astro';
 import { idiomas, usarTextos, enIdioma } from '../../../i18n';
 import mujeres from '../../../../public/data/mujeres.json';
+// Mujeres de hoy (paso 6): también tienen página propia, para que funcione su botón «Compartir» (Mireia, 29-11-2026)
+import mujeresHoy from '../../../../public/data/mujeres-hoy.json';
 import objetosDatos from '../../../../public/data/objetos.json';
 import fotosDatos from '../../../../public/data/fotos.json';
 import fuentesDatos from '../../../../public/data/fuentes-fichas.json';
@@ -14,12 +16,15 @@ type Texto = Record<string, string>;
 type Mujer = Record<string, any>;
 
 export function getStaticPaths() {
-  return idiomas.flatMap((lang) => (mujeres as Mujer[]).map((m) => ({ params: { lang, slug: m.slug } })));
+  const todas = [...(mujeres as Mujer[]), ...(mujeresHoy as Mujer[])];
+  return idiomas.flatMap((lang) => todas.map((m) => ({ params: { lang, slug: m.slug } })));
 }
 
 const { lang, slug } = Astro.params;
 const t = usarTextos(lang);
-const lista = mujeres as Mujer[];
+// «hoy» = es una mujer de hoy: ficha en ciruela, «¿Quién es…?», sus redes, y anterior/siguiente solo entre las de hoy
+const hoy = (mujeresHoy as Mujer[]).some((x) => x.slug === slug);
+const lista = (hoy ? mujeresHoy : mujeres) as Mujer[];
 const n = lista.findIndex((x) => x.slug === slug);
 
 // Ficha en el idioma de la página: la traducción (m.ca / m.en) sustituye los campos que tenga; si no, el castellano de Mireia
@@ -42,8 +47,11 @@ const fuentes = (fuentesDatos as any).fichas?.[slug as string];
 const conFuentes = fuentes && fuentes.fuentes && fuentes.fuentes.length;
 const nueva = t('comun.pestanaNueva');
 const nombre = (s: string) => s.replace('{nombre}', m.nombre);
+// Nombres de las redes (son marcas: no se traducen); los mismos que en js/ficha.js
+const NOMBRE_RED: Record<string, string> = { instagram: 'Instagram', tiktok: 'TikTok', x: 'X (Twitter)', youtube: 'YouTube', facebook: 'Facebook', bluesky: 'Bluesky', threads: 'Threads', vimeo: 'Vimeo' };
+const redes: { red: string; url: string }[] = hoy && Array.isArray(m.redes) ? m.redes : [];
 ---
-<Subpagina title={t('fichaPagina.tituloPagina').replace('{nombre}', m.nombre)} lang={lang} description={m.logro} secciones={['scripts']}>
+<Subpagina title={t(hoy ? 'fichaPagina.tituloPaginaHoy' : 'fichaPagina.tituloPagina').replace('{nombre}', m.nombre)} lang={lang} description={m.logro} secciones={['scripts']}>
   <Fragment slot="head">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="https://fonts.googleapis.com/css2?family=Quintessential&family=Cinzel:wght@800&display=swap" rel="stylesheet" />
@@ -52,7 +60,7 @@ const nombre = (s: string) => s.replace('{nombre}', m.nombre);
   </Fragment>
 
   <main class="envoltorio">
-    <article class="fa-ficha fa-sola" aria-label={nombre(t('scripts.fichaDe'))}>
+    <article class:list={['fa-ficha', 'fa-sola', { 'tema-hoy': hoy }]} aria-label={nombre(t('scripts.fichaDe'))}>
       <div class="fa-cab">
         {objeto && <img class="fa-objeto" src={RUTA + objeto.imagen} alt={enIdioma(objeto.alt, lang)} />}
         <div class="fa-cartel"><h1 id="nombreFicha">{m.nombre}</h1></div>
@@ -70,7 +78,7 @@ const nombre = (s: string) => s.replace('{nombre}', m.nombre);
         <div class="fa-texto">
           <p class="fa-perg">{m.logro}</p>
           <div class="fa-quien">
-            <h2>{nombre(t('scripts.quienFue'))}</h2>
+            <h2>{nombre(t(hoy ? 'scripts.quienEs' : 'scripts.quienFue'))}</h2>
             <p>{m.quien}</p>
           </div>
           {/* Imagen real de la mujer (en la portada está detrás de la carta): con su autor y licencia */}
@@ -87,6 +95,22 @@ const nombre = (s: string) => s.replace('{nombre}', m.nombre);
             <button type="button" class="btn-compartir" id="btnCompartir" data-titulo={`${m.nombre} · Feminist`} aria-label={nombre(t('scripts.compartirAria'))}>{t('scripts.compartir')}</button>
             <span class="fa-aviso" id="avisoCompartir" aria-live="polite"></span>
           </div>
+
+          {/* Redes sociales oficiales (solo mujeres de hoy): enlaces normales, sin incrustar nada; mismos estilos que en la portada (css/ficha.css) */}
+          {redes.length > 0 && (
+            <div class="fa-redes">
+              <p class="fa-redes-tit">{t('scripts.susRedes')}</p>
+              <ul class="fa-redes-lista">
+                {redes.map((r) => {
+                  const nombreRed = NOMBRE_RED[r.red] || r.red;
+                  return (
+                    <li><a class="fa-red" href={r.url} target="_blank" rel="noopener noreferrer" title={nombreRed} aria-label={nombre(t('scripts.redDe')).replace('{red}', nombreRed)}><span class="fa-red-icono" aria-hidden="true" style={`--icono: url(/img/redes/${r.red}.svg)`}></span></a></li>
+                  );
+                })}
+              </ul>
+              <p class="fa-redes-aviso">{t('scripts.salirWeb')}</p>
+            </div>
+          )}
 
           <img class="fa-rayas" src={RUTA_J + 'adornos/separador-rayas.png'} alt="" />
         </div>
@@ -107,7 +131,7 @@ const nombre = (s: string) => s.replace('{nombre}', m.nombre);
 
     <nav class="otras" aria-label={t('fichaPagina.navAria')}>
       <a href={`/${lang}/mujeres/${anterior.slug}/`} rel="prev">← {t('fichaPagina.anterior')}<span class="otra-nombre">{anterior.nombre}</span></a>
-      <a href={`/${lang}/#mujeres`} class="todas">{t('fichaPagina.todas')}</a>
+      <a href={`/${lang}/#${hoy ? 'mujeres-hoy' : 'mujeres'}`} class="todas">{t('fichaPagina.todas')}</a>
       <a href={`/${lang}/mujeres/${siguiente.slug}/`} rel="next">{t('fichaPagina.siguiente')} →<span class="otra-nombre">{siguiente.nombre}</span></a>
     </nav>
   </main>

@@ -34,6 +34,8 @@ nav.menu a { display: inline-block; padding: 10px 2px; text-decoration: none; fo
 section.bloque { padding-block: 52px; }
 .bloque .intro { max-width: 40rem; margin: 0 0 28px; }
 .pista { font-size: .95rem; margin: 0 0 8px; }
+/* Texto que no se ve pero sí leen los lectores de pantalla (p. ej. la pista de las cartas: en pantalla ya la explica el dedo animado; Mireia, 29-11-2026) */
+.solo-lector { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* ---------- Figura: dibujo de la mujer. Con efectos, la cabeza se mueve sobre el cuerpo ---------- */
 /* Cuadrado del 88% del ancho; se fuerza con padding porque aspect-ratio da altura 0 en un span absoluto */

@@ -5,7 +5,7 @@
   var F = window.F;
   var RUTA_J = '/images/juego/';
   // Nombres de las redes sociales (son marcas: no se traducen). Los iconos están en /img/redes/ (Simple Icons, CC0)
-  var NOMBRE_RED = { instagram: 'Instagram', tiktok: 'TikTok', x: 'X (Twitter)', youtube: 'YouTube', facebook: 'Facebook', bluesky: 'Bluesky', threads: 'Threads' };
+  var NOMBRE_RED = { instagram: 'Instagram', tiktok: 'TikTok', x: 'X (Twitter)', youtube: 'YouTube', facebook: 'Facebook', bluesky: 'Bluesky', threads: 'Threads', vimeo: 'Vimeo' };
   // Los textos de interfaz salen de src/i18n/ (sección «scripts») a través de F.t(), definido en comun.js
   var objetos = {};
   var abierta = null;

@@ -225,6 +225,7 @@
   },
   "fichaPagina": {
     "tituloPagina": "{nombre} · Dones de la història · Feminist",
+    "tituloPaginaHoy": "{nombre} · Dones d'avui · Feminist",
     "navAria": "Altres dones",
     "anterior": "Anterior",
     "siguiente": "Següent",
