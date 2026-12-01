@@ -1,0 +1,42 @@
+---
+// Selector de idioma (preparado para los 7 idiomas previstos; solo enseña los publicados, ver src/i18n/index.ts).
+// A la vista: el idioma de la página y SIEMPRE castellano y catalán (decisión de Mireia, 01-12-2026); el resto, en un desplegable.
+// Son enlaces a la misma página en otro idioma y se abren en la misma pestaña (excepción a la regla de «pestaña nueva»,
+// decidida por Mireia el 28-11-2026: cambiar de idioma no es abrir otra página).
+import { idiomas, nombreIdioma, etiquetaIdioma, usarTextos } from '../i18n';
+
+interface Props {
+  lang: string;
+  ruta?: string; // lo que va después de /idioma/ (vacío en la portada)
+}
+const { lang, ruta = '' } = Astro.props;
+const t = usarTextos(lang);
+const publicados: string[] = [...idiomas];
+// orden fijo ES, CA (que no bailen al cambiar entre ellos); otro idioma seleccionado va delante: [GL] [ES] [CA]
+const fijos = (lang === 'es' || lang === 'ca' ? ['es', 'ca'] : [lang, 'es', 'ca']).filter((l) => publicados.includes(l));
+const resto = publicados.filter((l) => !fijos.includes(l));
+---
+<nav class="idiomas" aria-label={t('cabecera.idioma')}>
+  {fijos.map((l) => (
+    <a href={`/${l}/${ruta}`} hreflang={etiquetaIdioma(l)} lang={etiquetaIdioma(l)} aria-label={nombreIdioma[l]} aria-current={l === lang ? 'page' : undefined}>{l.toUpperCase()}</a>
+  ))}
+  {resto.length > 0 && (
+    <details class="idiomas-mas">
+      <summary aria-label={t('cabecera.masIdiomas')}><span aria-hidden="true">+</span></summary>
+      <ul>
+        {resto.map((l) => (
+          <li><a href={`/${l}/${ruta}`} hreflang={etiquetaIdioma(l)} lang={etiquetaIdioma(l)}>{nombreIdioma[l]}</a></li>
+        ))}
+      </ul>
+    </details>
+  )}
+</nav>
+<script is:inline>
+  // el desplegable de idiomas se cierra al tocar fuera o con la tecla Escape
+  (function () {
+    var d = document.querySelector('.idiomas-mas');
+    if (!d) { return; }
+    document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) { d.open = false; } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
+  })();
+</script>

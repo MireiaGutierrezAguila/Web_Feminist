@@ -1,10 +1,10 @@
 ---
 // Cabecera de la portada: logo, botón de efectos y selector de idioma.
-// El selector son enlaces a la portada en cada idioma; se abren en la misma pestaña (excepción a la regla
-// de «pestaña nueva», decidida por Mireia el 28-11-2026: cambiar de idioma no es abrir otra página).
+// El selector de idioma está en SelectorIdioma.astro (enlaces a la portada en cada idioma, en la misma pestaña).
 // Entre el logo y los botones va el camino del aprendizaje (sistema de logros, CaminoNeuronas.astro).
-import { usarTextos, idiomas, nombreIdioma } from '../../i18n';
+import { usarTextos } from '../../i18n';
 import CaminoNeuronas from '../CaminoNeuronas.astro';
+import SelectorIdioma from '../SelectorIdioma.astro';
 interface Props {
   lang?: string;
 }
@@ -21,11 +21,7 @@ const t = usarTextos(lang);
       <CaminoNeuronas lang={lang} />
       <div class="controles">
         <button type="button" class="fx-btn" id="fxBtn">{t('cabecera.quitarEfectos')}</button>
-        <nav class="idiomas" aria-label={t('cabecera.idioma')}>
-          {idiomas.map((l) => (
-            <a href={`/${l}/`} hreflang={l} lang={l} aria-label={nombreIdioma[l]} aria-current={l === lang ? 'page' : undefined}>{l.toUpperCase()}</a>
-          ))}
-        </nav>
+        <SelectorIdioma lang={lang} />
       </div>
     </div>
   </header>

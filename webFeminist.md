@@ -23,7 +23,9 @@
 ## 3. Especificaciones generales
 - **Responsive**, pensada primero para móvil y uso táctil.
 - **Idiomas:** castellano, catalán e inglés.
-  - *Idea futura (Mireia, 2026-11-25):* añadir otras lenguas de España (gallego, valenciano, euskera). Ver decisiones pendientes.
+  - *Decisión (Mireia, 2026-12-01):* añadir **todas las lenguas oficiales de España**: gallego, euskera, valenciano (como variante del catalán) y aranés. Por fases: 1) preparar la web para muchos idiomas; 2) gallego y euskera; 3) valenciano y aranés. En cada lengua, primero la interfaz y después los datos. Las traducciones son de Claude y quedan pendientes de revisión (euskera y aranés, mejor con una persona que los hable). Lo que falte se muestra en castellano.
+  - *Selector de idioma:* desplegable. Fuera del desplegable se ven siempre el idioma seleccionado, castellano y catalán (decisión de Mireia). Un idioma no se ofrece hasta tener al menos la interfaz traducida.
+  - *Lenguaje:* toda la web se dirige a quien la lee en **femenino genérico**, como reivindicación (también en las traducciones); solo la actividad «¿Qué anuncios te salen?» usa lenguaje neutro.
 - **Sin cuentas ni servidor.** El progreso se guarda en el navegador.
 - **Fuentes visibles en todo el contenido.** Forma de mostrarlas: [POR DECIDIR — p. ej. botón "Fuentes" en cada ficha y actividad, y una página general de fuentes].
 - **Firma** en el pie de todas las páginas: "Diseñada, programada y probada por Mireia Gutiérrez".
@@ -116,7 +118,7 @@
 | Actividad | Descripción | Herramienta prevista |
 |---|---|---|
 | **Memory** | Juego de parejas o de relación: dibujo del personaje + nombre + foto de la mujer real. | JS / componente propio |
-| **Línea del tiempo** | Colocar tarjetas con años y hechos concretos (voto de la mujer en España, divorcio, lo mismo en otros países…). La línea ya incluye eventos guía (Revolución Francesa, guerras mundiales, grandes hitos históricos). Es larga y no cabe en pantalla: se desplaza de lado a lado. | SortableJS o dnd-kit + scroll horizontal |
+| **Línea del tiempo** | Colocar tarjetas con años y hechos concretos (voto de la mujer en España, divorcio, lo mismo en otros países…). La línea ya incluye eventos guía (Revolución Francesa, guerras mundiales, grandes hitos históricos). Es larga y no cabe en pantalla: se desplaza de lado a lado. *Vídeos (Mireia, 2026-12-01):* cada evento guía (isla) tiene un vídeo explicativo del canal de YouTube **Memorias de Pez**, que se ve dentro de su ventana de detalle y solo se carga al pulsar «Ver el vídeo» (con aviso de cookies). Al ampliar la isla aparece un símbolo de play. Logo del canal: pendiente de pedir permiso cuando la web esté acabada (de momento, un pez 🐡). | SortableJS o dnd-kit + scroll horizontal |
 | **La mujer en el mundo** | Globo terráqueo que se puede girar y que colorea los países según la opción elegida: ha tenido una mujer presidenta, la mujer puede votar, la mujer puede conducir, matrimonio infantil… Idea: deslizador de años para ver la evolución. | globe.gl + GeoJSON de países |
 | **¿De quién es la frase?** | Una cita y 2 o 3 tarjetas de mujeres (dibujo, nombre y mayor logro). Hay que arrastrar la tarjeta al hueco de respuesta y ver si se acierta. Ejemplo: "El feminismo es la idea radical de que las mujeres son personas" (se suele atribuir a Cheris Kramarae, pero es de Marie Shear, 1986 — verificar con fuente). | Misma librería de arrastre |
 | **Pancarta 8M** | Diseñar tu propia pancarta con frases a elegir, dibujos, colores… y descargarla como imagen. | Konva.js o Fabric.js |
@@ -154,6 +156,6 @@
 - [ ] Formato de la animación de la cabeza de cada mujer.
 - [ ] Cómo se muestran las fuentes (diseño).
 - [ ] Quién hace las traducciones al catalán y al inglés y cómo se revisan.
-- [ ] ¿Añadir más lenguas (valenciano, gallego, euskera)? Propuesta por fases: 1) cerrar es/ca/en y un selector de idioma preparado para N idiomas; 2) valenciano (variante del catalán, etiqueta `ca-valencia`) y gallego; 3) euskera solo con una persona que lo revise. Cada texto nuevo pasaría a 5–6 versiones pendientes de revisión, y el glosario del Ayuntamiento solo existe en castellano y catalán (en otros idiomas serían traducciones propias, indicándolo).
+- [x] ¿Añadir más lenguas? **Sí (2026-12-01):** gallego, euskera, valenciano y aranés (ver apartado 3). Pendiente dentro de esto: el glosario del Ayuntamiento solo existe en castellano y catalán; en otros idiomas sería traducción propia, indicándolo, y hay que comprobar que su aviso legal lo permite.
 - [ ] Fuentes de datos para el globo terráqueo y la brecha en cifras.
 - [ ] Orden de desarrollo de las actividades.

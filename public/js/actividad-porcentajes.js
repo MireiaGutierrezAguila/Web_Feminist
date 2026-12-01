@@ -45,7 +45,7 @@
   function $(id) { return document.getElementById(id); }
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   /* Dato con un campo por idioma ({ es, ca, en }): el del idioma de la página o, si falta o está sin traducir, el castellano */
-  function L(o) { if (!o) { return ''; } if (typeof o === 'string') { return o; } var v = o[LANG]; return (typeof v === 'string' && v && v.indexOf('PENDIENTE]') === -1) ? v : (o.es || ''); }
+  function L(o) { if (!o) { return ''; } if (typeof o === 'string') { return o; } return window.elegirIdioma(o) || ''; }   // idioma de la página, sus respaldos o el castellano (TextosScripts.astro)
   function fmtN(v) { return new Intl.NumberFormat(LANG === 'en' ? 'en-GB' : LANG + '-ES', { maximumFractionDigits: 2, useGrouping: 'always' }).format(v); }
   function fmt(v, uni) { if (v == null) return '—'; return fmtN(v) + '\u00A0' + uniTxt(uni); }   // espacio duro: el «%» (o la unidad) nunca queda solo en la línea de abajo (KAN-1 1.7)
   function mezclar(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }

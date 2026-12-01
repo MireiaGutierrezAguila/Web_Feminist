@@ -13,7 +13,7 @@
   /* Dato con un campo por idioma ({ es, ca, en }): el del idioma de la página o, si falta o está sin traducir, el castellano */
   function dato(o) {
     if (!o) { return ''; } if (typeof o === 'string') { return o; }
-    var v = o[LANG]; return (typeof v === 'string' && v && v.indexOf('PENDIENTE]') === -1) ? v : o.es;
+    return window.elegirIdioma(o);   // idioma de la página, sus respaldos o el castellano (TextosScripts.astro)
   }
   /* Actividades de la web: para añadir otra, basta su nombre en src/i18n/*.json (fuentesPagina.actividades) y que sus filas lleven donde.actividad con esa clave */
   var NOMBRES_ACT = TXT.actividades || {};
@@ -42,7 +42,7 @@
   /* País, tema y región del calendario están escritos en castellano; su nombre en ca/en viene de data/calendario-etiquetas.json.
      Si falta el archivo o la etiqueta, se enseña tal cual. El valor del filtro de región sigue siendo el castellano. */
   var ETQ = null;
-  function nombreEtq(grupo, valor) { var g = ETQ && ETQ[grupo], v = g && g[valor]; return (v && v[LANG]) || valor; }
+  function nombreEtq(grupo, valor) { var g = ETQ && ETQ[grupo], v = g && g[valor]; return (v && window.elegirIdioma(v)) || valor; }
   function nombreAct(clave) { return NOMBRES_ACT[clave] || clave; }
 
   /* ---------- Adaptadores: de cada archivo de datos a filas ---------- */
@@ -67,9 +67,13 @@
   }
   /* Ficha de cada mujer en el idioma de la página (m.ca / m.en), si existe */
   function enIdioma(m) {
-    var tr = LANG !== 'es' && m[LANG], r = {};
+    var r = {};
     Object.keys(m).forEach(function (k) { r[k] = m[k]; });
-    if (tr) { Object.keys(tr).forEach(function (k) { if (typeof tr[k] === 'string' && tr[k]) { r[k] = tr[k]; } }); }
+    // capas del castellano hacia el idioma de la página (p. ej. ca y después va): cada una tapa a la anterior
+    window.IDIOMAS.slice().reverse().forEach(function (l) {
+      var tr = l !== 'es' && m[l];
+      if (tr) { Object.keys(tr).forEach(function (k) { if (typeof tr[k] === 'string' && tr[k]) { r[k] = tr[k]; } }); }
+    });
     return r;
   }
   function deFichas(mujeres, fuentes) {

@@ -33,9 +33,7 @@
 .resultado .atribuida { color: var(--oro-claro); font-style: italic; }
 .resultado .btn { margin-top: 6px; }
 
-/* banda de encaje y rosas (img/opt/banda-encaje.webp); los extremos se difuminan porque la imagen está cortada */
-.banda { display: block; width: min(100%, 420px); height: auto; margin: 4px 0 14px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
-#pRonda h2::after, #pFinal h2::after { display: none; }   /* aquí el adorno del título es la banda de encaje */
+/* «Fin de la ronda» y «Resultado» llevan el adorno dorado normal de los títulos (actividad.css); la banda de encaje se quitó (Mireia, 01-12-2026) */
 .final { max-width: 70ch; }
 .puntos { font-family: var(--fuente-titulos); font-weight: 900; font-size: clamp(2rem, 9vw, 3rem); color: var(--oro-claro); line-height: 1.1; margin: 0 0 8px; }
 .repaso { margin: 14px 0 18px; padding: 0; list-style: none; display: grid; gap: 6px; }

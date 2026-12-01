@@ -6,6 +6,7 @@ import Firma from '../components/Firma.astro';
 import EnlaceAnuncios from '../components/EnlaceAnuncios.astro';
 import TextosScripts from '../components/TextosScripts.astro';
 import CaminoNeuronas from '../components/CaminoNeuronas.astro';
+import { etiquetaIdioma } from '../i18n';   // <html lang> con el código oficial (p. ej. valenciano = ca-valencia)
 
 interface Props {
   title: string;
@@ -16,7 +17,7 @@ interface Props {
 const { title, lang, secciones = [], description } = Astro.props;
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={etiquetaIdioma(lang)}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

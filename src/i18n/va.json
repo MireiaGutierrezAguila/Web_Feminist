@@ -1,0 +1,137 @@
+{
+  "_nota": "Textos de interfaz en valenciano (estándar de la AVL). Solo están los textos que cambian respecto al catalán (ca.json); el resto se toma del catalán (respaldo va → ca → es, ver src/i18n/index.ts). Adaptación de Claude (01-12-2026) a partir del catalán, pendiente de revisión: este/esta, seua, hui, eixir (ix, ixen), guardar, -ix (descobrix), subjuntivos en -e/-es, la web, camiseta, faena, un poc, pròxima…",
+  "hero": {
+    "intro": "Moltes de les grans dones de la història van romandre amagades per por de les represàlies. En esta web posarem llum a la foscor. Mou el ratolí o arrossega el dit per descobrir els noms amagats."
+  },
+  "calendario": {
+    "aria": "Calendari de hui"
+  },
+  "mujeresHoy": {
+    "titulo": "Dones de hui",
+    "carruselAria": "Carrusel de dones de hui"
+  },
+  "juego": {
+    "parrafo1": "A més de totes les activitats d'esta web, també et pots descarregar al mòbil <strong>FEMINIST</strong>, el videojoc.",
+    "parrafo3": "Però no patisques: quan et quedes sense forces, les grans dones de la història et donaran la seua energia i saviesa. Visita-les, descobrix les seues històries (científiques, artistes i líders que van canviar el món) i torna al camí amb més força.",
+    "qrTexto": "Estàs a l'ordinador? Escaneja el codi amb la càmera del mòbil i descarrega't el joc."
+  },
+  "glosario": {
+    "intro": "Paraules que convé conéixer, explicades per professionals. Toca'n una per veure'n el significat."
+  },
+  "informatica": {
+    "parrafo1": "Esta web i este joc els ha creat una dona, en un sector amb una clara majoria masculina. La Mireia va treballar anys com a mestra abans de passar-se a la programació. Quan va triar carrera, mai no va contemplar esta opció —ni ella ni les seues amigues—. Per què creus que ni tan sols se li va acudir?"
+  },
+  "pie": {
+    "conoceSuHistoria": "Coneix la seua història",
+    "refAntes": "Pots veure totes les referències de la web en",
+    "refEnlace": "esta pàgina",
+    "anuncios": "Per què hi ha anuncis en esta web?"
+  },
+  "scripts": {
+    "sinEfemeride": "Hui no tenim efemèride. Torna demà!",
+    "copiaEnlace": "Copia este enllaç: ",
+    "susRedes": "Les seues xarxes",
+    "salirWeb": "Enllaços als seus perfils oficials: s'obren fora d'esta web."
+  },
+  "glosarioPagina": {
+    "subtitulo": "Paraules que convé conéixer, explicades per professionals."
+  },
+  "fuentesPagina": {
+    "intro": "Aquí pots veure d'on ix cada dada de la web: el calendari, les fitxes de les dones, les imatges i les activitats. Cada dada porta la seua font.",
+    "avisoInterno": "Vista de treball: també es mostren les entrades parcials, sensibles i alternatives, amb el seu estat i les seues notes. Treu «?interno=1» de l'adreça per veure la vista pública.",
+    "actividadSinFuentes": "Les fonts d'esta activitat encara no estan en esta pàgina.",
+    "cap": "Fonts de cada dada de la web",
+    "hitoReferencia": "Fita de la història que servix de referència"
+  },
+  "fichaPagina": {
+    "tituloPaginaHoy": "{nombre} · Dones de hui · Feminist"
+  },
+  "actividadFrases": {
+    "subtitulo": "Llig la frase i endevina quina dona de la història la va dir.",
+    "fallo": "No era esta.",
+    "mensaje0": "Ara ja coneixes un poc millor estes dones.",
+    "mensaje2": "Increïble! Coneixes molt bé les veus d'estes dones."
+  },
+  "actividadTimeline": {
+    "sueltaEnCamino": "Solta el punter sobre el camí de la línia del temps.",
+    "punteroDe": "Punter: {t}. Prem Retorn per triar un any i utilitza les fletxes per moure'l.",
+    "finalMensaje": "El que importa no és encertar a la primera: cada fet que col·loques deixa la seua empremta a la línia del temps.",
+    "avisoVideo": "En reproduir-lo, YouTube pot guardar galetes en el teu navegador."
+  },
+  "actividadPorcentajes": {
+    "gancho": "Dades reals sobre dones i homes en diferents sectors. Fes girar la ruleta i descobrix com et toca respondre.",
+    "intro1": "A cada ronda ix una pregunta amb una dada real.",
+    "intro2": "Abans de respondre fas girar la ruleta, i la ruleta decidix <b>com</b> has de contestar. Al final de cada ronda veus la xifra real.",
+    "tuRespuesta": "La teua resposta: {t}",
+    "fallo": "No era esta",
+    "mec_contador_desc": "La xifra puja sense parar: prem ATURA en el número que cregues.",
+    "mec_pintar_desc": "Toca (o arrossega per sobre de) les persones que creus que complixen la dada.",
+    "mec_caraacara_desc": "Dues cartes cap per avall: toca la que cregues.",
+    "tuRespuestaRotulo": "LA TEUA RESPOSTA",
+    "pintaAyuda": "{de} persones. Pinta les que complixen la dada.",
+    "finMsg2": "Gens malament. A veure si la pròxima t'hi acostes encara més.",
+    "finMsg3": "Estes dades no són fàcils d'endevinar. T'han sorprès?",
+    "fuentesResumen": "Infografies d'on ixen les dades d'esta partida"
+  },
+  "actividadVinilos": {
+    "subtitulo": "Què et transmeten estes lletres?",
+    "intro1": "A vegades escoltem una cançó mil vegades i ni ens fixem en el que diu. La música sempre ha estat una manera d'explicar el que passa, de protestar o de fer-nos reflexionar.",
+    "intro2": "Llig les lletres de les cançons i pensa quin missatge transmeten.",
+    "avisoP1": "En esta secció hem donat prioritat al missatge de les cançons. No hem deixat fora cançons amb un missatge important perquè el seu vocabulari no siga el més adequat per a menors. Una paraulota pot acompanyar un missatge que reivindica la llibertat o un que normalitza la gelosia, el control o el menyspreu, i el que volem és aprendre a distingir-los.",
+    "malFragTapado": "🤬 Este fragment té paraules malsonants (estan tapades).",
+    "malFrag": "🤬 Este fragment té paraules malsonants.",
+    "taparDesc": "Ixen com ●●●●. Recomanat per jugar a classe.",
+    "temaPregunta_apoya": "Què defensa esta lletra?",
+    "matiz": "Mira-ho amb calma: esta lletra té matisos diferents dels que semblava.",
+    "finalMensaje": "El més important no són els encerts, sinó fixar-se en el missatge de les cançons que escoltem cada dia: qui decidix?, qui té cura de qui?, què es presenta com a amor?"
+  },
+  "actividadMapa": {
+    "infoBoton": "Com funciona esta activitat",
+    "sinDatosFicha": "No tenim dades d'este país.",
+    "verFuentesPais": "Veure les fonts d'este tema (s'obre en una pestanya nova)",
+    "mapaTit": "Mapamundi en projecció Equal Earth, amb els països a la seua mida real",
+    "leyendaVacia": "Aquí aniran apareixent els colors que vages descobrint.",
+    "fichaOculta": "Encara no saps què diu la seua llei: continua el joc!",
+    "fichaVacia": "Toca un país del mapa per veure aquí què diu la seua llei."
+  },
+  "actividadPancarta": {
+    "tituloPagina": "Crea la teua pancarta o camiseta · Feminist",
+    "titulo": "Crea la teua pancarta o camiseta",
+    "infoBoton": "Com funciona esta activitat",
+    "intro1": "Dissenya la teua pròpia pancarta de protesta o la teua camiseta feminista.",
+    "intro2": "Tria un model i el seu color, afig imatges i frases en l'ordre que vulgues, i descarrega el teu disseny per imprimir-lo.",
+    "botPropia": "Escriure la meua pròpia frase",
+    "popAyuda": "Toca la frase que t'agrade: s'afig al teu disseny i després en pots canviar la lletra, el color i la curvatura.",
+    "textoNuevo": "Escriu aquí la teua frase",
+    "descSinNada": "Afig una imatge o un text per poder descarregar.",
+    "dDisenoD": "Les teues imatges i textos amb fons transparent, per enviar-ho a imprimir.",
+    "dModeloD": "La pancarta o camiseta tal com la veus, amb fons transparent al voltant.",
+    "dGuardar": "Guardar la imatge",
+    "dVacio": "Afig primer alguna imatge o text per poder descarregar només el disseny.",
+    "dInfo": "PNG de {w} × {h} px ({kb} KB). Si no s'ha descarregat sol, toca «Guardar la imatge»."
+  },
+  "anunciosPagina": {
+    "descripcion": "Per què la web Feminist té publicitat, explicat per la seua autora, Mireia Gutiérrez.",
+    "p1": "Segurament t'hauràs fixat que esta web té anuncis. I et vull explicar per què: durant massa temps, a les dones se'ns ha demanat que fem les coses \"per amor a l'art\", per vocació o de manera altruista, donant per fet que el nostre temps i el nostre esforç no s'han de pagar.",
+    "p2": "Tot i que m'ha encantat crear este projecte i el seu objectiu principal no és fer-me rica, com a feminista tinc clar que la faena ben feta mereix ser remunerada. Posar publicitat aquí és una manera justa i honesta de sostenir este espai i de posar en valor les hores, la recerca i l'estima que hi ha al darrere.",
+    "p3": "Però no ens limitarem a posar anuncis i prou: la idea és convertir-los en una eina per desenvolupar una mirada crítica. Els analitzarem i ens preguntarem per què ens apareixen i quin missatge ens transmeten, tant a primera vista com allò que s'amaga al darrere. La publicitat forma part de la nostra societat i ignorar-la no servix de res; al contrari, cal evitar el consum per inèrcia, entendre què implica cada anunci i veure per què el que et ix a tu no és el mateix que li ix a una altra persona."
+  },
+  "actividadAnuncios": {
+    "tituloPagina": "Quins anuncis et ixen? · Feminist",
+    "titulo": "Quins anuncis et ixen?",
+    "subtitulo": "Compara els anuncis que li ixen a una altra persona amb els que et ixen a tu.",
+    "intro1": "Et convide a fer un exercici: intercanvia el mòbil amb una persona d'un altre gènere i poseu-vos tots dos en una xarxa social, qualsevol: Instagram, TikTok, X… Llisca durant uns minuts i fixa't en els anuncis i les publicacions que t'apareixen. Pensa quin tipus de productes et ixen i classifica'ls (per exemple: cura i bellesa, roba, lleure, videojocs…). Ara torna a agafar el teu mòbil i repetix el mateix exercici.",
+    "intro2": "Per apuntar els anuncis, tingues esta pàgina oberta en un ordinador o una tauleta. Si només tens el mòbil, apunta'ls en un paper i passa'ls aquí en acabar.",
+    "aviso2": "Només llisca: no obrigues els seus missatges ni les seues fotos.",
+    "guardar1": "Guardar els resultats del seu mòbil",
+    "guardar2": "Guardar els resultats del teu mòbil",
+    "esperaRonda": "Primer guarda els resultats del seu mòbil.",
+    "resNota": "Cada columna és el percentatge d'anuncis d'este mòbil que tenen este tema. Un anunci pot tenir diverses etiquetes, així que no sumen 100.",
+    "resMasEl": "Ix més al seu mòbil: {x}.",
+    "resMasTu": "Ix més al teu mòbil: {x}.",
+    "resGuardado": "Els teus resultats només es guarden en este navegador.",
+    "preg1": "Quines diferències veus entre els dos resultats? Creus que seguixen un patró?",
+    "preg2": "Què creus que sap l'algoritme de tu per decidir ensenyar-te just estos anuncis i no uns altres? Creus que el teu gènere influïx en la seua decisió?",
+    "preg3": "T'agradaria que t'isqueren altres anuncis? Quins?"
+  }
+}

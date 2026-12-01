@@ -9,7 +9,8 @@
   },
   "cabecera": {
     "quitarEfectos": "Turn off effects",
-    "idioma": "Language"
+    "idioma": "Language",
+    "masIdiomas": "More languages"
   },
   "hero": {
     "titulo": "Women who made history",
@@ -299,7 +300,10 @@
     "unos": "About",
     "colocado": "placed.",
     "efectosOn": "⏸ Stop effects",
-    "efectosOff": "▶ Turn on effects"
+    "efectosOff": "▶ Turn on effects",
+    "verVideo": "Watch the Memorias de Pez video",
+    "avisoVideo": "When you play it, YouTube may store cookies in your browser.",
+    "videoTit": "Memorias de Pez video: {t}"
   },
   "actividadPorcentajes": {
     "tituloPagina": "Guess the percentage · Feminist",

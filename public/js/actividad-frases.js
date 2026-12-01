@@ -14,7 +14,7 @@
   function $(id) { return document.getElementById(id); }
   function el(tg, c, x) { var e = document.createElement(tg); if (c) { e.className = c; } if (x !== undefined) { e.textContent = x; } return e; }
   /* Si falta la traducción (marcador pendiente) se usa el castellano */
-  function L(o) { var v = o && o[LANG]; return v && v.indexOf('[TRADUCCIÓN') !== 0 ? v : o.es; }
+  function L(o) { return window.elegirIdioma(o); }   // idioma de la página, sus respaldos o el castellano (TextosScripts.astro)
   function barajar(a) { var r = a.slice(), i, j, x; for (i = r.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); x = r[i]; r[i] = r[j]; r[j] = x; } return r; }
   function pintarAnios(a) { return '(' + a + ')'; }
 

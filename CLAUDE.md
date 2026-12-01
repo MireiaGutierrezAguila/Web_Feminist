@@ -72,7 +72,7 @@
 - **Sin servidor ni cuentas:** la web no pide ni guarda datos personales. El progreso (insignias) se guarda en el navegador (`localStorage`, siempre dentro de try/catch).
 - **Publicidad:** red de anuncios configurada para público infantil (no personalizados). Los anuncios solo se cargan tras aceptar el aviso de cookies. Huecos de tamaño fijo a los lados en escritorio; ninguno dentro de las actividades a pantalla completa. Ver `webFeminist.md` 5.8.
 - **Licencias para uso comercial:** como hay anuncios, no usar textos, datos ni imágenes con cláusula NC (no comercial).
-- **Idiomas:** castellano, catalán e inglés. Las traducciones que hagas tú se marcan como pendientes de revisión de Mireia.
+- **Idiomas:** las 7 lenguas de la web (decisión de Mireia, 2026-12-01): castellano, catalán, valenciano, gallego, euskera, aranés e inglés (rutas `/es/`, `/ca/`, `/va/`, `/gl/`, `/eu/`, `/oc/`, `/en/`; ver `src/i18n/index.ts`). Las traducciones que hagas tú se marcan como pendientes de revisión: el catalán (y el valenciano, que sale de él) lo revisa Mireia; el inglés lo revisas tú; gallego, euskera y aranés necesitan una persona que hable la lengua. Mantener el femenino genérico en todas (ver `webFeminist.md` 3).
 - **Accesibilidad:** textos alternativos en imágenes, contraste suficiente, se puede usar con teclado y se respeta `prefers-reduced-motion` en las animaciones.
 - **Rendimiento:** imágenes optimizadas (WebP/AVIF) y carga diferida. El globo y la pancarta se cargan solo al abrir su actividad.
 - **Pie de página:** en todas las páginas debe aparecer que la web está diseñada, programada y probada por Mireia Gutiérrez.

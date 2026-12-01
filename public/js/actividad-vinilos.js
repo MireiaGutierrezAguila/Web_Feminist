@@ -34,7 +34,7 @@
     finalMensaje: tt('finalMensaje'), otra: tt('otra')
   };
   /* Dato con un campo por idioma ({ es, ca, en }): el del idioma de la página o, si falta o está sin traducir, el castellano */
-  function L(o) { if (!o) { return ''; } if (typeof o === 'string') { return o; } var v = o[LANG]; return (typeof v === 'string' && v && v.indexOf('PENDIENTE]') === -1) ? v : (o.es || ''); }
+  function L(o) { if (!o) { return ''; } if (typeof o === 'string') { return o; } return window.elegirIdioma(o) || ''; }   // idioma de la página, sus respaldos o el castellano (TextosScripts.astro)
   var $ = function (id) { return document.getElementById(id); };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   /* efectos decorativos (giro de espirales, discos que giran, destellos): se pueden parar con el botón; se recuerda en el navegador */

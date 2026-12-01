@@ -1,7 +1,9 @@
 ---
 // Deja en la página el idioma (window.IDIOMA) y los textos que escriben los scripts de public/js/ (window.TXT).
 // «secciones» son las partes de src/i18n/*.json que necesita la página (por ejemplo ['scripts'] o ['glosarioPagina']).
-import { seccion } from '../i18n';
+// También deja window.IDIOMAS (orden en que se busca un dato que falte: p. ej. valenciano → catalán → castellano)
+// y window.elegirIdioma(o, campo), que usan los scripts para leer los datos con un campo por idioma.
+import { seccion, cadenaIdiomas } from '../i18n';
 interface Props {
   lang: string;
   secciones: string[];
@@ -10,5 +12,16 @@ const { lang, secciones } = Astro.props;
 const textos = Object.assign({}, ...secciones.map((s) => seccion(lang, s)));
 // Se escapa «<» para que ningún texto pueda cerrar la etiqueta <script> por error
 const json = JSON.stringify(textos).replace(/</g, '\\u003c');
+// Busca el primer texto válido siguiendo la cadena de idiomas; se salta los vacíos y los marcados como pendientes
+// («…PENDIENTE]», «[TRADUCCIÓN…»). Si ninguno sirve, el castellano. Con «campo», o[idioma][campo] (glosario).
+const ayudante = `window.elegirIdioma = function (o, campo) {
+  var cad = window.IDIOMAS;
+  for (var i = 0; i < cad.length; i++) {
+    var v = o[cad[i]];
+    if (campo !== undefined && v) { v = v[campo]; }
+    if (typeof v === 'string' && v && v.indexOf('PENDIENTE]') === -1 && v.indexOf('[TRADUCCIÓN') !== 0) { return v; }
+  }
+  return campo !== undefined ? (o.es && o.es[campo]) : o.es;
+};`;
 ---
-<script is:inline set:html={`window.IDIOMA = ${JSON.stringify(lang)}; window.TXT = ${json};`}></script>
+<script is:inline set:html={`window.IDIOMA = ${JSON.stringify(lang)}; window.IDIOMAS = ${JSON.stringify(cadenaIdiomas(lang))}; window.TXT = ${json};\n${ayudante}`}></script>

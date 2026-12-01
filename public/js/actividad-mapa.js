@@ -14,7 +14,7 @@
   function tt(clave, datos) { var s = T0[clave]; if (s === undefined) { return clave; } Object.keys(datos || {}).forEach(function (k) { s = s.split('{' + k + '}').join(datos[k]); }); return s; }
   /* Dato con un campo por idioma ({ es, ca, en }): el del idioma de la página o, si falta o está sin traducir, el castellano.
      Si un texto es solo una cadena (sin idiomas), se muestra tal cual. */
-  function L(o) { if (!o) { return ''; } if (typeof o === 'string') { return o; } var v = o[LANG]; return (typeof v === 'string' && v && v.indexOf('PENDIENTE]') === -1) ? v : (o.es || ''); }
+  function L(o) { if (!o) { return ''; } if (typeof o === 'string') { return o; } return window.elegirIdioma(o) || ''; }   // idioma de la página, sus respaldos o el castellano (TextosScripts.astro)
   var FUENTES_MAPA = '/' + LANG + '/fuentes/?tipo=actividad&actividad=mapa';   // página de referencias, ya filtrada por esta actividad
   /* elemento con el texto de una categoría y, delante, su emoticono en grande (si lo tiene) */
   function etiquetaCat(tag, clase, c) {

@@ -8,6 +8,7 @@
  "islas": [
   {
    "id": "industrial",
+   "video": { "youtube": "4bX_IOsUCks", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La Revolución Industrial",
     "ca": "La Revolució Industrial",
@@ -43,6 +44,7 @@
   },
   {
    "id": "francesa",
+   "video": { "youtube": "AYD609Lfn_I", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La Revolución Francesa",
     "ca": "La Revolució Francesa",
@@ -73,6 +75,7 @@
   },
   {
    "id": "primera-republica",
+   "video": { "youtube": "I0DO2BONxG0", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La Primera República española",
     "ca": "La Primera República espanyola",
@@ -81,7 +84,7 @@
    "inicio": 1873,
    "fin": 1874,
    "imagen": "img/opt/isla-primera-republica.webp",
-   "ratio": 0.755,
+   "ratio": 0.788,
    "fuentes": [
     {
      "nombre": "Congreso de los Diputados",
@@ -103,6 +106,7 @@
   },
   {
    "id": "primera-guerra-mundial",
+   "video": { "youtube": "P3BZGnkCn-M", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La Primera Guerra Mundial",
     "ca": "La Primera Guerra Mundial",
@@ -129,6 +133,7 @@
   },
   {
    "id": "segunda-republica",
+   "video": { "youtube": "OZirgERQ2qc", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La Segunda República española",
     "ca": "La Segona República espanyola",
@@ -159,6 +164,7 @@
   },
   {
    "id": "guerra-civil",
+   "video": { "youtube": "5Zwv43MUA7s", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La Guerra Civil española",
     "ca": "La Guerra Civil espanyola",
@@ -189,6 +195,7 @@
   },
   {
    "id": "franco",
+   "video": { "youtube": "i854h5ku1kM", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La dictadura de Franco",
     "ca": "La dictadura de Franco",
@@ -219,6 +226,7 @@
   },
   {
    "id": "segunda-guerra-mundial",
+   "video": { "youtube": "sRi0bCjnMFs", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La Segunda Guerra Mundial",
     "ca": "La Segona Guerra Mundial",
@@ -249,6 +257,7 @@
   },
   {
    "id": "apolo-11",
+   "video": { "youtube": "Gks-IZvkNfo", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La misión Apolo 11",
     "ca": "La missió Apol·lo 11",
@@ -279,6 +288,7 @@
   },
   {
    "id": "muro-berlin",
+   "video": { "youtube": "RRAS5tMrV4c", "canal": "Memorias de Pez" },
    "nombre": {
     "es": "La caída del Muro de Berlín",
     "ca": "La caiguda del Mur de Berlín",

@@ -24,6 +24,17 @@ header.top { padding-block: 14px 0; position: relative; z-index: 5; }
 /* En Astro el selector de idioma son enlaces: se centran y se ven igual que los botones */
 .idiomas a { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; box-sizing: border-box; }
 .idiomas a:not([aria-current="page"]):hover { background: rgba(201,162,75,.18); }
+/* Desplegable con el resto de idiomas (SelectorIdioma.astro): a la vista quedan el de la página, castellano y catalán */
+.idiomas-mas { position: relative; }
+.idiomas-mas summary { list-style: none; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 44px; min-height: 44px; border-radius: 10px; border: 2px solid var(--borde); color: var(--boton-texto); font: 700 .95rem var(--fuente-texto); cursor: pointer; }
+.idiomas-mas summary::-webkit-details-marker { display: none; }
+.idiomas-mas summary:hover, .idiomas-mas[open] summary { background: rgba(201,162,75,.18); }
+/* «+» = hay más idiomas (Mireia, 01-12-2026); al abrir gira y se convierte en «×» para cerrar */
+.idiomas-mas summary span { display: inline-block; font-size: 1.35rem; line-height: 1; transition: transform .2s; }
+.idiomas-mas[open] summary span { transform: rotate(45deg); }
+@media (prefers-reduced-motion: reduce) { .idiomas-mas summary span { transition: none; } }
+.idiomas-mas ul { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; min-width: 150px; margin: 0; padding: 6px; list-style: none; border: 2px solid var(--borde); border-radius: 12px; background: #17121f; box-shadow: 0 8px 20px rgba(0,0,0,.55); }
+.idiomas-mas li a { display: flex; justify-content: flex-start; width: 100%; border: 0; border-radius: 8px; font-weight: 600; white-space: nowrap; }
 nav.menu ul { display: flex; gap: 4px 20px; list-style: none; margin: 0; padding: 8px 0; overflow-x: auto; white-space: nowrap; }
 nav.menu a { display: inline-block; padding: 10px 2px; text-decoration: none; font-weight: 700; }
 

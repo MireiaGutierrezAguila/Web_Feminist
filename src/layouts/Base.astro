@@ -4,6 +4,7 @@
 // Paso 1a: los estilos y scripts se sirven tal cual desde public/ (copias de design-ejemplos/).
 import Pie from '../components/Pie.astro';
 import TextosScripts from '../components/TextosScripts.astro';
+import { etiquetaIdioma } from '../i18n';   // <html lang> con el código oficial (p. ej. valenciano = ca-valencia)
 
 interface Props {
   title: string;
@@ -12,7 +13,7 @@ interface Props {
 const { title, lang = 'es' } = Astro.props;
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={etiquetaIdioma(lang)}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

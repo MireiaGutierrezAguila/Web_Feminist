@@ -13,7 +13,7 @@
   }
   function $(id) { return document.getElementById(id); }
   function el(tg, c, x) { var e = document.createElement(tg); if (c) { e.className = c; } if (x !== undefined) { e.textContent = x; } return e; }
-  function L(o) { return (o && o[LANG]) || o.es; }
+  function L(o) { return window.elegirIdioma(o); }   // idioma de la página, sus respaldos o el castellano (TextosScripts.astro)
   /* Emoticono de una etiqueta, para encontrarla antes (idea de Mireia). Oculto al lector de pantalla: el nombre ya lo dice todo */
   function emoji(c) { var s = el('span', 'emoji', c.emoji || ''); s.setAttribute('aria-hidden', 'true'); return s; }
 

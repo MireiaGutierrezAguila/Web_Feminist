@@ -25,8 +25,7 @@
   // Dato con un campo por idioma ({ es, ca, en }): el del idioma de la página o, si falta o está sin traducir, el castellano
   F.dato = function (o) {
     if (!o) return '';
-    var v = o[F.lang];
-    return (typeof v === 'string' && v && v.indexOf('PENDIENTE]') === -1) ? v : o.es;
+    return window.elegirIdioma(o);   // idioma de la página, sus respaldos (p. ej. va → ca) o el castellano (TextosScripts.astro)
   };
 
   F.el = function (tag, clase, texto) {
@@ -170,10 +169,14 @@
     }).then(function (d) {
       // Cada ficha lleva su traducción en m.ca / m.en: si existe, sus textos sustituyen a los del castellano
       // (el castellano de Mireia no se toca: solo se elige qué versión enseñar)
+      // capas del castellano hacia el idioma de la página (p. ej. ca y después va): cada una tapa a la anterior
+      var capas = (window.IDIOMAS || [F.lang]).slice().reverse();
       d.forEach(function (m) {
-        var tr = m[F.lang];
-        if (F.lang === 'es' || !tr) return;
-        Object.keys(tr).forEach(function (k) { if (typeof tr[k] === 'string' && tr[k]) m[k] = tr[k]; });
+        capas.forEach(function (l) {
+          var tr = m[l];
+          if (l === 'es' || !tr) return;
+          Object.keys(tr).forEach(function (k) { if (typeof tr[k] === 'string' && tr[k]) m[k] = tr[k]; });
+        });
       });
       return d;
     });

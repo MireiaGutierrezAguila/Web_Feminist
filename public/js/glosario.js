@@ -17,7 +17,7 @@
   function $(id) { return document.getElementById(id); }
   function el(tg, c, x) { var e = document.createElement(tg); if (c) { e.className = c; } if (x !== undefined) { e.textContent = x; } return e; }
   /* Si falta la traducción (marcador pendiente) se usa el castellano */
-  function L(o, campo) { var v = o[LANG] && o[LANG][campo]; return v && v.indexOf('[TRADUCCIÓN') !== 0 ? v : o.es[campo]; }
+  function L(o, campo) { return window.elegirIdioma(o, campo); }   // idioma de la página, sus respaldos o el castellano (TextosScripts.astro)
   function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   /* La letra de cada palabra sale de la palabra en el idioma de la página («Techo de cristal» va en la T,
      «Sostre de vidre» en la S y «Glass ceiling» en la G) */
@@ -82,7 +82,7 @@
     var orden = d.terminos.slice().sort(function (x, y) { return L(x, 'termino').localeCompare(L(y, 'termino'), LANG); });
     orden.forEach(function (tm) { tm._letra = letraDe(tm); if (!porLetra[tm._letra]) { porLetra[tm._letra] = []; } porLetra[tm._letra].push(tm); });
     letras = Object.keys(porLetra).sort();
-    var c = $('creditoPie'), a = el('a', '', t('creditoEnlace')); a.href = d.fuente.url[LANG] || d.fuente.url.es; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', t('creditoEnlace') + t('nuevaPestana'));
+    var c = $('creditoPie'), a = el('a', '', t('creditoEnlace')); a.href = window.elegirIdioma(d.fuente.url); a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', t('creditoEnlace') + t('nuevaPestana'));
     c.appendChild(document.createTextNode(t('credito'))); c.appendChild(a);
     montarAbc(); hash();
     $('q').addEventListener('input', function () { buscar(this.value); });
