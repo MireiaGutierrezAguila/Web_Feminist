@@ -9,7 +9,8 @@
   },
   "cabecera": {
     "quitarEfectos": "Treure efectes",
-    "idioma": "Idioma"
+    "idioma": "Idioma",
+    "masIdiomas": "Més idiomes"
   },
   "hero": {
     "titulo": "Dones que van fer història",

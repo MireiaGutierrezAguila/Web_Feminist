@@ -23,7 +23,9 @@
 ## 3. Especificaciones generales
 - **Responsive**, pensada primero para móvil y uso táctil.
 - **Idiomas:** castellano, catalán e inglés.
-  - *Idea futura (Mireia, 2026-11-25):* añadir otras lenguas de España (gallego, valenciano, euskera). Ver decisiones pendientes.
+  - *Decisión (Mireia, 2026-12-01):* añadir **todas las lenguas oficiales de España**: gallego, euskera, valenciano (como variante del catalán) y aranés. Por fases: 1) preparar la web para muchos idiomas; 2) gallego y euskera; 3) valenciano y aranés. En cada lengua, primero la interfaz y después los datos. Las traducciones son de Claude y quedan pendientes de revisión (euskera y aranés, mejor con una persona que los hable). Lo que falte se muestra en castellano.
+  - *Selector de idioma:* desplegable. Fuera del desplegable se ven siempre el idioma seleccionado, castellano y catalán (decisión de Mireia). Un idioma no se ofrece hasta tener al menos la interfaz traducida.
+  - *Lenguaje:* toda la web se dirige a quien la lee en **femenino genérico**, como reivindicación (también en las traducciones); solo la actividad «¿Qué anuncios te salen?» usa lenguaje neutro.
 - **Sin cuentas ni servidor.** El progreso se guarda en el navegador.
 - **Fuentes visibles en todo el contenido.** Forma de mostrarlas: [POR DECIDIR — p. ej. botón "Fuentes" en cada ficha y actividad, y una página general de fuentes].
 - **Firma** en el pie de todas las páginas: "Diseñada, programada y probada por Mireia Gutiérrez".
@@ -154,6 +156,6 @@
 - [ ] Formato de la animación de la cabeza de cada mujer.
 - [ ] Cómo se muestran las fuentes (diseño).
 - [ ] Quién hace las traducciones al catalán y al inglés y cómo se revisan.
-- [ ] ¿Añadir más lenguas (valenciano, gallego, euskera)? Propuesta por fases: 1) cerrar es/ca/en y un selector de idioma preparado para N idiomas; 2) valenciano (variante del catalán, etiqueta `ca-valencia`) y gallego; 3) euskera solo con una persona que lo revise. Cada texto nuevo pasaría a 5–6 versiones pendientes de revisión, y el glosario del Ayuntamiento solo existe en castellano y catalán (en otros idiomas serían traducciones propias, indicándolo).
+- [x] ¿Añadir más lenguas? **Sí (2026-12-01):** gallego, euskera, valenciano y aranés (ver apartado 3). Pendiente dentro de esto: el glosario del Ayuntamiento solo existe en castellano y catalán; en otros idiomas sería traducción propia, indicándolo, y hay que comprobar que su aviso legal lo permite.
 - [ ] Fuentes de datos para el globo terráqueo y la brecha en cifras.
 - [ ] Orden de desarrollo de las actividades.

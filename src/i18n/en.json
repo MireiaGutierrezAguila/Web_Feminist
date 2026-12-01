@@ -9,7 +9,8 @@
   },
   "cabecera": {
     "quitarEfectos": "Turn off effects",
-    "idioma": "Language"
+    "idioma": "Language",
+    "masIdiomas": "More languages"
   },
   "hero": {
     "titulo": "Women who made history",

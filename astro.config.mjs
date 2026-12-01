@@ -1,6 +1,6 @@
 // Configuración de Astro para la web Feminist.
-// Los idiomas están en una sola lista para que añadir gallego, valenciano
-// o euskera más adelante sea solo añadir su código aquí y en src/i18n/.
+// Idiomas publicados: deben coincidir con «idiomas» de src/i18n/index.ts. Previstos (Mireia, 01-12-2026):
+// va (valenciano), gl (gallego), eu (euskera) y oc (aranés); se añaden aquí cuando su interfaz esté traducida.
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
