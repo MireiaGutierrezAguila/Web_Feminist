@@ -473,7 +473,7 @@
     $('contexto').hidden = true; clearTimeout(ctxT); cartasRonda = []; var cont = $('cartas'); cont.textContent = ''; cont.className = 'cartas'; $('ronda').textContent = TXT.resumen; $('resPin').textContent = ''; $('ayuda').textContent = ''; $('textoSel').textContent = '';
     var media = Math.round(puestos.reduce(function (t, p) { return t + p.diff; }, 0) / Math.max(1, puestos.length));
     cont.appendChild(el('p', 'final', TXT.finalTexto(puestos.length, media))); $('comp').textContent = TXT.finalMensaje;
-    if (window.FeministLogros) { window.FeministLogros.marcar('linea-del-tiempo'); }   // logros: actividad hecha (avanza la neurona)
+    if (window.FeministLogros) { window.FeministLogros.marcar('linea-del-tiempo', { origen: cont.lastChild }); }   // logros: actividad hecha (avanza la neurona)
     var acc = $('acc'); acc.textContent = ''; var o = el('button', 'btn primario', TXT.jugarOtra); o.type = 'button';
     o.addEventListener('click', function () { puestos = []; ronda = 0; iniciarRonda(); dibujar(); }); acc.appendChild(o);
   }

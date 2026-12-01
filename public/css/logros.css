@@ -21,8 +21,10 @@ header.cab:has(.btn-efectos) .logros-camino { margin-right: 180px; }
 .neurona-final { right: 0; top: -20%; transform: rotate(12deg); }   /* y un poco más arriba: la cabeza entera por encima de la línea */   /* esta, al revés (Mireia): así su cabeza también queda por encima de la línea */
 .neurona-inicio {
   left: calc(var(--pos) * (100% - var(--w-inicio) - var(--w-final) + var(--solape)));
-  transition: left 1.2s ease-in-out;
+  transition: left 1.6s cubic-bezier(.15, .75, .3, 1), filter .5s;   /* arranca rápido y frena suave: como un empujón */
 }
+/* al llegar el viento de polvo dorado, la neurona brilla un momento (clase que pone logros.js) */
+.logros-camino.empuje .neurona-inicio { filter: brightness(1.45) drop-shadow(0 0 6px #f3dc9a) drop-shadow(0 0 14px rgba(232, 206, 134, .7)); }
 /* En las subpáginas: fila con el logo y el camino */
 .cab-fila { display: flex; flex-wrap: wrap; align-items: center; }
 /* texto solo para el lector de pantalla */
@@ -42,4 +44,5 @@ header.cab:has(.btn-efectos) .logros-camino { margin-right: 180px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .neurona-inicio { transition: none; }
+  .logros-camino.empuje .neurona-inicio { filter: none; }
 }

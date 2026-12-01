@@ -346,7 +346,7 @@
     $('puntos').textContent = TXT.aciertos(a, cola.length) + (conTema.length ? ' · ' + TXT.aciertosTemas(tOk, conTema.length) : '');
     var c = $('cajaFinal'); c.textContent = ''; c.appendChild(el('p', '', TXT.finalMensaje));
     $('btnOtra').textContent = TXT.otra; pantalla('pFinal');
-    if (window.FeministLogros) { window.FeministLogros.marcar('vinilos'); }   // logros: actividad hecha (avanza la neurona)
+    if (window.FeministLogros) { window.FeministLogros.marcar('vinilos', { origen: $('puntos') }); }   // logros: actividad hecha (avanza la neurona)
   }
 
   /* ---------- Carga de datos ---------- */
