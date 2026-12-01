@@ -300,7 +300,10 @@
     "unos": "Uns",
     "colocado": "col·locat.",
     "efectosOn": "⏸ Aturar efectes",
-    "efectosOff": "▶ Activar efectes"
+    "efectosOff": "▶ Activar efectes",
+    "verVideo": "Veure el vídeo de Memorias de Pez",
+    "avisoVideo": "En reproduir-lo, YouTube pot desar galetes al teu navegador.",
+    "videoTit": "Vídeo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
     "tituloPagina": "Endevina el percentatge · Feminist",

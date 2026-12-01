@@ -322,7 +322,10 @@
     "unos": "Quauqui",
     "colocado": "plaçat.",
     "efectosOn": "⏸ Arturar efèctes",
-    "efectosOff": "▶ Activar efèctes"
+    "efectosOff": "▶ Activar efèctes",
+    "verVideo": "Veir eth vidèo de Memorias de Pez",
+    "avisoVideo": "En reprodusir-lo, YouTube pòt sauvar cookies en tòn navegador.",
+    "videoTit": "Vidèo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
     "tituloPagina": "Devina eth percentatge · Feminist",

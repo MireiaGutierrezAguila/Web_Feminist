@@ -322,7 +322,10 @@
     "unos": "Gutxi gorabehera",
     "colocado": "jarrita.",
     "efectosOn": "⏸ Gelditu efektuak",
-    "efectosOff": "▶ Aktibatu efektuak"
+    "efectosOff": "▶ Aktibatu efektuak",
+    "verVideo": "Ikusi Memorias de Pez-en bideoa",
+    "avisoVideo": "Erreproduzitzean, YouTubek cookieak gorde ditzake zure nabigatzailean.",
+    "videoTit": "Memorias de Pez-en bideoa: {t}"
   },
   "actividadPorcentajes": {
     "tituloPagina": "Asmatu ehunekoa · Feminist",

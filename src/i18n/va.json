@@ -55,7 +55,8 @@
   "actividadTimeline": {
     "sueltaEnCamino": "Solta el punter sobre el camí de la línia del temps.",
     "punteroDe": "Punter: {t}. Prem Retorn per triar un any i utilitza les fletxes per moure'l.",
-    "finalMensaje": "El que importa no és encertar a la primera: cada fet que col·loques deixa la seua empremta a la línia del temps."
+    "finalMensaje": "El que importa no és encertar a la primera: cada fet que col·loques deixa la seua empremta a la línia del temps.",
+    "avisoVideo": "En reproduir-lo, YouTube pot guardar galetes en el teu navegador."
   },
   "actividadPorcentajes": {
     "gancho": "Dades reals sobre dones i homes en diferents sectors. Fes girar la ruleta i descobrix com et toca respondre.",

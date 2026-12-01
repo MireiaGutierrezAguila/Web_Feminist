@@ -299,7 +299,10 @@
     "unos": "Unos",
     "colocado": "colocado.",
     "efectosOn": "⏸ Parar efectos",
-    "efectosOff": "▶ Activar efectos"
+    "efectosOff": "▶ Activar efectos",
+    "verVideo": "Ver el vídeo de Memorias de Pez",
+    "avisoVideo": "Al reproducirlo, YouTube puede guardar cookies en tu navegador.",
+    "videoTit": "Vídeo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
     "tituloPagina": "Adivina el porcentaje · Feminist",

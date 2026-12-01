@@ -19,6 +19,7 @@
     punteroDe: function (t) { return tt('punteroDe', { t: t }); },
     resumen: tt('resumen'), finalTexto: function (n, m) { return tt('finalTexto', { n: n, anios: anios1(m) }); },
     finalMensaje: tt('finalMensaje'),
+    verVideo: tt('verVideo'), avisoVideo: tt('avisoVideo'), videoTit: function (t) { return tt('videoTit', { t: t }); },
     anio: function (a) { return '≈ ' + a; },
     anios: function (a, b) { return a === b ? String(a) : a + ' – ' + b; }, aproxima: tt('aproxima'),
     cerrar: tt('cerrar'), unos: tt('unos'), colocado: tt('colocado'),
@@ -170,6 +171,10 @@
     var img = el('img'); img.src = ruta(isl.imagen); img.alt = ''; img.style.width = it.w + 'px'; img.style.margin = '0 auto'; img.width = Math.round(it.w); img.height = Math.round(it.h); img.decoding = 'async';
     var nom = el('span', 'nombre', L(isl.nombre)), an = el('span', 'anios', (isl.id === 'industrial' ? TXT.aproxima : '') + TXT.anios(isl.inicio, isl.fin));
     b.appendChild(img);
+    /* isla con vídeo: símbolo de play en el centro de la imagen, que solo se ve al ampliarse (ratón o teclado; Mireia, 01-12-2026) */
+    if (isl.video && isl.video.youtube) {
+      var play = el('span', 'play'); play.setAttribute('aria-hidden', 'true'); play.style.top = Math.round(it.h / 2) + 'px'; b.appendChild(play);
+    }
     if (serp) { var ley = el('span', 'leyenda'); ley.appendChild(nom); ley.appendChild(an); b.appendChild(ley); } else { b.appendChild(nom); b.appendChild(an); }
     b.setAttribute('aria-label', L(isl.nombre) + ', ' + TXT.anios(isl.inicio, isl.fin));
     b.addEventListener('click', function (ev) { ev.stopPropagation(); abrirInfo(isl); });
@@ -208,8 +213,31 @@
     $('infoImg').src = ruta(isl.imagen); $('infoTitulo').textContent = L(isl.nombre); $('infoAnios').textContent = TXT.anios(isl.inicio, isl.fin);
     $('infoNota').textContent = isl.descripcion ? L(isl.descripcion) : '';   /* solo texto pensado para el público; la «nota» de los datos es interna */
     $('infoNota').hidden = !isl.descripcion; $('infoNota').style.textAlign = 'center'; $('infoFrase').textContent = isl.frase ? L(isl.frase) : ''; $('infoFrase').hidden = !isl.frase;
+    prepararVideo(isl);
     $('info').showModal();
   }
+  /* Vídeo de la isla (canal de YouTube «Memorias de Pez», idea de Mireia 01-12-2026). Hasta que se pulsa el botón no se
+     carga nada de YouTube (ni la miniatura): así no se conecta con YouTube ni guarda cookies sin que la persona lo pida.
+     Se usa youtube-nocookie.com y rel=0 (al acabar, solo sugiere vídeos del mismo canal). Pez provisional: emoticono 🐡,
+     hasta tener permiso para usar el logo del canal. */
+  function prepararVideo(isl) {
+    var caja = $('infoVideo'); caja.textContent = ''; $('info').classList.remove('con-video');
+    var v = isl.video; caja.hidden = !(v && v.youtube); if (caja.hidden) { return; }
+    var b = el('button', 'btn-video'); b.type = 'button';
+    var pez = el('span', 'pez', '🐡'); pez.setAttribute('aria-hidden', 'true'); b.appendChild(pez); b.appendChild(el('span', '', TXT.verVideo));
+    caja.appendChild(b); caja.appendChild(el('p', 'aviso-video', TXT.avisoVideo));
+    b.addEventListener('click', function () {
+      var marco = el('div', 'marco-video'), f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v.youtube) + '?autoplay=1&rel=0';
+      f.title = TXT.videoTit(L(isl.nombre)); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      marco.appendChild(f); caja.textContent = ''; caja.appendChild(marco);
+      $('info').classList.add('con-video');   /* la imagen de la isla se esconde para que el vídeo quepa sin bajar */
+      $('infoCerrar').focus();   /* no en el vídeo: dentro del reproductor, Escape ya no cerraría la ventana (se llega con Mayús+Tab) */
+    });
+  }
+  /* al cerrar la ventana se quita el vídeo (si no, seguiría sonando) */
+  $('info').addEventListener('close', function () { $('infoVideo').textContent = ''; $('info').classList.remove('con-video'); });
   $('infoCerrar').addEventListener('click', function () { $('info').close(); });
   $('info').addEventListener('click', function (ev) { if (ev.target === $('info')) { $('info').close(); } });
 
