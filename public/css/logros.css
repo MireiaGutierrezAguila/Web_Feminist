@@ -1,0 +1,77 @@
+/* Camino del aprendizaje (src/components/CaminoNeuronas.astro): línea dorada con la neurona que avanza y la del final.
+   --pos va de 0 (ninguna actividad hecha) a 1 (todas): la pone logros.js.
+   Las dos imágenes tienen la misma altura (--alto); su ancho sale de su proporción (303×220 y 282×220). */
+.logros-camino {
+  --alto: 50px; --pos: 0;   /* Mireia: a 72 px se veían demasiado grandes */
+  --w-inicio: calc(var(--alto) * 1.377); --w-final: calc(var(--alto) * 1.282);
+  --solape: calc(var(--alto) * .12);   /* al final la cola de la primera se mete un poco entre las ramitas de la segunda */
+  position: relative; flex: 1 1 260px; min-width: 200px; height: var(--alto); margin: -2px 12px;
+}
+/* actividades con el botón «Parar efectos» arriba a la derecha (línea del tiempo, mapa, porcentajes, vinilos): el camino acaba antes */
+header.cab:has(.btn-efectos) .logros-camino { margin-right: 180px; }
+/* la línea: de la primera neurona hasta las ramitas de la segunda, a la altura de la cola (62 % del dibujo) */
+.logros-linea {
+  position: absolute; top: 62%; left: calc(var(--alto) * .5); right: 0; height: 2px;   /* sigue hasta el final: la segunda neurona queda sobre la línea (Mireia) */
+  border-radius: 2px; background: linear-gradient(90deg, rgba(232, 206, 134, .25), #E8CE86 40%, #C9A24B);
+  box-shadow: 0 0 6px rgba(232, 206, 134, .55);
+}
+/* la primera, un poco girada en sentido contrario a las agujas del reloj (Mireia): la cabeza queda por encima de la línea
+   y la cola la cruza */
+.neurona { position: absolute; top: 0; height: 100%; width: auto; pointer-events: none; user-select: none; transform: rotate(-12deg); }
+.neurona-final { right: 0; top: -20%; transform: rotate(12deg); }   /* y un poco más arriba: la cabeza entera por encima de la línea */   /* esta, al revés (Mireia): así su cabeza también queda por encima de la línea */
+.neurona-inicio {
+  left: calc(var(--pos) * (100% - var(--w-inicio) - var(--w-final) + var(--solape)));
+  transition: left 1.6s cubic-bezier(.15, .75, .3, 1), filter .5s;   /* arranca rápido y frena suave: como un empujón */
+}
+/* al llegar el viento de polvo dorado, la neurona brilla un momento (clase que pone logros.js) */
+.logros-camino.empuje .neurona-inicio { filter: brightness(1.45) drop-shadow(0 0 6px #f3dc9a) drop-shadow(0 0 14px rgba(232, 206, 134, .7)); }
+/* En las subpáginas: fila con el logo y el camino */
+.cab-fila { display: flex; flex-wrap: wrap; align-items: center; }
+/* texto solo para el lector de pantalla */
+.logros-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- Sinapsis: todas las actividades hechas ---------- */
+/* para siempre: las dos neuronas y la línea con un brillo suave */
+.logros-camino.completo .neurona { filter: drop-shadow(0 0 4px rgba(243, 220, 154, .8)); }
+.logros-camino.completo .logros-linea { box-shadow: 0 0 10px rgba(243, 220, 154, .85); }
+/* el momento de la sinapsis (clase que pone logros.js unos 2 s): las dos laten de luz y la línea se enciende */
+.logros-camino.sinapsis .neurona { animation: logros-latido .55s ease-in-out 4; }
+.logros-camino.sinapsis .logros-linea { animation: logros-linea 2.2s ease-out; }
+@keyframes logros-latido {
+  0%, 100% { filter: brightness(1.1) drop-shadow(0 0 4px #f3dc9a); }
+  50% { filter: brightness(2) drop-shadow(0 0 10px #fff3c4) drop-shadow(0 0 22px rgba(232, 206, 134, .9)); }
+}
+@keyframes logros-linea {
+  30% { background: #fff3c4; box-shadow: 0 0 16px #fff3c4, 0 0 30px rgba(232, 206, 134, .9); }
+}
+
+/* Cartel final (un <dialog> que crea logros.js), con las dos neuronas unidas */
+.logros-cartel { width: min(440px, calc(100% - 32px)); padding: 22px 24px 24px; border: 1px solid rgba(232, 206, 134, .6); border-radius: 16px;
+  background: radial-gradient(circle at 50% 0%, #2a2033, #141016 70%); color: #f5f0e6; text-align: center; box-shadow: 0 0 40px rgba(232, 206, 134, .35); }
+.logros-cartel::backdrop { background: rgba(0, 0, 0, .65); }
+.logros-cartel-neuronas { display: flex; justify-content: center; align-items: center; height: 96px; }
+.logros-cartel-neuronas img { height: 78px; width: auto; filter: brightness(1.2) drop-shadow(0 0 8px #f3dc9a); transform: rotate(-12deg); }
+.logros-cartel-neuronas img + img { margin-left: -26px; transform: rotate(12deg) translateY(-12px); }
+.logros-cartel-tit { margin: 8px 0 8px; font-family: var(--fuente-nombres, "Cinzel", Georgia, serif); font-weight: 700; font-size: 1.6rem; color: #E8CE86; }
+.logros-cartel p { line-height: 1.5; }
+.logros-cartel p:not(.logros-cartel-tit) { margin: 0 0 18px; }
+.logros-cartel button { font: inherit; font-weight: 700; min-height: 44px; padding: 8px 26px; border-radius: 999px; border: 2px solid #C9A24B; background: #C9A24B; color: #2b1805; cursor: pointer; }
+.logros-cartel button:hover { filter: brightness(1.12); }
+
+/* Medalla de las tarjetas de actividades de la portada: solo se ve si la actividad está hecha.
+   PROVISIONAL (círculo dorado con estrella) hasta tener el dibujo de medalla de Mireia. */
+.act-tarjeta .medalla { display: none; position: absolute; bottom: 8px; right: 8px;   /* abajo: arriba tapaba el título */ z-index: 2; width: 44px; height: 44px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f6e2a4, #C9A24B 60%, #8a6a24); border: 2px solid #f3dc9a; box-shadow: 0 3px 10px rgba(0, 0, 0, .55); }
+.act-tarjeta .medalla::after { content: "★"; position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-size: 22px; color: #3a2608; }
+.act-tarjeta.hecha .medalla { display: block; }
+
+/* Pantallas estrechas: no cabe al lado del logo → debajo, a todo el ancho y más fino */
+@media (max-width: 760px) {
+  .logros-camino, header.cab:has(.btn-efectos) .logros-camino { --alto: 36px; order: 3; flex-basis: 100%; margin: 6px 0 0; }
+  header.cab:has(.btn-efectos) .logros-camino { margin-top: 30px; }   /* por debajo del botón «Parar efectos» */
+}
+@media (prefers-reduced-motion: reduce) {
+  .neurona-inicio { transition: none; }
+  .logros-camino.empuje .neurona-inicio { filter: none; }
+  .logros-camino.sinapsis .neurona, .logros-camino.sinapsis .logros-linea { animation: none; }
+}

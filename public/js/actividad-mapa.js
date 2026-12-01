@@ -326,6 +326,8 @@
       var resto = est.orden[est.orden.length - 1]; j.appendChild(el('p', '', L(J.finalFrase).replace('{texto}', L(categoriaDe(resto).texto))));
       if (est.ultimo) { j.appendChild(el('p', 'j-fb', TXT.resumenJuego(est.aciertos, nPreguntas()))); }
       var otra = el('button', 'btn', TXT.jugarOtra); otra.type = 'button'; otra.addEventListener('click', empezarJuego); ac.appendChild(otra);
+      // logros: basta con terminar el juego de un tema (Mireia); el viento dorado sale del resumen
+      if (window.FeministLogros) { window.FeministLogros.marcar('mapa', { origen: j.lastChild }); }
     } else {   // se saltó el juego: el mapa completo y la opción de jugar
       var ju = el('button', 'btn', TXT.jugar); ju.type = 'button'; ju.addEventListener('click', empezarJuego); ac.appendChild(ju);
     }

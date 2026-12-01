@@ -101,6 +101,7 @@
       li.appendChild(el('span', '', '«' + L(h.frase.texto) + '» — ' + mujeres[h.frase.mujer].nombre)); ul.appendChild(li);
     });
     mostrar('pFinal');
+    if (window.FeministLogros) { window.FeministLogros.marcar('frases', { origen: $('fPuntos') }); }   // logros: actividad hecha (avanza la neurona)
   }
 
   $('btnSeguir').addEventListener('click', siguienteRonda); $('btnEmpezar').addEventListener('click', empezar); $('btnOtra').addEventListener('click', empezar);

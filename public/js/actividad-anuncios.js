@@ -233,6 +233,7 @@
 
     verPantalla('pResultados');
     $('hRes').focus({ preventScroll: true });
+    if (window.FeministLogros) { window.FeministLogros.marcar('anuncios', { origen: $('resGraf') }); }   // logros: actividad hecha (avanza la neurona)
   }
 
   /* ---------- «Descargar gráfico»: se vuelve a dibujar el gráfico en un lienzo (canvas) y se guarda como PNG ---------- */

@@ -1,0 +1,28 @@
+---
+// Camino del aprendizaje (sistema de logros, idea y dibujos de Mireia, 01-12-2026): una línea dorada en la cabecera
+// con una neurona al principio, que avanza un trozo cada vez que se termina una actividad, y otra al final.
+// Cuando se han hecho todas, la cola (axón) de la primera llega a las ramitas (dendritas) de la segunda: una sinapsis.
+// Las dos neuronas son distintas a propósito (Mireia) y miran hacia el mismo lado, como en una sinapsis de verdad.
+// Qué actividades cuentan: las de la portada (src/data/portada.json), así si se añade una el camino se reparte solo.
+// Lo hecho se guarda solo en el navegador (public/js/logros.js), que también sopla el viento dorado y hace la sinapsis.
+import portada from '../data/portada.json';
+import { usarTextos } from '../i18n';
+
+interface Props {
+  lang: string;
+}
+const { lang } = Astro.props;
+const t = usarTextos(lang);
+const actividades = portada.actividades.map((a) => a.ruta);
+---
+<link rel="stylesheet" href="/css/logros.css" />
+<!-- data-fin-*: textos del cartel de la sinapsis (cuando se han hecho todas); texto de Mireia (01-12-2026) -->
+<div class="logros-camino" data-actividades={JSON.stringify(actividades)} data-plantilla={t('logros.progreso')}
+  data-fin-tit={t('logros.finTit')} data-fin-texto={t('logros.finTexto')} data-fin-boton={t('logros.finBoton')}>
+  <span class="logros-linea" aria-hidden="true"></span>
+  <img class="neurona neurona-final" src="/img/opt/neurona-final.webp" alt="" width="282" height="220" />
+  <img class="neurona neurona-inicio" src="/img/opt/neurona-inicio.webp" alt="" width="303" height="220" />
+  <!-- texto para el lector de pantalla; lo rellena logros.js con lo guardado en el navegador -->
+  <span class="logros-txt">{t('logros.progreso').replace('{n}', '0').replace('{t}', String(actividades.length))}</span>
+</div>
+<script is:inline src="/js/logros.js"></script>

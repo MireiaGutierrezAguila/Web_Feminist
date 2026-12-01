@@ -5,6 +5,7 @@
 import Firma from '../components/Firma.astro';
 import EnlaceAnuncios from '../components/EnlaceAnuncios.astro';
 import TextosScripts from '../components/TextosScripts.astro';
+import CaminoNeuronas from '../components/CaminoNeuronas.astro';
 
 interface Props {
   title: string;
@@ -32,7 +33,11 @@ const { title, lang, secciones = [], description } = Astro.props;
   <body>
     <div class="fondo-esp" aria-hidden="true"><svg class="esp e1" id="esp1" viewBox="-400 -400 800 800"></svg><svg class="esp e2" id="esp2" viewBox="-400 -400 800 800"></svg><svg class="esp e3" id="esp3" viewBox="-400 -400 800 800"></svg></div>
     <header class="cab"><div class="envoltorio">
-      <a class="logo" href={`/${lang}/`}>♀ Feminist</a>
+      <!-- logo y, a su derecha, el camino del aprendizaje (sistema de logros); en pantallas estrechas el camino baja -->
+      <div class="cab-fila">
+        <a class="logo" href={`/${lang}/`}>♀ Feminist</a>
+        <CaminoNeuronas lang={lang} />
+      </div>
       <slot name="cabecera" />
     </div></header>
 

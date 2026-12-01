@@ -325,6 +325,7 @@
   /* ---------- Final ---------- */
   function final() {
     $('pJuego').hidden = true; $('pFinal').hidden = false;
+    if (window.FeministLogros) { window.FeministLogros.marcar('porcentajes', { origen: $('fPuntos') }); }   // logros: actividad hecha (avanza la neurona)
     var max = seq.length * 100, pct = puntos / max;
     $('fPuntos').textContent = fmtN(puntos) + ' / ' + fmtN(max); $('fMensaje').textContent = TXT.finMsgs[pct >= .75 ? 0 : pct >= .45 ? 1 : 2];
     var ul = $('fLista'); ul.textContent = '';

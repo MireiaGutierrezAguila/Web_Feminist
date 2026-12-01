@@ -1,5 +1,6 @@
 ---
 // Actividades: tarjetas cuadradas con la imagen de Mireia; los datos están en src/data/portada.json.
+// Cada tarjeta lleva una medalla que se enseña cuando la actividad está hecha (sistema de logros, public/js/logros.js).
 import datos from '../../data/portada.json';
 import { usarTextos, enIdioma } from '../../i18n';
 interface Props {
@@ -14,7 +15,8 @@ const nueva = t('comun.pestanaNueva');
   <p class="intro">{t('actividades.intro')}</p>
   <ul class="act-tarjetas">
     {datos.actividades.map((a) => (
-      <li><a class="act-tarjeta" style={`--tinta: ${a.tinta}`} href={`/${lang}/actividades/${a.ruta}/`} target="_blank" rel="noopener" aria-label={`${enIdioma(a.titulo, lang)} ${nueva}`}><img src={`/img/opt/actividades/${a.imagen}.webp`} alt="" width="800" height="800" loading="lazy"><span>{enIdioma(a.titulo, lang)}</span></a></li>
+      <li><a class="act-tarjeta" style={`--tinta: ${a.tinta}`} href={`/${lang}/actividades/${a.ruta}/`} target="_blank" rel="noopener" aria-label={`${enIdioma(a.titulo, lang)} ${nueva}`}
+        data-logro={a.ruta} data-etiqueta={`${enIdioma(a.titulo, lang)} ${nueva}`} data-hecha={t('logros.hecha')}><img src={`/img/opt/actividades/${a.imagen}.webp`} alt="" width="800" height="800" loading="lazy"><span>{enIdioma(a.titulo, lang)}</span><i class="medalla" aria-hidden="true"></i></a></li>
     ))}
   </ul>
 </section>

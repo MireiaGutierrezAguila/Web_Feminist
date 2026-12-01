@@ -627,5 +627,12 @@
     "tema": "Tema",
     "descargarGrafico": "Descargar gráfico",
     "archivoGrafico": "anuncios-resultados"
+  },
+  "logros": {
+    "progreso": "Camino del aprendizaje: {n} de {t} actividades hechas.",
+    "hecha": "actividad hecha",
+    "finTit": "¡Sinapsis completada!",
+    "finTexto": "Lo has logrado. Has terminado todas las actividades y ahora tienes más herramientas y una mirada más crítica para analizar el mundo que nos rodea y así poder pensar y decidir por ti misma.",
+    "finBoton": "¡Genial!"
   }
 }

@@ -628,5 +628,12 @@
     "tema": "Topic",
     "descargarGrafico": "Download chart",
     "archivoGrafico": "ads-results"
+  },
+  "logros": {
+    "progreso": "Learning path: {n} of {t} activities done.",
+    "hecha": "activity done",
+    "finTit": "Synapse complete!",
+    "finTexto": "You did it. You've finished all the activities and now you have more tools and a more critical eye to analyse the world around us, so you can think and decide for yourself.",
+    "finBoton": "Great!"
   }
 }
