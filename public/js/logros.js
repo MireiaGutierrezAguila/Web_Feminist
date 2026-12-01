@@ -4,8 +4,9 @@
      localStorage «feminist-logros» = { hechas: ['anuncios', …], pendientes: ['pancarta', …] }
      · hechas: actividades terminadas (cada una cuenta una sola vez; los puntos no cambian cuánto se avanza).
      · pendientes: hechas cuyo viento todavía no se ha visto; se sopla al volver a la portada (la pancarta cuenta con solo entrar).
+     · sinapsis: true cuando ya se ha visto la sinapsis final con su cartel (sale una sola vez).
    Cada actividad, al terminar, llama a window.FeministLogros.marcar('su-ruta', { origen: elementoDeLosPuntos }).
-   Pendiente: la sinapsis final con su cartel (paso 4). */
+   Cuando están todas hechas: sinapsis (chispazo y latido de luz) y un cartel final. */
 (function () {
   'use strict';
   var CLAVE = 'feminist-logros';
@@ -58,6 +59,7 @@
       c.classList.remove('empuje'); void c.offsetWidth; c.classList.add('empuje');
       setTimeout(function () { c.classList.remove('empuje'); }, 1600);
     });
+    comprobarSinapsis();   // si era la última, llega la sinapsis
   }
 
   /* ================= Viento de polvo dorado («como en Colores en el viento», Mireia) =================
@@ -116,20 +118,46 @@
 
   var COLORES = ['255,243,196', '243,220,154', '232,206,134', '201,162,75', '255,255,255'];
 
-  function soplar(origen, destino, alLlegar) {
+  /* Lienzo transparente encima de toda la pantalla (no se puede tocar; se quita al acabar) */
+  function crearLienzo() {
     var lienzo = document.createElement('canvas'), ctx = lienzo.getContext('2d'), dpr = Math.min(2, window.devicePixelRatio || 1);
     lienzo.setAttribute('aria-hidden', 'true');
     lienzo.style.cssText = 'position:fixed;left:0;top:0;width:' + innerWidth + 'px;height:' + innerHeight + 'px;pointer-events:none;z-index:9999';
     lienzo.width = innerWidth * dpr; lienzo.height = innerHeight * dpr; ctx.scale(dpr, dpr);
     document.body.appendChild(lienzo);
+    return { lienzo: lienzo, ctx: ctx };
+  }
+  function particula(parts, x, y, vx, vy, vida, tam) {
+    parts.push({ x: x, y: y, vx: vx, vy: vy, edad: 0, vida: vida, tam: tam, col: COLORES[Math.floor(Math.random() * COLORES.length)], fase: Math.random() * 6.3, chispa: Math.random() < .06 });
+  }
+  /* Mueve y dibuja las partículas; devuelve las que siguen vivas */
+  function dibujarPolvo(ctx, parts, dt) {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    ctx.globalCompositeOperation = 'lighter';
+    parts = parts.filter(function (p) { return p.edad < p.vida; });
+    parts.forEach(function (p) {
+      p.edad += dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= .985; p.vy *= .985;
+      var vida = 1 - p.edad / p.vida, brillo = Math.max(0, vida * (.65 + .35 * Math.sin(p.edad * .03 + p.fase)));
+      // halo suave y punto brillante
+      ctx.fillStyle = 'rgba(' + p.col + ',' + (brillo * .16).toFixed(3) + ')';
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.tam * 3.2, 0, 6.283); ctx.fill();
+      ctx.fillStyle = 'rgba(' + p.col + ',' + brillo.toFixed(3) + ')';
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.tam, 0, 6.283); ctx.fill();
+      if (p.chispa) {   // algunas, con forma de estrellita
+        var l = p.tam * 4 * vida;
+        ctx.fillRect(p.x - l, p.y - .5, l * 2, 1); ctx.fillRect(p.x - .5, p.y - l, 1, l * 2);
+      }
+    });
+    return parts;
+  }
 
+  function soplar(origen, destino, alLlegar) {
+    var L = crearLienzo(), lienzo = L.lienzo, ctx = L.ctx;
     var c = curva(puntosDePaso(origen, destino));
     var dur = Math.max(1900, Math.min(3400, c.largo / .7));   // ms que tarda la cabeza de la cinta en llegar
     var t0 = performance.now(), antes = t0, llegado = false, parts = [];
 
-    function nueva(x, y, vx, vy, vida, tam) {
-      parts.push({ x: x, y: y, vx: vx, vy: vy, edad: 0, vida: vida, tam: tam, col: COLORES[Math.floor(Math.random() * COLORES.length)], fase: Math.random() * 6.3, chispa: Math.random() < .06 });
-    }
+    function nueva(x, y, vx, vy, vida, tam) { particula(parts, x, y, vx, vy, vida, tam); }
 
     function paso(ahora) {
       var dt = Math.min(40, ahora - antes); antes = ahora;
@@ -151,22 +179,7 @@
           alLlegar();
         }
       }
-      ctx.clearRect(0, 0, innerWidth, innerHeight);
-      ctx.globalCompositeOperation = 'lighter';
-      parts = parts.filter(function (p) { return p.edad < p.vida; });
-      parts.forEach(function (p) {
-        p.edad += dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= .985; p.vy *= .985;
-        var vida = 1 - p.edad / p.vida, brillo = vida * (.65 + .35 * Math.sin(p.edad * .03 + p.fase));
-        // halo suave y punto brillante
-        ctx.fillStyle = 'rgba(' + p.col + ',' + (brillo * .16).toFixed(3) + ')';
-        ctx.beginPath(); ctx.arc(p.x, p.y, p.tam * 3.2, 0, 6.283); ctx.fill();
-        ctx.fillStyle = 'rgba(' + p.col + ',' + brillo.toFixed(3) + ')';
-        ctx.beginPath(); ctx.arc(p.x, p.y, p.tam, 0, 6.283); ctx.fill();
-        if (p.chispa) {   // algunas, con forma de estrellita
-          var l = p.tam * 4 * vida;
-          ctx.fillRect(p.x - l, p.y - .5, l * 2, 1); ctx.fillRect(p.x - .5, p.y - l, 1, l * 2);
-        }
-      });
+      parts = dibujarPolvo(ctx, parts, dt);
       if (!llegado || parts.length) { requestAnimationFrame(paso); } else { lienzo.remove(); siguienteViento(); }
     }
     requestAnimationFrame(paso);
@@ -208,6 +221,61 @@
     })();
   }
 
+  /* ================= Sinapsis: cuando están todas hechas (sale una sola vez) ================= */
+  function caminoCompleto() { var c = document.querySelector('.logros-camino'); return !!c && c.classList.contains('completo'); }
+
+  function comprobarSinapsis() {
+    var d = leer();
+    if (d.sinapsis || !caminoCompleto()) { return; }
+    d.sinapsis = true; guardar(d);
+    if (sinEfectos()) { cartel(); } else { setTimeout(sinapsis, 1700); }   // espera a que la neurona acabe de avanzar
+  }
+
+  /* Chispazo dorado en el punto donde la cola de la primera toca las ramitas de la segunda, y las dos laten de luz */
+  function sinapsis() {
+    var c = document.querySelector('.logros-camino'), f = document.querySelector('.neurona-final');
+    if (!c || !f) { cartel(); return; }
+    var r = f.getBoundingClientRect(), p = { x: r.left + r.width * .12, y: r.top + r.height * .62 };
+    c.classList.add('sinapsis');
+    var L = crearLienzo(), parts = [], antes = performance.now(), t0 = antes;
+    for (var i = 0; i < 110; i++) {
+      var ang = Math.random() * 6.283, v = azar(.04, .3);
+      particula(parts, p.x, p.y, Math.cos(ang) * v, Math.sin(ang) * v, azar(600, 1500), azar(.8, 2.8));
+    }
+    (function paso(ahora) {
+      var dt = Math.min(40, ahora - antes); antes = ahora;
+      parts = dibujarPolvo(L.ctx, parts, dt);
+      // un anillo de luz que se abre desde el punto de contacto
+      var t = (ahora - t0) / 900;
+      if (t < 1) {
+        L.ctx.strokeStyle = 'rgba(255,243,196,' + (1 - t).toFixed(3) + ')'; L.ctx.lineWidth = 2;
+        L.ctx.beginPath(); L.ctx.arc(p.x, p.y, 8 + t * 70, 0, 6.283); L.ctx.stroke();
+      }
+      if (parts.length || t < 1) { requestAnimationFrame(paso); } else { L.lienzo.remove(); }
+    })(antes);
+    setTimeout(function () { c.classList.remove('sinapsis'); cartel(); }, 2300);
+  }
+
+  /* Cartel final, con las dos neuronas unidas (textos de Mireia en logros.fin*) */
+  function cartel() {
+    var c = document.querySelector('.logros-camino');
+    if (!c || document.querySelector('.logros-cartel')) { return; }
+    var dlg = document.createElement('dialog'), dibujo = document.createElement('div');
+    dlg.className = 'logros-cartel'; dlg.setAttribute('aria-labelledby', 'logrosCartelTit'); dlg.setAttribute('aria-describedby', 'logrosCartelTxt');
+    dibujo.className = 'logros-cartel-neuronas'; dibujo.setAttribute('aria-hidden', 'true');
+    ['inicio', 'final'].forEach(function (n) { var img = document.createElement('img'); img.src = '/img/opt/neurona-' + n + '.webp'; img.alt = ''; dibujo.appendChild(img); });
+    var tit = document.createElement('p'), txt = document.createElement('p'), btn = document.createElement('button');
+    tit.className = 'logros-cartel-tit'; tit.id = 'logrosCartelTit'; tit.setAttribute('role', 'heading'); tit.setAttribute('aria-level', '2'); tit.textContent = c.dataset.finTit;
+    txt.id = 'logrosCartelTxt'; txt.textContent = c.dataset.finTexto;
+    btn.type = 'button'; btn.textContent = c.dataset.finBoton;
+    btn.addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('close', function () { dlg.remove(); });
+    dlg.appendChild(dibujo); dlg.appendChild(tit); dlg.appendChild(txt); dlg.appendChild(btn);
+    document.body.appendChild(dlg);
+    if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); }
+    btn.focus();
+  }
+
   /* Marca una actividad como hecha. Opciones: origen (elemento de donde sale el viento; los puntos si los hay)
      y viento:false para guardarlo hasta volver a la portada. Devuelve true si es la primera vez. */
   function marcar(id, op) {
@@ -217,7 +285,8 @@
     d.hechas.push(id);
     if (op.viento === false) { d.pendientes.push(id); }
     guardar(d);
-    if (op.viento === false || sinEfectos()) { pintar(); return true; }
+    if (op.viento === false) { pintar(); return true; }
+    if (sinEfectos()) { pintar(); comprobarSinapsis(); return true; }
     viento(op.origen, empujar);
     return true;
   }
@@ -226,8 +295,8 @@
   function soplarPendientes() {
     if (!esPortada() || document.hidden || soplando) { return; }
     var d = leer();
-    if (!d.pendientes.length) { return; }
-    if (sinEfectos()) { d.pendientes = []; guardar(d); pintar(); return; }
+    if (!d.pendientes.length) { comprobarSinapsis(); return; }   // (por si se completó sin verla, p. ej. en otra pestaña con la pancarta)
+    if (sinEfectos()) { d.pendientes = []; guardar(d); pintar(); comprobarSinapsis(); return; }
     d.pendientes.forEach(function (id) {
       viento(document.querySelector('[data-logro="' + id + '"]'), function () {
         var e = leer(); e.pendientes = e.pendientes.filter(function (x) { return x !== id; }); guardar(e); empujar();

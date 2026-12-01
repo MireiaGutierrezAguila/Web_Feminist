@@ -30,6 +30,34 @@ header.cab:has(.btn-efectos) .logros-camino { margin-right: 180px; }
 /* texto solo para el lector de pantalla */
 .logros-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
+/* ---------- Sinapsis: todas las actividades hechas ---------- */
+/* para siempre: las dos neuronas y la línea con un brillo suave */
+.logros-camino.completo .neurona { filter: drop-shadow(0 0 4px rgba(243, 220, 154, .8)); }
+.logros-camino.completo .logros-linea { box-shadow: 0 0 10px rgba(243, 220, 154, .85); }
+/* el momento de la sinapsis (clase que pone logros.js unos 2 s): las dos laten de luz y la línea se enciende */
+.logros-camino.sinapsis .neurona { animation: logros-latido .55s ease-in-out 4; }
+.logros-camino.sinapsis .logros-linea { animation: logros-linea 2.2s ease-out; }
+@keyframes logros-latido {
+  0%, 100% { filter: brightness(1.1) drop-shadow(0 0 4px #f3dc9a); }
+  50% { filter: brightness(2) drop-shadow(0 0 10px #fff3c4) drop-shadow(0 0 22px rgba(232, 206, 134, .9)); }
+}
+@keyframes logros-linea {
+  30% { background: #fff3c4; box-shadow: 0 0 16px #fff3c4, 0 0 30px rgba(232, 206, 134, .9); }
+}
+
+/* Cartel final (un <dialog> que crea logros.js), con las dos neuronas unidas */
+.logros-cartel { width: min(440px, calc(100% - 32px)); padding: 22px 24px 24px; border: 1px solid rgba(232, 206, 134, .6); border-radius: 16px;
+  background: radial-gradient(circle at 50% 0%, #2a2033, #141016 70%); color: #f5f0e6; text-align: center; box-shadow: 0 0 40px rgba(232, 206, 134, .35); }
+.logros-cartel::backdrop { background: rgba(0, 0, 0, .65); }
+.logros-cartel-neuronas { display: flex; justify-content: center; align-items: center; height: 96px; }
+.logros-cartel-neuronas img { height: 78px; width: auto; filter: brightness(1.2) drop-shadow(0 0 8px #f3dc9a); transform: rotate(-12deg); }
+.logros-cartel-neuronas img + img { margin-left: -26px; transform: rotate(12deg) translateY(-12px); }
+.logros-cartel-tit { margin: 8px 0 8px; font-family: var(--fuente-nombres, "Cinzel", Georgia, serif); font-weight: 700; font-size: 1.6rem; color: #E8CE86; }
+.logros-cartel p { line-height: 1.5; }
+.logros-cartel p:not(.logros-cartel-tit) { margin: 0 0 18px; }
+.logros-cartel button { font: inherit; font-weight: 700; min-height: 44px; padding: 8px 26px; border-radius: 999px; border: 2px solid #C9A24B; background: #C9A24B; color: #2b1805; cursor: pointer; }
+.logros-cartel button:hover { filter: brightness(1.12); }
+
 /* Medalla de las tarjetas de actividades de la portada: solo se ve si la actividad está hecha.
    PROVISIONAL (círculo dorado con estrella) hasta tener el dibujo de medalla de Mireia. */
 .act-tarjeta .medalla { display: none; position: absolute; bottom: 8px; right: 8px;   /* abajo: arriba tapaba el título */ z-index: 2; width: 44px; height: 44px; border-radius: 50%;
@@ -45,4 +73,5 @@ header.cab:has(.btn-efectos) .logros-camino { margin-right: 180px; }
 @media (prefers-reduced-motion: reduce) {
   .neurona-inicio { transition: none; }
   .logros-camino.empuje .neurona-inicio { filter: none; }
+  .logros-camino.sinapsis .neurona, .logros-camino.sinapsis .logros-linea { animation: none; }
 }

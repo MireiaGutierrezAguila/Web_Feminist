@@ -631,6 +631,9 @@
   },
   "logros": {
     "progreso": "Camí de l'aprenentatge: {n} de {t} activitats fetes.",
-    "hecha": "activitat feta"
+    "hecha": "activitat feta",
+    "finTit": "Sinapsi completada!",
+    "finTexto": "Ho has aconseguit. Has acabat totes les activitats i ara tens més eines i una mirada més crítica per analitzar el món que ens envolta i així poder pensar i decidir per tu mateixa.",
+    "finBoton": "Genial!"
   }
 }
