@@ -28,6 +28,13 @@ header.cab:has(.btn-efectos) .logros-camino { margin-right: 180px; }
 /* texto solo para el lector de pantalla */
 .logros-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
+/* Medalla de las tarjetas de actividades de la portada: solo se ve si la actividad está hecha.
+   PROVISIONAL (círculo dorado con estrella) hasta tener el dibujo de medalla de Mireia. */
+.act-tarjeta .medalla { display: none; position: absolute; bottom: 8px; right: 8px;   /* abajo: arriba tapaba el título */ z-index: 2; width: 44px; height: 44px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f6e2a4, #C9A24B 60%, #8a6a24); border: 2px solid #f3dc9a; box-shadow: 0 3px 10px rgba(0, 0, 0, .55); }
+.act-tarjeta .medalla::after { content: "★"; position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-size: 22px; color: #3a2608; }
+.act-tarjeta.hecha .medalla { display: block; }
+
 /* Pantallas estrechas: no cabe al lado del logo → debajo, a todo el ancho y más fino */
 @media (max-width: 760px) {
   .logros-camino, header.cab:has(.btn-efectos) .logros-camino { --alto: 36px; order: 3; flex-basis: 100%; margin: 6px 0 0; }

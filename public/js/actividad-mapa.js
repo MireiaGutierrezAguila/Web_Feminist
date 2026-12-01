@@ -322,6 +322,7 @@
       j.appendChild(el('p', 'j-fb', est.ultimo.ok ? L(J.acierto) : L(J.fallo))); explicacion(est.ultimo.cat);
       var sg = el('button', 'btn', TXT.siguientePregunta); sg.type = 'button'; sg.addEventListener('click', siguiente); ac.appendChild(sg);
     } else if (est.fin) {   // acabó el juego: última respuesta, la categoría que quedaba y el resumen
+      if (window.FeministLogros) { window.FeministLogros.marcar('mapa'); }   // logros: basta con terminar el juego de un tema (Mireia)
       if (est.ultimo) { j.appendChild(el('p', 'j-fb', est.ultimo.ok ? L(J.acierto) : L(J.fallo))); explicacion(est.ultimo.cat); }
       var resto = est.orden[est.orden.length - 1]; j.appendChild(el('p', '', L(J.finalFrase).replace('{texto}', L(categoriaDe(resto).texto))));
       if (est.ultimo) { j.appendChild(el('p', 'j-fb', TXT.resumenJuego(est.aciertos, nPreguntas()))); }

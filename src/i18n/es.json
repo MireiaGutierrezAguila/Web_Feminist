@@ -629,6 +629,7 @@
     "archivoGrafico": "anuncios-resultados"
   },
   "logros": {
-    "progreso": "Camino del aprendizaje: {n} de {t} actividades hechas."
+    "progreso": "Camino del aprendizaje: {n} de {t} actividades hechas.",
+    "hecha": "actividad hecha"
   }
 }

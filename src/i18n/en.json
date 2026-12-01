@@ -630,6 +630,7 @@
     "archivoGrafico": "ads-results"
   },
   "logros": {
-    "progreso": "Learning path: {n} of {t} activities done."
+    "progreso": "Learning path: {n} of {t} activities done.",
+    "hecha": "activity done"
   }
 }

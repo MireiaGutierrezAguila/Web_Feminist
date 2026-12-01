@@ -4,6 +4,8 @@
    rutas desde la raíz; el título y las espirales de fondo los pone la página. Esta actividad no lleva referencias (decisión de Mireia). */
 (function () {
   'use strict';
+  // logros: esta actividad cuenta como hecha con solo entrar (Mireia); la neurona avanza al volver a la portada
+  if (window.FeministLogros) { window.FeministLogros.marcar('pancarta'); }
   /* Idioma y textos: los pone la página (src/pages/[lang]/actividades/pancarta.astro) en window.IDIOMA y window.TXT
      (sección «actividadPancarta» de src/i18n/). Aquí se envuelven en funciones con la misma forma que tenían en el boceto. */
   var LANG = window.IDIOMA || 'es', T0 = window.TXT || {};

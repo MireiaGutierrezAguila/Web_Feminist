@@ -630,6 +630,7 @@
     "archivoGrafico": "anuncis-resultats"
   },
   "logros": {
-    "progreso": "Camí de l'aprenentatge: {n} de {t} activitats fetes."
+    "progreso": "Camí de l'aprenentatge: {n} de {t} activitats fetes.",
+    "hecha": "activitat feta"
   }
 }
