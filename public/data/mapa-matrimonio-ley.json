@@ -1,15 +1,22 @@
 {
   "id": "matrimonio-ley",
-  "aviso": "Tema del mapa «La mujer en el mundo»: leyes sobre el matrimonio infantil. Datos del Banco Mundial (Women, Business and the Law 2026). Categorías simplificadas por Mireia (2026-11-20): se juntan las antiguas C y D en una sola. Textos redactados por Claude, pendientes de revisión de Mireia.",
+  "aviso": "Tema del mapa «La mujer en el mundo»: leyes sobre el matrimonio infantil. Datos del Banco Mundial (Women, Business and the Law 2026). Categorías simplificadas por Mireia (2026-11-20): se juntan las antiguas C y D en una sola. Textos redactados por Claude, pendientes de revisión de Mireia. Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "tipo": "categorias",
   "titulo": {
     "es": "¿En qué países es legal el matrimonio infantil?",
     "ca": "En quins països és legal el matrimoni infantil?",
+    "gl": "En que países é legal o matrimonio infantil?",
+    "eu": "Zein herrialdetan da legezkoa haurren ezkontza?",
+    "oc": "En quins païsi ei legau eth maridatge infantil?",
     "en": "In which countries is child marriage legal?"
   },
   "subtitulo": {
     "es": "Estos datos muestran si la ley permite casarse antes de los 18 años. Pero muchas veces las niñas se casan incluso antes, a los 15 años o más pequeñas. Mira qué dice la ley en cada país.",
     "ca": "Aquestes dades mostren si la llei permet casar-se abans dels 18 anys. Però moltes vegades les nenes es casen fins i tot abans, als 15 anys o més petites. Mira què diu la llei a cada país.",
+    "va": "Estes dades mostren si la llei permet casar-se abans dels 18 anys. Però moltes vegades les nenes es casen fins i tot abans, als 15 anys o més petites. Mira què diu la llei a cada país.",
+    "gl": "Estes datos mostran se a lei permite casar antes dos 18 anos. Pero moitas veces as nenas cásanse aínda antes, aos 15 anos ou sendo máis pequenas. Mira o que di a lei en cada país.",
+    "eu": "Datu hauek erakusten dute legeak 18 urte baino lehen ezkontzea baimentzen duen ala ez. Baina askotan neskak oraindik lehenago ezkontzen dituzte, 15 urterekin edo txikiagoak direnean. Begiratu zer dioen legeak herrialde bakoitzean.",
+    "oc": "Aguestes donades mòstren se era lei permet maridar-se abans des 18 ans. Mès sovent es mainades se maridaen enquia mès lèu, as 15 ans o mès petites. Guarda çò qu'ditz era lei en cada país.",
     "en": "This data shows whether the law allows people to marry before the age of 18. But girls are often married even younger, at 15 or smaller. See what the law says in each country."
   },
   "afirmaciones": [
@@ -26,6 +33,9 @@
       "texto": {
         "es": "Es legal casarse antes de los 18",
         "ca": "És legal casar-se abans dels 18",
+        "gl": "É legal casar antes dos 18",
+        "eu": "Legezkoa da 18 urte baino lehen ezkontzea",
+        "oc": "Ei legau maridar-se abans des 18",
         "en": "It is legal to marry before 18"
       },
       "orden": 1
@@ -36,6 +46,9 @@
       "texto": {
         "es": "Los padres pueden autorizar el matrimonio antes de los 18",
         "ca": "Els pares poden autoritzar el matrimoni abans dels 18",
+        "gl": "Os pais poden autorizar o matrimonio antes dos 18",
+        "eu": "Gurasoek 18 urte baino lehen ezkontza baimendu dezakete",
+        "oc": "Es pairs podeen autorizar eth maridatge abans des 18",
         "en": "Parents can approve a marriage before 18"
       },
       "orden": 2
@@ -46,6 +59,9 @@
       "texto": {
         "es": "La ley no permite el matrimonio antes de los 18",
         "ca": "La llei no permet el matrimoni abans dels 18",
+        "gl": "A lei non permite o matrimonio antes dos 18",
+        "eu": "Legeak ez du 18 urte baino lehen ezkontzea baimentzen",
+        "oc": "Era lei non permet eth maridatge abans des 18",
         "en": "The law does not allow marriage before 18"
       },
       "orden": 3
@@ -56,38 +72,64 @@
     "texto": {
       "es": "No tenemos datos de este país",
       "ca": "No tenim dades d'aquest país",
+      "va": "No tenim dades d'este país",
+      "gl": "Non temos datos deste país",
+      "eu": "Ez dugu herrialde honen daturik",
+      "oc": "Non auem donades d'aguest país",
       "en": "We have no data for this country"
     }
   },
   "avisoLeyes": {
     "es": "Este mapa muestra lo que dicen las leyes escritas. Lo que pasa en la vida real puede ser distinto.",
     "ca": "Aquest mapa mostra el que diuen les lleis escrites. El que passa a la vida real pot ser diferent.",
+    "va": "Este mapa mostra el que diuen les lleis escrites. El que passa a la vida real pot ser diferent.",
+    "gl": "Este mapa mostra o que din as leis escritas. O que pasa na vida real pode ser diferente.",
+    "eu": "Mapa honek lege idatziek diotena erakusten du. Benetako bizitzan gertatzen dena desberdina izan daiteke.",
+    "oc": "Aguest mapa mòstre çò qu'diden es leis escrites. Çò que se passe ena vida reau pòt èster diferent.",
     "en": "This map shows what the written laws say. What happens in real life can be different."
   },
   "avisoRegiones": {
     "es": "En los países con leyes distintas en cada región o estado, el mapa muestra la ley de su ciudad principal.",
     "ca": "Als països amb lleis diferents a cada regió o estat, el mapa mostra la llei de la seva ciutat principal.",
+    "va": "Als països amb lleis diferents a cada regió o estat, el mapa mostra la llei de la seua ciutat principal.",
+    "gl": "Nos países con leis distintas en cada rexión ou estado, o mapa mostra a lei da súa cidade principal.",
+    "eu": "Eskualde edo estatu bakoitzean lege desberdinak dituzten herrialdeetan, mapak hiri nagusiko legea erakusten du.",
+    "oc": "Enes països damb leis diferentes en cada region o estat, eth mapa mòstre era lei dera sua ciutat màger.",
     "en": "In countries with different laws in each region or state, the map shows the law of the main city."
   },
   "detalle": {
     "edad18": {
       "es": "¿Hay que tener al menos 18 años para casarse sin permiso?",
       "ca": "Cal tenir almenys 18 anys per casar-se sense permís?",
+      "va": "Cal tenir almenys 18 anys per a casar-se sense permís?",
+      "gl": "Hai que ter polo menos 18 anos para casar sen permiso?",
+      "eu": "Gutxienez 18 urte izan behar dira baimenik gabe ezkontzeko?",
+      "oc": "Cau auer alprèp 18 ans entà maridar-se sense permís?",
       "en": "Do you have to be at least 18 to marry without permission?"
     },
     "sinExcepcionPadres": {
       "es": "¿Impide la ley que los padres autoricen un matrimonio antes de los 18?",
       "ca": "Impedeix la llei que els pares autoritzin un matrimoni abans dels 18?",
+      "va": "Impedeix la llei que els pares autoritzen un matrimoni abans dels 18?",
+      "gl": "A lei impide que os pais autoricen un matrimonio antes dos 18?",
+      "eu": "Legeak galarazten al die gurasoei 18 urte baino lehen ezkontza bat baimentzea?",
+      "oc": "Era lei empache qu'es pairs autoritzen un maridatge abans des 18?",
       "en": "Does the law stop parents from approving a marriage before 18?"
     },
     "anula": {
       "es": "¿Se puede anular un matrimonio hecho antes de los 18?",
       "ca": "Es pot anul·lar un matrimoni fet abans dels 18?",
+      "gl": "Pódese anular un matrimonio feito antes dos 18?",
+      "eu": "18 urte baino lehen egindako ezkontza bat deuseztatu al daiteke?",
+      "oc": "Se pòt anullar un maridatge hèt abans des 18?",
       "en": "Can a marriage made before 18 be annulled?"
     },
     "castiga": {
       "es": "¿Castiga la ley a los adultos que permiten un matrimonio antes de los 18?",
       "ca": "Castiga la llei els adults que permeten un matrimoni abans dels 18?",
+      "gl": "Castiga a lei as persoas adultas que permiten un matrimonio antes dos 18?",
+      "eu": "Zigortzen al ditu legeak 18 urte baino lehen ezkontza bat baimentzen duten helduak?",
+      "oc": "Era lei castigue es adults que permeten un maridatge abans des 18?",
       "en": "Does the law punish adults who allow a marriage before 18?"
     }
   },
@@ -109,6 +151,9 @@
   "chip": {
     "es": "Matrimonio infantil: ¿Dónde es legal?",
     "ca": "Matrimoni infantil: On és legal?",
+    "gl": "Matrimonio infantil: onde é legal?",
+    "eu": "Haurren ezkontza: non da legezkoa?",
+    "oc": "Maridatge infantil: on ei legau?",
     "en": "Child marriage: Where is it legal?"
   },
   "juego": {
@@ -117,38 +162,63 @@
     "pregunta": {
       "es": "¿Qué crees que dice la ley en los países marcados en azul?",
       "ca": "Què creus que diu la llei als països marcats en blau?",
+      "gl": "Que cres que di a lei nos países marcados en azul?",
+      "eu": "Zer uste duzu dioela legeak urdinez markatutako herrialdeetan?",
+      "oc": "Qué creies que ditz era lei enes païsi marcats en blau?",
       "en": "What do you think the law says in the countries marked in blue?"
     },
     "acierto": {
       "es": "¡Acertaste!",
       "ca": "Ho has encertat!",
+      "gl": "Acertaches!",
+      "eu": "Asmatu duzu!",
+      "oc": "Ac as encertat!",
       "en": "You got it!"
     },
     "fallo": {
       "es": "No era esa. ¡Ahora lo sabes!",
       "ca": "No era aquesta. Ara ja ho saps!",
+      "va": "No era esta. Ara ja ho saps!",
+      "gl": "Non era esa. Agora xa o sabes!",
+      "eu": "Ez zen hori. Orain badakizu!",
+      "oc": "Non èra aguesta. Ara ja ac sabes!",
       "en": "That wasn't it. Now you know!"
     },
     "explicaciones": {
       "A": {
         "es": "En estos países la ley deja que las chicas o los chicos se casen antes de los 18 años.",
         "ca": "En aquests països la llei deixa que les noies o els nois es casin abans dels 18 anys.",
+        "va": "En estos països la llei deixa que les noies o els nois es casen abans dels 18 anys.",
+        "gl": "Nestes países a lei deixa que as rapazas ou os rapaces se casen antes dos 18 anos.",
+        "eu": "Herrialde hauetan legeak uzten die neskei edo mutilei 18 urte baino lehen ezkontzen.",
+        "oc": "En aguesti païsi era lei daisse qu'es mossas o es mosses se maridassen abans des 18 ans.",
         "en": "In these countries the law lets girls or boys marry before the age of 18."
       },
       "B": {
         "es": "En estos países la ley dice 18 años, pero los padres pueden autorizar el matrimonio antes.",
         "ca": "En aquests països la llei diu 18 anys, però els pares poden autoritzar el matrimoni abans.",
+        "va": "En estos països la llei diu 18 anys, però els pares poden autoritzar el matrimoni abans.",
+        "gl": "Nestes países a lei di 18 anos, pero os pais poden autorizar o matrimonio antes.",
+        "eu": "Herrialde hauetan legeak 18 urte ezartzen ditu, baina gurasoek lehenago ezkontza baimendu dezakete.",
+        "oc": "En aguesti païsi era lei ditz 18 ans, mès es pairs pòden autorizar eth maridatge abans.",
         "en": "In these countries the law says 18, but parents can approve the marriage earlier."
       },
       "V": {
         "es": "En estos países la ley no permite el matrimonio antes de los 18 años.",
         "ca": "En aquests països la llei no permet el matrimoni abans dels 18 anys.",
+        "va": "En estos països la llei no permet el matrimoni abans dels 18 anys.",
+        "gl": "Nestes países a lei non permite o matrimonio antes dos 18 anos.",
+        "eu": "Herrialde hauetan legeak ez du 18 urte baino lehen ezkontzea baimentzen.",
+        "oc": "En aguesti païsi era lei non permet eth maridatge abans des 18 ans.",
         "en": "In these countries the law does not allow marriage before the age of 18."
       }
     },
     "finalFrase": {
       "es": "Y los países que quedan son los de «{texto}».",
       "ca": "I els països que queden són els de «{texto}».",
+      "gl": "E os países que quedan son os de «{texto}».",
+      "eu": "Eta geratzen diren herrialdeak «{texto}» kategoriakoak dira.",
+      "oc": "E es païsi que demoren son es de «{texto}».",
       "en": "And the remaining countries are the ones in “{texto}”."
     }
   },

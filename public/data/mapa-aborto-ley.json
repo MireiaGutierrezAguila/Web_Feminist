@@ -63,9 +63,9 @@
     }
   },
   "avisoLeyes": {
-    "es": "Este mapa muestra lo que dice la ley escrita, según datos de la ONU de 2017. Las leyes pueden haber cambiado desde entonces.",
-    "ca": "Aquest mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017. Les lleis poden haver canviat des d'aleshores.",
-    "en": "This map shows what the written law says, according to UN data from 2017. Laws may have changed since then."
+    "es": "Este mapa muestra lo que dice la ley escrita, según datos de la ONU de 2017, actualizados a mano en Colombia y Argentina. En otros países las leyes pueden haber cambiado desde entonces.",
+    "ca": "Aquest mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017, actualitzades a mà a Colòmbia i l'Argentina. En altres països les lleis poden haver canviat des d'aleshores.",
+    "en": "This map shows what the written law says, according to UN data from 2017, updated by hand for Colombia and Argentina. In other countries laws may have changed since then."
   },
   "avisoRegiones": {
     "es": "Cada categoría muestra lo máximo que permite la ley. La ficha de cada país cuenta en qué casos se permite, y si la ley cambia según la región.",
@@ -143,12 +143,12 @@
     "licencia": "CC BY 3.0 IGO (texto literal del propio fichero). Hay que citar la fuente e indicar los cambios: los datos se han agrupado en cuatro categorías y se han traducido.",
     "comprobado": "2026-11-22",
     "anio": 2017,
-    "nota": "La ONU etiqueta estos datos como 2017, pero el fichero es de 2019 y alguna fila parece reflejar cambios posteriores (p. ej. Irlanda, que permitió el aborto a petición en 2019). Mireia decidió usarlos y ponerlos como datos de 2017 (2026-11-22). Han cambiado leyes importantes desde entonces (Argentina, México, Colombia, Estados Unidos…)."
+    "nota": "La ONU etiqueta estos datos como 2017, pero el fichero es de 2019 y alguna fila parece reflejar cambios posteriores (p. ej. Irlanda, que permitió el aborto a petición en 2019). Mireia decidió usarlos y ponerlos como datos de 2017 (2026-11-22). Han cambiado leyes importantes desde entonces. Actualizados a mano el 2026-12-01 (Mireia lo aprobó): Colombia (sentencia C-055/2022) y Argentina (ley 27.610, 2021). Siguen sin revisar México, Estados Unidos y otros países."
   },
   "fuenteCorta": {
-    "es": "ONU, datos de 2017 (ver fuentes)",
-    "ca": "ONU, dades del 2017 (vegeu fonts)",
-    "en": "UN, 2017 data (see sources)"
+    "es": "ONU, datos de 2017; Colombia y Argentina actualizados (ver fuentes)",
+    "ca": "ONU, dades del 2017; Colòmbia i l'Argentina actualitzades (vegeu fonts)",
+    "en": "UN, 2017 data; Colombia and Argentina updated (see sources)"
   },
   "chip": {
     "es": "Aborto: ¿Qué dice la ley?",
@@ -2889,21 +2889,21 @@
       "nombreONU": "Panama"
     },
     "ARG": {
-      "cat": "S",
+      "cat": "P",
       "vida": true,
       "salud": true,
       "violacion": true,
-      "incesto": false,
-      "malformacion": false,
-      "economicas": false,
-      "peticion": false,
+      "incesto": true,
+      "malformacion": true,
+      "economicas": true,
+      "peticion": true,
       "padres": true,
       "marido": false,
       "nombreONU": "Argentina",
       "nota": {
-        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
-        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
-        "en": "The law may differ depending on the region or state of the country (UN note)."
+        "es": "Dato actualizado: la ONU (2017) lo tenía como «solo en algunos casos», pero desde 2021 (ley 27.610) el aborto es legal hasta la semana 14 de embarazo. Después de la semana 14 se permite si hay violación o si la vida o la salud de la mujer corren peligro.",
+        "ca": "Dada actualitzada: l'ONU (2017) ho tenia com a «només en alguns casos», però des del 2021 (llei 27.610) l'avortament és legal fins a la setmana 14 d'embaràs. Després de la setmana 14 es permet si hi ha violació o si la vida o la salut de la dona corren perill.",
+        "en": "Updated data: the UN (2017) listed it as «only in some cases», but since 2021 (law 27.610) abortion has been legal up to week 14 of pregnancy. After week 14 it is allowed in cases of rape or when the woman's life or health is at risk."
       }
     },
     "BOL": {
@@ -2946,17 +2946,22 @@
       "nombreONU": "Chile"
     },
     "COL": {
-      "cat": "S",
+      "cat": "P",
       "vida": true,
       "salud": true,
       "violacion": true,
       "incesto": true,
       "malformacion": true,
-      "economicas": false,
-      "peticion": false,
+      "economicas": true,
+      "peticion": true,
       "padres": false,
       "marido": false,
-      "nombreONU": "Colombia"
+      "nombreONU": "Colombia",
+      "nota": {
+        "es": "Dato actualizado: la ONU (2017) lo tenía como «solo en algunos casos», pero desde 2022 el aborto es legal hasta la semana 24 de embarazo (sentencia C-055/2022 de la Corte Constitucional). Después de la semana 24 siguen vigentes los casos de 2006.",
+        "ca": "Dada actualitzada: l'ONU (2017) ho tenia com a «només en alguns casos», però des del 2022 l'avortament és legal fins a la setmana 24 d'embaràs (sentència C-055/2022 de la Cort Constitucional). Després de la setmana 24 continuen vigents els casos del 2006.",
+        "en": "Updated data: the UN (2017) listed it as «only in some cases», but since 2022 abortion has been legal up to week 24 of pregnancy (ruling C-055/2022 of the Constitutional Court). After week 24 the 2006 cases still apply."
+      }
     },
     "ECU": {
       "cat": "S",
