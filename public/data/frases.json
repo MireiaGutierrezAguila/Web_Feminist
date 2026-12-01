@@ -1,5 +1,5 @@
 {
-  "aviso": "Datos de la actividad «¿Quién dijo qué?». Frases elegidas por Mireia (CSV «Frases_mujeres», 23-11-2026); verificación de fuentes hecha por agentes de IA el 23-11-2026 y pendiente de revisión de Mireia. «verificada» = fuente primaria localizada; «atribuida» = circula con su nombre pero no hemos localizado la fuente primaria (la actividad lo dice con «Se le atribuye»). Descartadas: Marilyn Monroe, Frida Kahlo, Simone de Beauvoir (sin fuente), Maya Angelou (es de Carl W. Buehner), Angela Davis «el feminismo es la idea radical…» (es de Marie Shear, 1986) y Clara Zetkin (sin fuente). Los textos «quién fue» (2 frases, aprobados por Mireia el 23-11-2026) los redactó Claude con datos conocidos y quedan pendientes de comprobar con fuente (Goodall 1960, Curie, Parks «más de un año», Pankhurst 1903, Malala «más joven»); ca/en pendientes. Las fuentes se muestran solo en la página de referencias (data/fuentes-actividades.json).",
+  "aviso": "Datos de la actividad «¿Quién dijo qué?». Frases elegidas por Mireia (CSV «Frases_mujeres», 23-11-2026); verificación de fuentes hecha por agentes de IA el 23-11-2026 y pendiente de revisión de Mireia. «verificada» = fuente primaria localizada; «atribuida» = circula con su nombre pero no hemos localizado la fuente primaria (la actividad lo dice con «Se le atribuye»). Descartadas: Marilyn Monroe, Frida Kahlo, Simone de Beauvoir (sin fuente), Maya Angelou (es de Carl W. Buehner), Angela Davis «el feminismo es la idea radical…» (es de Marie Shear, 1986) y Clara Zetkin (sin fuente). Los textos «quién fue» (2 frases, aprobados por Mireia el 23-11-2026) los redactó Claude con datos conocidos y quedan pendientes de comprobar con fuente (Goodall 1960, Curie, Parks «más de un año», Pankhurst 1903, Malala «más joven»); ca/en pendientes. Las fuentes se muestran solo en la página de referencias (data/fuentes-actividades.json). Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "mujeres": [
     {
       "id": "gandhi",
@@ -12,6 +12,10 @@
       "quien": {
         "es": "Fue primera ministra de India entre 1966 y 1977 y entre 1980 y 1984. Fue la primera mujer en ocupar ese cargo en su país.",
         "ca": "Va ser primera ministra de l'Índia entre el 1966 i el 1977 i entre el 1980 i el 1984. Va ser la primera dona a ocupar aquest càrrec al seu país.",
+        "va": "Va ser primera ministra de l'Índia entre el 1966 i el 1977 i entre el 1980 i el 1984. Va ser la primera dona a ocupar este càrrec al seu país.",
+        "gl": "Foi primeira ministra da India entre 1966 e 1977 e entre 1980 e 1984. Foi a primeira muller en ocupar ese cargo no seu país.",
+        "eu": "Indiako lehen ministroa izan zen 1966tik 1977ra eta 1980tik 1984ra. Bere herrialdean kargu hori izan zuen lehen emakumea izan zen.",
+        "oc": "Siguec prumèra ministra dera Índia entre 1966 e 1977 e entre 1980 e 1984. Siguec era prumèra hemna en ocupar aguest cargue en sòn país.",
         "en": "She was Prime Minister of India from 1966 to 1977 and from 1980 to 1984. She was the first woman to hold that office in her country."
       }
     },
@@ -26,6 +30,10 @@
       "quien": {
         "es": "Fue una científica británica que estudió a los chimpancés en la naturaleza y descubrió que usan herramientas. Empezó su trabajo en 1960, en Tanzania, y después dedicó su vida a proteger la naturaleza.",
         "ca": "Va ser una científica britànica que va estudiar els ximpanzés a la natura i va descobrir que fan servir eines. Va començar la seva feina el 1960, a Tanzània, i després va dedicar la vida a protegir la natura.",
+        "va": "Va ser una científica britànica que va estudiar els ximpanzés a la natura i va descobrir que utilitzen eines. Va començar la seua faena el 1960, a Tanzània, i després va dedicar la vida a protegir la natura.",
+        "gl": "Foi unha científica británica que estudou os chimpancés na natureza e descubriu que usan ferramentas. Comezou o seu traballo en 1960, en Tanzania, e despois dedicou a súa vida a protexer a natureza.",
+        "eu": "Zientzialari britainiarra izan zen. Txinpantzeak naturan aztertu zituen eta tresnak erabiltzen dituztela aurkitu zuen. 1960an hasi zuen bere lana, Tanzanian, eta gero natura babesteari eman zion bere bizitza.",
+        "oc": "Siguec ua scientifica britanica qu'estudièc es ximpanzès ena natura e descorbic qu'utilizen aisines. Comencèc eth sòn trabalh en 1960, en Tanzania, e dempús dediquèc era sua vida a protegir era natura.",
         "en": "She was a British scientist who studied chimpanzees in the wild and discovered that they use tools. She began her work in 1960, in Tanzania, and later devoted her life to protecting nature."
       }
     },
@@ -40,6 +48,9 @@
       "quien": {
         "es": "Es una activista pakistaní por la educación de las niñas y ganó el Premio Nobel de la Paz en 2014. Tenía 17 años: es la persona más joven que lo ha recibido.",
         "ca": "És una activista pakistanesa per l'educació de les nenes i va guanyar el Premi Nobel de la Pau el 2014. Tenia 17 anys: és la persona més jove que l'ha rebut.",
+        "gl": "É unha activista paquistaní pola educación das nenas e gañou o Premio Nobel da Paz en 2014. Tiña 17 anos: é a persoa máis nova que o recibiu.",
+        "eu": "Neskatoen hezkuntzaren aldeko ekintzaile pakistandarra da, eta Bakearen Nobel Saria irabazi zuen 2014an. 17 urte zituen: sari hori jaso duen pertsonarik gazteena da.",
+        "oc": "Ei ua activista pakistanesa pera educacion des gojates e ganhèc eth Prèmi Nobel dera Patz en 2014. Auie 17 ans: ei era persona mès joena que l'a recebut.",
         "en": "She is a Pakistani activist for girls' education and won the Nobel Peace Prize in 2014. She was 17: the youngest person ever to receive it."
       }
     },
@@ -54,6 +65,9 @@
       "quien": {
         "es": "Fue una periodista y activista estadounidense, cofundadora de la revista Ms. Durante décadas fue una de las voces más conocidas del movimiento feminista en su país.",
         "ca": "Va ser una periodista i activista estatunidenca, cofundadora de la revista Ms. Durant dècades va ser una de les veus més conegudes del moviment feminista al seu país.",
+        "gl": "Foi unha xornalista e activista estadounidense, cofundadora da revista Ms. Durante décadas foi unha das voces máis coñecidas do movemento feminista no seu país.",
+        "eu": "Kazetari eta ekintzaile estatubatuarra izan zen, Ms. aldizkariaren sortzaileetako bat. Hamarkadetan zehar, bere herrialdeko mugimendu feministaren ahotsik ezagunenetako bat izan zen.",
+        "oc": "Siguec ua jornalista e activista estatunidenca, cofondadora dera revista Ms. Pendent decennis siguec ua des votz mès coneishudes deth movement feminista en sòn país.",
         "en": "She was an American journalist and activist, co-founder of Ms. magazine. For decades she was one of the best-known voices of the feminist movement in her country."
       }
     },
@@ -68,6 +82,9 @@
       "quien": {
         "es": "Fue una científica nacida en Polonia que investigó la radiactividad y ganó dos premios Nobel. Fue la primera persona en conseguirlo: Física en 1903 y Química en 1911.",
         "ca": "Va ser una científica nascuda a Polònia que va investigar la radioactivitat i va guanyar dos premis Nobel. Va ser la primera persona a aconseguir-ho: Física el 1903 i Química el 1911.",
+        "gl": "Foi unha científica nada en Polonia que investigou a radioactividade e gañou dous premios Nobel. Foi a primeira persoa en conseguilo: Física en 1903 e Química en 1911.",
+        "eu": "Polonian jaiotako zientzialaria izan zen. Erradioaktibitatea ikertu zuen eta bi Nobel sari irabazi zituen. Hori lortu zuen lehen pertsona izan zen: Fisikakoa 1903an eta Kimikakoa 1911n.",
+        "oc": "Siguec ua scientifica neishuda en Polonha qu'investiguèc era radioactivitat e ganhèc dus prèmis Nobel. Siguec era prumèra persona en artenher-ac: Fisica en 1903 e Quimica en 1911.",
         "en": "She was a Polish-born scientist who researched radioactivity and won two Nobel Prizes. She was the first person to do so: Physics in 1903 and Chemistry in 1911."
       }
     },
@@ -82,6 +99,9 @@
       "quien": {
         "es": "Fue una terapeuta familiar estadounidense. Es conocida por ayudar a las familias a comunicarse mejor.",
         "ca": "Va ser una terapeuta familiar estatunidenca. És coneguda per ajudar les famílies a comunicar-se millor.",
+        "gl": "Foi unha terapeuta familiar estadounidense. É coñecida por axudar as familias a comunicarse mellor.",
+        "eu": "Familia-terapeuta estatubatuarra izan zen. Familiei hobeto komunikatzen laguntzeagatik da ezaguna.",
+        "oc": "Siguec ua terapeuta familiau estatunidenca. Ei coneishuda per ajudar a es families a comunicar-se mielhor.",
         "en": "She was an American family therapist. She is known for helping families communicate better."
       }
     },
@@ -96,6 +116,10 @@
       "quien": {
         "es": "Fue una activista afroamericana. En 1955 la detuvieron en Montgomery por no ceder su asiento en un autobús. Su detención provocó un boicot a los autobuses de la ciudad que duró más de un año.",
         "ca": "Va ser una activista afroamericana. El 1955 la van detenir a Montgomery per no cedir el seu seient en un autobús. La seva detenció va provocar un boicot als autobusos de la ciutat que va durar més d'un any.",
+        "va": "Va ser una activista afroamericana. El 1955 la van detindre a Montgomery per no cedir el seu seient en un autobús. La seua detenció va provocar un boicot als autobusos de la ciutat que va durar més d'un any.",
+        "gl": "Foi unha activista afroamericana. En 1955 detivérona en Montgomery por non ceder o seu asento nun autobús. A súa detención provocou un boicot aos autobuses da cidade que durou máis dun ano.",
+        "eu": "Ekintzaile afroamerikarra izan zen. 1955ean Montgomeryn atxilotu zuten, autobus batean bere eserlekua utzi nahi ez izateagatik. Atxiloketa horren ondorioz, hiriko autobusei boikota egin zitzaien, eta urtebete baino gehiago iraun zuen.",
+        "oc": "Siguec ua activista afroamericana. En 1955 la deteneren en Montgomery per non cedir eth sòn sèti en un autobús. Era sua detencion provoquèc un boicòt as autobusi dera ciutat que durèc mès d'un an.",
         "en": "She was an African American activist. In 1955 she was arrested in Montgomery for refusing to give up her seat on a bus. Her arrest set off a boycott of the city's buses that lasted more than a year."
       }
     },
@@ -110,6 +134,10 @@
       "quien": {
         "es": "Es una activista y profesora estadounidense, conocida por su lucha contra el racismo. También ha defendido los derechos de las mujeres y la reforma de las cárceles.",
         "ca": "És una activista i professora estatunidenca, coneguda per la seva lluita contra el racisme. També ha defensat els drets de les dones i la reforma de les presons.",
+        "va": "És una activista i professora estatunidenca, coneguda per la seua lluita contra el racisme. També ha defensat els drets de les dones i la reforma de les presons.",
+        "gl": "É unha activista e profesora estadounidense, coñecida pola súa loita contra o racismo. Tamén defendeu os dereitos das mulleres e a reforma dos cárceres.",
+        "eu": "Ekintzaile eta irakasle estatubatuarra da, arrazakeriaren aurkako borrokagatik ezaguna. Emakumeen eskubideak eta kartzelen erreforma ere defendatu ditu.",
+        "oc": "Ei ua activista e professora estatunidenca, coneishuda pera sua lucha contra eth racisme. Tanben a defenut es drets des hemnes e era reforma des preses.",
         "en": "She is an American activist and professor, known for her fight against racism. She has also defended women's rights and prison reform."
       }
     },
@@ -124,6 +152,10 @@
       "quien": {
         "es": "Fue una escritora inglesa, autora de «Una habitación propia». En ese libro defendió que una mujer necesita dinero y un espacio propio para poder escribir.",
         "ca": "Va ser una escriptora anglesa, autora d'«Una cambra pròpia». En aquest llibre va defensar que una dona necessita diners i un espai propi per poder escriure.",
+        "va": "Va ser una escriptora anglesa, autora d'«Una cambra pròpia». En este llibre va defensar que una dona necessita diners i un espai propi per a poder escriure.",
+        "gl": "Foi unha escritora inglesa, autora de «Un cuarto propio». Nese libro defendeu que unha muller necesita diñeiro e un espazo propio para poder escribir.",
+        "eu": "Idazle ingelesa izan zen, «Norberaren gela bat» liburuaren egilea. Liburu horretan defendatu zuen emakume batek dirua eta bere gela bat behar dituela idatzi ahal izateko.",
+        "oc": "Siguec ua escrivana anglesa, autora de «Ua cramba pròpia». En aguest libre defenec que ua hemna a de besonh sòs e un espaci pròpri entà poder escríuer.",
         "en": "She was an English writer, author of «A Room of One's Own». In that book she argued that a woman needs money and a space of her own in order to write."
       }
     },
@@ -138,6 +170,9 @@
       "quien": {
         "es": "Fue una anarquista y escritora nacida en Lituania que vivió en Estados Unidos. Defendió la libertad de expresión y los derechos de las mujeres.",
         "ca": "Va ser una anarquista i escriptora nascuda a Lituània que va viure als Estats Units. Va defensar la llibertat d'expressió i els drets de les dones.",
+        "gl": "Foi unha anarquista e escritora nada en Lituania que viviu nos Estados Unidos. Defendeu a liberdade de expresión e os dereitos das mulleres.",
+        "eu": "Lituanian jaiotako anarkista eta idazlea izan zen, eta Estatu Batuetan bizi izan zen. Adierazpen-askatasuna eta emakumeen eskubideak defendatu zituen.",
+        "oc": "Siguec ua anarquista e escrivana neishuda en Lituània que visquec enes Estats Units. Defenec era libertat d'expression e es drets des hemnes.",
         "en": "She was an anarchist and writer born in Lithuania who lived in the United States. She defended freedom of speech and women's rights."
       }
     },
@@ -152,6 +187,10 @@
       "quien": {
         "es": "Fue una sufragista británica que luchó por el voto de las mujeres. En 1903 fundó la WSPU, un grupo de mujeres conocido por sus protestas para conseguir ese derecho.",
         "ca": "Va ser una sufragista britànica que va lluitar pel vot de les dones. El 1903 va fundar la WSPU, un grup de dones conegut per les seves protestes per aconseguir aquest dret.",
+        "va": "Va ser una sufragista britànica que va lluitar pel vot de les dones. El 1903 va fundar la WSPU, un grup de dones conegut per les seues protestes per a aconseguir este dret.",
+        "gl": "Foi unha sufraxista británica que loitou polo voto das mulleres. En 1903 fundou a WSPU, un grupo de mulleres coñecido polas súas protestas para conseguir ese dereito.",
+        "eu": "Sufragista britainiarra izan zen, eta emakumeen botoaren alde borrokatu zen. 1903an WSPU sortu zuen, eskubide hori lortzeko protestengatik ezaguna zen emakume talde bat.",
+        "oc": "Siguec ua sufragista britanica que luchèc peth vòt des hemnes. En 1903 fondèc era WSPU, un grop de hemnes coneishut pes sues protèstes entà artenher aguest dret.",
         "en": "She was a British suffragist who fought for women's right to vote. In 1903 she founded the WSPU, a group of women known for their protests to win that right."
       }
     }
@@ -163,6 +202,10 @@
       "texto": {
         "es": "Para liberarse, la mujer debe sentirse libre, no para rivalizar con los hombres, sino libres en sus capacidades y personalidad.",
         "ca": "Per alliberar-se, la dona ha de sentir-se lliure, no per rivalitzar amb els homes, sinó lliure en les seves capacitats i personalitat.",
+        "va": "Per a alliberar-se, la dona ha de sentir-se lliure, no per a rivalitzar amb els hòmens, sinó lliure en les seues capacitats i personalitat.",
+        "gl": "Para liberarse, a muller debe sentirse libre, non para rivalizar cos homes, senón libre nas súas capacidades e personalidade.",
+        "eu": "Askatzeko, emakumeak aske sentitu behar du, ez gizonekin lehiatzeko, baizik eta bere gaitasunetan eta nortasunean aske.",
+        "oc": "Entà liberar-se, era hemna a de sentir-se liura, non entà rivalizar damb es òmes, senon liura enes sues capacitats e personalitat.",
         "en": "To be liberated, a woman must feel free, not to compete with men, but free in her abilities and personality."
       },
       "estado": "verificada"
@@ -173,6 +216,9 @@
       "texto": {
         "es": "El mayor peligro que nos depara el futuro es la apatía.",
         "ca": "El major perill que ens depara el futur és l'apatia.",
+        "gl": "O maior perigo que nos depara o futuro é a apatía.",
+        "eu": "Etorkizunak dakarkigun arriskurik handiena axolagabekeria da.",
+        "oc": "Eth màger perilh que mos depare eth futur ei era apatia.",
         "en": "The greatest danger to our future is apathy."
       },
       "estado": "verificada"
@@ -183,6 +229,10 @@
       "texto": {
         "es": "Debemos decirles a nuestras jóvenes que sus voces son importantes.",
         "ca": "Hem de dir a les nostres joves que les seves veus són importants.",
+        "va": "Hem de dir a les nostres jóvens que les seues veus són importants.",
+        "gl": "Debemos dicirlles ás nosas mozas que as súas voces son importantes.",
+        "eu": "Gure neska gazteei esan behar diegu haien ahotsak garrantzitsuak direla.",
+        "oc": "Mos cau díder as nòstes joenes que es sues votz son importantes.",
         "en": "We must tell our young women that their voices are important."
       },
       "estado": "atribuida"
@@ -193,6 +243,10 @@
       "texto": {
         "es": "Un feminista es cualquiera que reconozca la igualdad y plena humanidad en mujeres y hombres.",
         "ca": "Un feminista és qualsevol persona que reconegui la igualtat i la plena humanitat de dones i homes.",
+        "va": "Un feminista és qualsevol persona que reconega la igualtat i la plena humanitat de dones i hòmens.",
+        "gl": "Un feminista é calquera que recoñeza a igualdade e a plena humanidade de mulleres e homes.",
+        "eu": "Feminista da emakumeen eta gizonen berdintasuna eta gizatasun osoa onartzen duen edonor.",
+        "oc": "Un feminista ei quinsevolh persona que arreconeishe era egalitat e era plea umanitat de hemnes e òmes.",
         "en": "A feminist is anyone who recognizes the equality and full humanity of women and men."
       },
       "estado": "atribuida"
@@ -203,6 +257,9 @@
       "texto": {
         "es": "Sería bueno sentir menos curiosidad por las personas y más por las ideas.",
         "ca": "Seria bo sentir menys curiositat per les persones i més per les idees.",
+        "gl": "Sería bo sentir menos curiosidade polas persoas e máis polas ideas.",
+        "eu": "Ona litzateke pertsonekiko jakin-min gutxiago eta ideiekiko gehiago izatea.",
+        "oc": "Serie bon sentir mens curiositat pes persones e mès pes idèes.",
         "en": "It would be good to feel less curiosity about people and more about ideas."
       },
       "estado": "atribuida"
@@ -213,6 +270,9 @@
       "texto": {
         "es": "Una vez que nos cansamos de buscar aprobación, nos damos cuenta de que es más fácil ganarse el respeto.",
         "ca": "Quan ens cansem de buscar aprovació, ens adonem que és més fàcil guanyar-se el respecte.",
+        "gl": "Unha vez que nos cansamos de buscar aprobación, decatámonos de que é máis doado gañar o respecto.",
+        "eu": "Onespena bilatzeaz nekatzen garenean, konturatzen gara errazagoa dela errespetua irabaztea.",
+        "oc": "Quan mos cansam de cercar aprobacion, mos n'adonam qu'ei mès aisit ganhar-se eth respècte.",
         "en": "Once we give up searching for approval we often find it easier to earn respect."
       },
       "estado": "atribuida"
@@ -223,6 +283,10 @@
       "texto": {
         "es": "No podemos dejar que las percepciones de los demás terminen definiéndonos.",
         "ca": "No podem deixar que les percepcions dels altres acabin definint-nos.",
+        "va": "No podem deixar que les percepcions dels altres acaben definint-nos.",
+        "gl": "Non podemos deixar que as percepcións dos demais acaben definíndonos.",
+        "eu": "Ezin dugu utzi besteen pertzepzioek gu definitzen amaitzea.",
+        "oc": "Non podem deishar que es percepcions des auti acaben definint-mos.",
         "en": "We must not allow other people's limited perceptions to define us."
       },
       "estado": "atribuida"
@@ -233,6 +297,9 @@
       "texto": {
         "es": "Nunca debes tener miedo de lo que estás haciendo cuando es correcto.",
         "ca": "Mai no has de tenir por del que estàs fent quan és correcte.",
+        "gl": "Nunca debes ter medo do que estás a facer cando é correcto.",
+        "eu": "Ez duzu inoiz beldurrik izan behar egiten ari zarenaz, zuzena denean.",
+        "oc": "Jamès as d'auer pòur de çò que hès quan ei corrècte.",
         "en": "You must never be fearful about what you are doing when it is right."
       },
       "estado": "atribuida"
@@ -243,6 +310,9 @@
       "texto": {
         "es": "No estoy aceptando las cosas que no puedo cambiar, estoy cambiando las cosas que no puedo aceptar.",
         "ca": "No estic acceptant les coses que no puc canviar, estic canviant les coses que no puc acceptar.",
+        "gl": "Non estou aceptando as cousas que non podo cambiar, estou cambiando as cousas que non podo aceptar.",
+        "eu": "Ez nago aldatu ezin ditudan gauzak onartzen; onartu ezin ditudan gauzak aldatzen ari naiz.",
+        "oc": "Non accepti es causes que non pòdi cambiar: cambi es causes que non pòdi acceptar.",
         "en": "I am no longer accepting the things I cannot change. I am changing the things I cannot accept."
       },
       "estado": "atribuida"
@@ -253,6 +323,9 @@
       "texto": {
         "es": "En una sociedad racista no ser racista no es suficiente. Tenemos que ser antirracistas.",
         "ca": "En una societat racista no ser racista no és suficient. Hem de ser antiracistes.",
+        "gl": "Nunha sociedade racista non ser racista non abonda. Temos que ser antirracistas.",
+        "eu": "Gizarte arrazista batean, arrazista ez izatea ez da nahikoa. Antiarrazistak izan behar dugu.",
+        "oc": "En ua societat racista, non èster racista non ei pro. Mos cau èster antiracistes.",
         "en": "In a racist society, it is not enough to be non-racist, we must be anti-racist."
       },
       "estado": "atribuida"
@@ -263,6 +336,10 @@
       "texto": {
         "es": "Para hacerme poderosa solo necesito una cosa: educación.",
         "ca": "Per fer-me poderosa només necessito una cosa: educació.",
+        "va": "Per a fer-me poderosa només necessite una cosa: educació.",
+        "gl": "Para facerme poderosa só necesito unha cousa: educación.",
+        "eu": "Ahaltsu izateko gauza bakarra behar dut: hezkuntza.",
+        "oc": "Entà hèr-me poderosa sonque me cau ua causa: educacion.",
         "en": "To become powerful I only need one thing: education."
       },
       "estado": "atribuida"
@@ -273,12 +350,19 @@
       "texto": {
         "es": "No hay barrera, cerradura, ni cerrojo que puedas imponer a la libertad de mi mente.",
         "ca": "No hi ha barrera, pany ni forrellat que puguis imposar a la llibertat de la meva ment.",
+        "va": "No hi ha barrera, pany ni forrellat que pugues imposar a la llibertat de la meua ment.",
+        "gl": "Non hai barreira, pechadura nin ferrollo que poidas impoñer á liberdade da miña mente.",
+        "eu": "Ez dago nire gogoaren askatasunari jar diezaiokezun hesirik, sarrailarik edo krisketarik.",
+        "oc": "Non i a barrèra, sarralha ni barrolh que pogues impausar ara libertat dera mia ment.",
         "en": "There is no gate, no lock, no bolt that you can set upon the freedom of my mind."
       },
       "estado": "verificada",
       "nota": {
         "es": "Lo escribió en «Una habitación propia» (1929).",
         "ca": "Ho va escriure a «Una cambra pròpia» (1929).",
+        "gl": "Escribiuno en «Un cuarto propio» (1929).",
+        "eu": "«Norberaren gela bat» liburuan idatzi zuen (1929).",
+        "oc": "Ac escriuec en «Ua cramba pròpia» (1929).",
         "en": "She wrote it in «A Room of One's Own» (1929)."
       }
     },
@@ -288,12 +372,19 @@
       "texto": {
         "es": "Requiere menos esfuerzo intelectual el condenar que el pensar.",
         "ca": "Requereix menys esforç intel·lectual condemnar que pensar.",
+        "va": "Requerix menys esforç intel·lectual condemnar que pensar.",
+        "gl": "Require menos esforzo intelectual condenar que pensar.",
+        "eu": "Kondenatzeak pentsatzeak baino ahalegin intelektual gutxiago eskatzen du.",
+        "oc": "Demane mens esfòrç intellectuau condemnar que pensar.",
         "en": "It requires less mental effort to condemn than to think."
       },
       "estado": "verificada",
       "nota": {
         "es": "La escribió en 1910 y la presentó como un dicho que alguien había dicho antes.",
         "ca": "Ho va escriure el 1910 i ho va presentar com una dita que algú havia dit abans.",
+        "gl": "Escribiuna en 1910 e presentouna como un dito que alguén dixera antes.",
+        "eu": "1910ean idatzi zuen, eta beste norbaitek lehenago esandako esaera gisa aurkeztu zuen.",
+        "oc": "L'escriuec en 1910 e la presentèc coma un dit que quauqu'un auie dit abans.",
         "en": "She wrote it in 1910 and presented it as something someone had said before."
       }
     },
@@ -303,6 +394,10 @@
       "texto": {
         "es": "Prefiero ser rebelde que una esclava.",
         "ca": "Prefereixo ser rebel que una esclava.",
+        "va": "Preferisc ser rebel que una esclava.",
+        "gl": "Prefiro ser rebelde que unha escrava.",
+        "eu": "Nahiago dut matxinoa izan esklaboa baino.",
+        "oc": "M'estimi mès èster rebèla qu'ua esclava.",
         "en": "I would rather be a rebel than a slave."
       },
       "estado": "atribuida"
