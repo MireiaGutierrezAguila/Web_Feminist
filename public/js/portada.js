@@ -64,10 +64,16 @@ fondo('esp4', 7, 6.6, 5.3);
     }
     return new Date();
   }
+  /* Nombres del día y del mes: si el idioma trae su propia lista (el aranés: los navegadores solo tienen el occitano general),
+     se usa esa; si no, los del navegador */
+  var TX = window.TXT || {};
+  function nombreFecha(hoy, lista, indice, opcion) {
+    return Array.isArray(TX[lista]) ? TX[lista][indice] : hoy.toLocaleDateString(F.t('fecha'), opcion);
+  }
   function pintar(hoy) {
     document.getElementById('calNum').textContent = hoy.getDate();
-    document.getElementById('calSemana').textContent = mayus(hoy.toLocaleDateString(F.t('fecha'), { weekday: 'long' }));
-    document.getElementById('calMes').textContent = mayus(hoy.toLocaleDateString(F.t('fecha'), { month: 'long' }));
+    document.getElementById('calSemana').textContent = mayus(nombreFecha(hoy, 'diasSemana', hoy.getDay(), { weekday: 'long' }));
+    document.getElementById('calMes').textContent = mayus(nombreFecha(hoy, 'mesesLargos', hoy.getMonth(), { month: 'long' }));
     document.getElementById('calAnio').textContent = hoy.getFullYear();
     document.getElementById('calFecha').setAttribute('datetime', hoy.getFullYear() + '-' + dos(hoy.getMonth() + 1) + '-' + dos(hoy.getDate()));
     var ul = document.getElementById('calFrases');

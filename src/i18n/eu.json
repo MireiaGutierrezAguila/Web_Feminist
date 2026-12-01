@@ -1,5 +1,5 @@
 {
-  "_nota": "Textos de interfaz en euskera. Traducción de Claude (01-12-2026), pendiente de revisión por una persona que hable euskera (importante antes de publicar la web). El euskera casi no tiene género gramatical: el femenino genérico apenas se nota («zeure kabuz» = «por ti misma»). Los nombres y números van tras «:» o sin declinar, porque las terminaciones cambian según la palabra. En «actividadAnuncios», lenguaje neutro.",
+  "_nota": "Textos de interfaz en euskera. Traducción de Claude (01-12-2026), pendiente de revisión por una persona que hable euskera (importante antes de publicar la web). El euskera casi no tiene género gramatical: el femenino genérico apenas se nota («zeure kabuz» = «por ti misma»). Los nombres y números van tras «:» o sin declinar, porque las terminaciones cambian según la palabra. En «actividadAnuncios», lenguaje neutro. «scripts.mesesLargos» y «diasSemana»: nombres propios porque muchos navegadores no traen el formato de fecha en esta lengua.",
   "meta": {
     "tituloPortada": "Feminist · Historia egin zuten emakumeak"
   },
@@ -75,6 +75,29 @@
   },
   "scripts": {
     "fecha": "eu-ES",
+    "mesesLargos": [
+      "urtarrila",
+      "otsaila",
+      "martxoa",
+      "apirila",
+      "maiatza",
+      "ekaina",
+      "uztaila",
+      "abuztua",
+      "iraila",
+      "urria",
+      "azaroa",
+      "abendua"
+    ],
+    "diasSemana": [
+      "igandea",
+      "astelehena",
+      "asteartea",
+      "asteazkena",
+      "osteguna",
+      "ostirala",
+      "larunbata"
+    ],
     "quitarEfectos": "Kendu efektuak",
     "ponerEfectos": "Jarri efektuak",
     "dibujoDe": "Marrazkia: {nombre}",

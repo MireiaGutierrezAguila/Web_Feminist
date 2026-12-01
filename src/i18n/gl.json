@@ -1,5 +1,5 @@
 {
-  "_nota": "Textos de interfaz en gallego. Traducción de Claude (01-12-2026), pendiente de revisión (mejor por una persona que hable gallego). Femenino genérico, como en el resto de la web; en «actividadAnuncios», lenguaje neutro.",
+  "_nota": "Textos de interfaz en gallego. Traducción de Claude (01-12-2026), pendiente de revisión (mejor por una persona que hable gallego). Femenino genérico, como en el resto de la web; en «actividadAnuncios», lenguaje neutro. «scripts.mesesLargos» y «diasSemana»: nombres propios porque muchos navegadores no traen el formato de fecha en esta lengua.",
   "meta": {
     "tituloPortada": "Feminist · Mulleres que fixeron historia"
   },
@@ -75,6 +75,29 @@
   },
   "scripts": {
     "fecha": "gl-ES",
+    "mesesLargos": [
+      "xaneiro",
+      "febreiro",
+      "marzo",
+      "abril",
+      "maio",
+      "xuño",
+      "xullo",
+      "agosto",
+      "setembro",
+      "outubro",
+      "novembro",
+      "decembro"
+    ],
+    "diasSemana": [
+      "domingo",
+      "luns",
+      "martes",
+      "mércores",
+      "xoves",
+      "venres",
+      "sábado"
+    ],
     "quitarEfectos": "Quitar efectos",
     "ponerEfectos": "Poñer efectos",
     "dibujoDe": "Debuxo de {nombre}",

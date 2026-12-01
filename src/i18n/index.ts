@@ -7,10 +7,13 @@ import ca from './ca.json';
 import en from './en.json';
 import gl from './gl.json';
 import eu from './eu.json';
+import va from './va.json';
+import oc from './oc.json';
 
 // Idiomas publicados (los que tienen al menos la interfaz traducida). Es la parte de la URL: /es/, /ca/…
-// Este orden es también el del desplegable del selector. Gallego y euskera publicados el 01-12-2026 (traducciones pendientes de revisión).
-export const idiomas = ['es', 'ca', 'gl', 'eu', 'en'] as const;
+// Este orden es también el del desplegable del selector. Gallego, euskera, valenciano y aranés publicados el 01-12-2026
+// (traducciones de Claude pendientes de revisión; va.json solo lleva lo que cambia respecto al catalán).
+export const idiomas = ['es', 'ca', 'va', 'gl', 'eu', 'oc', 'en'] as const;
 export type Idioma = (typeof idiomas)[number];
 
 // Todos los idiomas previstos:
@@ -44,7 +47,7 @@ export function cadenaIdiomas(lang: string): string[] {
   return lista.filter((l, i) => lista.indexOf(l) === i);
 }
 
-const textos: Record<string, unknown> = { es, ca, gl, eu, en };
+const textos: Record<string, unknown> = { es, ca, va, gl, eu, oc, en };
 
 // Busca una clave con puntos ("juego.titulo") dentro de un archivo de idioma
 function buscar(archivo: unknown, clave: string): string | undefined {
