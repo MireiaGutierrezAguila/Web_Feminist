@@ -1,5 +1,5 @@
 {
-  "aviso": "Datos extraídos de las infografías «Mujeres en cifras» del Instituto de las Mujeres (Gobierno de España). Cifras comprobadas en imagen por Claude; años de los datos (anioDatos) a confirmar cuando son null. Traducciones ca/en pendientes. En el juego NO se muestra una frase por dato: la fuente va en el pie y en la página de Fuentes («Actividad porcentajes: extraído de Instituto de las Mujeres, Mujeres en cifras»).",
+  "aviso": "Datos extraídos de las infografías «Mujeres en cifras» del Instituto de las Mujeres (Gobierno de España). Cifras comprobadas en imagen por Claude; años de los datos (anioDatos) a confirmar cuando son null. Traducciones ca/en pendientes. En el juego NO se muestra una frase por dato: la fuente va en el pie y en la página de Fuentes («Actividad porcentajes: extraído de Instituto de las Mujeres, Mujeres en cifras»). Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "fuenteGeneral": "Instituto de las Mujeres (Gobierno de España), «Mujeres en cifras»",
   "mecanicas": [
     "contador",
@@ -14,6 +14,10 @@
       "imagen": "img/opt/tema-trabajo.webp",
       "es": "Trabajo y dinero",
       "ca": "Feina i diners",
+      "va": "Faena i diners",
+      "gl": "Traballo e diñeiro",
+      "eu": "Lana eta dirua",
+      "oc": "Trabalh e sòs",
       "en": "Work and money"
     },
     "deporte": {
@@ -21,6 +25,9 @@
       "imagen": "img/opt/tema-deporte.webp",
       "es": "Deporte",
       "ca": "Esport",
+      "gl": "Deporte",
+      "eu": "Kirola",
+      "oc": "Espòrt",
       "en": "Sport"
     },
     "musica": {
@@ -28,6 +35,9 @@
       "imagen": "img/opt/tema-musica.webp",
       "es": "Música",
       "ca": "Música",
+      "gl": "Música",
+      "eu": "Musika",
+      "oc": "Musica",
       "en": "Music"
     },
     "ciencia": {
@@ -35,6 +45,9 @@
       "imagen": "img/opt/tema-ciencia.webp",
       "es": "Ciencia",
       "ca": "Ciència",
+      "gl": "Ciencia",
+      "eu": "Zientzia",
+      "oc": "Sciéncia",
       "en": "Science"
     },
     "educacion": {
@@ -42,6 +55,9 @@
       "imagen": "img/opt/tema-educacion.webp",
       "es": "Educación",
       "ca": "Educació",
+      "gl": "Educación",
+      "eu": "Hezkuntza",
+      "oc": "Educacion",
       "en": "Education"
     },
     "cine": {
@@ -49,6 +65,9 @@
       "imagen": "img/opt/tema-cine.webp",
       "es": "Cine",
       "ca": "Cinema",
+      "gl": "Cine",
+      "eu": "Zinema",
+      "oc": "Cinèma",
       "en": "Film"
     },
     "clima": {
@@ -56,6 +75,9 @@
       "imagen": "img/opt/tema-clima.webp",
       "es": "Clima",
       "ca": "Clima",
+      "gl": "Clima",
+      "eu": "Klima",
+      "oc": "Clima",
       "en": "Climate"
     },
     "salud": {
@@ -63,12 +85,18 @@
       "imagen": "img/opt/tema-salud.webp",
       "es": "Salud",
       "ca": "Salut",
+      "gl": "Saúde",
+      "eu": "Osasuna",
+      "oc": "Salut",
       "en": "Health"
     },
     "violencia": {
       "emoji": "🛡️",
       "es": "Violencia digital",
       "ca": "Violència digital",
+      "gl": "Violencia dixital",
+      "eu": "Indarkeria digitala",
+      "oc": "Violéncia digitau",
       "en": "Digital violence"
     }
   },
@@ -143,6 +171,9 @@
       "pregunta": {
         "es": "En España, de media al año, ¿qué porcentaje menos cobran las mujeres en comparación con los hombres?",
         "ca": "A Espanya, de mitjana a l'any, quin percentatge menys cobren les dones en comparació amb els homes?",
+        "gl": "En España, de media ao ano, que porcentaxe menos cobran as mulleres en comparación cos homes?",
+        "eu": "Espainian, urteko batez beste, zenbat ehuneko gutxiago kobratzen dute emakumeek gizonekin alderatuta?",
+        "oc": "En Espanha, de mejana ar an, quin percentatge mens cobren es hemnes en comparança damb es òmes?",
         "en": "In Spain, on average per year, what percentage less do women earn compared with men?"
       },
       "valor": 18.7,
@@ -150,6 +181,9 @@
       "etiqueta": {
         "es": "de brecha salarial (ganancia media anual)",
         "ca": "de bretxa salarial (guany mitjà anual)",
+        "gl": "de fenda salarial (ganancia media anual)",
+        "eu": "soldata-arraila (urteko batez besteko irabazia)",
+        "oc": "de bretxa salariau (ganhança mejana annau)",
         "en": "pay gap (average annual earnings)"
       },
       "mecanicas": [
@@ -168,6 +202,9 @@
       "pregunta": {
         "es": "¿Cuánto menos cobran de pensión de jubilación las mujeres?",
         "ca": "Quant menys cobren de pensió de jubilació les dones?",
+        "gl": "Canto menos cobran as mulleres de pensión de xubilación?",
+        "eu": "Zenbat gutxiago kobratzen dute emakumeek erretiro-pentsioan?",
+        "oc": "Guaire mens cobren es hemnes de pension de jubilacion?",
         "en": "How much less retirement pension do women receive?"
       },
       "valor": 33.1,
@@ -175,6 +212,9 @@
       "etiqueta": {
         "es": "de brecha en las pensiones de jubilación",
         "ca": "de bretxa en les pensions de jubilació",
+        "gl": "de fenda nas pensións de xubilación",
+        "eu": "arraila erretiro-pentsioetan",
+        "oc": "de bretxa enes pensions de jubilacion",
         "en": "gap in retirement pensions"
       },
       "mecanicas": [
@@ -193,6 +233,9 @@
       "pregunta": {
         "es": "¿Qué porcentaje de las empresas del IBEX 35 tiene una mujer como CEO, es decir, la persona de mayor rango ejecutivo?",
         "ca": "Quin percentatge de les empreses de l'IBEX 35 té una dona com a CEO, és a dir, la persona de més rang executiu?",
+        "gl": "Que porcentaxe das empresas do IBEX 35 ten unha muller como CEO, é dicir, a persoa de maior rango executivo?",
+        "eu": "IBEX 35eko enpresen zenbat ehunekok du emakume bat CEO gisa, hau da, kargu exekutibo gorena duen pertsona?",
+        "oc": "Quin percentatge des enterpreses der IBEX 35 a ua hemna coma CEO, ei a díder, era persona de mès naut reng executiu?",
         "en": "What percentage of IBEX 35 companies have a woman as CEO, that is, the highest-ranking executive?"
       },
       "valor": 3,
@@ -200,6 +243,9 @@
       "etiqueta": {
         "es": "de las empresas del IBEX 35 tienen una mujer CEO",
         "ca": "de les empreses de l'IBEX 35 tenen una dona CEO",
+        "gl": "das empresas do IBEX 35 teñen unha muller CEO",
+        "eu": "IBEX 35eko enpresetan emakume bat da CEO",
+        "oc": "des enterpreses der IBEX 35 an ua hemna CEO",
         "en": "of IBEX 35 companies have a woman CEO"
       },
       "mecanicas": [
@@ -218,6 +264,9 @@
       "pregunta": {
         "es": "De las 100 personas deportistas mejor pagadas del mundo, ¿cuántas son mujeres?",
         "ca": "De les 100 persones esportistes ben pagades del món, quantes són dones?",
+        "gl": "Das 100 persoas deportistas mellor pagadas do mundo, cantas son mulleres?",
+        "eu": "Munduko 100 kirolari ordainduenetatik, zenbat dira emakumeak?",
+        "oc": "Des 100 persones espòrtives mielhor pagades deth mon, guaires son hemnes?",
         "en": "Of the 100 highest-paid athletes in the world, how many are women?"
       },
       "valor": 0,
@@ -225,6 +274,9 @@
       "etiqueta": {
         "es": "0 de 100",
         "ca": "0 de 100",
+        "gl": "0 de 100",
+        "eu": "0 / 100",
+        "oc": "0 de 100",
         "en": "0 out of 100"
       },
       "mecanicas": [
@@ -244,6 +296,9 @@
       "pregunta": {
         "es": "De los 10 artistas más escuchados en Spotify en todo el mundo, ¿cuántos son mujeres?",
         "ca": "Dels 10 artistes més escoltats a Spotify a tot el món, quantes són dones?",
+        "gl": "Dos 10 artistas máis escoitados en Spotify en todo o mundo, cantos son mulleres?",
+        "eu": "Spotifyn mundu osoan gehien entzuten diren 10 artistetatik, zenbat dira emakumeak?",
+        "oc": "Des 10 artistes mès escotadi en Spotify en tot eth mon, guaires son hemnes?",
         "en": "Of the 10 most-streamed artists on Spotify worldwide, how many are women?"
       },
       "valor": 30,
@@ -251,6 +306,9 @@
       "etiqueta": {
         "es": "3 de 10 (en España, 1 de 10)",
         "ca": "3 de 10 (a Espanya, 1 de 10)",
+        "gl": "3 de 10 (en España, 1 de 10)",
+        "eu": "3 / 10 (Espainian, 1 / 10)",
+        "oc": "3 de 10 (en Espanha, 1 de 10)",
         "en": "3 out of 10 (in Spain, 1 out of 10)"
       },
       "mecanicas": [
@@ -265,6 +323,9 @@
       "preguntaPct": {
         "es": "De los 10 artistas más escuchados en Spotify en todo el mundo, ¿qué porcentaje son mujeres?",
         "ca": "Dels 10 artistes més escoltats a Spotify a tot el món, quin percentatge són dones?",
+        "gl": "Dos 10 artistas máis escoitados en Spotify en todo o mundo, que porcentaxe son mulleres?",
+        "eu": "Spotifyn mundu osoan gehien entzuten diren 10 artistetatik, zenbat ehuneko dira emakumeak?",
+        "oc": "Des 10 artistes mès escotadi en Spotify en tot eth mon, quin percentatge son hemnes?",
         "en": "Of the 10 most-streamed artists on Spotify worldwide, what percentage are women?"
       }
     },
@@ -276,6 +337,9 @@
       "pregunta": {
         "es": "En 123 años de premios Nobel de Física, Química y Medicina, ¿qué porcentaje de premiadas son mujeres?",
         "ca": "En 123 anys de premis Nobel de Física, Química i Medicina, quin percentatge de premiades són dones?",
+        "gl": "En 123 anos de premios Nobel de Física, Química e Medicina, que porcentaxe de premiadas son mulleres?",
+        "eu": "Fisika, Kimika eta Medikuntzako Nobel sarien 123 urteetan, saridunen zenbat ehuneko dira emakumeak?",
+        "oc": "En 123 ans de prèmis Nobel de Fisica, Quimica e Medecina, quin percentatge de premiades son hemnes?",
         "en": "In 123 years of Nobel Prizes in Physics, Chemistry and Medicine, what percentage of winners are women?"
       },
       "valor": 4.0,
@@ -283,6 +347,9 @@
       "etiqueta": {
         "es": "25 mujeres frente a 624 hombres",
         "ca": "25 dones davant de 624 homes",
+        "gl": "25 mulleres fronte a 624 homes",
+        "eu": "25 emakume, 624 gizonen aldean",
+        "oc": "25 hemnes deuant de 624 òmes",
         "en": "25 women versus 624 men"
       },
       "mecanicas": [
@@ -304,6 +371,10 @@
       "pregunta": {
         "es": "De las personas que tienen una jornada reducida para cuidar de menores o familiares, ¿qué porcentaje son mujeres?",
         "ca": "De les persones que tenen una jornada reduïda per cuidar menors o familiars, quin percentatge són dones?",
+        "va": "De les persones que tenen una jornada reduïda per a cuidar menors o familiars, quin percentatge són dones?",
+        "gl": "Das persoas que teñen unha xornada reducida para coidar de menores ou familiares, que porcentaxe son mulleres?",
+        "eu": "Adingabeak edo senideak zaintzeko lanaldi murriztua duten pertsonen artean, zenbat ehuneko dira emakumeak?",
+        "oc": "Des persones qu'an ua jornada redusida entà suenhar de menors o de familhars, quin percentatge son hemnes?",
         "en": "Of the people who work reduced hours to care for children or relatives, what percentage are women?"
       },
       "valor": 93.3,
@@ -311,6 +382,9 @@
       "etiqueta": {
         "es": "de la jornada a tiempo parcial por cuidados de familiares la hacen mujeres",
         "ca": "de la jornada a temps parcial per cures de familiars la fan dones",
+        "gl": "da xornada a tempo parcial por coidados de familiares fana mulleres",
+        "eu": "senideak zaintzeko lanaldi partzialetik, emakumeek egiten dute",
+        "oc": "dera jornada a temps parciau pes suenhs de familhars la hèn hemnes",
         "en": "of part-time work for caring for relatives is done by women"
       },
       "mecanicas": [
@@ -333,6 +407,9 @@
       "pregunta": {
         "es": "¿Cuál era la brecha salarial en 2023? En 1995 era del 31 %.",
         "ca": "Quina era la bretxa salarial el 2023? El 1995 era del 31 %.",
+        "gl": "Cal era a fenda salarial en 2023? En 1995 era do 31 %.",
+        "eu": "Zein zen soldata-arraila 2023an? 1995ean % 31koa zen.",
+        "oc": "Quina ère era bretxa salariau en 2023? En 1995 ère deth 31 %.",
         "en": "What was the pay gap in 2023? In 1995 it was 31 %."
       },
       "valor": 16,
@@ -340,6 +417,9 @@
       "etiqueta": {
         "es": "de brecha salarial en 2023 (31 % en 1995)",
         "ca": "de bretxa salarial el 2023 (31 % el 1995)",
+        "gl": "de fenda salarial en 2023 (31 % en 1995)",
+        "eu": "soldata-arraila 2023an (% 31 1995ean)",
+        "oc": "de bretxa salariau en 2023 (31 % en 1995)",
         "en": "pay gap in 2023 (31 % in 1995)"
       },
       "mecanicas": [
@@ -357,6 +437,10 @@
       "pregunta": {
         "es": "¿De todo el deporte que sale en los medios de comunicación, qué porcentaje crees que es de deportes femeninos?",
         "ca": "De tot l'esport que surt als mitjans de comunicació, quin percentatge creus que és d'esports femenins?",
+        "va": "De tot l'esport que ix als mitjans de comunicació, quin percentatge creus que és d'esports femenins?",
+        "gl": "De todo o deporte que sae nos medios de comunicación, que porcentaxe cres que é de deportes femininos?",
+        "eu": "Komunikabideetan agertzen den kirol guztitik, zenbat ehuneko uste duzu dela emakumeen kirola?",
+        "oc": "De tot er espòrt que gessie enes mejans de comunicacion, quin percentatge te pensas qu'ei d'espòrts femenins?",
         "en": "Of all the sport shown in the media, what percentage do you think is women's sport?"
       },
       "valor": 16,
@@ -364,6 +448,9 @@
       "etiqueta": {
         "es": "del deporte en los medios es femenino (menos del 16 %)",
         "ca": "de l'esport als mitjans és femení (menys del 16 %)",
+        "gl": "do deporte nos medios é feminino (menos do 16 %)",
+        "eu": "hedabideetako kirolaren zati hori da emakumeena (% 16 baino gutxiago)",
+        "oc": "der espòrt enes mejans ei femenin (mens deth 16 %)",
         "en": "of the sport in the media is women's sport (less than 16 %)"
       },
       "mecanicas": [
@@ -382,6 +469,9 @@
       "pregunta": {
         "es": "¿Qué porcentaje de los puestos de dirección y gerencia ocupan mujeres?",
         "ca": "Quin percentatge dels llocs de direcció i gerència ocupen dones?",
+        "gl": "Que porcentaxe dos postos de dirección e xerencia ocupan mulleres?",
+        "eu": "Zuzendaritza- eta gerentzia-postuen zenbat ehuneko betetzen dute emakumeek?",
+        "oc": "Quin percentatge des lòcs de direccion e gerença ocupen hemnes?",
         "en": "What percentage of management and director positions are held by women?"
       },
       "valor": 34.4,
@@ -389,6 +479,9 @@
       "etiqueta": {
         "es": "de los puestos de dirección y gerencia (en ocupaciones elementales, el 58,5 %)",
         "ca": "dels llocs de direcció i gerència (en ocupacions elementals, el 58,5 %)",
+        "gl": "dos postos de dirección e xerencia (en ocupacións elementais, o 58,5 %)",
+        "eu": "zuzendaritza- eta gerentzia-postuetan (oinarrizko lanbideetan, % 58,5)",
+        "oc": "des lòcs de direccion e gerença (en ocupacions elementaus, eth 58,5 %)",
         "en": "of management and director positions (in elementary occupations, 58.5 %)"
       },
       "mecanicas": [
@@ -407,6 +500,9 @@
       "pregunta": {
         "es": "De cada 100 hogares con una sola persona adulta y menores, ¿cuántos están a cargo de una mujer?",
         "ca": "De cada 100 llars amb una sola persona adulta i menors, quantes estan a càrrec d'una dona?",
+        "gl": "De cada 100 fogares cunha soa persoa adulta e menores, cantos están a cargo dunha muller?",
+        "eu": "Heldu bakarra eta adingabeak dituzten 100 etxetik, zenbat daude emakume baten ardurapean?",
+        "oc": "De cada 100 lars damb ua soleta persona adulta e menors, guairi son a cargue d'ua hemna?",
         "en": "Out of every 100 households with a single adult and children, how many are run by a woman?"
       },
       "valor": 78.8,
@@ -414,6 +510,9 @@
       "etiqueta": {
         "es": "de los hogares con una persona adulta y menores son monomarentales (4 de cada 5)",
         "ca": "de les llars amb una persona adulta i menors són monomarentals (4 de cada 5)",
+        "gl": "dos fogares cunha persoa adulta e menores son monomarentais (4 de cada 5)",
+        "eu": "heldu bat eta adingabeak dituzten etxeetatik guraso bakarreko amarenak dira (5etik 4)",
+        "oc": "des lars damb ua persona adulta e menors son monomairenaus (4 de cada 5)",
         "en": "of households with one adult and children are headed by a single mother (4 out of 5)"
       },
       "mecanicas": [
@@ -436,6 +535,9 @@
       "pregunta": {
         "es": "De las personas detenidas o investigadas por ciberdelincuencia sexual, ¿cuántas dirías que son hombres?",
         "ca": "De les persones detingudes o investigades per ciberdelinqüència sexual, quantes diries que són homes?",
+        "gl": "Das persoas detidas ou investigadas por ciberdelincuencia sexual, cantas dirías que son homes?",
+        "eu": "Ziberdelinkuentzia sexualagatik atxilotu edo ikertutako pertsonetatik, zenbat esango zenuke direla gizonak?",
+        "oc": "Des persones arrestades o investigades per ciberdelinqüéncia sexuau, guaires diries que son òmes?",
         "en": "Of the people arrested or investigated for sexual cybercrime, how many would you say are men?"
       },
       "valor": 97,
@@ -443,6 +545,9 @@
       "etiqueta": {
         "es": "de las personas detenidas o investigadas son hombres",
         "ca": "de les persones detingudes o investigades són homes",
+        "gl": "das persoas detidas ou investigadas son homes",
+        "eu": "atxilotu edo ikertutako pertsonetatik gizonak dira",
+        "oc": "des persones arrestades o investigades son òmes",
         "en": "of the people arrested or investigated are men"
       },
       "mecanicas": [
@@ -469,6 +574,9 @@
           "pregunta": {
             "es": "¿Quién vive más años, ellas o ellos?",
             "ca": "Qui viu més anys, elles o ells?",
+            "gl": "Quen vive máis anos, elas ou eles?",
+            "eu": "Nork bizi ditu urte gehiago, emakumeek ala gizonek?",
+            "oc": "Qui viu mès ans, eres o eri?",
             "en": "Who lives longer, women or men?"
           },
           "opciones": [
@@ -477,6 +585,9 @@
               "etiqueta": {
                 "es": "Ellas",
                 "ca": "Elles",
+                "gl": "Elas",
+                "eu": "Emakumeak",
+                "oc": "Eres",
                 "en": "Women"
               },
               "valor": 86.3,
@@ -487,6 +598,9 @@
               "etiqueta": {
                 "es": "Ellos",
                 "ca": "Ells",
+                "gl": "Eles",
+                "eu": "Gizonak",
+                "oc": "Eri",
                 "en": "Men"
               },
               "valor": 81.1,
@@ -499,6 +613,9 @@
           "pregunta": {
             "es": "¿Y quién vive más años con buena salud?",
             "ca": "I qui viu més anys amb bona salut?",
+            "gl": "E quen vive máis anos con boa saúde?",
+            "eu": "Eta nork bizi ditu urte gehiago osasun onarekin?",
+            "oc": "E qui viu mès ans damb bona salut?",
             "en": "And who lives more years in good health?"
           },
           "opciones": [
@@ -507,6 +624,9 @@
               "etiqueta": {
                 "es": "Ellas",
                 "ca": "Elles",
+                "gl": "Elas",
+                "eu": "Emakumeak",
+                "oc": "Eres",
                 "en": "Women"
               },
               "valor": 60.6,
@@ -517,6 +637,9 @@
               "etiqueta": {
                 "es": "Ellos",
                 "ca": "Ells",
+                "gl": "Eles",
+                "eu": "Gizonak",
+                "oc": "Eri",
                 "en": "Men"
               },
               "valor": 61.7,
@@ -539,6 +662,9 @@
           "pregunta": {
             "es": "Entre las personas deportistas, ¿quién tiene más seguimiento en redes sociales, ellas o ellos?",
             "ca": "Entre les persones esportistes, qui té més seguiment a les xarxes socials, elles o ells?",
+            "gl": "Entre as persoas deportistas, quen ten máis seguimento nas redes sociais, elas ou eles?",
+            "eu": "Kirolarien artean, nork du jarraitzaile gehiago sare sozialetan, emakumeek ala gizonek?",
+            "oc": "Entre es persones espòrtives, qui a mès seguiment enes hilats sociaus, eres o eri?",
             "en": "Among athletes, who has more followers on social media, women or men?"
           },
           "opciones": [
@@ -547,6 +673,9 @@
               "etiqueta": {
                 "es": "Ellas",
                 "ca": "Elles",
+                "gl": "Elas",
+                "eu": "Emakumeak",
+                "oc": "Eres",
                 "en": "Women"
               },
               "valor": 14,
@@ -554,6 +683,9 @@
               "texto": {
                 "es": "14 % más",
                 "ca": "14 % més",
+                "gl": "14 % máis",
+                "eu": "% 14 gehiago",
+                "oc": "14 % mès",
                 "en": "14 % more"
               }
             },
@@ -562,6 +694,9 @@
               "etiqueta": {
                 "es": "Ellos",
                 "ca": "Ells",
+                "gl": "Eles",
+                "eu": "Gizonak",
+                "oc": "Eri",
                 "en": "Men"
               },
               "valor": null,
@@ -569,6 +704,9 @@
               "texto": {
                 "es": "Menos",
                 "ca": "Menys",
+                "gl": "Menos",
+                "eu": "Gutxiago",
+                "oc": "Mens",
                 "en": "Less"
               }
             }
@@ -588,6 +726,9 @@
           "pregunta": {
             "es": "En servicios de salud y cuidados (un sector con mayoría de mujeres), ¿quién cobra más al año?",
             "ca": "En serveis de salut i cures (un sector amb majoria de dones), qui cobra més a l'any?",
+            "gl": "En servizos de saúde e coidados (un sector con maioría de mulleres), quen cobra máis ao ano?",
+            "eu": "Osasun- eta zaintza-zerbitzuetan (emakumeak gehiengo diren sektorea), nork kobratzen du gehiago urtean?",
+            "oc": "En servicis de salut e suenhs (un sector damb majoria de hemnes), qui cobre mès ar an?",
             "en": "In health and care services (a sector with a majority of women), who earns more per year?"
           },
           "opciones": [
@@ -596,6 +737,9 @@
               "etiqueta": {
                 "es": "Ellas",
                 "ca": "Elles",
+                "gl": "Elas",
+                "eu": "Emakumeak",
+                "oc": "Eres",
                 "en": "Women"
               },
               "valor": 29198.31,
@@ -606,6 +750,9 @@
               "etiqueta": {
                 "es": "Ellos",
                 "ca": "Ells",
+                "gl": "Eles",
+                "eu": "Gizonak",
+                "oc": "Eri",
                 "en": "Men"
               },
               "valor": 38317.12,
@@ -613,7 +760,14 @@
             }
           ],
           "correcta": "ellos",
-          "nota": { "es": "Ellas cobran un 24 % menos.", "ca": "Elles cobren un 24 % menys.", "en": "Women earn 24 % less." }
+          "nota": {
+            "es": "Ellas cobran un 24 % menos.",
+            "ca": "Elles cobren un 24 % menys.",
+            "gl": "Elas cobran un 24 % menos.",
+            "eu": "Emakumeek % 24 gutxiago kobratzen dute.",
+            "oc": "Eres cobren un 24 % mens.",
+            "en": "Women earn 24 % less."
+          }
         }
       ]
     },
@@ -628,6 +782,9 @@
           "pregunta": {
             "es": "¿Quién se preocupa más por el cambio climático?",
             "ca": "Qui es preocupa més pel canvi climàtic?",
+            "gl": "Quen se preocupa máis polo cambio climático?",
+            "eu": "Nor kezkatzen da gehiago klima-aldaketaz?",
+            "oc": "Qui se preocupe mès peth cambi climatic?",
             "en": "Who worries more about climate change?"
           },
           "opciones": [
@@ -636,6 +793,9 @@
               "etiqueta": {
                 "es": "Ellas",
                 "ca": "Elles",
+                "gl": "Elas",
+                "eu": "Emakumeak",
+                "oc": "Eres",
                 "en": "Women"
               },
               "valor": 79,
@@ -646,6 +806,9 @@
               "etiqueta": {
                 "es": "Ellos",
                 "ca": "Ells",
+                "gl": "Eles",
+                "eu": "Gizonak",
+                "oc": "Eri",
                 "en": "Men"
               },
               "valor": 62,
@@ -667,6 +830,9 @@
           "pregunta": {
             "es": "En Europa, con la subida de las temperaturas, ¿en quién aumentan más las muertes?",
             "ca": "A Europa, amb la pujada de les temperatures, en qui augmenten més les morts?",
+            "gl": "En Europa, coa suba das temperaturas, en quen aumentan máis as mortes?",
+            "eu": "Europan, tenperaturak igotzean, noren artean handitzen dira gehiago heriotzak?",
+            "oc": "En Euròpa, damb era pujada des temperatures, en qui aumenten mès es morts?",
             "en": "In Europe, as temperatures rise, in whom do deaths increase more?"
           },
           "opciones": [
@@ -675,6 +841,9 @@
               "etiqueta": {
                 "es": "Ellas",
                 "ca": "Elles",
+                "gl": "Elas",
+                "eu": "Emakumeak",
+                "oc": "Eres",
                 "en": "Women"
               },
               "valor": 21.5,
@@ -685,6 +854,9 @@
               "etiqueta": {
                 "es": "Ellos",
                 "ca": "Ells",
+                "gl": "Eles",
+                "eu": "Gizonak",
+                "oc": "Eri",
                 "en": "Men"
               },
               "valor": 13.8,
@@ -708,6 +880,9 @@
           "pregunta": {
             "es": "¿Quién crees que recibe más ciberdelincuencia sexual?",
             "ca": "Qui creus que rep més ciberdelinqüència sexual?",
+            "gl": "Quen cres que recibe máis ciberdelincuencia sexual?",
+            "eu": "Zure ustez, nork jasaten du ziberdelinkuentzia sexual gehiago?",
+            "oc": "Qui te pensas que recep mès ciberdelinqüéncia sexuau?",
             "en": "Who do you think receives more sexual cybercrime?"
           },
           "opciones": [
@@ -716,6 +891,9 @@
               "etiqueta": {
                 "es": "Ellas",
                 "ca": "Elles",
+                "gl": "Elas",
+                "eu": "Emakumeak",
+                "oc": "Eres",
                 "en": "Women"
               },
               "valor": 70,
@@ -723,6 +901,9 @@
               "texto": {
                 "es": "70 % de las víctimas",
                 "ca": "70 % de les víctimes",
+                "gl": "70 % das vítimas",
+                "eu": "biktimen % 70",
+                "oc": "70 % des víctimes",
                 "en": "70 % of the victims"
               }
             },
@@ -731,6 +912,9 @@
               "etiqueta": {
                 "es": "Ellos",
                 "ca": "Ells",
+                "gl": "Eles",
+                "eu": "Gizonak",
+                "oc": "Eri",
                 "en": "Men"
               },
               "valor": null,
@@ -738,6 +922,9 @@
               "texto": {
                 "es": "Menos",
                 "ca": "Menys",
+                "gl": "Menos",
+                "eu": "Gutxiago",
+                "oc": "Mens",
                 "en": "Less"
               }
             }
@@ -760,6 +947,9 @@
           "pregunta": {
             "es": "¿Dónde hay más mujeres: entre quienes terminan la universidad o entre los rectorados?",
             "ca": "On hi ha més dones: entre qui acaba la universitat o entre els rectorats?",
+            "gl": "Onde hai máis mulleres: entre quen remata a universidade ou entre os reitorados?",
+            "eu": "Non dago emakume gehiago: unibertsitatea amaitzen dutenen artean ala errektoreen artean?",
+            "oc": "A on i a mès hemnes: entre qui acabe era universitat o entre es rectorats?",
             "en": "Where are there more women: among those who finish university or among university rectors?"
           },
           "opciones": [
@@ -768,6 +958,9 @@
               "etiqueta": {
                 "es": "Terminan la universidad (curso 2022-23)",
                 "ca": "Acaben la universitat (curs 2022-23)",
+                "gl": "Rematan a universidade (curso 2022-23)",
+                "eu": "Unibertsitatea amaitzen dutenak (2022-23 ikasturtea)",
+                "oc": "Acaben era universitat (cors 2022-23)",
                 "en": "Finish university (2022-23 academic year)"
               },
               "valor": 60.9,
@@ -778,6 +971,9 @@
               "etiqueta": {
                 "es": "Rectorados (2024)",
                 "ca": "Rectorats (2024)",
+                "gl": "Reitorados (2024)",
+                "eu": "Errektoreak (2024)",
+                "oc": "Rectorats (2024)",
                 "en": "University rectors (2024)"
               },
               "valor": 23,
