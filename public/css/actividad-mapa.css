@@ -53,7 +53,8 @@ dialog.intro .btn { grid-area: boton; justify-self: center; margin-top: 12px; }
 }
 .zoom-flot { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); z-index: 3; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
 .zoom-flot button { min-width: 40px; padding: 6px 12px; font-size: 1.15rem; line-height: 1; background: rgba(23, 18, 31, .9); box-shadow: 0 2px 8px rgba(0, 0, 0, .5); }
-.buscador { display: inline-flex; align-items: center; gap: 8px; }
+.buscador { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; }
+.buscador select { min-width: 0; }   /* si el rótulo es más largo (p. ej. «Escoller tema:» en gallego), el desplegable encoge y no se sale de la pantalla */
 .buscador select { min-height: 40px; max-width: 220px; padding: 6px 12px; font: inherit; font-size: .9rem; color: var(--blanco); background: rgba(23, 18, 31, .85); border: 1px solid rgba(185, 177, 201, .5); border-radius: 99px; }
 /* flecha del selector propia y separada del borde redondeado (la del navegador queda pegada al filo) */
 .buscador select { appearance: none; -webkit-appearance: none; padding-right: 42px; cursor: pointer;
