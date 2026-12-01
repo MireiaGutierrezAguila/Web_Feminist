@@ -25,7 +25,7 @@
     efectosOn: tt('efectosOn'), efectosOff: tt('efectosOff')
   };
   /* Dato con un campo por idioma ({ es, ca, en }): el del idioma de la página o, si falta o está sin traducir, el castellano */
-  function L(o) { if (!o) { return ''; } var v = o[LANG]; return (typeof v === 'string' && v && v.indexOf('PENDIENTE]') === -1) ? v : o.es; }
+  function L(o) { if (!o) { return ''; } return window.elegirIdioma(o); }   // idioma de la página, sus respaldos o el castellano (TextosScripts.astro)
   /* Las imágenes de los datos están escritas sin la barra inicial («img/opt/…»): se sirven desde la raíz */
   function ruta(p) { return p ? '/' + String(p).replace(/^\//, '') : p; }
   var $ = function (id) { return document.getElementById(id); };
