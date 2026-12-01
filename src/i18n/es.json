@@ -627,5 +627,8 @@
     "tema": "Tema",
     "descargarGrafico": "Descargar gráfico",
     "archivoGrafico": "anuncios-resultados"
+  },
+  "logros": {
+    "progreso": "Camino del aprendizaje: {n} de {t} actividades hechas."
   }
 }

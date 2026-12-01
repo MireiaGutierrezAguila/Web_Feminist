@@ -2,7 +2,9 @@
 // Cabecera de la portada: logo, botón de efectos y selector de idioma.
 // El selector son enlaces a la portada en cada idioma; se abren en la misma pestaña (excepción a la regla
 // de «pestaña nueva», decidida por Mireia el 28-11-2026: cambiar de idioma no es abrir otra página).
+// Entre el logo y los botones va el camino del aprendizaje (sistema de logros, CaminoNeuronas.astro).
 import { usarTextos, idiomas, nombreIdioma } from '../../i18n';
+import CaminoNeuronas from '../CaminoNeuronas.astro';
 interface Props {
   lang?: string;
 }
@@ -16,6 +18,7 @@ const t = usarTextos(lang);
         <svg class="venus" viewBox="0 0 22 30" aria-hidden="true"><circle cx="11" cy="9" r="7" fill="none" stroke="#F5F5F0" stroke-width="3"/><path d="M11 16v13M5 23h12" stroke="#F5F5F0" stroke-width="3" stroke-linecap="round"/></svg>
         Feminist
       </a>
+      <CaminoNeuronas lang={lang} />
       <div class="controles">
         <button type="button" class="fx-btn" id="fxBtn">{t('cabecera.quitarEfectos')}</button>
         <nav class="idiomas" aria-label={t('cabecera.idioma')}>

@@ -1,0 +1,38 @@
+/* Camino del aprendizaje (src/components/CaminoNeuronas.astro): línea dorada con la neurona que avanza y la del final.
+   --pos va de 0 (ninguna actividad hecha) a 1 (todas): la pone logros.js.
+   Las dos imágenes tienen la misma altura (--alto); su ancho sale de su proporción (303×220 y 282×220). */
+.logros-camino {
+  --alto: 50px; --pos: 0;   /* Mireia: a 72 px se veían demasiado grandes */
+  --w-inicio: calc(var(--alto) * 1.377); --w-final: calc(var(--alto) * 1.282);
+  --solape: calc(var(--alto) * .12);   /* al final la cola de la primera se mete un poco entre las ramitas de la segunda */
+  position: relative; flex: 1 1 260px; min-width: 200px; height: var(--alto); margin: -2px 12px;
+}
+/* actividades con el botón «Parar efectos» arriba a la derecha (línea del tiempo, mapa, porcentajes, vinilos): el camino acaba antes */
+header.cab:has(.btn-efectos) .logros-camino { margin-right: 180px; }
+/* la línea: de la primera neurona hasta las ramitas de la segunda, a la altura de la cola (62 % del dibujo) */
+.logros-linea {
+  position: absolute; top: 62%; left: calc(var(--alto) * .5); right: 0; height: 2px;   /* sigue hasta el final: la segunda neurona queda sobre la línea (Mireia) */
+  border-radius: 2px; background: linear-gradient(90deg, rgba(232, 206, 134, .25), #E8CE86 40%, #C9A24B);
+  box-shadow: 0 0 6px rgba(232, 206, 134, .55);
+}
+/* la primera, un poco girada en sentido contrario a las agujas del reloj (Mireia): la cabeza queda por encima de la línea
+   y la cola la cruza */
+.neurona { position: absolute; top: 0; height: 100%; width: auto; pointer-events: none; user-select: none; transform: rotate(-12deg); }
+.neurona-final { right: 0; top: -20%; transform: rotate(12deg); }   /* y un poco más arriba: la cabeza entera por encima de la línea */   /* esta, al revés (Mireia): así su cabeza también queda por encima de la línea */
+.neurona-inicio {
+  left: calc(var(--pos) * (100% - var(--w-inicio) - var(--w-final) + var(--solape)));
+  transition: left 1.2s ease-in-out;
+}
+/* En las subpáginas: fila con el logo y el camino */
+.cab-fila { display: flex; flex-wrap: wrap; align-items: center; }
+/* texto solo para el lector de pantalla */
+.logros-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Pantallas estrechas: no cabe al lado del logo → debajo, a todo el ancho y más fino */
+@media (max-width: 760px) {
+  .logros-camino, header.cab:has(.btn-efectos) .logros-camino { --alto: 36px; order: 3; flex-basis: 100%; margin: 6px 0 0; }
+  header.cab:has(.btn-efectos) .logros-camino { margin-top: 30px; }   /* por debajo del botón «Parar efectos» */
+}
+@media (prefers-reduced-motion: reduce) {
+  .neurona-inicio { transition: none; }
+}

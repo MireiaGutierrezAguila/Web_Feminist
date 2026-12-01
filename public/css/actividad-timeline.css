@@ -227,6 +227,7 @@ body.sin-efectos .esp, body.sin-efectos .isla img { animation: none !important; 
   .linea { width: calc(100% - 48px); margin-top: 6px; }
   .envoltorio { width: calc(100% - 48px); }
   header.cab { padding: 12px 0 0; } header.cab .envoltorio { display: flex; flex-wrap: wrap; align-items: center; column-gap: 28px; }
+  header.cab .cab-fila { flex: 1 1 100%; }   /* logo + camino del aprendizaje en la primera fila; título y subtítulo debajo */
   h1 { margin: 0; font-size: 1.6rem; } .sub { flex: 1 1 320px; margin: 0; font-size: .95rem; } .aviso-boceto { flex-basis: 100%; margin-top: 8px; padding: 4px 12px; font-size: .82rem; }
   .bandeja { padding: 8px 0 10px; margin-top: 6px; max-height: none; overflow: visible; }
   .bandeja .envoltorio { display: grid; grid-template-columns: 1fr 250px; column-gap: 24px; align-items: center; }

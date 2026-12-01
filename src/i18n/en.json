@@ -628,5 +628,8 @@
     "tema": "Topic",
     "descargarGrafico": "Download chart",
     "archivoGrafico": "ads-results"
+  },
+  "logros": {
+    "progreso": "Learning path: {n} of {t} activities done."
   }
 }

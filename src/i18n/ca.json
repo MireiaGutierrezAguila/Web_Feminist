@@ -1,5 +1,5 @@
 {
-  "_nota": "Textos de interfaz en catalán. Traducción de Claude (28-11-2026), revisada por Mireia el 28-11-2026 (también «scripts», salvo sus 4 textos de compartir), salvo las secciones «glosarioPagina», «fuentesPagina», «fichaPagina», «actividadFrases», «actividadTimeline», «actividadPorcentajes», «actividadVinilos», «actividadMapa», «actividadPancarta», «anunciosPagina» y «actividadAnuncios», más «pie.anuncios» (pendientes de revisión).",
+  "_nota": "Textos de interfaz en catalán. Traducción de Claude (28-11-2026), revisada por Mireia el 28-11-2026 (también «scripts», salvo sus 4 textos de compartir), salvo las secciones «glosarioPagina», «fuentesPagina», «fichaPagina», «actividadFrases», «actividadTimeline», «actividadPorcentajes», «actividadVinilos», «actividadMapa», «actividadPancarta», «anunciosPagina» y «actividadAnuncios», más «pie.anuncios» y «logros» (pendientes de revisión).",
   "_revisada": true,
   "meta": {
     "tituloPortada": "Feminist · Dones que van fer història"
@@ -628,5 +628,8 @@
     "tema": "Tema",
     "descargarGrafico": "Descarregar el gràfic",
     "archivoGrafico": "anuncis-resultats"
+  },
+  "logros": {
+    "progreso": "Camí de l'aprenentatge: {n} de {t} activitats fetes."
   }
 }
