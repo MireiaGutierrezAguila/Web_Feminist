@@ -1,5 +1,5 @@
 {
-  "aviso": "Modelos de la actividad «Crea tu pancarta o camiseta». Imágenes de Mireia (1500×1500 px, convertidas a WebP). Todas las coordenadas están en píxeles de la imagen original (1500×1500). «recorte» = la parte de la imagen que se usa (en las camisetas, solo la delantera o solo la espalda, porque cada imagen trae las dos); «tinte» = «poligono» que se tiñe al cambiar el color y «excluir» (opcional) zonas dentro de él que NO se tiñen, como las manos (si falta «tinte», se tiñe todo el modelo); «area» = zona de diseño, en fracciones del recorte (x, y, ancho, alto). Las camisetas negras son una imagen propia (el multiply no aclara ni cambia un negro). Medidas tomadas sobre las imágenes el 25-11-2026; los polígonos de las pancartas de mano y de palo son aproximados y se pueden afinar. Colores (25-11-2026): los 15 de la paleta que eligió Mireia en Canva, numerados tal como en su captura, más «Original» (sin teñir). Fuentes del texto (25-11-2026): 12 de Google Fonts (licencia libre OFL), elegidas por Claude y pendientes de confirmar por Mireia. Fuentes de grafiti y rotulador añadidas (25-11-2026) por propuesta de Mireia: Sedgwick Ave Display, Rock Salt, Rubik Spray Paint y Shadows Into Light (Google Fonts, licencia libre).",
+  "aviso": "Modelos de la actividad «Crea tu pancarta o camiseta». Imágenes de Mireia (1500×1500 px, convertidas a WebP). Todas las coordenadas están en píxeles de la imagen original (1500×1500). «recorte» = la parte de la imagen que se usa (en las camisetas, solo la delantera o solo la espalda, porque cada imagen trae las dos); «tinte» = «poligono» que se tiñe al cambiar el color y «excluir» (opcional) zonas dentro de él que NO se tiñen, como las manos (si falta «tinte», se tiñe todo el modelo); «area» = zona de diseño, en fracciones del recorte (x, y, ancho, alto). Las camisetas negras son una imagen propia (el multiply no aclara ni cambia un negro). Medidas tomadas sobre las imágenes el 25-11-2026; los polígonos de las pancartas de mano y de palo son aproximados y se pueden afinar. Colores (25-11-2026): los 15 de la paleta que eligió Mireia en Canva, numerados tal como en su captura, más «Original» (sin teñir). Fuentes del texto (25-11-2026): 12 de Google Fonts (licencia libre OFL), elegidas por Claude y pendientes de confirmar por Mireia. Fuentes de grafiti y rotulador añadidas (25-11-2026) por propuesta de Mireia: Sedgwick Ave Display, Rock Salt, Rubik Spray Paint y Shadows Into Light (Google Fonts, licencia libre). Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "modelos": [
     {
       "id": "pancarta-mano",
@@ -7,6 +7,9 @@
       "nombre": {
         "es": "Pancarta de mano",
         "ca": "Pancarta de mà",
+        "gl": "Pancarta de man",
+        "eu": "Eskuko pankarta",
+        "oc": "Pancarta de man",
         "en": "Handheld banner"
       },
       "imagen": {
@@ -187,6 +190,9 @@
       "nombre": {
         "es": "Pancarta con palo",
         "ca": "Pancarta amb pal",
+        "gl": "Pancarta con pau",
+        "eu": "Makiladun pankarta",
+        "oc": "Pancarta damb pau",
         "en": "Sign on a pole"
       },
       "imagen": {
@@ -233,6 +239,9 @@
       "nombre": {
         "es": "Pancarta de cabecera",
         "ca": "Pancarta de capçalera",
+        "gl": "Pancarta de cabeceira",
+        "eu": "Buruko pankarta",
+        "oc": "Pancarta de cap de manifestacion",
         "en": "March banner"
       },
       "imagen": {
@@ -259,6 +268,10 @@
       "nombre": {
         "es": "Camiseta de manga corta",
         "ca": "Samarreta de màniga curta",
+        "va": "Camiseta de màniga curta",
+        "gl": "Camiseta de manga curta",
+        "eu": "Mahuka motzeko kamiseta",
+        "oc": "Samarreta de mànega corta",
         "en": "Short-sleeve T-shirt"
       },
       "imagen": {
@@ -308,6 +321,10 @@
       "nombre": {
         "es": "Camiseta de tirantes",
         "ca": "Samarreta de tirants",
+        "va": "Camiseta de tirants",
+        "gl": "Camiseta de tirantes",
+        "eu": "Tirantedun kamiseta",
+        "oc": "Samarreta de tirants",
         "en": "Tank top"
       },
       "imagen": {
@@ -359,6 +376,9 @@
       "nombre": {
         "es": "Original",
         "ca": "Original",
+        "gl": "Orixinal",
+        "eu": "Jatorrizkoa",
+        "oc": "Originau",
         "en": "Original"
       }
     },
@@ -369,6 +389,9 @@
       "nombre": {
         "es": "Color 1 · #9e2c67",
         "ca": "Color 1 · #9e2c67",
+        "gl": "Cor 1 · #9e2c67",
+        "eu": "1. kolorea · #9e2c67",
+        "oc": "Color 1 · #9e2c67",
         "en": "Color 1 · #9e2c67"
       }
     },
@@ -379,6 +402,9 @@
       "nombre": {
         "es": "Color 2 · #008281",
         "ca": "Color 2 · #008281",
+        "gl": "Cor 2 · #008281",
+        "eu": "2. kolorea · #008281",
+        "oc": "Color 2 · #008281",
         "en": "Color 2 · #008281"
       }
     },
@@ -389,6 +415,9 @@
       "nombre": {
         "es": "Color 3 · #143501",
         "ca": "Color 3 · #143501",
+        "gl": "Cor 3 · #143501",
+        "eu": "3. kolorea · #143501",
+        "oc": "Color 3 · #143501",
         "en": "Color 3 · #143501"
       }
     },
@@ -399,6 +428,9 @@
       "nombre": {
         "es": "Color 4 · #002d6b",
         "ca": "Color 4 · #002d6b",
+        "gl": "Cor 4 · #002d6b",
+        "eu": "4. kolorea · #002d6b",
+        "oc": "Color 4 · #002d6b",
         "en": "Color 4 · #002d6b"
       }
     },
@@ -409,6 +441,9 @@
       "nombre": {
         "es": "Color 5 · #3b1d49",
         "ca": "Color 5 · #3b1d49",
+        "gl": "Cor 5 · #3b1d49",
+        "eu": "5. kolorea · #3b1d49",
+        "oc": "Color 5 · #3b1d49",
         "en": "Color 5 · #3b1d49"
       }
     },
@@ -419,6 +454,9 @@
       "nombre": {
         "es": "Color 6 · #521740",
         "ca": "Color 6 · #521740",
+        "gl": "Cor 6 · #521740",
+        "eu": "6. kolorea · #521740",
+        "oc": "Color 6 · #521740",
         "en": "Color 6 · #521740"
       }
     },
@@ -429,6 +467,9 @@
       "nombre": {
         "es": "Color 7 · #8b0d3b",
         "ca": "Color 7 · #8b0d3b",
+        "gl": "Cor 7 · #8b0d3b",
+        "eu": "7. kolorea · #8b0d3b",
+        "oc": "Color 7 · #8b0d3b",
         "en": "Color 7 · #8b0d3b"
       }
     },
@@ -439,6 +480,9 @@
       "nombre": {
         "es": "Color 8 · #c29dc2",
         "ca": "Color 8 · #c29dc2",
+        "gl": "Cor 8 · #c29dc2",
+        "eu": "8. kolorea · #c29dc2",
+        "oc": "Color 8 · #c29dc2",
         "en": "Color 8 · #c29dc2"
       }
     },
@@ -449,6 +493,9 @@
       "nombre": {
         "es": "Color 9 · #3d4047",
         "ca": "Color 9 · #3d4047",
+        "gl": "Cor 9 · #3d4047",
+        "eu": "9. kolorea · #3d4047",
+        "oc": "Color 9 · #3d4047",
         "en": "Color 9 · #3d4047"
       }
     },
@@ -459,6 +506,9 @@
       "nombre": {
         "es": "Color 10 · #8a9569",
         "ca": "Color 10 · #8a9569",
+        "gl": "Cor 10 · #8a9569",
+        "eu": "10. kolorea · #8a9569",
+        "oc": "Color 10 · #8a9569",
         "en": "Color 10 · #8a9569"
       }
     },
@@ -469,6 +519,9 @@
       "nombre": {
         "es": "Color 11 · #c27a92",
         "ca": "Color 11 · #c27a92",
+        "gl": "Cor 11 · #c27a92",
+        "eu": "11. kolorea · #c27a92",
+        "oc": "Color 11 · #c27a92",
         "en": "Color 11 · #c27a92"
       }
     },
@@ -479,6 +532,9 @@
       "nombre": {
         "es": "Color 12 · #58066e",
         "ca": "Color 12 · #58066e",
+        "gl": "Cor 12 · #58066e",
+        "eu": "12. kolorea · #58066e",
+        "oc": "Color 12 · #58066e",
         "en": "Color 12 · #58066e"
       }
     },
@@ -489,6 +545,9 @@
       "nombre": {
         "es": "Color 13 · #871844",
         "ca": "Color 13 · #871844",
+        "gl": "Cor 13 · #871844",
+        "eu": "13. kolorea · #871844",
+        "oc": "Color 13 · #871844",
         "en": "Color 13 · #871844"
       }
     },
@@ -499,6 +558,9 @@
       "nombre": {
         "es": "Color 14 · #000000",
         "ca": "Color 14 · #000000",
+        "gl": "Cor 14 · #000000",
+        "eu": "14. kolorea · #000000",
+        "oc": "Color 14 · #000000",
         "en": "Color 14 · #000000"
       },
       "oscuro": true
@@ -510,6 +572,9 @@
       "nombre": {
         "es": "Color 15 · #efe9da",
         "ca": "Color 15 · #efe9da",
+        "gl": "Cor 15 · #efe9da",
+        "eu": "15. kolorea · #efe9da",
+        "oc": "Color 15 · #efe9da",
         "en": "Color 15 · #efe9da"
       }
     }

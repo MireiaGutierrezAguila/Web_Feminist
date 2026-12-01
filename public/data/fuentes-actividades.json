@@ -3695,9 +3695,9 @@
         "en": "Abortion laws by country (197 countries and territories): in which cases the law allows it"
       },
       "sub": {
-        "es": "Datos de 2017 de la ONU, agrupados en cuatro categorías para el mapa; la ficha de cada país muestra los motivos permitidos",
-        "ca": "Dades del 2017 de l'ONU, agrupades en quatre categories per al mapa; la fitxa de cada país mostra els motius permesos",
-        "en": "UN data from 2017, grouped into four categories for the map; each country's card shows the permitted grounds"
+        "es": "Datos de 2017 de la ONU, agrupados en cuatro categorías para el mapa; Colombia y Argentina se han actualizado a mano con su ley o sentencia (nota en su ficha). La ficha de cada país muestra los motivos permitidos",
+        "ca": "Dades del 2017 de l'ONU, agrupades en quatre categories per al mapa; Colòmbia i l'Argentina s'han actualitzat a mà amb la seva llei o sentència (nota a la seva fitxa). La fitxa de cada país mostra els motius permesos",
+        "en": "UN data from 2017, grouped into four categories for the map; Colombia and Argentina were updated by hand with their law or ruling (note on their card). Each country's card shows the permitted grounds"
       },
       "region": "",
       "fuentes": [
@@ -3712,9 +3712,17 @@
         {
           "nombre": "Licencia Creative Commons CC BY 3.0 IGO (Copyright © 2019 United Nations)",
           "url": "http://creativecommons.org/licenses/by/3.0/igo/"
+        },
+        {
+          "nombre": "Colombia (dato actualizado): Corte Constitucional, sentencia C-055 de 2022",
+          "url": "https://www.corteconstitucional.gov.co/relatoria/2022/c-055-22.htm"
+        },
+        {
+          "nombre": "Argentina (dato actualizado): Presidencia de la Nación, acceso a la interrupción voluntaria del embarazo (ley 27.610, de 2021)",
+          "url": "https://www.argentina.gob.ar/generos/acceso-la-interrupcion-voluntaria-del-embarazo-ive"
         }
       ],
-      "comprobado": "2026-11-22",
+      "comprobado": "2026-12-01",
       "provisional": true,
       "interno": {
         "estado": "parcial",

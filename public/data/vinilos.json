@@ -1,5 +1,5 @@
 {
-  "aviso": "Fragmentos reales elegidos por Mireia (hoja «CancionesFragmentos», 14-11-2026), copiados tal cual. Pendiente de Mireia: año, explicación (es/ca/en), fuente de la explicación, enlace de audio (todas están en Spotify), y confirmar nivel y lenguaje. Estructura igual que vinilos-ejemplo.json. «respuesta»: columna MACHISMO de la hoja = perpetua; segundo bloque = apoya (la hoja lo titulaba también MACHISMO por error; confirmado por Mireia el 14-11-2026 que son canciones que apoyan el feminismo). Los fragmentos conservan sus saltos de línea. Sin niveles por edad (decisión de Mireia, 14-11-2026): un solo grupo de discos y, en los que tienen palabras malsonantes (lenguaje «explicito»), una marca 🤬 con su explicación. Campos de palabrotas: «lenguaje» (el fragmento las tiene: se avisa con 🤬 bajo el disco), «tapar» (lista de palabras que salen como ●●●● si se elige taparlas) y «cancionConPalabrotas» (true/false para la CANCIÓN COMPLETA; null = Mireia aún no lo ha indicado y la ficha no dice nada). Los 4 true son porque su fragmento ya las lleva; el resto está por confirmar. Temas: cada disco tiene una lista «temas» (varios valen como respuesta; si solo toca uno, uno solo), con el vocabulario en «temas» de este archivo (perpetua / apoya): propuesta de Claude aprobada por Mireia el 14-11-2026. Años y enlaces de Spotify: solo los verificados (años con «anioFuente»); faltan los enlaces de 15 canciones y varios años (Reinas, Señora, Fabuloso, Pamela, La puerta violeta). Fuente de cada ficha: la propia canción (decisión de Mireia). Audio: «inicio» y «fin» en segundos desde el principio de la canción (Mireia, 14-11-2026, escritos como minutos.segundos; solo las 6 canciones con enlace de Spotify). Explicaciones («explicacion.es»): BORRADOR de Claude (14-11-2026) redactado a partir de cada fragmento, sin juzgar a quien canta ni repetir las palabrotas; pendiente de revisión de Mireia (campo «explicacionEstado»).",
+  "aviso": "Fragmentos reales elegidos por Mireia (hoja «CancionesFragmentos», 14-11-2026), copiados tal cual. Pendiente de Mireia: año, explicación (es/ca/en), fuente de la explicación, enlace de audio (todas están en Spotify), y confirmar nivel y lenguaje. Estructura igual que vinilos-ejemplo.json. «respuesta»: columna MACHISMO de la hoja = perpetua; segundo bloque = apoya (la hoja lo titulaba también MACHISMO por error; confirmado por Mireia el 14-11-2026 que son canciones que apoyan el feminismo). Los fragmentos conservan sus saltos de línea. Sin niveles por edad (decisión de Mireia, 14-11-2026): un solo grupo de discos y, en los que tienen palabras malsonantes (lenguaje «explicito»), una marca 🤬 con su explicación. Campos de palabrotas: «lenguaje» (el fragmento las tiene: se avisa con 🤬 bajo el disco), «tapar» (lista de palabras que salen como ●●●● si se elige taparlas) y «cancionConPalabrotas» (true/false para la CANCIÓN COMPLETA; null = Mireia aún no lo ha indicado y la ficha no dice nada). Los 4 true son porque su fragmento ya las lleva; el resto está por confirmar. Temas: cada disco tiene una lista «temas» (varios valen como respuesta; si solo toca uno, uno solo), con el vocabulario en «temas» de este archivo (perpetua / apoya): propuesta de Claude aprobada por Mireia el 14-11-2026. Años y enlaces de Spotify: solo los verificados (años con «anioFuente»); faltan los enlaces de 15 canciones y varios años (Reinas, Señora, Fabuloso, Pamela, La puerta violeta). Fuente de cada ficha: la propia canción (decisión de Mireia). Audio: «inicio» y «fin» en segundos desde el principio de la canción (Mireia, 14-11-2026, escritos como minutos.segundos; solo las 6 canciones con enlace de Spotify). Explicaciones («explicacion.es»): BORRADOR de Claude (14-11-2026) redactado a partir de cada fragmento, sin juzgar a quien canta ni repetir las palabrotas; pendiente de revisión de Mireia (campo «explicacionEstado»). Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "discos": [
     {
       "id": "v-01",
@@ -13,6 +13,9 @@
       "explicacion": {
         "es": "Muestra a las mujeres como rivales envidiosas y normaliza el uso frívolo de «puta», restándole gravedad a la prostitución y al sufrimiento de muchas mujeres.",
         "ca": "Mostra les dones com a rivals envejoses i normalitza l'ús frívol de «puta», restant gravetat a la prostitució i al patiment de moltes dones.",
+        "gl": "Mostra as mulleres como rivais envexosas e normaliza o uso frívolo de «puta», restándolle gravidade á prostitución e ao sufrimento de moitas mulleres.",
+        "eu": "Emakumeak arerio inbidiatsu gisa erakusten ditu eta «puta» hitzaren erabilera arina normalizatzen du, prostituzioari eta emakume askoren sufrimenduari garrantzia kenduz.",
+        "oc": "Mòstre es hemnes coma rivaus enveioses e normalize er usatge frivòl de «puta», en tot trèir gravetat ara prostitucion e ath patiment de fòrça hemnes.",
         "en": "It shows women as envious rivals and normalizes the casual use of «puta» (a Spanish insult for a prostitute), downplaying the seriousness of prostitution and the suffering of many women."
       },
       "fuente": "Bad Bunny/Anuel AA: «Hasta que Dios diga» (2020). Spotify: https://open.spotify.com/track/06s3QtMJVXw1AJX3UfvZG1",
@@ -47,6 +50,10 @@
       "explicacion": {
         "es": "Habla de la desigualdad en el trabajo. En 2020, las mujeres ganaron de media 22.467 € al año y los hombres 27.643 €: unos 5.200 € menos, como si trabajaran 2 meses gratis.",
         "ca": "Parla de la desigualtat a la feina. El 2020, les dones van guanyar de mitjana 22.467 € a l'any i els homes 27.643 €: uns 5.200 € menys, com si treballessin 2 mesos gratis.",
+        "va": "Parla de la desigualtat a la faena. El 2020, les dones van guanyar de mitjana 22.467 € a l'any i els homes 27.643 €: uns 5.200 € menys, com si treballaren 2 mesos gratis.",
+        "gl": "Fala da desigualdade no traballo. En 2020, as mulleres gañaron de media 22.467 € ao ano e os homes 27.643 €: uns 5.200 € menos, coma se traballasen 2 meses gratis.",
+        "eu": "Laneko desberdintasunaz ari da. 2020an, emakumeek batez beste 22.467 € irabazi zituzten urtean, eta gizonek 27.643 €: 5.200 € inguru gutxiago, 2 hilabetez doan lan egingo balute bezala.",
+        "oc": "Parle dera desegalitat en trabalh. En 2020, es hemnes ganhèren de mejana 22.467 € ar an e es òmes 27.643 €: uns 5.200 € mens, coma se trabalhèssen 2 mesi de baldes.",
         "en": "It talks about inequality at work. In 2020, women earned on average €22,467 a year and men €27,643: about €5,200 less, as if they worked 2 months for free."
       },
       "fuente": "SUU: «Reinas» (2018). Spotify: https://open.spotify.com/track/5IzRE854ffPscZMDG0hJel. Datos: Instituto de las Mujeres (Gobierno de España), «Mujeres en cifras», infografías «Brecha retributiva» (feb. 2023) y «Poder empresarial» (abr. 2024).",
@@ -78,6 +85,10 @@
       "explicacion": {
         "es": "Presume de tener muchas novias y de cambiarlas como si fueran cromos: hoy una, mañana otra. Imagina que lo cantara una mujer: ¿la juzgarían igual?",
         "ca": "Presumeix de tenir moltes nòvies i de canviar-les com si fossin cromos: avui una, demà una altra. Imagina que ho cantés una dona: la jutjarien igual?",
+        "va": "Presumix de tenir moltes nòvies i de canviar-les com si foren cromos: hui una, demà una altra. Imagina que ho cantara una dona: la jutjarien igual?",
+        "gl": "Presume de ter moitas mozas e de cambialas coma se fosen cromos: hoxe unha, mañá outra. Imaxina que o cantase unha muller: xulgaríana igual?",
+        "eu": "Neska-lagun asko izateaz eta kromoak balira bezala aldatzeaz harrotzen da: gaur bat, bihar beste bat. Imajinatu emakume batek abestuko balu: berdin epaituko lukete?",
+        "oc": "Se vante d'auer fòrça mairòles e de cambiar-les coma se siguessen cromos: uei ua, deman ua auta. Imagina que ac cantèsse ua hemna: la jutjarien parièr?",
         "en": "He brags about having lots of girlfriends and swapping them like trading cards: one today, another tomorrow. Imagine a woman singing this: would she be judged the same way?"
       },
       "fuente": "Bad Bunny: «Tití me preguntó» (2022). Spotify: https://open.spotify.com/track/1IHWl5LamUGEuP4ozKQSXZ",
@@ -109,6 +120,10 @@
       "explicacion": {
         "es": "Habla de la culpa que sienten muchas mujeres por no hacerlo todo como se espera de ellas, en una sociedad que no mira igual a hombres y a mujeres ni les exige lo mismo. La «puerta violeta» es el feminismo (el violeta es su color), que ayuda y respalda a muchas mujeres en su día a día.",
         "ca": "Parla de la culpa que senten moltes dones per no fer-ho tot com s'espera d'elles, en una societat que no mira igual homes i dones ni els exigeix el mateix. La «porta violeta» és el feminisme (el violeta n'és el color), que ajuda i dona suport a moltes dones en el seu dia a dia.",
+        "va": "Parla de la culpa que senten moltes dones per no fer-ho tot com s'espera d'elles, en una societat que no mira igual homes i dones ni els exigix el mateix. La «porta violeta» és el feminisme (el violeta n'és el color), que ajuda i dona suport a moltes dones en el seu dia a dia.",
+        "gl": "Fala da culpa que senten moitas mulleres por non facelo todo como se espera delas, nunha sociedade que non mira igual a homes e a mulleres nin lles esixe o mesmo. A «porta violeta» é o feminismo (o violeta é a súa cor), que axuda e apoia a moitas mulleres no seu día a día.",
+        "eu": "Emakume askok sentitzen duten erruaz ari da, haiengandik espero den bezala dena ez egiteagatik, gizonak eta emakumeak berdin begiratzen ez dituen eta gauza bera eskatzen ez dien gizarte batean. «Ate morea» feminismoa da (morea bere kolorea da), emakume askori egunerokoan laguntzen eta babesten diena.",
+        "oc": "Parle dera culpa que senten fòrça hemnes per non hèr-ac tot coma s'espère d'eres, en ua societat que non guarde parièr as òmes e as hemnes ni les exigís madeish. Era «pòrta violeta» ei eth feminisme (eth violeta ei era sua color), qu'ajude e sostien a fòrça hemnes en sòn dia a dia.",
         "en": "It speaks of the guilt many women feel for not doing everything as expected of them, in a society that does not look at men and women in the same way or demand the same from them. The «violet door» is feminism (violet is its colour), which helps and supports many women in their daily lives."
       },
       "fuente": "Rozalen: «La puerta violeta» (2017). Spotify: https://open.spotify.com/track/42ZASSKlh3UtYCgwZb8lBS",
@@ -140,6 +155,9 @@
       "explicacion": {
         "es": "Se muestra a la mujer como un objeto sexual y obedecer parece una virtud. Esto puede llevar a muchas chicas a ver el sexo como una obligación, y a los chicos a creer que pueden exigirlo.",
         "ca": "Es mostra la dona com un objecte sexual i obeir sembla una virtut. Això pot portar moltes noies a veure el sexe com una obligació, i els nois a creure que el poden exigir.",
+        "gl": "Móstrase a muller como un obxecto sexual e obedecer parece unha virtude. Isto pode levar a moitas rapazas a ver o sexo como unha obriga, e aos rapaces a crer que poden esixilo.",
+        "eu": "Emakumea objektu sexual gisa erakusten da eta obeditzea bertute bat dela dirudi. Horrek neska asko eraman ditzake sexua betebehar gisa ikustera, eta mutilak hori exiji dezaketela sinestera.",
+        "oc": "Se mòstre ara hemna coma un objècte sexuau e obedir semble ua vertut. Aquerò pòt amiar a fòrça gojates a veir eth sèxe coma ua obligacion, e as gojats a creder que lo pòden exigir.",
         "en": "The woman is shown as a sexual object and obeying seems like a virtue. This can lead many girls to see sex as an obligation, and boys to believe they can demand it."
       },
       "fuente": "Maluma: «Cuatro Babys» (2016). Spotify: https://open.spotify.com/track/0JoHqmlqE0W0i9prt6kcHR",
@@ -174,6 +192,10 @@
       "explicacion": {
         "es": "Habla del machismo que se vivía y se vive dentro de muchas casas, el machismo más normalizado. Anima a esas mujeres a rebelarse contra sus maridos y a dejar de ser sus criadas. ¿Y tú, qué ves en tu casa? ¿Crees que sigue habiendo machismo o ya hemos roto esos estereotipos?",
         "ca": "Parla del masclisme que es vivia i es viu dins de moltes cases, el masclisme més normalitzat. Anima aquestes dones a rebel·lar-se contra els seus marits i a deixar de ser les seves criades. I tu, què veus a casa teva? Creus que continua havent-hi masclisme o ja hem trencat aquests estereotips?",
+        "va": "Parla del masclisme que es vivia i es viu dins de moltes cases, el masclisme més normalitzat. Anima estes dones a rebel·lar-se contra els seus marits i a deixar de ser les seues criades. I tu, què veus a casa teua? Creus que continua havent-hi masclisme o ja hem trencat estos estereotips?",
+        "gl": "Fala do machismo que se vivía e se vive dentro de moitas casas, o machismo máis normalizado. Anima esas mulleres a rebelarse contra os seus maridos e a deixar de ser as súas criadas. E ti, que ves na túa casa? Cres que segue habendo machismo ou xa rompemos eses estereotipos?",
+        "eu": "Etxe askotan bizi izan zen eta oraindik bizi den matxismoaz ari da, normalizatuena. Emakume horiei beren senarren aurka matxinatzeko eta haien neskame izateari uzteko eskatzen die. Eta zuk, zer ikusten duzu zure etxean? Uste duzu oraindik matxismoa dagoela, ala estereotipo horiek hautsi ditugu dagoeneko?",
+        "oc": "Parle deth masclisme que se vivie e se viu laguens de fòrça cases, eth masclisme mès normalizat. Anime a aguestes hemnes a rebelar-se contra es sòns marits e a deishar d'èster es sues criades. E tu, qué ves en tua casa? Te pensas que i a encara masclisme o que ja auem trincat aguesti estereotips?",
         "en": "It talks about the sexism that was and still is experienced inside many homes, the most normalized kind. It encourages those women to rebel against their husbands and stop being their maids. And you, what do you see in your home? Do you think sexism is still there, or have we already broken those stereotypes?"
       },
       "fuente": "La flor del Otro: «Señora» (2016). Spotify: https://open.spotify.com/track/6WBMnVvZNL9ZIKAXG8oLTA",
@@ -205,6 +227,10 @@
       "explicacion": {
         "es": "Dice que es atractivo que ella haga todo lo que él pide, como si para gustar a alguien una mujer no pudiera tener opinión ni decir que no. Presenta la obediencia como algo bonito.",
         "ca": "Diu que és atractiu que ella faci tot el que ell demana, com si per agradar a algú una dona no pogués tenir opinió ni dir que no. Presenta l'obediència com una cosa bonica.",
+        "va": "Diu que és atractiu que ella faça tot el que ell demana, com si per agradar a algú una dona no poguera tenir opinió ni dir que no. Presenta l'obediència com una cosa bonica.",
+        "gl": "Di que é atractivo que ela faga todo o que el pide, coma se para gustarlle a alguén unha muller non puidese ter opinión nin dicir que non. Presenta a obediencia como algo bonito.",
+        "eu": "Erakargarria dela dio berak eskatzen duen guztia neskak egitea, norbaiti gustatzeko emakume batek iritzirik izan ezin balu edo ezetz esan ezin balu bezala. Obedientzia gauza polit gisa aurkezten du.",
+        "oc": "Ditz qu'ei atractiu qu'era hèsque tot çò qu'eth demane, coma se entà agradar a quauqu'un ua hemna non podesse auer opinion ni díder que non. Presente era obediéncia coma quauquarren de polit.",
         "en": "It says it is attractive for her to do everything he asks, as if, to please someone, a woman could not have an opinion or say no. It presents obedience as something beautiful."
       },
       "fuente": "Prince Royce: «Carita de Inocente» (2020). Spotify: https://open.spotify.com/track/5kQre7o8ky5DXeEPcyaCR1",
@@ -236,6 +262,10 @@
       "explicacion": {
         "es": "Habla del miedo que pasan muchísimas mujeres al caminar de noche por la calle, por las violaciones y los asesinatos a manos de hombres. Ella quiere volver tranquila, sin ese miedo.",
         "ca": "Parla de la por que passen moltíssimes dones quan caminen de nit pel carrer, per les violacions i els assassinats a mans d'homes. Ella vol tornar a casa tranquil·la, sense aquesta por.",
+        "va": "Parla de la por que passen moltíssimes dones quan caminen de nit pel carrer, per les violacions i els assassinats a mans d'homes. Ella vol tornar a casa tranquil·la, sense esta por.",
+        "gl": "Fala do medo que pasan moitísimas mulleres ao camiñar de noite pola rúa, polas violacións e os asasinatos a mans de homes. Ela quere volver tranquila, sen ese medo.",
+        "eu": "Emakume askok gauez kalean ibiltzean pasatzen duten beldurraz ari da, gizonek egindako bortxaketa eta hilketengatik. Lasai itzuli nahi du etxera, beldur hori gabe.",
+        "oc": "Parle dera pòur que passen fòrça hemnes en caminar de nets peth carrèr, pes violacions e es assassinats a mans d'òmes. Era vò tornar tranquilla, sense aguesta pòur.",
         "en": "It speaks of the fear that very many women feel when walking down the street at night, because of rapes and murders at the hands of men. She wants to get home safely, without that fear."
       },
       "fuente": "La flor del Otro: «No darás nunca la talla» (2017). Spotify: https://open.spotify.com/track/01vIuUCX6vbC9xf6vAR9cg",
@@ -267,6 +297,10 @@
       "explicacion": {
         "es": "Juzga si una mujer es buena o mala: antes estudiaba y ahora «perrea». La critica como si divertirse y salir a bailar la hiciera valer menos o ser peor persona.",
         "ca": "Jutja si una dona és bona o dolenta: abans estudiava i ara «perrea». La critica com si divertir-se i sortir a ballar la fes valer menys o ser pitjor persona.",
+        "va": "Jutja si una dona és bona o dolenta: abans estudiava i ara «perrea». La critica com si divertir-se i sortir a ballar la fera valer menys o ser pitjor persona.",
+        "gl": "Xulga se unha muller é boa ou mala: antes estudaba e agora «perrea». Critícaa coma se divertirse e saír a bailar a fixese valer menos ou ser peor persoa.",
+        "eu": "Emakume bat ona ala txarra den epaitzen du: lehen ikasi egiten zuen eta orain «perrea». Kritikatu egiten du, ondo pasatzeak eta dantzara ateratzeak gutxiago balioarazi edo pertsona okerragoa egingo balu bezala.",
+        "oc": "Jutge se ua hemna ei bona o dolenta: abans estudiaue e ara «perrea». La critique coma se divertir-se e gésser a dançar la hesse valer mens o èster pejor persona.",
         "en": "It judges whether a woman is good or bad: before she studied and now she «perrea» (dances reggaeton in a sexy style). It criticizes her as if having fun and going out dancing made her worth less or a worse person."
       },
       "fuente": "Ñengo Flow y Anuel AA: «Sur y norte» (2020). Spotify: https://open.spotify.com/track/5SMNzC4twfxy9c9JVlwfCZ",
@@ -297,6 +331,9 @@
       "explicacion": {
         "es": "Refleja un cambio brusco muy común en quienes se creen con derecho a exigir: ante una negativa, se cae la careta y aparece el enfado, la prepotencia o el reproche. Comportamiento que nadie tiene por qué tolerar.",
         "ca": "Reflecteix un canvi brusc molt comú en qui es creu amb dret a exigir: davant d'una negativa, cau la careta i apareix l'enuig, la prepotència o el retret. Un comportament que ningú té per què tolerar.",
+        "gl": "Reflicte un cambio brusco moi común en quen se cre con dereito a esixir: ante unha negativa, cae a careta e aparece o enfado, a prepotencia ou o reproche. Un comportamento que ninguén ten por que tolerar.",
+        "eu": "Exijitzeko eskubidea dutela uste dutenengan oso ohikoa den aldaketa bortitza islatzen du: ezezko baten aurrean, maskara erortzen da eta haserrea, harropuzkeria edo errietak agertzen dira. Inork onartu behar ez duen jokabidea.",
+        "oc": "Reflectís un cambi brusc fòrça comun en qui se cre damb dret a exigir: deuant d'ua negativa, cai era mascara e apareish era ràbia, era prepoténcia o eth repròche. Un comportament que digun a per qué tolerar.",
         "en": "It reflects a sudden change that is very common in people who feel entitled to demand: faced with a refusal, the mask falls and anger, arrogance or reproach appears. Behaviour nobody has to put up with."
       },
       "fuente": "La flor del Otro: «No darás nunca la talla» (2017). Spotify: https://open.spotify.com/track/01vIuUCX6vbC9xf6vAR9cg",
@@ -328,6 +365,9 @@
       "explicacion": {
         "es": "Muestra a las mujeres como rivales envidiosas y señala el detalle de «aunque tengan novio». Detrás está la idea absurda de que tener pareja significa dejar de salir o de tratar con otros chicos.",
         "ca": "Mostra les dones com a rivals envejoses i assenyala el detall d'«aunque tengan novio». Al darrere hi ha la idea absurda que tenir parella significa deixar de sortir o de tractar amb altres nois.",
+        "gl": "Mostra as mulleres como rivais envexosas e sinala o detalle de «aunque tengan novio». Detrás está a idea absurda de que ter parella significa deixar de saír ou de tratar con outros rapaces.",
+        "eu": "Emakumeak arerio inbidiatsu gisa erakusten ditu eta «aunque tengan novio» xehetasuna nabarmentzen du. Atzean, ideia absurdo bat dago: bikotea izateak ateratzeari edo beste mutil batzuekin harremana izateari uztea esan nahi duela.",
+        "oc": "Mòstre es hemnes coma rivaus enveioses e senhale eth detalh de «aunque tengan novio». Darrèr i a era idèa absurda que auer pareja vò díder deishar de gésser o de tractar damb auti gojats.",
         "en": "It shows women as envious rivals and points out the detail of «aunque tengan novio» («even if they have a boyfriend»). Behind it is the absurd idea that having a partner means no longer going out or dealing with other guys."
       },
       "fuente": "Sech y Justin Quiles: «Fabuloso» (2020). Spotify: https://open.spotify.com/track/3cg2Y9mIiYNdcPTLKaQgK3",
@@ -359,6 +399,10 @@
       "explicacion": {
         "es": "Habla de lo superficial: cuando una mujer encaja en los cánones de belleza, a menudo no se valora nada más de ella. Se quedan en el físico y no ven sus otras virtudes, seguramente más importantes que la apariencia. Es lo típico de la «rubia tonta».",
         "ca": "Parla del que és superficial: quan una dona encaixa en els cànons de bellesa, sovint no se'n valora res més. Es queden en el físic i no veuen les seves altres virtuts, segurament més importants que l'aparença. És el típic de la «rossa tonta».",
+        "va": "Parla del que és superficial: quan una dona encaixa en els cànons de bellesa, sovint no se'n valora res més. Es queden en el físic i no veuen les seues altres virtuts, segurament més importants que l'aparença. És el típic de la «rossa tonta».",
+        "gl": "Fala do superficial: cando unha muller encaixa nos canons de beleza, a miúdo non se valora nada máis dela. Quédanse no físico e non ven as súas outras virtudes, seguramente máis importantes ca a aparencia. É o típico da «loura parva».",
+        "eu": "Azalekotasunaz ari da: emakume bat edertasun-kanonetan sartzen denean, askotan ez zaio beste ezer baloratzen. Itxuran geratzen dira eta ez dituzte ikusten bere beste bertuteak, ziurrenik itxura baino garrantzitsuagoak. «Ilehori tontoaren» topikoa da.",
+        "oc": "Parle de çò de superficiau: quan ua hemna encaishe enes canons de beutat, sovent non se'n valore arren mès. Se demoren en fisic e non veden es sues autes vertuts, segurament mès importantes que era aparença. Ei eth tipic dera «ròia tonta».",
         "en": "It talks about superficiality: when a woman fits beauty standards, often nothing else about her is valued. They stop at the physical and don't see her other virtues, surely more important than appearance. It is the classic «dumb blonde» stereotype."
       },
       "fuente": "Rigoberta bandini: «Pamela» (2025). Spotify: https://open.spotify.com/track/14RuX6i71XGGWtN9jvuarp",
@@ -390,6 +434,9 @@
       "explicacion": {
         "es": "Cuando dice que, al beber, ella «se empieza a soltar», da a entender que una mujer que no quiere sexo puede acabar cediendo tras beber. Pero alguien bajo los efectos del alcohol o de las drogas puede no estar en condiciones de decidir, ni de saber lo que siente. Darse cuenta después de lo ocurrido puede ser un golpe muy duro y dejar secuelas psicológicas.",
         "ca": "Quan diu que, en beure, ella «se empieza a soltar», dona a entendre que una dona que no vol sexe pot acabar cedint després de beure. Però algú sota els efectes de l'alcohol o de les drogues pot no estar en condicions de decidir, ni de saber què sent. Adonar-se'n després del que ha passat pot ser un cop molt dur i deixar seqüeles psicològiques.",
+        "gl": "Cando di que, ao beber, ela «se empieza a soltar», dá a entender que unha muller que non quere sexo pode acabar cedendo despois de beber. Pero alguén baixo os efectos do alcol ou das drogas pode non estar en condicións de decidir, nin de saber o que sente. Decatarse despois do ocorrido pode ser un golpe moi duro e deixar secuelas psicolóxicas.",
+        "eu": "Edatean «se empieza a soltar» dioenean, sexurik nahi ez duen emakume batek edan ondoren amore eman dezakeela ematen du aditzera. Baina alkoholaren edo drogen eraginpean dagoen norbait agian ez dago erabakitzeko moduan, ezta zer sentitzen duen jakiteko moduan ere. Gertatutakoaz gero konturatzea kolpe oso gogorra izan daiteke eta ondorio psikologikoak utz ditzake.",
+        "oc": "Quan ditz que, en béuer, era «se empieza a soltar», da a enténer qu'ua hemna que non vò sèxe pòt acabar en tot cedir dempús de béuer. Mès quauqu'un jos es efèctes der alcòl o des drògues pòt non èster en condicions de decidir, ni de saber çò que sent. Adonar-se'n dempús de çò que s'a passat pòt èster un còp fòrça dur e deishar seqüèles psicologiques.",
         "en": "When he says that, when she drinks, she «se empieza a soltar» («starts to loosen up»), he implies that a woman who does not want sex may end up giving in after drinking. But someone under the effects of alcohol or drugs may not be in a position to decide, or to know what she feels. Realizing afterwards what happened can be a very hard blow and leave psychological after-effects."
       },
       "fuente": "Anuel AA: «El Manual» (2020). Spotify: https://open.spotify.com/track/7kOf0qHO4Rcwk6QJifZDRJ",
@@ -420,6 +467,10 @@
       "explicacion": {
         "es": "Habla de los prejuicios: quiere cambiar las cosas, por ejemplo que no se juzgue con tópicos sexistas (como que las mujeres no saben conducir), pero dice que él solo no puede y que al final nos influimos unos a otros.",
         "ca": "Parla dels prejudicis: vol canviar les coses, per exemple que no es jutgi amb tòpics sexistes (com que les dones no saben conduir), però diu que ell sol no pot i que al final ens influïm els uns als altres.",
+        "va": "Parla dels prejudicis: vol canviar les coses, per exemple que no es jutge amb tòpics sexistes (com que les dones no saben conduir), però diu que ell sol no pot i que al final ens influïm els uns als altres.",
+        "gl": "Fala dos prexuízos: quere cambiar as cousas, por exemplo que non se xulgue con tópicos sexistas (como que as mulleres non saben conducir), pero di que el só non pode e que ao final influímonos uns a outros.",
+        "eu": "Aurreiritziez ari da: gauzak aldatu nahi ditu, adibidez topiko sexistekin ez epaitzea (emakumeek gidatzen ez dakitela, esaterako), baina dio berak bakarrik ezin duela eta azkenean elkarri eragiten diogula.",
+        "oc": "Parle des prejudicis: vò cambiar es causes, per exemple que non se jutge damb topics sexistes (coma qu'es hemnes non saben condusir), mès ditz qu'eth solet non pòt e que ara fin mos influím es uns as auti.",
         "en": "It talks about prejudice: he wants to change things, for example not judging with sexist clichés (like that women can't drive), but says he can't do it alone and that in the end we influence each other."
       },
       "fuente": "SFDK: «Ovarios y pelotas» (2018). Spotify: https://open.spotify.com/track/07jXmYODipOueFYOfeBf7a",
@@ -450,6 +501,10 @@
       "explicacion": {
         "es": "Cosifica a la mujer al centrarse en su cuerpo y da a entender que el alcohol puede hacer que ceda si es tímida o no quiere. Sin embargo, con alcohol o drogas puede verse afectada la capacidad de decidir libremente, con posibles secuelas psicológicas después.",
         "ca": "Cosifica la dona en centrar-se en el seu cos i dona a entendre que l'alcohol pot fer que cedeixi si és tímida o no vol. Tanmateix, amb alcohol o drogues pot veure's afectada la capacitat de decidir lliurement, amb possibles seqüeles psicològiques després.",
+        "va": "Cosifica la dona en centrar-se en el seu cos i dona a entendre que l'alcohol pot fer que cedisca si és tímida o no vol. Tanmateix, amb alcohol o drogues pot veure's afectada la capacitat de decidir lliurement, amb possibles seqüeles psicològiques després.",
+        "gl": "Cousifica a muller ao centrarse no seu corpo e dá a entender que o alcol pode facer que ceda se é tímida ou non quere. Porén, con alcol ou drogas pode verse afectada a capacidade de decidir libremente, con posibles secuelas psicolóxicas despois.",
+        "eu": "Emakumea objektu bihurtzen du bere gorputzean zentratzean, eta alkoholak amore eman dezan egin dezakeela ematen du aditzera, lotsatia bada edo nahi ez badu. Hala ere, alkoholarekin edo drogekin askatasunez erabakitzeko gaitasuna kaltetu daiteke, eta gero ondorio psikologikoak egon daitezke.",
+        "oc": "Causifique ara hemna en centrar-se en sòn còs e da a enténer qu'er alcòl pòt hèr que cedisque se ei timida o non vò. Totun, damb alcòl o drògues se pòt veir afectada era capacitat de decidir liurament, damb possibles seqüèles psicologiques dempús.",
         "en": "It objectifies the woman by focusing on her body and implies that alcohol can make her give in if she is shy or unwilling. However, with alcohol or drugs the ability to decide freely can be affected, with possible psychological after-effects."
       },
       "fuente": "Anuel AA: «La Jeepeta Remix» (2020). Spotify: https://open.spotify.com/track/1mohfLaTJtB2RplHLQVM70",
@@ -484,6 +539,10 @@
       "explicacion": {
         "es": "Habla de mujeres que quieren ser libres y a veces sienten que llevan unas riendas que les dicen por dónde ir. Ella reivindica que quiere decidir por sí misma.",
         "ca": "Parla de dones que volen ser lliures i de vegades senten que porten unes regnes que els diuen per on han d'anar. Ella reivindica que vol decidir per ella mateixa.",
+        "va": "Parla de dones que volen ser lliures i a vegades senten que porten unes regnes que els diuen per on han d'anar. Ella reivindica que vol decidir per ella mateixa.",
+        "gl": "Fala de mulleres que queren ser libres e ás veces senten que levan unhas rendas que lles din por onde ir. Ela reivindica que quere decidir por si mesma.",
+        "eu": "Aske izan nahi duten eta batzuetan nora joan esaten dieten bridak daramatzatela sentitzen duten emakumeez ari da. Berak bere kabuz erabaki nahi duela aldarrikatzen du.",
+        "oc": "Parle de hemnes que vòlen èster liures e de còps senten que pòrten unes regnes que les dideren per a on anar. Era revendique que vò decidir per era madeisha.",
         "en": "It speaks of women who want to be free and sometimes feel they are wearing reins that tell them where to go. She insists she wants to decide for herself."
       },
       "fuente": "Isabel Aaiún: «Potra Salvaje» (2021). Spotify: https://open.spotify.com/track/7ulBZOeFHaCeN2ubZxHxsg",
@@ -514,6 +573,10 @@
       "explicacion": {
         "es": "¿Le ha robado la cartera cuando habla de su «pasta»? No parece. Es habitual ver reproches en los que se acusa a las mujeres de «llevarse» cosas compartidas —dinero, casa, dinero para los hijos—.",
         "ca": "Li ha robat la cartera quan parla de la seva «pasta»? No ho sembla. És habitual veure retrets en què s'acusa les dones d'«emportar-se» coses compartides —diners, casa, diners per als fills—.",
+        "va": "Li ha robat la cartera quan parla de la seua «pasta»? No ho sembla. És habitual veure retrets en què s'acusa les dones d'«emportar-se» coses compartides —diners, casa, diners per als fills—.",
+        "gl": "Roubaralle a carteira cando fala da súa «pasta»? Non o parece. É habitual ver reproches nos que se acusa as mulleres de «levar» cousas compartidas —diñeiro, casa, diñeiro para os fillos—.",
+        "eu": "Zorroa lapurtu al dio bere «pasta»-z hitz egiten duenean? Ez dirudi. Ohikoa da emakumeei partekatutako gauzak —dirua, etxea, seme-alabentzako dirua— «eramatea» leporatzen dieten errietak ikustea.",
+        "oc": "Li a raubat era cartèra quan parle dera sua «pasta»? Non ac semble. Ei abituau veir repròches a on s'acuse as hemnes d'«emportar-se» causes compartides —sòs, casa, sòs entàs hilhs—.",
         "en": "Did she steal his wallet when he talks about his «pasta» («dough», slang for money)? It doesn't seem so. It is common to see reproaches accusing women of «taking away» shared things —money, home, money for the children—."
       },
       "fuente": "C. Tangana: «Mala Mujer» (2017). Spotify: https://open.spotify.com/track/067QpM2xLhK24hTiovC3Zo",
@@ -544,6 +607,10 @@
       "explicacion": {
         "es": "Habla claramente del maltrato: de una mujer que creció, o maduró, junto a un maltratador. La canción busca visibilizar a esas miles de mujeres que han sido y siguen siendo asesinadas y maltratadas a manos de sus parejas.",
         "ca": "Parla clarament del maltractament: d'una dona que va créixer, o va madurar, al costat d'un maltractador. La cançó vol visibilitzar aquestes milers de dones que han estat i continuen sent assassinades i maltractades a mans de les seves parelles.",
+        "va": "Parla clarament del maltractament: d'una dona que va créixer, o va madurar, al costat d'un maltractador. La cançó vol visibilitzar estes milers de dones que han estat i continuen sent assassinades i maltractades a mans de les seues parelles.",
+        "gl": "Fala claramente do maltrato: dunha muller que medrou, ou madurou, xunto a un maltratador. A canción busca visibilizar esas miles de mulleres que foron e seguen sendo asasinadas e maltratadas a mans das súas parellas.",
+        "eu": "Tratu txarrez ari da argi eta garbi: tratu txarrak ematen dituen gizon baten ondoan hazi edo heldu zen emakume batez. Abestiak beren bikotekideen eskutik hil eta tratu txarrak jasan dituzten eta jasaten jarraitzen duten milaka emakume horiek ikusarazi nahi ditu.",
+        "oc": "Parle clarament deth maltractament: d'ua hemna que creishec, o madurèc, ath costat d'un maltractador. Era cançon vò visibilizar aguestes milèrs de hemnes que son estades e son encara assassinades e maltractades a mans des sues parelhes.",
         "en": "It speaks clearly about abuse: about a woman who grew up, or matured, beside an abuser. The song seeks to make visible the thousands of women who have been and continue to be murdered and abused at the hands of their partners."
       },
       "fuente": "Benito Kamelas: «Tatuajes» (2017). Spotify: https://open.spotify.com/track/0fKM423ueJ9bJBIas0dAY7",
@@ -574,6 +641,10 @@
       "explicacion": {
         "es": "Habla de mujeres que, tras ser maltratadas, han tenido que defenderse de sus agresores y, además de pasar por ese infierno, ahora tienen que cumplir una condena.",
         "ca": "Parla de dones que, després de ser maltractades, han hagut de defensar-se dels seus agressors i, a més de passar per aquest infern, ara han de complir una condemna.",
+        "va": "Parla de dones que, després de ser maltractades, han hagut de defensar-se dels seus agressors i, a més de passar per este infern, ara han de complir una condemna.",
+        "gl": "Fala de mulleres que, despois de ser maltratadas, tiveron que defenderse dos seus agresores e, ademais de pasar por ese inferno, agora teñen que cumprir unha condena.",
+        "eu": "Tratu txarrak jasan ondoren beren erasotzaileengandik defendatu behar izan duten emakumeez ari da: infernu hori pasatzeaz gain, orain zigor bat bete behar dute.",
+        "oc": "Parle de hemnes que, dempús d'èster maltractades, an auut de defener-se des sòns agressors e, a mès de passar per aguest infèrn, ara les cau complir ua condemna.",
         "en": "It speaks of women who, after being abused, have had to defend themselves from their attackers and, besides going through that hell, now have to serve a sentence."
       },
       "fuente": "Los de Marras: «Escapate» (2011). Spotify: https://open.spotify.com/track/0O3d8fkNHawf6vUTtaT5jI",
@@ -604,6 +675,10 @@
       "explicacion": {
         "es": "Insinúa que si una mujer tiene sexo sin poner resistencia, ya se la etiqueta como prostituta. En otras canciones se premia que ella ceda; aquí se la insulta por hacerlo. Haga lo que haga, no gana.",
         "ca": "Insinua que si una dona té sexe sense posar resistència, ja se l'etiqueta de prostituta. En altres cançons es premia que ella cedeixi; aquí se l'insulta per fer-ho. Faci el que faci, no guanya.",
+        "va": "Insinua que si una dona té sexe sense posar resistència, ja se l'etiqueta de prostituta. En altres cançons es premia que ella cedisca; aquí se l'insulta per fer-ho. Faça el que faça, no guanya.",
+        "gl": "Insinúa que se unha muller ten sexo sen poñer resistencia, xa se lle pon a etiqueta de prostituta. Noutras cancións prémiase que ela ceda; aquí insúltase por facelo. Faga o que faga, non gaña.",
+        "eu": "Iradokitzen du emakume batek erresistentziarik jarri gabe sexua badu, prostituta etiketa jartzen zaiola. Beste abesti batzuetan saritu egiten da amore ematea; hemen, iraindu egiten da hori egiteagatik. Egiten duena egiten duela, ez du irabazten.",
+        "oc": "Insinue que s'ua hemna a sèxe sense méter resisténcia, ja se l'etiquete de prostituada. En d'autes cançons se prèmie qu'era cedisque; aciu se l'insulte per hèr-ac. Hèsque çò que hèsque, non ganhe.",
         "en": "It insinuates that if a woman has sex without putting up resistance, she is already labelled a prostitute. In other songs her giving in is rewarded; here she is insulted for it. Whatever she does, she can't win."
       },
       "fuente": "Farruko, Bad Bunny y Rvssian: «Krippy Kush» (2017). Spotify: https://open.spotify.com/track/4RtEGAXBoUGYmDF8puxM6V",
@@ -638,6 +713,10 @@
       "explicacion": {
         "es": "Habla de todas las mujeres artistas, científicas, inventoras… que tuvieron que firmar con otro nombre sus hallazgos u obras, o dejar que sus maridos se llevaran el mérito. Si firmaban ellas, sabían que la sociedad no las iba a apoyar, o que ni siquiera era legal.",
         "ca": "Parla de totes les dones artistes, científiques, inventores… que van haver de signar amb un altre nom els seus descobriments o obres, o deixar que els seus marits se n'emportessin el mèrit. Si signaven elles, sabien que la societat no les donaria suport, o que ni tan sols era legal.",
+        "va": "Parla de totes les dones artistes, científiques, inventores… que van haver de signar amb un altre nom els seus descobriments o obres, o deixar que els seus marits se n'emportaren el mèrit. Si signaven elles, sabien que la societat no les donaria suport, o que ni tan sols era legal.",
+        "gl": "Fala de todas as mulleres artistas, científicas, inventoras… que tiveron que asinar con outro nome os seus achados ou obras, ou deixar que os seus maridos levasen o mérito. Se asinaban elas, sabían que a sociedade non as ía apoiar, ou que nin sequera era legal.",
+        "eu": "Beren aurkikuntzak edo lanak beste izen batekin sinatu behar izan zituzten edo senarrei meritua eramaten utzi behar izan zieten emakume artista, zientzialari, asmatzaile… guztiez ari da. Beraiek sinatzen bazuten, bazekiten gizarteak ez zituela babestuko, edo ez zela legezkoa ere.",
+        "oc": "Parle de totes es hemnes artistes, scientifiques, inventores… qu'auec de signar damb un aute nòm es sòns descobriments o òbres, o deishar qu'es sòns marits s'emportèssen eth mèrit. Se signauen eres, sabien qu'era societat non les sostierie, o que ne tansevolh ère legau.",
         "en": "It speaks of all the women artists, scientists, inventors… who had to sign their discoveries or works under another name, or let their husbands take the credit. If they signed them themselves, they knew society would not support them, or that it was not even legal."
       },
       "fuente": "Mafalda y Rebeca Lane: «Las Que Faltaron» (2018). Spotify: https://open.spotify.com/track/0Go5M1GUnttFOTUm88PAeB",
@@ -663,42 +742,63 @@
         "id": "cosificacion",
         "es": "Cosificación del cuerpo",
         "ca": "Cosificació del cos",
+        "gl": "Cousificación do corpo",
+        "eu": "Gorputzaren objektualizazioa",
+        "oc": "Causificacion deth còs",
         "en": "Objectification of the body"
       },
       {
         "id": "control-posesion",
         "es": "Control y posesión",
         "ca": "Control i possessió",
+        "gl": "Control e posesión",
+        "eu": "Kontrola eta jabetza",
+        "oc": "Contròle e possession",
         "en": "Control and possession"
       },
       {
         "id": "violencia-genero",
         "es": "Violencia de género",
         "ca": "Violència de gènere",
+        "gl": "Violencia de xénero",
+        "eu": "Genero-indarkeria",
+        "oc": "Violéncia de gènere",
         "en": "Gender-based violence"
       },
       {
         "id": "rivalidad-mujeres",
         "es": "Rivalidad entre mujeres",
         "ca": "Rivalitat entre dones",
+        "gl": "Rivalidade entre mulleres",
+        "eu": "Emakumeen arteko lehia",
+        "oc": "Rivalitat entre hemnes",
         "en": "Rivalry between women"
       },
       {
         "id": "juzgar-mujer",
         "es": "Juzgar a la mujer (doble moral)",
         "ca": "Jutjar la dona (doble moral)",
+        "gl": "Xulgar a muller (dobre moral)",
+        "eu": "Emakumea epaitzea (morala bikoitza)",
+        "oc": "Jutjar ara hemna (dobla morau)",
         "en": "Judging women (double standard)"
       },
       {
         "id": "roles-desigualdad",
         "es": "Roles y desigualdad",
         "ca": "Rols i desigualtat",
+        "gl": "Roles e desigualdade",
+        "eu": "Rolak eta desberdintasuna",
+        "oc": "Ròtles e desegalitat",
         "en": "Roles and inequality"
       },
       {
         "id": "presion-consentimiento",
         "es": "Presión y consentimiento",
         "ca": "Pressió i consentiment",
+        "gl": "Presión e consentimento",
+        "eu": "Presioa eta adostasuna",
+        "oc": "Pression e consentiment",
         "en": "Pressure and consent"
       }
     ],
@@ -707,48 +807,73 @@
         "id": "autonomia-libertad",
         "es": "Autonomía y libertad",
         "ca": "Autonomia i llibertat",
+        "gl": "Autonomía e liberdade",
+        "eu": "Autonomia eta askatasuna",
+        "oc": "Autonomia e libertat",
         "en": "Autonomy and freedom"
       },
       {
         "id": "denuncia-violencia",
         "es": "Denuncia de la violencia de género",
         "ca": "Denúncia de la violència de gènere",
+        "gl": "Denuncia da violencia de xénero",
+        "eu": "Genero-indarkeriaren salaketa",
+        "oc": "Denóncia dera violéncia de gènere",
         "en": "Condemning gender-based violence"
       },
       {
         "id": "igualdad",
         "es": "Igualdad en el trabajo y en casa",
         "ca": "Igualtat a la feina i a casa",
+        "va": "Igualtat a la faena i a casa",
+        "gl": "Igualdade no traballo e na casa",
+        "eu": "Berdintasuna lanean eta etxean",
+        "oc": "Egalitat en trabalh e en casa",
         "en": "Equality at work and at home"
       },
       {
         "id": "critica-roles",
         "es": "Crítica a los roles y la desigualdad",
         "ca": "Crítica als rols i a la desigualtat",
+        "gl": "Crítica aos roles e á desigualdade",
+        "eu": "Rolen eta desberdintasunaren kritika",
+        "oc": "Critica as ròtles e ara desegalitat",
         "en": "Criticism of roles and inequality"
       },
       {
         "id": "seguridad-calle",
         "es": "Seguridad en la calle",
         "ca": "Seguretat al carrer",
+        "gl": "Seguridade na rúa",
+        "eu": "Segurtasuna kalean",
+        "oc": "Seguretat en carrèr",
         "en": "Safety on the street"
       },
       {
         "id": "belleza-autoestima",
         "es": "Belleza y autoestima",
         "ca": "Bellesa i autoestima",
+        "gl": "Beleza e autoestima",
+        "eu": "Edertasuna eta autoestimua",
+        "oc": "Beutat e autoestima",
         "en": "Beauty and self-esteem"
       },
       {
         "id": "contra-cosificacion",
         "es": "Contra la cosificación",
         "ca": "Contra la cosificació",
+        "gl": "Contra a cousificación",
+        "eu": "Objektualizazioaren aurka",
+        "oc": "Contra era causificacion",
         "en": "Against objectification"
       },
       {
         "id": "visibilidad",
         "es": "Visibilidad de las mujeres",
         "ca": "Visibilitat de les dones",
+        "gl": "Visibilidade das mulleres",
+        "eu": "Emakumeen ikusgarritasuna",
+        "oc": "Visibilitat des hemnes",
         "en": "Visibility of women"
       }
     ]

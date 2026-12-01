@@ -1,6 +1,6 @@
 {
  "version": 1,
- "aviso": "Datos de PRUEBA. Cartas tomadas de calendario.json (estado verificada). Islas: informe de fechas del 2026-11-18; las de estado «parcial» necesitan una segunda fuente antes de publicar. «parejas»: formato nuevo (2 cartas a la vez, con título corto para el puntero y texto explicado). «frase» de cada isla: redactada por Claude (Mireia dio las de la Revolución Francesa y la Industrial); pendiente de su revisión.",
+ "aviso": "Datos de PRUEBA. Cartas tomadas de calendario.json (estado verificada). Islas: informe de fechas del 2026-11-18; las de estado «parcial» necesitan una segunda fuente antes de publicar. «parejas»: formato nuevo (2 cartas a la vez, con título corto para el puntero y texto explicado). «frase» de cada isla: redactada por Claude (Mireia dio las de la Revolución Francesa y la Industrial); pendiente de su revisión. Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
  "escala": {
   "inicio": 1750,
   "fin": 2025
@@ -12,6 +12,9 @@
    "nombre": {
     "es": "La Revolución Industrial",
     "ca": "La Revolució Industrial",
+    "gl": "A Revolución Industrial",
+    "eu": "Industria Iraultza",
+    "oc": "Era Revolucion Industriau",
     "en": "The Industrial Revolution"
    },
    "inicio": 1760,
@@ -34,11 +37,18 @@
    "descripcion": {
     "es": "Ocurrió alrededor de estos años.",
     "ca": "Va passar al voltant d'aquests anys.",
+    "va": "Va passar al voltant d'estos anys.",
+    "gl": "Ocorreu arredor destes anos.",
+    "eu": "Urte hauen inguruan gertatu zen.",
+    "oc": "Se passèc ath torn d'aguesti ans.",
     "en": "It happened around these years."
    },
    "frase": {
     "es": "Proceso de transformación económica, tecnológica y social que sustituyó el trabajo manual por la producción mecanizada en fábricas.",
     "ca": "Procés de transformació econòmica, tecnològica i social que va substituir el treball manual per la producció mecanitzada a les fàbriques.",
+    "gl": "Proceso de transformación económica, tecnolóxica e social que substituíu o traballo manual pola produción mecanizada en fábricas.",
+    "eu": "Eraldaketa ekonomiko, teknologiko eta sozialeko prozesua, eskuzko lana fabriketako ekoizpen mekanizatuaz ordezkatu zuena.",
+    "oc": "Procès de transformacion economica, tecnologica e sociau que substituïc eth trabalh manuau pera produccion mecanizada enes fabriques.",
     "en": "A process of economic, technological and social change that replaced manual work with mechanized production in factories."
    }
   },
@@ -48,6 +58,9 @@
    "nombre": {
     "es": "La Revolución Francesa",
     "ca": "La Revolució Francesa",
+    "gl": "A Revolución Francesa",
+    "eu": "Frantziako Iraultza",
+    "oc": "Era Revolucion Francesa",
     "en": "The French Revolution"
    },
    "inicio": 1789,
@@ -70,6 +83,9 @@
    "frase": {
     "es": "Conflicto social y político que puso fin a la monarquía absoluta en Francia e impulsó los derechos humanos y la democracia moderna.",
     "ca": "Conflicte social i polític que va posar fi a la monarquia absoluta a França i va impulsar els drets humans i la democràcia moderna.",
+    "gl": "Conflito social e político que puxo fin á monarquía absoluta en Francia e impulsou os dereitos humanos e a democracia moderna.",
+    "eu": "Frantzian monarkia absolutuari amaiera eman zion gatazka sozial eta politikoa; giza eskubideak eta demokrazia modernoa bultzatu zituen.",
+    "oc": "Conflicte sociau e politic que metec fin ara monarquia absoluta en França e impulsèc es drets umans e era democràcia modèrna.",
     "en": "A social and political conflict that ended absolute monarchy in France and advanced human rights and modern democracy."
    }
   },
@@ -79,6 +95,9 @@
    "nombre": {
     "es": "La Primera República española",
     "ca": "La Primera República espanyola",
+    "gl": "A Primeira República española",
+    "eu": "Espainiako Lehen Errepublika",
+    "oc": "Era Prumèra Republica espanhòla",
     "en": "The First Spanish Republic"
    },
    "inicio": 1873,
@@ -101,6 +120,9 @@
    "frase": {
     "es": "Primer periodo republicano de la historia de España, muy breve.",
     "ca": "Primer període republicà de la història d'Espanya, molt breu.",
+    "gl": "Primeiro período republicano da historia de España, moi breve.",
+    "eu": "Espainiako historiako lehen aldi errepublikanoa, oso laburra.",
+    "oc": "Prumèr periòde republican dera istòria d'Espanha, fòrça cort.",
     "en": "The first republican period in Spanish history, a very short one."
    }
   },
@@ -110,6 +132,9 @@
    "nombre": {
     "es": "La Primera Guerra Mundial",
     "ca": "La Primera Guerra Mundial",
+    "gl": "A Primeira Guerra Mundial",
+    "eu": "Lehen Mundu Gerra",
+    "oc": "Era Prumèra Guèrra Mondiau",
     "en": "The First World War"
    },
    "inicio": 1914,
@@ -128,6 +153,9 @@
    "frase": {
     "es": "Gran guerra entre potencias europeas y sus aliados que causó millones de muertos y cambió el mapa de Europa.",
     "ca": "Gran guerra entre potències europees i els seus aliats que va causar milions de morts i va canviar el mapa d'Europa.",
+    "gl": "Gran guerra entre potencias europeas e os seus aliados que causou millóns de mortos e cambiou o mapa de Europa.",
+    "eu": "Europako potentzien eta haien aliatuen arteko gerra handia; milioika hildako eragin zituen eta Europako mapa aldatu zuen.",
+    "oc": "Grana guèrra entre potències europèes e es sues aliats que causèc milions de mòrts e cambièc eth mapa d'Euròpa.",
     "en": "A great war between European powers and their allies that caused millions of deaths and changed the map of Europe."
    }
   },
@@ -137,6 +165,9 @@
    "nombre": {
     "es": "La Segunda República española",
     "ca": "La Segona República espanyola",
+    "gl": "A Segunda República española",
+    "eu": "Espainiako Bigarren Errepublika",
+    "oc": "Era Dusau Republica espanhòla",
     "en": "The Second Spanish Republic"
    },
    "inicio": 1931,
@@ -159,6 +190,9 @@
    "frase": {
     "es": "Régimen democrático español que reconoció el voto de las mujeres y terminó con la Guerra Civil.",
     "ca": "Règim democràtic espanyol que va reconèixer el vot de les dones i va acabar amb la Guerra Civil.",
+    "gl": "Réxime democrático español que recoñeceu o voto das mulleres e rematou coa Guerra Civil.",
+    "eu": "Emakumeen botoa onartu zuen Espainiako erregimen demokratikoa; Gerra Zibilarekin amaitu zen.",
+    "oc": "Regim democratic espanhòu que reconeishec eth vòt des hemnes e acabèc damb era Guèrra Civiu.",
     "en": "A Spanish democratic regime that recognized women's right to vote and ended with the Civil War."
    }
   },
@@ -168,6 +202,9 @@
    "nombre": {
     "es": "La Guerra Civil española",
     "ca": "La Guerra Civil espanyola",
+    "gl": "A Guerra Civil española",
+    "eu": "Espainiako Gerra Zibila",
+    "oc": "Era Guèrra Civiu espanhòla",
     "en": "The Spanish Civil War"
    },
    "inicio": 1936,
@@ -190,6 +227,9 @@
    "frase": {
     "es": "Enfrentamiento armado en España tras el golpe de Estado contra la Segunda República, que terminó con la victoria de Franco.",
     "ca": "Enfrontament armat a Espanya després del cop d'estat contra la Segona República, que va acabar amb la victòria de Franco.",
+    "gl": "Enfrontamento armado en España tras o golpe de Estado contra a Segunda República, que rematou coa vitoria de Franco.",
+    "eu": "Bigarren Errepublikaren aurkako estatu-kolpearen ondorengo gatazka armatua Espainian; Francoren garaipenarekin amaitu zen.",
+    "oc": "Afrontament armat en Espanha dempús deth còp d'Estat contra era Dusau Republica, qu'acabèc damb era victòria de Franco.",
     "en": "An armed conflict in Spain after the coup against the Second Republic, which ended with Franco's victory."
    }
   },
@@ -199,6 +239,9 @@
    "nombre": {
     "es": "La dictadura de Franco",
     "ca": "La dictadura de Franco",
+    "gl": "A ditadura de Franco",
+    "eu": "Francoren diktadura",
+    "oc": "Era dictadura de Franco",
     "en": "Franco's dictatorship"
    },
    "inicio": 1939,
@@ -221,6 +264,9 @@
    "frase": {
     "es": "Régimen autoritario que gobernó España tras la Guerra Civil, sin democracia ni libertades, hasta la muerte de Franco.",
     "ca": "Règim autoritari que va governar Espanya després de la Guerra Civil, sense democràcia ni llibertats, fins a la mort de Franco.",
+    "gl": "Réxime autoritario que gobernou España tras a Guerra Civil, sen democracia nin liberdades, ata a morte de Franco.",
+    "eu": "Gerra Zibilaren ondoren Espainia gobernatu zuen erregimen autoritarioa, demokraziarik eta askatasunik gabe, Franco hil arte.",
+    "oc": "Regim autoritari que governèc Espanha dempús dera Guèrra Civiu, sense democràcia ni libertats, enquia era mòrt de Franco.",
     "en": "An authoritarian regime that ruled Spain after the Civil War, without democracy or freedoms, until Franco's death."
    }
   },
@@ -230,6 +276,9 @@
    "nombre": {
     "es": "La Segunda Guerra Mundial",
     "ca": "La Segona Guerra Mundial",
+    "gl": "A Segunda Guerra Mundial",
+    "eu": "Bigarren Mundu Gerra",
+    "oc": "Era Dusau Guèrra Mondiau",
     "en": "The Second World War"
    },
    "inicio": 1939,
@@ -252,6 +301,9 @@
    "frase": {
     "es": "Conflicto mundial entre los Aliados y las potencias del Eje que causó decenas de millones de muertos.",
     "ca": "Conflicte mundial entre els Aliats i les potències de l'Eix que va causar desenes de milions de morts.",
+    "gl": "Conflito mundial entre os Aliados e as potencias do Eixo que causou decenas de millóns de mortos.",
+    "eu": "Aliatuen eta Ardatzeko potentzien arteko mundu-gatazka; hamarnaka milioi hildako eragin zituen.",
+    "oc": "Conflicte mondiau entre es Aliats e es potències der Ais que causèc desenes de milions de mòrts.",
     "en": "A world conflict between the Allies and the Axis powers that caused tens of millions of deaths."
    }
   },
@@ -261,6 +313,9 @@
    "nombre": {
     "es": "La misión Apolo 11",
     "ca": "La missió Apol·lo 11",
+    "gl": "A misión Apolo 11",
+    "eu": "Apollo 11 misioa",
+    "oc": "Era mission Apollo 11",
     "en": "The Apollo 11 mission"
    },
    "inicio": 1969,
@@ -283,6 +338,9 @@
    "frase": {
     "es": "Misión de la NASA con la que los primeros seres humanos pisaron la Luna.",
     "ca": "Missió de la NASA amb la qual els primers éssers humans van trepitjar la Lluna.",
+    "gl": "Misión da NASA coa que os primeiros seres humanos pisaron a Lúa.",
+    "eu": "NASAren misioa; harekin lehen gizakiek Ilargia zapaldu zuten.",
+    "oc": "Mission dera NASA damb era quau es prumèrs èssers umans trepitgèren era Lua.",
     "en": "The NASA mission in which the first humans walked on the Moon."
    }
   },
@@ -292,6 +350,9 @@
    "nombre": {
     "es": "La caída del Muro de Berlín",
     "ca": "La caiguda del Mur de Berlín",
+    "gl": "A caída do Muro de Berlín",
+    "eu": "Berlingo Harresiaren erorketa",
+    "oc": "Era caduda deth Mur de Berlin",
     "en": "The fall of the Berlin Wall"
    },
    "inicio": 1989,
@@ -314,6 +375,9 @@
    "frase": {
     "es": "Caída del muro que dividía Berlín desde 1961, símbolo del fin de la Guerra Fría.",
     "ca": "Caiguda del mur que dividia Berlín des del 1961, símbol del final de la Guerra Freda.",
+    "gl": "Caída do muro que dividía Berlín desde 1961, símbolo do fin da Guerra Fría.",
+    "eu": "1961etik Berlin zatitzen zuen harresiaren erorketa, Gerra Hotzaren amaieraren ikurra.",
+    "oc": "Caduda deth mur que devedie Berlin dempús de 1961, simbèu dera fin dera Guèrra Freda.",
     "en": "The fall of the wall that had divided Berlin since 1961, a symbol of the end of the Cold War."
    }
   }
@@ -588,6 +652,9 @@
    "comparacion": {
     "es": "Nueva Zelanda se adelantó {n} años a España.",
     "ca": "Nova Zelanda es va avançar {n} anys a Espanya.",
+    "gl": "Nova Zelandia adiantouse {n} anos a España.",
+    "eu": "Zeelanda Berria {n} urte aurreratu zitzaion Espainiari.",
+    "oc": "Naua Zelanda s'avancèc {n} ans a Espanha.",
     "en": "New Zealand was {n} years ahead of Spain."
    },
    "cartas": [
@@ -599,6 +666,9 @@
      "titulo": {
       "es": "1r voto mujer en España",
       "ca": "1r vot de dona a Espanya",
+      "gl": "1.º voto muller en España",
+      "eu": "Emakumeen 1. botoa Espainian",
+      "oc": "1èr vòt de hemna en Espanha",
       "en": "1st woman's vote in Spain"
      },
      "fuentes": [
@@ -612,17 +682,26 @@
      "pregunta": {
       "es": "¿En qué año crees que votó por primera vez una mujer en España?",
       "ca": "En quin any creus que va votar per primera vegada una dona a Espanya?",
+      "gl": "En que ano cres que votou por primeira vez unha muller en España?",
+      "eu": "Zure ustez, zein urtetan bozkatu zuen lehen aldiz emakume batek Espainian?",
+      "oc": "En quin an te penses que votèc per prumèr còp ua hemna en Espanha?",
       "en": "In what year do you think a woman first voted in Spain?"
      },
      "explicacion": {
       "es": "El 23 de abril de 1933 las mujeres españolas votaron por primera vez en unas elecciones. Su derecho al voto se había aprobado en las Cortes en 1931 (artículo 36 de la Constitución), gracias sobre todo al tesón de Clara Campoamor. En aquellas Cortes Constituyentes solo había 21 diputadas, apenas un 5 % de los escaños.",
       "ca": "El 23 d'abril del 1933 les dones espanyoles van votar per primera vegada en unes eleccions. El seu dret de vot s'havia aprovat a les Corts el 1931 (article 36 de la Constitució), gràcies sobretot a la tenacitat de Clara Campoamor. En aquelles Corts Constituents només hi havia 21 diputades, tot just un 5 % dels escons.",
+      "gl": "O 23 de abril de 1933 as mulleres españolas votaron por primeira vez nunhas eleccións. O seu dereito ao voto aprobárase nas Cortes en 1931 (artigo 36 da Constitución), grazas sobre todo á tenacidade de Clara Campoamor. Naquelas Cortes Constituíntes só había 21 deputadas, apenas un 5 % dos escanos.",
+      "eu": "1933ko apirilaren 23an, Espainiako emakumeek lehen aldiz bozkatu zuten hauteskunde batzuetan. Boto-eskubidea Gorteetan onartu zen 1931n (Konstituzioaren 36. artikulua), batez ere Clara Campoamorren tinkotasunari esker. Gorte Konstituziogile haietan 21 diputatu emakume baino ez zeuden, eserlekuen % 5 eskas.",
+      "oc": "Eth 23 d'abriu de 1933 es hemnes espanhòles votèren per prumèr còp en unes eleccions. Eth sòn dret de vòt s'auie aprovat enes Corts en 1931 (article 36 dera Constitucion), gràcies sustot ara tenacitat de Clara Campoamor. En aqueres Corts Constituentes i auie sonque 21 deputades, a pena un 5 % des sèties.",
       "en": "On 23 April 1933 Spanish women voted for the first time in an election. Their right to vote had been approved in the Cortes in 1931 (Article 36 of the Constitution), thanks above all to the tenacity of Clara Campoamor. In those Constituent Cortes there were only 21 women deputies, barely 5 % of the seats."
      },
      "comprobado": "2026-11-19",
      "tituloLargo": {
       "es": "Primer voto de la mujer en España",
       "ca": "Primer vot de la dona a Espanya",
+      "gl": "Primeiro voto da muller en España",
+      "eu": "Emakumeen lehen botoa Espainian",
+      "oc": "Prumèr vòt dera hemna en Espanha",
       "en": "The first woman's vote in Spain"
      }
     },
@@ -634,6 +713,9 @@
      "titulo": {
       "es": "1r voto mujer en el mundo",
       "ca": "1r vot de dona al món",
+      "gl": "1.º voto muller no mundo",
+      "eu": "Emakumeen 1. botoa munduan",
+      "oc": "1èr vòt de hemna en mon",
       "en": "1st woman's vote in the world"
      },
      "fuentes": [
@@ -655,17 +737,26 @@
      "pregunta": {
       "es": "¿En qué año crees que votó por primera vez una mujer a nivel mundial?",
       "ca": "En quin any creus que va votar per primera vegada una dona a escala mundial?",
+      "gl": "En que ano cres que votou por primeira vez unha muller a nivel mundial?",
+      "eu": "Zure ustez, zein urtetan bozkatu zuen lehen aldiz emakume batek munduan?",
+      "oc": "En quin an te penses que votèc per prumèr còp ua hemna en tot eth mon?",
       "en": "In what year do you think a woman first voted anywhere in the world?"
      },
      "explicacion": {
       "es": "En 1893 Nueva Zelanda fue el primer país donde las mujeres pudieron votar. La lucha la lideraron Kate Sheppard y Meri Te Tai Mangakāhia. Fue un caso excepcional: mientras en otros países las peticiones por el voto femenino tardaron décadas en materializarse, allí la propuesta contó con una amplia aceptación social.",
       "ca": "El 1893 Nova Zelanda va ser el primer país on les dones van poder votar. La lluita la van liderar Kate Sheppard i Meri Te Tai Mangakāhia. Va ser un cas excepcional: mentre en altres països les peticions pel vot femení van trigar dècades a materialitzar-se, allà la proposta va tenir una àmplia acceptació social.",
+      "gl": "En 1893 Nova Zelandia foi o primeiro país onde as mulleres puideron votar. A loita liderárona Kate Sheppard e Meri Te Tai Mangakāhia. Foi un caso excepcional: mentres noutros países as peticións polo voto feminino tardaron décadas en materializarse, alí a proposta contou cunha ampla aceptación social.",
+      "eu": "1893an, Zeelanda Berria izan zen emakumeek bozkatu ahal izan zuten lehen herrialdea. Borroka Kate Sheppardek eta Meri Te Tai Mangakāhiak gidatu zuten. Salbuespenezko kasua izan zen: beste herrialde batzuetan emakumeen botoaren aldeko eskaerek hamarkadak behar izan zituzten gauzatzeko; han, berriz, proposamenak gizartearen onarpen zabala izan zuen.",
+      "oc": "En 1893 Naua Zelanda siguec eth prumèr país a on es hemnes poderen votar. Era lucha la guidèren Kate Sheppard e Meri Te Tai Mangakāhia. Siguec un cas excepcionau: mentre qu'en d'auti païsi es peticions peth vòt femenin tardèren decennis a realizar-se, aquiu era prepausa auec ua larga acceptacion sociau.",
       "en": "In 1893 New Zealand became the first country where women could vote. The struggle was led by Kate Sheppard and Meri Te Tai Mangakāhia. It was an exceptional case: while in other countries petitions for women's suffrage took decades to bear fruit, there the proposal enjoyed broad social acceptance."
      },
      "comprobado": "2026-11-19",
      "tituloLargo": {
       "es": "Primer voto de la mujer en el mundo",
       "ca": "Primer vot de la dona al món",
+      "gl": "Primeiro voto da muller no mundo",
+      "eu": "Emakumeen lehen botoa munduan",
+      "oc": "Prumèr vòt dera hemna en mon",
       "en": "The first woman's vote in the world"
      }
     }
@@ -675,6 +766,9 @@
     "alt": {
      "es": "La protagonista de Feminist depositando su voto en una urna",
      "ca": "La protagonista de Feminist dipositant el seu vot en una urna",
+     "gl": "A protagonista de Feminist depositando o seu voto nunha urna",
+     "eu": "Feministeko protagonista bere botoa hautestontzian sartzen",
+     "oc": "Era protagonista de Feminist en tot depausar eth sòn vòt en ua urna",
      "en": "The protagonist of Feminist casting her vote in a ballot box"
     },
     "pie": {
@@ -691,6 +785,9 @@
    "comparacion": {
     "es": "Pasaron unos {n} años hasta que el cartel se hizo símbolo feminista.",
     "ca": "Van passar uns {n} anys fins que el cartell es va convertir en símbol feminista.",
+    "gl": "Pasaron uns {n} anos ata que o cartel se converteu en símbolo feminista.",
+    "eu": "{n} urte inguru igaro ziren kartela ikur feminista bihurtu arte.",
+    "oc": "Passèren uns {n} ans enquia qu'eth cartèl se convertic en simbèu feminista.",
     "en": "It took about {n} years for the poster to become a feminist symbol."
    },
    "contexto": {
@@ -698,6 +795,9 @@
     "alt": {
      "es": "La protagonista de Feminist haciendo el gesto del cartel «We Can Do It!»",
      "ca": "La protagonista de Feminist fent el gest del cartell «We Can Do It!»",
+     "gl": "A protagonista de Feminist facendo o xesto do cartel «We Can Do It!»",
+     "eu": "Feministeko protagonista «We Can Do It!» kartelaren keinua egiten",
+     "oc": "Era protagonista de Feminist en tot hèr eth gèste deth cartèl «We Can Do It!»",
      "en": "The protagonist of Feminist striking the pose from the «We Can Do It!» poster"
     },
     "pie": {
@@ -715,21 +815,34 @@
      "titulo": {
       "es": "Nace el cartel We Can Do It",
       "ca": "Neix el cartell We Can Do It",
+      "gl": "Nace o cartel We Can Do It",
+      "eu": "We Can Do It kartela jaiotzen da",
+      "oc": "Neish eth cartèl We Can Do It",
       "en": "The We Can Do It poster is born"
      },
      "tituloLargo": {
       "es": "Nace el cartel «We Can Do It!»",
       "ca": "Neix el cartell «We Can Do It!»",
+      "gl": "Nace o cartel «We Can Do It!»",
+      "eu": "«We Can Do It!» kartela jaiotzen da",
+      "oc": "Neish eth cartèl «We Can Do It!»",
       "en": "The «We Can Do It!» poster is born"
      },
      "pregunta": {
       "es": "¿En qué año se creó el cartel «We Can Do It!»?",
       "ca": "En quin any es va crear el cartell «We Can Do It!»?",
+      "gl": "En que ano se creou o cartel «We Can Do It!»?",
+      "eu": "Zein urtetan sortu zen «We Can Do It!» kartela?",
+      "oc": "En quin an se creèc eth cartèl «We Can Do It!»?",
       "en": "In what year was the «We Can Do It!» poster created?"
      },
      "explicacion": {
       "es": "«We Can Do It!» («¡Podemos hacerlo!») es un cartel de propaganda estadounidense de la Segunda Guerra Mundial. Lo creó J. Howard Miller en 1943 para la compañía Westinghouse Electric, como una imagen inspiradora para levantar la moral de las trabajadoras.",
       "ca": "«We Can Do It!» («Podem fer-ho!») és un cartell de propaganda estatunidenc de la Segona Guerra Mundial. El va crear J. Howard Miller el 1943 per a la companyia Westinghouse Electric, com una imatge inspiradora per aixecar la moral de les treballadores.",
+      "va": "«We Can Do It!» («Podem fer-ho!») és un cartell de propaganda estatunidenc de la Segona Guerra Mundial. El va crear J. Howard Miller el 1943 per a la companyia Westinghouse Electric, com una imatge inspiradora per a aixecar la moral de les treballadores.",
+      "gl": "«We Can Do It!» («Podemos facelo!») é un cartel de propaganda estadounidense da Segunda Guerra Mundial. Creouno J. Howard Miller en 1943 para a compañía Westinghouse Electric, como unha imaxe inspiradora para levantar a moral das traballadoras.",
+      "eu": "«We Can Do It!» («Egin dezakegu!») Bigarren Mundu Gerrako propaganda-kartel estatubatuarra da. J. Howard Millerrek sortu zuen 1943an Westinghouse Electric konpainiarentzat, langile emakumeen morala altxatzeko irudi inspiragarri gisa.",
+      "oc": "«We Can Do It!» («Ac podem hèr!») ei un cartèl de propaganda estatunidenc dera Dusau Guèrra Mondiau. Lo creèc J. Howard Miller en 1943 entara companhia Westinghouse Electric, coma un imatge inspirador entà lheuar eth morau des trabalhadores.",
       "en": "«We Can Do It!» is an American propaganda poster from the Second World War. J. Howard Miller created it in 1943 for the Westinghouse Electric company as an inspiring image to boost the morale of women workers."
      },
      "fuentes": [
@@ -756,11 +869,17 @@
      "anioTexto": {
       "es": "los años 80",
       "ca": "els anys 80",
+      "gl": "os anos 80",
+      "eu": "80ko hamarkada",
+      "oc": "es ans 80",
       "en": "the 1980s"
      },
      "anioPin": {
       "es": "Años 80",
       "ca": "Anys 80",
+      "gl": "Anos 80",
+      "eu": "80ko hamarkada",
+      "oc": "Ans 80",
       "en": "1980s"
      },
      "pais": "Estados Unidos",
@@ -768,21 +887,33 @@
      "titulo": {
       "es": "We Can Do It, símbolo feminista",
       "ca": "We Can Do It, símbol feminista",
+      "gl": "We Can Do It, símbolo feminista",
+      "eu": "We Can Do It, ikur feminista",
+      "oc": "We Can Do It, simbèu feminista",
       "en": "We Can Do It, a feminist symbol"
      },
      "tituloLargo": {
       "es": "«We Can Do It!» se convierte en símbolo feminista",
       "ca": "«We Can Do It!» es converteix en símbol feminista",
+      "gl": "«We Can Do It!» convértese en símbolo feminista",
+      "eu": "«We Can Do It!» ikur feminista bihurtzen da",
+      "oc": "«We Can Do It!» se convertís en simbèu feminista",
       "en": "«We Can Do It!» becomes a feminist symbol"
      },
      "pregunta": {
       "es": "¿En qué década volvió a ser famoso el cartel y empezó a considerarse un símbolo del feminismo?",
       "ca": "En quina dècada va tornar a ser famós el cartell i va començar a considerar-se un símbol del feminisme?",
+      "gl": "En que década volveu ser famoso o cartel e empezou a considerarse un símbolo do feminismo?",
+      "eu": "Zein hamarkadatan egin zen berriro ospetsu kartela eta hasi zen feminismoaren ikurtzat hartzen?",
+      "oc": "En quina decennia tornèc èster famós eth cartèl e comencèc a considerar-se un simbèu deth feminisme?",
       "en": "In what decade did the poster become famous again and begin to be seen as a symbol of feminism?"
      },
      "explicacion": {
       "es": "Durante años el cartel quedó en el olvido. Fue en los años 80 cuando regresó y empezó a consolidarse como símbolo del feminismo. En las últimas décadas se usa en la lucha feminista con el mensaje de que las mujeres pueden: «¡Nosotras podemos hacerlo!».",
       "ca": "Durant anys el cartell va quedar en l'oblit. Va ser als anys 80 quan va tornar i va començar a consolidar-se com a símbol del feminisme. En les últimes dècades s'utilitza en la lluita feminista amb el missatge que les dones poden: «Nosaltres podem fer-ho!».",
+      "gl": "Durante anos o cartel quedou no esquecemento. Foi nos anos 80 cando volveu e empezou a consolidarse como símbolo do feminismo. Nas últimas décadas úsase na loita feminista coa mensaxe de que as mulleres poden: «Nós podemos facelo!».",
+      "eu": "Urte askoan kartela ahaztuta egon zen. 80ko hamarkadan itzuli zen, eta feminismoaren ikur gisa finkatzen hasi zen. Azken hamarkadetan borroka feministan erabiltzen da, emakumeek ahal dutela adierazteko: «Guk egin dezakegu!».",
+      "oc": "Pendent ans eth cartèl demorèc en desbrembe. Siguec enes ans 80 quan tornèc e comencèc a consolidar-se coma simbèu deth feminisme. Enes darrèrs decennis s'utilize ena lucha feminista damb eth messatge qu'es hemnes pòden: «Nosates ac podem hèr!».",
       "en": "For years the poster was forgotten. It was in the 1980s that it came back and began to take hold as a symbol of feminism. In recent decades it has been used in the feminist struggle with the message that women can: «We can do it!»."
      },
      "fuentes": [
@@ -804,6 +935,10 @@
    "comparacion": {
     "es": "Entre una y otra pasaron {n} años, pero la estrategia es la misma: dar la cara en público para romper un tabú.",
     "ca": "Entre l'una i l'altra van passar {n} anys, però l'estratègia és la mateixa: donar la cara en públic per trencar un tabú.",
+    "va": "Entre l'una i l'altra van passar {n} anys, però l'estratègia és la mateixa: donar la cara en públic per a trencar un tabú.",
+    "gl": "Entre unha e outra pasaron {n} anos, pero a estratexia é a mesma: dar a cara en público para romper un tabú.",
+    "eu": "Batetik bestera {n} urte igaro ziren, baina estrategia bera da: jendaurrean aurpegia ematea tabu bat hausteko.",
+    "oc": "Entre era ua e era auta passèren {n} ans, mès era estrategia ei madeisha: dar era cara en public entà trincar un tabó.",
     "en": "{n} years passed between the two, but the strategy is the same: speaking out in public to break a taboo."
    },
    "contexto": {
@@ -811,6 +946,9 @@
     "alt": {
      "es": "Tres puños de mujeres de distintos tonos de piel sobre el cartel «Me Too»",
      "ca": "Tres punys de dones de diferents tons de pell sobre el cartell «Me Too»",
+     "gl": "Tres puños de mulleres de distintos tons de pel sobre o cartel «Me Too»",
+     "eu": "Azal-kolore desberdineko hiru emakumeren ukabilak, «Me Too» kartelaren gainean",
+     "oc": "Tres punhs de hemnes de diferenti tons de pèth sus eth cartèl «Me Too»",
      "en": "Three women's fists of different skin tones above the «Me Too» sign"
     },
     "pie": {
@@ -828,21 +966,33 @@
      "titulo": {
       "es": "Manifiesto de las 343",
       "ca": "Manifest de les 343",
+      "gl": "Manifesto das 343",
+      "eu": "343en manifestua",
+      "oc": "Manifèst des 343",
       "en": "Manifesto of the 343"
      },
      "tituloLargo": {
       "es": "El Manifiesto de las 343 en Francia",
       "ca": "El Manifest de les 343 a França",
+      "gl": "O Manifesto das 343 en Francia",
+      "eu": "343en manifestua Frantzian",
+      "oc": "Eth Manifèst des 343 en França",
       "en": "The Manifesto of the 343 in France"
      },
      "pregunta": {
       "es": "¿En qué año firmaron 343 francesas una declaración pública admitiendo haber abortado?",
       "ca": "En quin any van signar 343 franceses una declaració pública admetent haver avortat?",
+      "gl": "En que ano asinaron 343 francesas unha declaración pública admitindo que abortaran?",
+      "eu": "Zein urtetan sinatu zuten 343 emakume frantziarrek abortatu zutela onartzen zuen adierazpen publiko bat?",
+      "oc": "En quin an signèren 343 franceses ua declaracion publica en tot admeter qu'auien avortat?",
       "en": "In what year did 343 Frenchwomen sign a public statement admitting they had had abortions?"
      },
      "explicacion": {
       "es": "El 5 de abril de 1971, la revista Le Nouvel Observateur publicó un llamamiento firmado por 343 francesas, entre ellas Simone de Beauvoir y Catherine Deneuve, que declaraban públicamente haber abortado, algo ilegal entonces y que podía llevarlas a la cárcel. Reclamaban el derecho a un aborto libre y seguro. Francia despenalizó el aborto en 1975 con la Ley Veil.",
       "ca": "El 5 d'abril del 1971, la revista Le Nouvel Observateur va publicar un crit signat per 343 franceses, entre elles Simone de Beauvoir i Catherine Deneuve, que declaraven públicament haver avortat, cosa il·legal aleshores i que podia portar-les a la presó. Reclamaven el dret a un avortament lliure i segur. França va despenalitzar l'avortament el 1975 amb la Llei Veil.",
+      "gl": "O 5 de abril de 1971, a revista Le Nouvel Observateur publicou un chamamento asinado por 343 francesas, entre elas Simone de Beauvoir e Catherine Deneuve, que declaraban publicamente que abortaran, algo ilegal entón e que podía levalas ao cárcere. Reclamaban o dereito a un aborto libre e seguro. Francia despenalizou o aborto en 1975 coa Lei Veil.",
+      "eu": "1971ko apirilaren 5ean, Le Nouvel Observateur aldizkariak 343 emakume frantziarrek sinatutako deialdi bat argitaratu zuen; tartean, Simone de Beauvoir eta Catherine Deneuve zeuden. Abortatu zutela adierazi zuten publikoki, garai hartan legez kanpokoa zena eta kartzelara eraman zitzakeena. Abortu aske eta segururako eskubidea eskatzen zuten. Frantziak 1975ean despenalizatu zuen abortua, Veil Legearekin.",
+      "oc": "Eth 5 d'abriu de 1971, era revista Le Nouvel Observateur publiquèc ua cridada signada per 343 franceses, entre eres Simone de Beauvoir e Catherine Deneuve, que declarauen publicament qu'auien avortat, quauquarren illegau alavetz e que les podie amiar ena preson. Reclamauen eth dret a un avortament liure e segur. França despenalizèc er avortament en 1975 damb era Lei Veil.",
       "en": "On 5 April 1971, the magazine Le Nouvel Observateur published an appeal signed by 343 Frenchwomen, among them Simone de Beauvoir and Catherine Deneuve, who publicly declared that they had had abortions, something illegal at the time that could send them to prison. They demanded the right to a free and safe abortion. France decriminalized abortion in 1975 with the Veil Law."
      },
      "fuentes": [
@@ -863,21 +1013,34 @@
      "titulo": {
       "es": "Se hace viral #MeToo",
       "ca": "Es fa viral #MeToo",
+      "gl": "Faise viral #MeToo",
+      "eu": "#MeToo biral bihurtzen da",
+      "oc": "Se hè virau #MeToo",
       "en": "#MeToo goes viral"
      },
      "tituloLargo": {
       "es": "El movimiento #MeToo se hace viral",
       "ca": "El moviment #MeToo es fa viral",
+      "gl": "O movemento #MeToo faise viral",
+      "eu": "#MeToo mugimendua biral bihurtzen da",
+      "oc": "Eth movement #MeToo se hè virau",
       "en": "The #MeToo movement goes viral"
      },
      "pregunta": {
       "es": "¿En qué año se hizo viral el hashtag #MeToo y empezó el movimiento mundial?",
       "ca": "En quin any es va fer viral l'etiqueta #MeToo i va començar el moviment mundial?",
+      "gl": "En que ano se fixo viral o cancelo #MeToo e empezou o movemento mundial?",
+      "eu": "Zein urtetan bihurtu zen biral #MeToo traola eta hasi zen mundu mailako mugimendua?",
+      "oc": "En quin an se hec virau era etiqueta #MeToo e comencèc eth movement mondiau?",
       "en": "In what year did the #MeToo hashtag go viral and the worldwide movement begin?"
      },
      "explicacion": {
       "es": "Tarana Burke ya usaba la frase «Me Too» desde 2006. El 15 de octubre de 2017, tras las acusaciones contra el productor Harvey Weinstein, la actriz Alyssa Milano la publicó en Twitter y el hashtag se hizo viral: ese día se usó más de 200 000 veces y llegó al menos a 85 países. Mujeres de todo el mundo se atrevieron a contar sus experiencias de abuso.",
       "ca": "Tarana Burke ja feia servir la frase «Me Too» des del 2006. El 15 d'octubre del 2017, després de les acusacions contra el productor Harvey Weinstein, l'actriu Alyssa Milano la va publicar a Twitter i l'etiqueta es va fer viral: aquell dia es va fer servir més de 200 000 vegades i va arribar almenys a 85 països. Dones d'arreu del món es van atrevir a explicar les seves experiències d'abús.",
+      "va": "Tarana Burke ja feia servir la frase «Me Too» des del 2006. El 15 d'octubre del 2017, després de les acusacions contra el productor Harvey Weinstein, l'actriu Alyssa Milano la va publicar a Twitter i l'etiqueta es va fer viral: aquell dia es va fer servir més de 200 000 vegades i va arribar almenys a 85 països. Dones d'arreu del món es van atrevir a explicar les seues experiències d'abús.",
+      "gl": "Tarana Burke xa usaba a frase «Me Too» desde 2006. O 15 de outubro de 2017, tras as acusacións contra o produtor Harvey Weinstein, a actriz Alyssa Milano publicouna en Twitter e o cancelo fíxose viral: ese día usouse máis de 200 000 veces e chegou polo menos a 85 países. Mulleres de todo o mundo atrevéronse a contar as súas experiencias de abuso.",
+      "eu": "Tarana Burkek 2006tik erabiltzen zuen «Me Too» esaldia. 2017ko urriaren 15ean, Harvey Weinstein ekoizlearen aurkako salaketen ondoren, Alyssa Milano aktoreak Twitterren argitaratu zuen, eta traola biral bihurtu zen: egun hartan 200 000 aldiz baino gehiagotan erabili zen, eta gutxienez 85 herrialdetara iritsi zen. Mundu osoko emakumeak ausartu ziren beren abusu-esperientziak kontatzera.",
+      "oc": "Tarana Burke ja utilizaue era frasa «Me Too» dempús de 2006. Eth 15 d'octobre de 2017, dempús des acusacions contra eth productor Harvey Weinstein, era actritz Alyssa Milano la publiquèc en Twitter e era etiqueta se hec virau: aqueth dia s'utilizèc mès de 200 000 còps e arribèc ath mens a 85 païsi. Hemnes de tot eth mon gausèren contar es sues experiéncies d'abús.",
       "en": "Tarana Burke had been using the phrase «Me Too» since 2006. On 15 October 2017, after the accusations against producer Harvey Weinstein, actress Alyssa Milano posted it on Twitter and the hashtag went viral: that day it was used more than 200,000 times and reached at least 85 countries. Women all over the world dared to share their experiences of abuse."
      },
      "fuentes": [
@@ -899,6 +1062,10 @@
    "comparacion": {
     "es": "Entre el debut de las mujeres y su presencia en todos los deportes pasaron {n} años.",
     "ca": "Entre el debut de les dones i la seva presència en tots els esports van passar {n} anys.",
+    "va": "Entre el debut de les dones i la seua presència en tots els esports van passar {n} anys.",
+    "gl": "Entre o debut das mulleres e a súa presenza en todos os deportes pasaron {n} anos.",
+    "eu": "Emakumeen debutetik kirol guztietan egon arte {n} urte igaro ziren.",
+    "oc": "Entre eth debut des hemnes e era sua preséncia en toti es espòrts passèren {n} ans.",
     "en": "{n} years passed between women's debut and their presence in every sport."
    },
    "contexto": {
@@ -906,6 +1073,9 @@
     "alt": {
      "es": "La protagonista de Feminist corriendo en una pista de atletismo ante los aros olímpicos",
      "ca": "La protagonista de Feminist corrent en una pista d'atletisme davant dels anells olímpics",
+     "gl": "A protagonista de Feminist correndo nunha pista de atletismo ante os aros olímpicos",
+     "eu": "Feministeko protagonista atletismo-pista batean korrika, eraztun olinpikoen aurrean",
+     "oc": "Era protagonista de Feminist en tot córrer en ua pista d'atletisme deuant des anèths olimpics",
      "en": "The protagonist of Feminist running on an athletics track in front of the Olympic rings"
     }
    },
@@ -918,21 +1088,33 @@
      "titulo": {
       "es": "Debutan las mujeres en los Juegos",
       "ca": "Debuten les dones als Jocs",
+      "gl": "Debutan as mulleres nos Xogos",
+      "eu": "Emakumeak Jokoetan estreinatzen dira",
+      "oc": "Debuten es hemnes enes Jòcs",
       "en": "Women make their debut at the Games"
      },
      "tituloLargo": {
       "es": "Las mujeres debutan en los Juegos Olímpicos",
       "ca": "Les dones debuten als Jocs Olímpics",
+      "gl": "As mulleres debutan nos Xogos Olímpicos",
+      "eu": "Emakumeak Joko Olinpikoetan estreinatzen dira",
+      "oc": "Es hemnes debuten enes Jòcs Olimpics",
       "en": "Women make their debut at the Olympic Games"
      },
      "pregunta": {
       "es": "¿En qué año compitieron por primera vez mujeres en unos Juegos Olímpicos modernos?",
       "ca": "En quin any van competir per primera vegada dones en uns Jocs Olímpics moderns?",
+      "gl": "En que ano competiron por primeira vez mulleres nuns Xogos Olímpicos modernos?",
+      "eu": "Zein urtetan lehiatu ziren lehen aldiz emakumeak Joko Olinpiko modernoetan?",
+      "oc": "En quin an competiren per prumèr còp hemnes en uns Jòcs Olimpics modèrns?",
       "en": "In what year did women first compete at the modern Olympic Games?"
      },
      "explicacion": {
       "es": "Los Juegos Olímpicos modernos empezaron en Atenas en 1896, solo con hombres. Las mujeres debutaron en París 1900: fueron 22 deportistas, frente a 975 hombres, en tenis, golf, croquet y vela. La británica Charlotte Cooper ganó el torneo de tenis y fue la primera campeona olímpica individual.",
       "ca": "Els Jocs Olímpics moderns van començar a Atenes el 1896, només amb homes. Les dones van debutar a París 1900: van ser 22 esportistes, enfront de 975 homes, en tennis, golf, croquet i vela. La britànica Charlotte Cooper va guanyar el torneig de tennis i va ser la primera campiona olímpica individual.",
+      "gl": "Os Xogos Olímpicos modernos empezaron en Atenas en 1896, só con homes. As mulleres debutaron en París 1900: foron 22 deportistas, fronte a 975 homes, en tenis, golf, cróquet e vela. A británica Charlotte Cooper gañou o torneo de tenis e foi a primeira campioa olímpica individual.",
+      "eu": "Joko Olinpiko modernoak Atenasen hasi ziren 1896an, gizonekin bakarrik. Emakumeak Paris 1900en estreinatu ziren: 22 kirolari izan ziren, 975 gizonen aldean, tenisean, golfean, kroketean eta belan. Charlotte Cooper britainiarrak irabazi zuen tenis-txapelketa, eta banakako lehen txapeldun olinpikoa izan zen.",
+      "oc": "Es Jòcs Olimpics modèrns comencèren en Atenes en 1896, sonque damb òmes. Es hemnes debutèren en París 1900: sigueren 22 espòrtives, deuant de 975 òmes, en tenis, gòlf, cròquet e vela. Era britanica Charlotte Cooper ganhèc eth tornei de tenis e siguec era prumèra campiona olimpica individuau.",
       "en": "The modern Olympic Games began in Athens in 1896, with men only. Women made their debut in Paris 1900: there were 22 female athletes, compared with 975 men, in tennis, golf, croquet and sailing. Britain's Charlotte Cooper won the tennis tournament and became the first individual Olympic champion."
      },
      "fuentes": [
@@ -973,21 +1155,33 @@
      "titulo": {
       "es": "Mujeres en todos los deportes",
       "ca": "Dones en tots els esports",
+      "gl": "Mulleres en todos os deportes",
+      "eu": "Emakumeak kirol guztietan",
+      "oc": "Hemnes en toti es espòrts",
       "en": "Women in every sport"
      },
      "tituloLargo": {
       "es": "Mujeres en todos los deportes olímpicos",
       "ca": "Dones en tots els esports olímpics",
+      "gl": "Mulleres en todos os deportes olímpicos",
+      "eu": "Emakumeak kirol olinpiko guztietan",
+      "oc": "Hemnes en toti es espòrts olimpics",
       "en": "Women in every Olympic sport"
      },
      "pregunta": {
       "es": "¿En qué año hubo por primera vez mujeres compitiendo en todos los deportes de los Juegos Olímpicos?",
       "ca": "En quin any hi va haver per primera vegada dones competint en tots els esports dels Jocs Olímpics?",
+      "gl": "En que ano houbo por primeira vez mulleres competindo en todos os deportes dos Xogos Olímpicos?",
+      "eu": "Zein urtetan lehiatu ziren lehen aldiz emakumeak Joko Olinpikoetako kirol guztietan?",
+      "oc": "En quin an i auec per prumèr còp hemnes en tot competir en toti es espòrts des Jòcs Olimpics?",
       "en": "In what year were there women competing in every sport at the Olympic Games for the first time?"
      },
      "explicacion": {
       "es": "En Londres 2012, con el debut del boxeo femenino, las mujeres compitieron por primera vez en todos los deportes del programa olímpico (26). Habían pasado 116 años desde los primeros Juegos modernos, los de Atenas 1896.",
       "ca": "A Londres 2012, amb el debut del boxa femení, les dones van competir per primera vegada en tots els esports del programa olímpic (26). Havien passat 116 anys des dels primers Jocs moderns, els d'Atenes 1896.",
+      "gl": "En Londres 2012, co debut do boxeo feminino, as mulleres competiron por primeira vez en todos os deportes do programa olímpico (26). Pasaran 116 anos desde os primeiros Xogos modernos, os de Atenas 1896.",
+      "eu": "Londres 2012n, emakumeen boxeoa estreinatu zenean, emakumeak lehen aldiz lehiatu ziren programa olinpikoko kirol guztietan (26). 116 urte igaro ziren lehen Joko modernoetatik, Atenas 1896koetatik.",
+      "oc": "En Londres 2012, damb eth debut dera bòxa femenina, es hemnes competiren per prumèr còp en toti es espòrts deth programa olimpic (26). Auien passat 116 ans dempús des prumèrs Jòcs modèrns, es d'Atenes 1896.",
       "en": "At London 2012, with the debut of women's boxing, women competed for the first time in every sport on the Olympic programme (26). 116 years had passed since the first modern Games, in Athens 1896."
      },
      "fuentes": [
@@ -1017,6 +1211,10 @@
    "comparacion": {
     "es": "La RAE tardó {n} años en elegir a su primera académica.",
     "ca": "La RAE va trigar {n} anys a elegir la seva primera acadèmica.",
+    "va": "La RAE va trigar {n} anys a elegir la seua primera acadèmica.",
+    "gl": "A RAE tardou {n} anos en elixir a súa primeira académica.",
+    "eu": "RAEk {n} urte behar izan zituen bere lehen akademiko emakumea hautatzeko.",
+    "oc": "Era RAE tardèc {n} ans a elegir era sua prumèra academica.",
     "en": "The RAE took {n} years to elect its first woman academician."
    },
    "contexto": {
@@ -1024,11 +1222,17 @@
     "rotulo": {
      "es": "Real Academia Española",
      "ca": "Reial Acadèmia Espanyola",
+     "gl": "Real Academia Española",
+     "eu": "Real Academia Española",
+     "oc": "Real Academia Española",
      "en": "Royal Spanish Academy"
     },
     "alt": {
      "es": "Un gran libro rojo con las letras RAE rodeado de rosas y hierro forjado",
      "ca": "Un gran llibre vermell amb les lletres RAE envoltat de roses i ferro forjat",
+     "gl": "Un gran libro vermello coas letras RAE rodeado de rosas e ferro forxado",
+     "eu": "RAE letrak dituen liburu gorri handi bat, arrosez eta burdin forjatuz inguratua",
+     "oc": "Un gran libre ròi damb es letres RAE entornejat de ròses e hèr forjat",
      "en": "A large red book with the letters RAE surrounded by roses and wrought iron"
     }
    },
@@ -1041,21 +1245,33 @@
      "titulo": {
       "es": "Se funda la RAE",
       "ca": "Es funda la RAE",
+      "gl": "Fúndase a RAE",
+      "eu": "RAE sortzen da",
+      "oc": "Se hone era RAE",
       "en": "The RAE is founded"
      },
      "tituloLargo": {
       "es": "Se funda la Real Academia Española",
       "ca": "Es funda la Reial Acadèmia Espanyola",
+      "gl": "Fúndase a Real Academia Española",
+      "eu": "Real Academia Española sortzen da",
+      "oc": "Se hone era Real Academia Española",
       "en": "The Royal Spanish Academy is founded"
      },
      "pregunta": {
       "es": "¿En qué año se fundó la Real Academia Española (RAE), la institución que cuida nuestro idioma?",
       "ca": "En quin any es va fundar la Reial Acadèmia Espanyola (RAE), la institució que vetlla per la llengua castellana?",
+      "gl": "En que ano se fundou a Real Academia Española (RAE), a institución que coida a lingua castelá?",
+      "eu": "Zein urtetan sortu zen Real Academia Española (RAE), gaztelania zaintzen duen erakundea?",
+      "oc": "En quin an se honèc era Real Academia Española (RAE), era institucion que suenhe era lengua castelhana?",
       "en": "In what year was the Royal Spanish Academy (RAE), the institution that looks after the Spanish language, founded?"
      },
      "explicacion": {
       "es": "La Real Academia Española (RAE) nació en 1713, impulsada por el marqués de Villena, y el rey Felipe V aprobó su creación en 1714. Al principio tenía once académicos de número, todos varones.",
       "ca": "La Reial Acadèmia Espanyola (RAE) va néixer el 1713, impulsada pel marquès de Villena, i el rei Felip V en va aprovar la creació el 1714. Al principi tenia onze acadèmics de número, tots homes.",
+      "gl": "A Real Academia Española (RAE) naceu en 1713, impulsada polo marqués de Villena, e o rei Filipe V aprobou a súa creación en 1714. Ao principio tiña once académicos de número, todos homes.",
+      "eu": "Real Academia Española (RAE) 1713an sortu zen, Villenako markesak bultzatuta, eta Felipe V.a erregeak 1714an onartu zuen haren sorrera. Hasieran hamaika akademiko oso zituen, denak gizonak.",
+      "oc": "Era Real Academia Española (RAE) neishec en 1713, impulsada peth marqués de Villena, e eth rei Felip V n'aprovèc era creacion en 1714. Ath començament auie onze academics de nombre, toti òmes.",
       "en": "The Royal Spanish Academy (RAE) was born in 1713, promoted by the Marquis of Villena, and King Philip V approved its creation in 1714. At first it had eleven full members, all of them men."
      },
      "fuentes": [
@@ -1084,21 +1300,34 @@
      "titulo": {
       "es": "Primera académica en la RAE",
       "ca": "Primera acadèmica a la RAE",
+      "gl": "Primeira académica na RAE",
+      "eu": "Lehen akademiko emakumea RAEn",
+      "oc": "Prumèra academica ena RAE",
       "en": "First woman academician at the RAE"
      },
      "tituloLargo": {
       "es": "Carmen Conde, primera académica de la RAE",
       "ca": "Carmen Conde, primera acadèmica de la RAE",
+      "gl": "Carmen Conde, primeira académica da RAE",
+      "eu": "Carmen Conde, RAEko lehen akademiko emakumea",
+      "oc": "Carmen Conde, prumèra academica dera RAE",
       "en": "Carmen Conde, first woman academician of the RAE"
      },
      "pregunta": {
       "es": "¿En qué año fue elegida la primera mujer académica de número de la RAE?",
       "ca": "En quin any va ser elegida la primera dona acadèmica de número de la RAE?",
+      "gl": "En que ano foi elixida a primeira muller académica de número da RAE?",
+      "eu": "Zein urtetan hautatu zuten RAEko lehen emakume akademiko osoa?",
+      "oc": "En quin an siguec elegida era prumèra hemna academica de nombre dera RAE?",
       "en": "In what year was the first woman full member of the RAE elected?"
      },
      "explicacion": {
       "es": "La escritora Carmen Conde fue elegida en 1978 como primera académica de número de la RAE, y tomó posesión en 1979. Habían pasado 265 años desde su fundación. En parte, esta diferencia ayuda a explicar por qué muchas palabras usan el masculino para referirse a hombres y mujeres.",
       "ca": "L'escriptora Carmen Conde va ser elegida el 1978 com a primera acadèmica de número de la RAE, i en va prendre possessió el 1979. Havien passat 265 anys des de la seva fundació. En part, aquesta diferència ajuda a explicar per què moltes paraules fan servir el masculí per referir-se a homes i dones.",
+      "va": "L'escriptora Carmen Conde va ser elegida el 1978 com a primera acadèmica de número de la RAE, i en va prendre possessió el 1979. Havien passat 265 anys des de la seua fundació. En part, esta diferència ajuda a explicar per què moltes paraules fan servir el masculí per a referir-se a homes i dones.",
+      "gl": "A escritora Carmen Conde foi elixida en 1978 como primeira académica de número da RAE, e tomou posesión en 1979. Pasaran 265 anos desde a súa fundación. En parte, esta diferenza axuda a explicar por que moitas palabras usan o masculino para referirse a homes e mulleres.",
+      "eu": "Carmen Conde idazlea 1978an hautatu zuten RAEko lehen emakume akademiko oso gisa, eta 1979an hartu zuen kargua. 265 urte igaro ziren akademia sortu zenetik. Neurri batean, alde horrek azaltzen du zergatik erabiltzen duten hitz askok maskulinoa gizonei eta emakumeei erreferentzia egiteko.",
+      "oc": "Era escrivana Carmen Conde siguec elegida en 1978 coma prumèra academica de nombre dera RAE, e ne prenec possession en 1979. Auien passat 265 ans dempús dera sua fondacion. En part, aguesta diferéncia ajude a explicar per qué fòrça paraules utilizen eth masculin entà referir-se a òmes e hemnes.",
       "en": "The writer Carmen Conde was elected in 1978 as the first woman full member of the RAE, and took her seat in 1979. 265 years had passed since its founding. In part, this gap helps explain why many words use the masculine to refer to both men and women."
      },
      "fuentes": [
@@ -1128,6 +1357,10 @@
    "comparacion": {
     "es": "Pasaron {n} años entre el primer automóvil y el fin del permiso del marido para conducir.",
     "ca": "Van passar {n} anys entre el primer automòbil i el final del permís del marit per conduir.",
+    "va": "Van passar {n} anys entre el primer automòbil i el final del permís del marit per a conduir.",
+    "gl": "Pasaron {n} anos entre o primeiro automóbil e o fin do permiso do marido para conducir.",
+    "eu": "{n} urte igaro ziren lehen automobiletik gidatzeko senarraren baimena kendu zen arte.",
+    "oc": "Passèren {n} ans entre eth prumèr automobil e era fin deth permís deth marit entà condusir.",
     "en": "{n} years passed between the first automobile and the end of the husband's permission to drive."
    },
    "contexto": {
@@ -1135,6 +1368,9 @@
     "alt": {
      "es": "La protagonista de Feminist al volante de un coche antiguo rodeado de rosas y adornos",
      "ca": "La protagonista de Feminist al volant d'un cotxe antic envoltat de roses i adorns",
+     "gl": "A protagonista de Feminist ao volante dun coche antigo rodeado de rosas e adornos",
+     "eu": "Feministeko protagonista auto zahar baten bolantean, arrosez eta apaingarriz inguratuta",
+     "oc": "Era protagonista de Feminist ath volant d'un cotxe ancian entornejat de ròses e adòrns",
      "en": "The protagonist of Feminist at the wheel of an old car surrounded by roses and ornaments"
     }
    },
@@ -1147,21 +1383,33 @@
      "titulo": {
       "es": "Primer automóvil",
       "ca": "Primer automòbil",
+      "gl": "Primeiro automóbil",
+      "eu": "Lehen automobila",
+      "oc": "Prumèr automobil",
       "en": "First automobile"
      },
      "tituloLargo": {
       "es": "Se presenta el primer automóvil",
       "ca": "Es presenta el primer automòbil",
+      "gl": "Preséntase o primeiro automóbil",
+      "eu": "Lehen automobila aurkezten da",
+      "oc": "Se presente eth prumèr automobil",
       "en": "The first automobile is presented"
      },
      "pregunta": {
       "es": "¿En qué año se patentó y presentó el primer automóvil?",
       "ca": "En quin any es va patentar i presentar el primer automòbil?",
+      "gl": "En que ano se patentou e presentou o primeiro automóbil?",
+      "eu": "Zein urtetan patentatu eta aurkeztu zen lehen automobila?",
+      "oc": "En quin an se patentèc e presentèc eth prumèr automobil?",
       "en": "In what year was the first automobile patented and presented?"
      },
      "explicacion": {
       "es": "El alemán Karl Benz solicitó la patente de su Motorwagen, considerado el primer automóvil práctico, el 29 de enero de 1886, y lo presentó en Mannheim el 3 de julio de ese mismo año. Conducían los hombres.",
       "ca": "L'alemany Karl Benz va sol·licitar la patent del seu Motorwagen, considerat el primer automòbil pràctic, el 29 de gener del 1886, i el va presentar a Mannheim el 3 de juliol d'aquell mateix any. Conduïen els homes.",
+      "gl": "O alemán Karl Benz solicitou a patente do seu Motorwagen, considerado o primeiro automóbil práctico, o 29 de xaneiro de 1886, e presentouno en Mannheim o 3 de xullo dese mesmo ano. Conducían os homes.",
+      "eu": "Karl Benz alemanak bere Motorwagenaren patentea eskatu zuen 1886ko urtarrilaren 29an (lehen automobil praktikotzat hartzen da), eta urte bereko uztailaren 3an aurkeztu zuen Mannheimen. Gizonek gidatzen zuten.",
+      "oc": "Er aleman Karl Benz demanèc eth brevet deth sòn Motorwagen, considerat eth prumèr automobil practic, eth 29 de gèr de 1886, e lo presentèc en Mannheim eth 3 de junhsèga d'aqueth madeish an. Condusien es òmes.",
       "en": "The German Karl Benz applied for a patent on his Motorwagen, considered the first practical automobile, on 29 January 1886, and presented it in Mannheim on 3 July of that year. Men were the ones who drove."
      },
      "fuentes": [
@@ -1182,21 +1430,34 @@
      "titulo": {
       "es": "Conducir sin permiso del marido",
       "ca": "Conduir sense permís del marit",
+      "gl": "Conducir sen permiso do marido",
+      "eu": "Gidatu senarraren baimenik gabe",
+      "oc": "Condusir sense permís deth marit",
       "en": "Driving without her husband's permission"
      },
      "tituloLargo": {
       "es": "Las españolas pueden conducir sin permiso del marido",
       "ca": "Les espanyoles poden conduir sense permís del marit",
+      "gl": "As españolas poden conducir sen permiso do marido",
+      "eu": "Espainiako emakumeek senarraren baimenik gabe gida dezakete",
+      "oc": "Es espanhòles pòden condusir sense permís deth marit",
       "en": "Spanish women can drive without their husband's permission"
      },
      "pregunta": {
       "es": "¿En qué año dejaron de necesitar las mujeres casadas en España el permiso del marido para conducir?",
       "ca": "En quin any les dones casades a Espanya van deixar de necessitar el permís del marit per conduir?",
+      "va": "En quin any les dones casades a Espanya van deixar de necessitar el permís del marit per a conduir?",
+      "gl": "En que ano deixaron de necesitar as mulleres casadas en España o permiso do marido para conducir?",
+      "eu": "Zein urtetan utzi zioten Espainian emakume ezkonduek gidatzeko senarraren baimena behar izateari?",
+      "oc": "En quin an es hemnes maridades en Espanha deishèren d'auer besonh eth permís deth marit entà condusir?",
       "en": "In what year did married women in Spain stop needing their husband's permission to drive?"
      },
      "explicacion": {
       "es": "En 1975, la Ley 14/1975 suprimió en España la licencia marital, y con ella desapareció el permiso del marido para actos como conducir. En Arabia Saudí, las mujeres pueden conducir legalmente desde junio de 2018.",
       "ca": "El 1975, la Llei 14/1975 va suprimir a Espanya la llicència marital, i amb ella va desaparèixer el permís del marit per a actes com conduir. A l'Aràbia Saudita, les dones poden conduir legalment des del juny del 2018.",
+      "gl": "En 1975, a Lei 14/1975 suprimiu en España a licenza marital, e con ela desapareceu o permiso do marido para actos como conducir. En Arabia Saudí, as mulleres poden conducir legalmente desde xuño de 2018.",
+      "eu": "1975ean, 14/1975 Legeak senar-baimena ezabatu zuen Espainian, eta harekin batera desagertu zen senarraren baimena gidatzea bezalako egintzetarako. Saudi Arabian, emakumeek legez gida dezakete 2018ko ekainetik.",
+      "oc": "En 1975, era Lei 14/1975 suprimic en Espanha era licéncia maritau, e damb era despareishec eth permís deth marit entà actes coma condusir. En Arabia Saudita, es hemnes pòden condusir legaument dempús de junh de 2018.",
       "en": "In 1975, Law 14/1975 abolished the marital licence in Spain, and with it the husband's permission for acts such as driving disappeared. In Saudi Arabia, women have been legally allowed to drive since June 2018."
      },
      "fuentes": [

@@ -1,11 +1,14 @@
 {
-  "aviso": "Decoraciones de la actividad «Crea tu pancarta o camiseta»: 71 imágenes de Mireia (PNG 1500×1500 con transparencia desde Canva, convertidas a WebP). Las categorías y las descripciones (alt) son propuesta de Claude (25-11-2026), pendientes de confirmar por Mireia. Archivos: img/opt/pancarta/decoraciones/dec-NN.webp y miniaturas/dec-NN.webp. Avisos: dec-48 tiene fondo negro opaco y dec-47 interior oscuro opaco; las muy oscuras no se verán sobre la camiseta negra. Traducciones al catalán y al inglés de las categorías y descripciones hechas por Claude (25-11-2026), pendientes de revisión de Mireia.",
+  "aviso": "Decoraciones de la actividad «Crea tu pancarta o camiseta»: 71 imágenes de Mireia (PNG 1500×1500 con transparencia desde Canva, convertidas a WebP). Las categorías y las descripciones (alt) son propuesta de Claude (25-11-2026), pendientes de confirmar por Mireia. Archivos: img/opt/pancarta/decoraciones/dec-NN.webp y miniaturas/dec-NN.webp. Avisos: dec-48 tiene fondo negro opaco y dec-47 interior oscuro opaco; las muy oscuras no se verán sobre la camiseta negra. Traducciones al catalán y al inglés de las categorías y descripciones hechas por Claude (25-11-2026), pendientes de revisión de Mireia. Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "categorias": [
     {
       "id": "simbolos",
       "nombre": {
         "es": "Símbolos feministas",
         "ca": "Símbols feministes",
+        "gl": "Símbolos feministas",
+        "eu": "Ikur feministak",
+        "oc": "Simbèus feministes",
         "en": "Feminist symbols"
       },
       "decoraciones": [
@@ -32,6 +35,9 @@
       "nombre": {
         "es": "Manos y puños",
         "ca": "Mans i punys",
+        "gl": "Mans e puños",
+        "eu": "Eskuak eta ukabilak",
+        "oc": "Mans e punhs",
         "en": "Hands and fists"
       },
       "decoraciones": [
@@ -49,6 +55,9 @@
       "nombre": {
         "es": "Voz y megáfonos",
         "ca": "Veu i megàfons",
+        "gl": "Voz e megáfonos",
+        "eu": "Ahotsa eta megafonoak",
+        "oc": "Votz e megafòns",
         "en": "Voice and megaphones"
       },
       "decoraciones": [
@@ -64,6 +73,9 @@
       "nombre": {
         "es": "Corazones y flores",
         "ca": "Cors i flors",
+        "gl": "Corazóns e flores",
+        "eu": "Bihotzak eta loreak",
+        "oc": "Còrs e flors",
         "en": "Hearts and flowers"
       },
       "decoraciones": [
@@ -79,6 +91,9 @@
       "nombre": {
         "es": "Brujas y fuego",
         "ca": "Bruixes i foc",
+        "gl": "Bruxas e lume",
+        "eu": "Sorginak eta sua",
+        "oc": "Bruishes e huec",
         "en": "Witches and fire"
       },
       "decoraciones": [
@@ -101,6 +116,9 @@
       "nombre": {
         "es": "Mujeres y comunidad",
         "ca": "Dones i comunitat",
+        "gl": "Mulleres e comunidade",
+        "eu": "Emakumeak eta komunitatea",
+        "oc": "Hemnes e comunautat",
         "en": "Women and community"
       },
       "decoraciones": [
@@ -119,6 +137,9 @@
       "nombre": {
         "es": "Marcos y adornos",
         "ca": "Marcs i adorns",
+        "gl": "Marcos e adornos",
+        "eu": "Markoak eta apaingarriak",
+        "oc": "Quadres e adòrns",
         "en": "Frames and ornaments"
       },
       "decoraciones": [
@@ -134,6 +155,9 @@
       "nombre": {
         "es": "Libros, ciencia y justicia",
         "ca": "Llibres, ciència i justícia",
+        "gl": "Libros, ciencia e xustiza",
+        "eu": "Liburuak, zientzia eta justizia",
+        "oc": "Libres, sciéncia e justícia",
         "en": "Books, science and justice"
       },
       "decoraciones": [
@@ -159,6 +183,9 @@
       "alt": {
         "es": "Placa redonda de metal oscuro con el símbolo de Venus",
         "ca": "Placa rodona de metall fosc amb el símbol de Venus",
+        "gl": "Placa redonda de metal escuro co símbolo de Venus",
+        "eu": "Metal ilunezko xafla biribila, Venusen ikurrarekin",
+        "oc": "Placa redona de metau escur damb eth simbèu de Venus",
         "en": "Round dark metal plaque with the Venus symbol"
       }
     },
@@ -167,6 +194,9 @@
       "alt": {
         "es": "Colgante con el símbolo de Venus y una gota",
         "ca": "Penjoll amb el símbol de Venus i una gota",
+        "gl": "Colgante co símbolo de Venus e unha pinga",
+        "eu": "Zintzilikarioa, Venusen ikurrarekin eta tanta batekin",
+        "oc": "Penjolh damb eth simbèu de Venus e ua gota",
         "en": "Pendant with the Venus symbol and a drop"
       }
     },
@@ -175,6 +205,9 @@
       "alt": {
         "es": "Escudo oscuro con rosas grabadas",
         "ca": "Escut fosc amb roses gravades",
+        "gl": "Escudo escuro con rosas gravadas",
+        "eu": "Ezkutu iluna, arrosa grabatuekin",
+        "oc": "Escut escur damb ròses gravades",
         "en": "Dark shield with engraved roses"
       }
     },
@@ -183,6 +216,9 @@
       "alt": {
         "es": "Puño con cadenas dentro de un marco gótico",
         "ca": "Puny amb cadenes dins d'un marc gòtic",
+        "gl": "Puño con cadeas dentro dun marco gótico",
+        "eu": "Ukabila kateekin, marko gotiko baten barruan",
+        "oc": "Punh damb cadies laguens d'un quadre gotic",
         "en": "Fist with chains inside a gothic frame"
       }
     },
@@ -191,6 +227,9 @@
       "alt": {
         "es": "Símbolo de Venus hecho de rosas oscuras y metal",
         "ca": "Símbol de Venus fet de roses fosques i metall",
+        "gl": "Símbolo de Venus feito de rosas escuras e metal",
+        "eu": "Arrosa ilunez eta metalez egindako Venusen ikurra",
+        "oc": "Simbèu de Venus hèt de ròses escures e metau",
         "en": "Venus symbol made of dark roses and metal"
       }
     },
@@ -199,6 +238,9 @@
       "alt": {
         "es": "Dos manos con encaje, una con una cadena de rosas",
         "ca": "Dues mans amb puntes, una amb una cadena de roses",
+        "gl": "Dúas mans con encaixe, unha cunha cadea de rosas",
+        "eu": "Bi esku parpailarekin, bata arrosa-kate batekin",
+        "oc": "Dues mans damb puntes, ua damb ua cadia de ròses",
         "en": "Two lace-gloved hands, one with a chain of roses"
       }
     },
@@ -207,6 +249,9 @@
       "alt": {
         "es": "Megáfono oscuro con una rosa",
         "ca": "Megàfon fosc amb una rosa",
+        "gl": "Megáfono escuro cunha rosa",
+        "eu": "Megafono iluna, arrosa batekin",
+        "oc": "Megafòn escur damb ua ròsa",
         "en": "Dark megaphone with a rose"
       }
     },
@@ -215,6 +260,9 @@
       "alt": {
         "es": "Corona de rosas oscuras con el centro vacío",
         "ca": "Corona de roses fosques amb el centre buit",
+        "gl": "Coroa de rosas escuras co centro baleiro",
+        "eu": "Arrosa ilunezko koroa, erdia hutsik",
+        "oc": "Corona de ròses escures damb eth centre vuet",
         "en": "Wreath of dark roses with an empty centre"
       }
     },
@@ -223,6 +271,9 @@
       "alt": {
         "es": "Corazón negro con espinas y una rosa",
         "ca": "Cor negre amb espines i una rosa",
+        "gl": "Corazón negro con espiñas e unha rosa",
+        "eu": "Bihotz beltza, arantzekin eta arrosa batekin",
+        "oc": "Còr nere damb espies e ua ròsa",
         "en": "Black heart with thorns and a rose"
       }
     },
@@ -231,6 +282,9 @@
       "alt": {
         "es": "Rayo y símbolo de Venus con pétalos",
         "ca": "Llamp i símbol de Venus amb pètals",
+        "gl": "Raio e símbolo de Venus con pétalos",
+        "eu": "Tximista eta Venusen ikurra, petaloekin",
+        "oc": "Lhambrec e simbèu de Venus damb petals",
         "en": "Lightning bolt and Venus symbol with petals"
       }
     },
@@ -239,6 +293,9 @@
       "alt": {
         "es": "Llave antigua con rosas y símbolos de Venus",
         "ca": "Clau antiga amb roses i símbols de Venus",
+        "gl": "Chave antiga con rosas e símbolos de Venus",
+        "eu": "Giltza zaharra, arrosekin eta Venusen ikurrekin",
+        "oc": "Clau antica damb ròses e simbèus de Venus",
         "en": "Antique key with roses and Venus symbols"
       }
     },
@@ -247,6 +304,9 @@
       "alt": {
         "es": "Tambor con el símbolo de Venus y baquetas",
         "ca": "Tambor amb el símbol de Venus i baquetes",
+        "gl": "Tambor co símbolo de Venus e baquetas",
+        "eu": "Danborra, Venusen ikurrarekin eta makilekin",
+        "oc": "Tambor damb eth simbèu de Venus e baquetes",
         "en": "Drum with the Venus symbol and drumsticks"
       }
     },
@@ -255,6 +315,9 @@
       "alt": {
         "es": "Libro abierto con una pluma y un átomo",
         "ca": "Llibre obert amb una ploma i un àtom",
+        "gl": "Libro aberto cunha pluma e un átomo",
+        "eu": "Liburu irekia, luma batekin eta atomo batekin",
+        "oc": "Libre dubèrt damb ua pluma e un àtom",
         "en": "Open book with a feather and an atom"
       }
     },
@@ -263,6 +326,9 @@
       "alt": {
         "es": "Rayo azul que rompe una cadena",
         "ca": "Llamp blau que trenca una cadena",
+        "gl": "Raio azul que rompe unha cadea",
+        "eu": "Kate bat hausten duen tximista urdina",
+        "oc": "Lhambrec blu que trinque ua cadia",
         "en": "Blue lightning bolt breaking a chain"
       }
     },
@@ -271,6 +337,9 @@
       "alt": {
         "es": "Árbol con raíces y una figura de mujer con el símbolo de Venus",
         "ca": "Arbre amb arrels i una figura de dona amb el símbol de Venus",
+        "gl": "Árbore con raíces e unha figura de muller co símbolo de Venus",
+        "eu": "Zuhaitza sustraiekin eta emakume-irudi bat Venusen ikurrarekin",
+        "oc": "Arbe damb arraïtzes e ua figura de hemna damb eth simbèu de Venus",
         "en": "Tree with roots and a woman's figure with the Venus symbol"
       }
     },
@@ -279,6 +348,9 @@
       "alt": {
         "es": "Corona de laurel",
         "ca": "Corona de llorer",
+        "gl": "Coroa de loureiro",
+        "eu": "Erramu-koroa",
+        "oc": "Corona de laurèr",
         "en": "Laurel wreath"
       }
     },
@@ -287,6 +359,9 @@
       "alt": {
         "es": "Símbolo de Venus morado en forma de serpiente",
         "ca": "Símbol de Venus morat en forma de serp",
+        "gl": "Símbolo de Venus morado en forma de serpe",
+        "eu": "Venusen ikur morea, suge itxurakoa",
+        "oc": "Simbèu de Venus morat en forma de sèrp",
         "en": "Purple Venus symbol shaped like a snake"
       }
     },
@@ -295,6 +370,9 @@
       "alt": {
         "es": "Dos manos entrelazadas con corazones",
         "ca": "Dues mans entrellaçades amb cors",
+        "gl": "Dúas mans entrelazadas con corazóns",
+        "eu": "Bi esku elkarri lotuta, bihotzekin",
+        "oc": "Dues mans entrelaçades damb còrs",
         "en": "Two clasped hands with hearts"
       }
     },
@@ -303,6 +381,9 @@
       "alt": {
         "es": "Megáfono de cobre con el símbolo de Venus",
         "ca": "Megàfon de coure amb el símbol de Venus",
+        "gl": "Megáfono de cobre co símbolo de Venus",
+        "eu": "Kobrezko megafonoa, Venusen ikurrarekin",
+        "oc": "Megafòn de coire damb eth simbèu de Venus",
         "en": "Copper megaphone with the Venus symbol"
       }
     },
@@ -311,6 +392,9 @@
       "alt": {
         "es": "Rayo azul sobre el símbolo de Venus",
         "ca": "Llamp blau sobre el símbol de Venus",
+        "gl": "Raio azul sobre o símbolo de Venus",
+        "eu": "Tximista urdina, Venusen ikurraren gainean",
+        "oc": "Lhambrec blu sus eth simbèu de Venus",
         "en": "Blue lightning bolt over the Venus symbol"
       }
     },
@@ -319,6 +403,9 @@
       "alt": {
         "es": "Corazón anatómico con una rosa",
         "ca": "Cor anatòmic amb una rosa",
+        "gl": "Corazón anatómico cunha rosa",
+        "eu": "Bihotz anatomikoa, arrosa batekin",
+        "oc": "Còr anatomic damb ua ròsa",
         "en": "Anatomical heart with a rose"
       }
     },
@@ -327,6 +414,9 @@
       "alt": {
         "es": "Símbolo de Venus verde con laurel y una estrella",
         "ca": "Símbol de Venus verd amb llorer i una estrella",
+        "gl": "Símbolo de Venus verde con loureiro e unha estrela",
+        "eu": "Venusen ikur berdea, erramuarekin eta izar batekin",
+        "oc": "Simbèu de Venus verd damb laurèr e ua estela",
         "en": "Green Venus symbol with laurel and a star"
       }
     },
@@ -335,6 +425,9 @@
       "alt": {
         "es": "Tres mujeres de perfil, de distintas épocas",
         "ca": "Tres dones de perfil, de diferents èpoques",
+        "gl": "Tres mulleres de perfil, de distintas épocas",
+        "eu": "Hiru emakume soslaian, garai desberdinetakoak",
+        "oc": "Tres hemnes de perfil, de diferentes epòques",
         "en": "Three women in profile, from different eras"
       }
     },
@@ -343,6 +436,9 @@
       "alt": {
         "es": "Puño de armadura dentro de un círculo de estrellas",
         "ca": "Puny d'armadura dins d'un cercle d'estrelles",
+        "gl": "Puño de armadura dentro dun círculo de estrelas",
+        "eu": "Armadurazko ukabila, izarrez osatutako zirkulu baten barruan",
+        "oc": "Punh d'armadura laguens d'un cercle d'esteles",
         "en": "Armoured fist inside a circle of stars"
       }
     },
@@ -351,6 +447,9 @@
       "alt": {
         "es": "Sombrero de bruja de cuero con una espiral",
         "ca": "Barret de bruixa de cuir amb una espiral",
+        "gl": "Sombreiro de bruxa de coiro cunha espiral",
+        "eu": "Larruzko sorgin-txapela, espiral batekin",
+        "oc": "Capèth de bruisha de cuer damb ua espirau",
         "en": "Leather witch's hat with a spiral"
       }
     },
@@ -359,6 +458,9 @@
       "alt": {
         "es": "Sombrero de bruja negro con una espiral",
         "ca": "Barret de bruixa negre amb una espiral",
+        "gl": "Sombreiro de bruxa negro cunha espiral",
+        "eu": "Sorgin-txapel beltza, espiral batekin",
+        "oc": "Capèth de bruisha nere damb ua espirau",
         "en": "Black witch's hat with a spiral"
       }
     },
@@ -367,6 +469,9 @@
       "alt": {
         "es": "Corsé con cordones y espinas",
         "ca": "Cotilla amb cordons i espines",
+        "gl": "Corsé con cordóns e espiñas",
+        "eu": "Kortsea, lokarriekin eta arantzekin",
+        "oc": "Corset damb cordons e espies",
         "en": "Corset with laces and thorns"
       }
     },
@@ -375,6 +480,10 @@
       "alt": {
         "es": "Jaula abierta de la que salen mariposas",
         "ca": "Gàbia oberta de la qual surten papallones",
+        "va": "Gàbia oberta de la qual ixen papallones",
+        "gl": "Gaiola aberta da que saen bolboretas",
+        "eu": "Kaiola irekia, tximeletak ateratzen direla",
+        "oc": "Gàbia dubèrta d'a on gessen parpalhòles",
         "en": "Open cage with butterflies flying out"
       }
     },
@@ -383,6 +492,9 @@
       "alt": {
         "es": "Adorno de filigrana plateada",
         "ca": "Adorn de filigrana platejada",
+        "gl": "Adorno de filigrana prateada",
+        "eu": "Zilarrezko filigranazko apaingarria",
+        "oc": "Adòrn de filigrana argentada",
         "en": "Silver filigree ornament"
       }
     },
@@ -391,6 +503,9 @@
       "alt": {
         "es": "Mano con guante y una cadena con una rosa",
         "ca": "Mà amb guant i una cadena amb una rosa",
+        "gl": "Man con luva e unha cadea cunha rosa",
+        "eu": "Eskua eskularruarekin eta arrosa duen kate batekin",
+        "oc": "Man damb gant e ua cadia damb ua ròsa",
         "en": "Gloved hand with a chain and a rose"
       }
     },
@@ -399,6 +514,9 @@
       "alt": {
         "es": "Cuatro manos de distintos tonos de piel unidas",
         "ca": "Quatre mans de diferents tons de pell unides",
+        "gl": "Catro mans de distintos tons de pel unidas",
+        "eu": "Azal-kolore desberdineko lau esku elkartuta",
+        "oc": "Quate mans de diferenti tons de pèth amassa",
         "en": "Four hands of different skin tones joined together"
       }
     },
@@ -407,6 +525,9 @@
       "alt": {
         "es": "Puño atado con una cinta morada",
         "ca": "Puny lligat amb una cinta morada",
+        "gl": "Puño atado cunha cinta morada",
+        "eu": "Zinta morez lotutako ukabila",
+        "oc": "Punh ligat damb ua cinta morada",
         "en": "Fist tied with a purple ribbon"
       }
     },
@@ -415,6 +536,9 @@
       "alt": {
         "es": "Tres símbolos de Venus de colores",
         "ca": "Tres símbols de Venus de colors",
+        "gl": "Tres símbolos de Venus de cores",
+        "eu": "Koloretako hiru Venusen ikur",
+        "oc": "Tres simbèus de Venus de colors",
         "en": "Three coloured Venus symbols"
       }
     },
@@ -423,6 +547,9 @@
       "alt": {
         "es": "Tres mujeres de distintas edades y orígenes",
         "ca": "Tres dones de diferents edats i orígens",
+        "gl": "Tres mulleres de distintas idades e orixes",
+        "eu": "Adin eta jatorri desberdineko hiru emakume",
+        "oc": "Tres hemnes de diferentes atges e origines",
         "en": "Three women of different ages and backgrounds"
       }
     },
@@ -431,6 +558,9 @@
       "alt": {
         "es": "Cinco rostros de mujeres de distintos tonos de piel",
         "ca": "Cinc rostres de dones de diferents tons de pell",
+        "gl": "Cinco rostros de mulleres de distintos tons de pel",
+        "eu": "Azal-kolore desberdineko bost emakumeren aurpegiak",
+        "oc": "Cinc caretes de hemnes de diferenti tons de pèth",
         "en": "Five women's faces of different skin tones"
       }
     },
@@ -439,6 +569,9 @@
       "alt": {
         "es": "Tres mujeres de negro con el puño en alto",
         "ca": "Tres dones de negre amb el puny alçat",
+        "gl": "Tres mulleres de negro co puño en alto",
+        "eu": "Beltzez jantzitako hiru emakume, ukabila gora",
+        "oc": "Tres hemnes de nere damb eth punh enlà",
         "en": "Three women in black with raised fists"
       }
     },
@@ -447,6 +580,9 @@
       "alt": {
         "es": "Grupo de mujeres con laurel y una cinta",
         "ca": "Grup de dones amb llorer i una cinta",
+        "gl": "Grupo de mulleres con loureiro e unha cinta",
+        "eu": "Emakume taldea, erramuarekin eta zinta batekin",
+        "oc": "Grop de hemnes damb laurèr e ua cinta",
         "en": "Group of women with laurel and a ribbon"
       }
     },
@@ -455,6 +591,9 @@
       "alt": {
         "es": "Mujer caminando con una llama en la mano frente a una ciudad",
         "ca": "Dona caminant amb una flama a la mà davant d'una ciutat",
+        "gl": "Muller camiñando cunha chama na man fronte a unha cidade",
+        "eu": "Emakumea eskuan sugar bat duela oinez, hiri baten aurrean",
+        "oc": "Hemna que camine damb ua flama ena man deuant d'ua ciutat",
         "en": "Woman walking with a flame in her hand in front of a city"
       }
     },
@@ -463,6 +602,9 @@
       "alt": {
         "es": "Mujer envuelta en llamas moradas",
         "ca": "Dona embolcallada en flames morades",
+        "gl": "Muller envolta en chamas moradas",
+        "eu": "Sugar morez inguratutako emakumea",
+        "oc": "Hemna envolopada en flames morades",
         "en": "Woman wrapped in purple flames"
       }
     },
@@ -471,6 +613,9 @@
       "alt": {
         "es": "Marco negro vertical con rosas",
         "ca": "Marc negre vertical amb roses",
+        "gl": "Marco negro vertical con rosas",
+        "eu": "Marko beltz bertikala, arrosekin",
+        "oc": "Quadre nere verticau damb ròses",
         "en": "Vertical black frame with roses"
       }
     },
@@ -479,6 +624,9 @@
       "alt": {
         "es": "Micrófono con rosas sobre fondo negro",
         "ca": "Micròfon amb roses sobre fons negre",
+        "gl": "Micrófono con rosas sobre fondo negro",
+        "eu": "Mikrofonoa arrosekin, hondo beltzean",
+        "oc": "Microfòn damb ròses sus hons nere",
         "en": "Microphone with roses on a black background"
       }
     },
@@ -487,6 +635,9 @@
       "alt": {
         "es": "Libro abierto con una pluma y rosas negras",
         "ca": "Llibre obert amb una ploma i roses negres",
+        "gl": "Libro aberto cunha pluma e rosas negras",
+        "eu": "Liburu irekia, luma batekin eta arrosa beltzekin",
+        "oc": "Libre dubèrt damb ua pluma e ròses neres",
         "en": "Open book with a feather and black roses"
       }
     },
@@ -495,6 +646,9 @@
       "alt": {
         "es": "Balanza de la justicia con una rosa",
         "ca": "Balança de la justícia amb una rosa",
+        "gl": "Balanza da xustiza cunha rosa",
+        "eu": "Justiziaren balantza, arrosa batekin",
+        "oc": "Balança dera justícia damb ua ròsa",
         "en": "Scales of justice with a rose"
       }
     },
@@ -503,6 +657,9 @@
       "alt": {
         "es": "Frasco morado con flores",
         "ca": "Flascó morat amb flors",
+        "gl": "Frasco morado con flores",
+        "eu": "Flasko morea, loreekin",
+        "oc": "Flascon morat damb flors",
         "en": "Purple flask with flowers"
       }
     },
@@ -511,6 +668,9 @@
       "alt": {
         "es": "Matraz con un átomo y rosas",
         "ca": "Matràs amb un àtom i roses",
+        "gl": "Matraz cun átomo e rosas",
+        "eu": "Matrazea, atomo batekin eta arrosekin",
+        "oc": "Matràs damb un àtom e ròses",
         "en": "Flask with an atom and roses"
       }
     },
@@ -519,6 +679,9 @@
       "alt": {
         "es": "Mano con encaje dentro de un escudo de rosas",
         "ca": "Mà amb puntes dins d'un escut de roses",
+        "gl": "Man con encaixe dentro dun escudo de rosas",
+        "eu": "Eskua parpailarekin, arrosazko ezkutu baten barruan",
+        "oc": "Man damb puntes laguens d'un escut de ròses",
         "en": "Lace hand inside a shield of roses"
       }
     },
@@ -527,6 +690,9 @@
       "alt": {
         "es": "Espejo de mano con rosas",
         "ca": "Mirall de mà amb roses",
+        "gl": "Espello de man con rosas",
+        "eu": "Esku-ispilua, arrosekin",
+        "oc": "Miralh de man damb ròses",
         "en": "Hand mirror with roses"
       }
     },
@@ -535,6 +701,9 @@
       "alt": {
         "es": "Documentos legales con una balanza y una rosa",
         "ca": "Documents legals amb una balança i una rosa",
+        "gl": "Documentos legais cunha balanza e unha rosa",
+        "eu": "Lege-dokumentuak, balantza batekin eta arrosa batekin",
+        "oc": "Documents legaus damb ua balança e ua ròsa",
         "en": "Legal documents with scales and a rose"
       }
     },
@@ -543,6 +712,9 @@
       "alt": {
         "es": "Estallido morado con cadenas rotas",
         "ca": "Esclat morat amb cadenes trencades",
+        "gl": "Estalido morado con cadeas rotas",
+        "eu": "Leherketa morea, kate hautsiekin",
+        "oc": "Esclat morat damb cadies trincades",
         "en": "Purple burst with broken chains"
       }
     },
@@ -551,6 +723,9 @@
       "alt": {
         "es": "Símbolo de Venus morado con un puño",
         "ca": "Símbol de Venus morat amb un puny",
+        "gl": "Símbolo de Venus morado cun puño",
+        "eu": "Venusen ikur morea, ukabila batekin",
+        "oc": "Simbèu de Venus morat damb un punh",
         "en": "Purple Venus symbol with a fist"
       }
     },
@@ -559,6 +734,9 @@
       "alt": {
         "es": "Símbolo de Venus morado brillante",
         "ca": "Símbol de Venus morat brillant",
+        "gl": "Símbolo de Venus morado brillante",
+        "eu": "Venusen ikur more distiratsua",
+        "oc": "Simbèu de Venus morat brilhant",
         "en": "Shiny purple Venus symbol"
       }
     },
@@ -567,6 +745,9 @@
       "alt": {
         "es": "Dos manos unidas dentro de un círculo",
         "ca": "Dues mans unides dins d'un cercle",
+        "gl": "Dúas mans unidas dentro dun círculo",
+        "eu": "Bi esku elkartuta, zirkulu baten barruan",
+        "oc": "Dues mans amassa laguens d'un cercle",
         "en": "Two joined hands inside a circle"
       }
     },
@@ -575,6 +756,9 @@
       "alt": {
         "es": "Megáfono morado con el símbolo de Venus",
         "ca": "Megàfon morat amb el símbol de Venus",
+        "gl": "Megáfono morado co símbolo de Venus",
+        "eu": "Megafono morea, Venusen ikurrarekin",
+        "oc": "Megafòn morat damb eth simbèu de Venus",
         "en": "Purple megaphone with the Venus symbol"
       }
     },
@@ -583,6 +767,9 @@
       "alt": {
         "es": "Rayo morado con el símbolo de Venus",
         "ca": "Llamp morat amb el símbol de Venus",
+        "gl": "Raio morado co símbolo de Venus",
+        "eu": "Tximista morea, Venusen ikurrarekin",
+        "oc": "Lhambrec morat damb eth simbèu de Venus",
         "en": "Purple lightning bolt with the Venus symbol"
       }
     },
@@ -591,6 +778,9 @@
       "alt": {
         "es": "Corazón morado con estrellas y hojas",
         "ca": "Cor morat amb estrelles i fulles",
+        "gl": "Corazón morado con estrelas e follas",
+        "eu": "Bihotz morea, izarrekin eta hostoekin",
+        "oc": "Còr morat damb esteles e huelhes",
         "en": "Purple heart with stars and leaves"
       }
     },
@@ -599,6 +789,9 @@
       "alt": {
         "es": "Tres mujeres con distintos pañuelos dentro de un círculo",
         "ca": "Tres dones amb diferents mocadors dins d'un cercle",
+        "gl": "Tres mulleres con distintos panos dentro dun círculo",
+        "eu": "Buruko zapi desberdinak dituzten hiru emakume, zirkulu baten barruan",
+        "oc": "Tres hemnes damb diferenti mocadors laguens d'un cercle",
         "en": "Three women with different headscarves inside a circle"
       }
     },
@@ -607,6 +800,9 @@
       "alt": {
         "es": "Luna blanca con la silueta de una bruja",
         "ca": "Lluna blanca amb la silueta d'una bruixa",
+        "gl": "Lúa branca coa silueta dunha bruxa",
+        "eu": "Ilargi zuria, sorgin baten siluetarekin",
+        "oc": "Lua blanca damb era silhoeta d'ua bruisha",
         "en": "White moon with a witch's silhouette"
       }
     },
@@ -615,6 +811,9 @@
       "alt": {
         "es": "Mujer dibujada a línea con sombrero de bruja y llamas",
         "ca": "Dona dibuixada a línia amb barret de bruixa i flames",
+        "gl": "Muller debuxada a liña con sombreiro de bruxa e chamas",
+        "eu": "Marraz egindako emakumea, sorgin-txapelarekin eta sugarrekin",
+        "oc": "Hemna dessenhada a linha damb capèth de bruisha e flames",
         "en": "Line drawing of a woman with a witch's hat and flames"
       }
     },
@@ -623,6 +822,9 @@
       "alt": {
         "es": "Retrato de mujer en tinta roja con llamas",
         "ca": "Retrat de dona en tinta vermella amb flames",
+        "gl": "Retrato de muller en tinta vermella con chamas",
+        "eu": "Emakume baten erretratua tinta gorriz, sugarrekin",
+        "oc": "Retrat de hemna en tinta ròia damb flames",
         "en": "Portrait of a woman in red ink with flames"
       }
     },
@@ -631,6 +833,9 @@
       "alt": {
         "es": "Retrato de mujer en tinta morada con llamas",
         "ca": "Retrat de dona en tinta morada amb flames",
+        "gl": "Retrato de muller en tinta morada con chamas",
+        "eu": "Emakume baten erretratua tinta morez, sugarrekin",
+        "oc": "Retrat de hemna en tinta morada damb flames",
         "en": "Portrait of a woman in purple ink with flames"
       }
     },
@@ -639,6 +844,9 @@
       "alt": {
         "es": "Mujer con los ojos en llamas",
         "ca": "Dona amb els ulls en flames",
+        "gl": "Muller cos ollos en chamas",
+        "eu": "Begiak sutan dituen emakumea",
+        "oc": "Hemna damb es uelhs en flames",
         "en": "Woman with flaming eyes"
       }
     },
@@ -647,6 +855,9 @@
       "alt": {
         "es": "Silueta de mujer con el pelo al viento y llamas",
         "ca": "Silueta de dona amb els cabells al vent i flames",
+        "gl": "Silueta de muller co pelo ao vento e chamas",
+        "eu": "Emakume-silueta, ilea haizetan eta sugarrekin",
+        "oc": "Silhoeta de hemna damb es peus ath vent e flames",
         "en": "Silhouette of a woman with windswept hair and flames"
       }
     },
@@ -655,6 +866,9 @@
       "alt": {
         "es": "Silueta de mujer con el pelo al viento y llamas moradas",
         "ca": "Silueta de dona amb els cabells al vent i flames morades",
+        "gl": "Silueta de muller co pelo ao vento e chamas moradas",
+        "eu": "Emakume-silueta, ilea haizetan eta sugar moreekin",
+        "oc": "Silhoeta de hemna damb es peus ath vent e flames morades",
         "en": "Silhouette of a woman with windswept hair and purple flames"
       }
     },
@@ -663,6 +877,9 @@
       "alt": {
         "es": "Silueta de mujer con un moño y llamas",
         "ca": "Silueta de dona amb un monyo i flames",
+        "gl": "Silueta de muller cun moño e chamas",
+        "eu": "Emakume-silueta, kiribil batekin eta sugarrekin",
+        "oc": "Silhoeta de hemna damb un monhòt e flames",
         "en": "Silhouette of a woman with a bun and flames"
       }
     },
@@ -671,6 +888,9 @@
       "alt": {
         "es": "Silueta de mujer con un moño y llamas moradas",
         "ca": "Silueta de dona amb un monyo i flames morades",
+        "gl": "Silueta de muller cun moño e chamas moradas",
+        "eu": "Emakume-silueta, kiribil batekin eta sugar moreekin",
+        "oc": "Silhoeta de hemna damb un monhòt e flames morades",
         "en": "Silhouette of a woman with a bun and purple flames"
       }
     },
@@ -679,6 +899,9 @@
       "alt": {
         "es": "Mano levantando un manojo de llaves",
         "ca": "Mà aixecant un manoll de claus",
+        "gl": "Man levantando un manollo de chaves",
+        "eu": "Giltza sorta bat altxatzen duen eskua",
+        "oc": "Man que lheve un manolh de claus",
         "en": "Hand holding up a bunch of keys"
       }
     },
@@ -687,6 +910,9 @@
       "alt": {
         "es": "Ojo con el símbolo de Venus en rojo",
         "ca": "Ull amb el símbol de Venus en vermell",
+        "gl": "Ollo co símbolo de Venus en vermello",
+        "eu": "Begia, Venusen ikurrarekin gorriz",
+        "oc": "Uelh damb eth simbèu de Venus en ròi",
         "en": "Eye with the Venus symbol in red"
       }
     },
@@ -695,6 +921,9 @@
       "alt": {
         "es": "Ojo con el símbolo de Venus en plateado",
         "ca": "Ull amb el símbol de Venus en platejat",
+        "gl": "Ollo co símbolo de Venus en prateado",
+        "eu": "Begia, Venusen ikurrarekin zilarrez",
+        "oc": "Uelh damb eth simbèu de Venus en argentat",
         "en": "Eye with the Venus symbol in silver"
       }
     },
@@ -703,6 +932,9 @@
       "alt": {
         "es": "Cenefa de encaje morado con rosas",
         "ca": "Sanefa de puntes morades amb roses",
+        "gl": "Cenefa de encaixe morado con rosas",
+        "eu": "Parpaila morezko ertza, arrosekin",
+        "oc": "Sanefa de puntes morades damb ròses",
         "en": "Purple lace border with roses"
       }
     },
@@ -711,6 +943,9 @@
       "alt": {
         "es": "Cartel blanco con marco de rosas oscuras",
         "ca": "Cartell blanc amb marc de roses fosques",
+        "gl": "Cartel branco con marco de rosas escuras",
+        "eu": "Kartel zuria, arrosa ilunezko markoarekin",
+        "oc": "Cartèl blanc damb quadre de ròses escures",
         "en": "White sign with a frame of dark roses"
       }
     },
@@ -719,6 +954,9 @@
       "alt": {
         "es": "Camafeo con la silueta de una mujer y rosas",
         "ca": "Camafeu amb la silueta d'una dona i roses",
+        "gl": "Camafeo coa silueta dunha muller e rosas",
+        "eu": "Kamafeoa, emakume baten siluetarekin eta arrosekin",
+        "oc": "Camafèu damb era silhoeta d'ua hemna e ròses",
         "en": "Cameo with a woman's silhouette and roses"
       }
     }

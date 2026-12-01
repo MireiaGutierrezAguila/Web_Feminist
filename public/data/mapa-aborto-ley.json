@@ -1,15 +1,22 @@
 {
   "id": "aborto-ley",
   "tipo": "categorias",
-  "aviso": "Tema del mapa «La mujer en el mundo»: leyes sobre el aborto según la ONU (World Population Policies 2017, UN DESA, CC BY 3.0 IGO). Datos de 2017 por decisión de Mireia (2026-11-22). Categorías simplificadas por Claude a partir de la tabla de la ONU; textos redactados por Claude, pendientes de revisión de Mireia. Decisión de Mireia (2026-11-22): el tema se muestra a todas las edades y sin aviso aparte.",
+  "aviso": "Tema del mapa «La mujer en el mundo»: leyes sobre el aborto según la ONU (World Population Policies 2017, UN DESA, CC BY 3.0 IGO). Datos de 2017 por decisión de Mireia (2026-11-22). Categorías simplificadas por Claude a partir de la tabla de la ONU; textos redactados por Claude, pendientes de revisión de Mireia. Decisión de Mireia (2026-11-22): el tema se muestra a todas las edades y sin aviso aparte. Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "titulo": {
     "es": "¿Qué dice la ley sobre el aborto?",
     "ca": "Què diu la llei sobre l'avortament?",
+    "gl": "Que di a lei sobre o aborto?",
+    "eu": "Zer dio legeak abortuari buruz?",
+    "oc": "Qué ditz era lei sus er avortament?",
     "en": "What does the law say about abortion?"
   },
   "subtitulo": {
     "es": "Estos datos muestran en qué casos permite la ley interrumpir un embarazo en cada país. Son datos de 2017 y las leyes pueden haber cambiado desde entonces.",
     "ca": "Aquestes dades mostren en quins casos permet la llei interrompre un embaràs a cada país. Són dades del 2017 i les lleis poden haver canviat des d'aleshores.",
+    "va": "Estes dades mostren en quins casos permet la llei interrompre un embaràs a cada país. Són dades del 2017 i les lleis poden haver canviat des d'aleshores.",
+    "gl": "Estes datos mostran en que casos permite a lei interromper un embarazo en cada país. Son datos de 2017 e as leis poden ter cambiado desde entón.",
+    "eu": "Datu hauek erakusten dute herrialde bakoitzean legeak zein kasutan uzten duen haurdunaldi bat eteten. 2017ko datuak dira, eta ordutik legeak aldatuta egon daitezke.",
+    "oc": "Aguestes donades mòstren en quins cas permet era lei interrómper un embaràs en cada país. Son donades der 2017 e es leis pòden auer cambiat dempús.",
     "en": "This data shows in which cases the law allows ending a pregnancy in each country. It is data from 2017 and laws may have changed since then."
   },
   "categorias": [
@@ -19,6 +26,10 @@
       "texto": {
         "es": "Prohibido, o solo si su vida corre peligro",
         "ca": "Prohibit, o només si la seva vida corre perill",
+        "va": "Prohibit, o només si la seua vida corre perill",
+        "gl": "Prohibido, ou só se a súa vida corre perigo",
+        "eu": "Debekatuta, edo bere bizia arriskuan badago soilik",
+        "oc": "Prohibit, o sonque se era sua vida corre perilh",
         "en": "Banned, or only if her life is in danger"
       },
       "orden": 1
@@ -29,6 +40,10 @@
       "texto": {
         "es": "Permitido si su salud corre peligro",
         "ca": "Permès si la seva salut corre perill",
+        "va": "Permès si la seua salut corre perill",
+        "gl": "Permitido se a súa saúde corre perigo",
+        "eu": "Baimenduta, bere osasuna arriskuan badago",
+        "oc": "Permetut se era sua salut corre perilh",
         "en": "Allowed if her health is in danger"
       },
       "orden": 2
@@ -39,6 +54,9 @@
       "texto": {
         "es": "Permitido si hay problemas económicos o sociales",
         "ca": "Permès si hi ha problemes econòmics o socials",
+        "gl": "Permitido se hai problemas económicos ou sociais",
+        "eu": "Baimenduta, arazo ekonomikoak edo sozialak badaude",
+        "oc": "Permetut se i a problèmes economics o sociaus",
         "en": "Allowed if there are economic or social problems"
       },
       "orden": 3
@@ -49,6 +67,9 @@
       "texto": {
         "es": "Permitido",
         "ca": "Permès",
+        "gl": "Permitido",
+        "eu": "Baimenduta",
+        "oc": "Permetut",
         "en": "Allowed"
       },
       "orden": 4
@@ -59,17 +80,28 @@
     "texto": {
       "es": "No tenemos datos de este país",
       "ca": "No tenim dades d'aquest país",
+      "va": "No tenim dades d'este país",
+      "gl": "Non temos datos deste país",
+      "eu": "Ez dugu herrialde honen daturik",
+      "oc": "Non auem donades d'aguest país",
       "en": "We have no data for this country"
     }
   },
   "avisoLeyes": {
-    "es": "Este mapa muestra lo que dice la ley escrita, según datos de la ONU de 2017. Las leyes pueden haber cambiado desde entonces.",
-    "ca": "Aquest mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017. Les lleis poden haver canviat des d'aleshores.",
-    "en": "This map shows what the written law says, according to UN data from 2017. Laws may have changed since then."
+    "es": "Este mapa muestra lo que dice la ley escrita, según datos de la ONU de 2017, actualizados a mano en Colombia y Argentina. En otros países las leyes pueden haber cambiado desde entonces.",
+    "ca": "Aquest mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017, actualitzades a mà a Colòmbia i l'Argentina. En altres països les lleis poden haver canviat des d'aleshores.",
+    "va": "Este mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017, actualitzades a mà a Colòmbia i l'Argentina. En altres països les lleis poden haver canviat des d'aleshores.",
+    "gl": "Este mapa mostra o que di a lei escrita, segundo datos da ONU de 2017, actualizados a man en Colombia e Arxentina. Noutros países as leis poden ter cambiado desde entón.",
+    "eu": "Mapa honek lege idatziak dioena erakusten du, NBEren 2017ko datuen arabera, Kolonbian eta Argentinan eskuz eguneratuak. Beste herrialde batzuetan legeak ordutik aldatuta egon daitezke.",
+    "oc": "Aguest mapa mòstre çò qu'ditz era lei escrita, segontes donades der ONU der 2017, actualizades a man en Colómbia e Argentina. En d'auti països es leis pòden auer cambiat dempús.",
+    "en": "This map shows what the written law says, according to UN data from 2017, updated by hand for Colombia and Argentina. In other countries laws may have changed since then."
   },
   "avisoRegiones": {
     "es": "Cada categoría muestra lo máximo que permite la ley. La ficha de cada país cuenta en qué casos se permite, y si la ley cambia según la región.",
     "ca": "Cada categoria mostra el màxim que permet la llei. La fitxa de cada país explica en quins casos es permet, i si la llei canvia segons la regió.",
+    "gl": "Cada categoría mostra o máximo que permite a lei. A ficha de cada país conta en que casos se permite, e se a lei cambia segundo a rexión.",
+    "eu": "Kategoria bakoitzak legeak onartzen duen gehienezkoa erakusten du. Herrialde bakoitzaren fitxak zein kasutan baimentzen den kontatzen du, eta legea eskualdearen arabera aldatzen den ere bai.",
+    "oc": "Cada categoria mòstre çò mès qu'permet era lei. Era fitxa de cada país conde en quins cas se permet, e se era lei cambie segontes era region.",
     "en": "Each category shows the most the law allows. Each country's card explains in which cases it is allowed, and whether the law changes by region."
   },
   "detalleModo": "claves",
@@ -88,52 +120,83 @@
     "vida": {
       "es": "¿Se permite si la vida de la mujer está en peligro?",
       "ca": "Es permet si la vida de la dona està en perill?",
+      "gl": "Permítese se a vida da muller está en perigo?",
+      "eu": "Baimentzen al da emakumearen bizia arriskuan badago?",
+      "oc": "Se permet se era vida dera hemna ei en perilh?",
       "en": "Is it allowed if the woman's life is in danger?"
     },
     "salud": {
       "es": "¿Se permite para proteger su salud?",
       "ca": "Es permet per protegir la seva salut?",
+      "va": "Es permet per a protegir la seua salut?",
+      "gl": "Permítese para protexer a súa saúde?",
+      "eu": "Baimentzen al da bere osasuna babesteko?",
+      "oc": "Se permet entà protegir era sua salut?",
       "en": "Is it allowed to protect her health?"
     },
     "violacion": {
       "es": "¿Se permite en caso de violación?",
       "ca": "Es permet en cas de violació?",
+      "gl": "Permítese en caso de violación?",
+      "eu": "Baimentzen al da bortxaketa kasuan?",
+      "oc": "Se permet en cas de violacion?",
       "en": "Is it allowed in cases of rape?"
     },
     "incesto": {
       "es": "¿Se permite en caso de incesto?",
       "ca": "Es permet en cas d'incest?",
+      "gl": "Permítese en caso de incesto?",
+      "eu": "Baimentzen al da intzestu kasuan?",
+      "oc": "Se permet en cas d'incèst?",
       "en": "Is it allowed in cases of incest?"
     },
     "malformacion": {
       "es": "¿Se permite si el feto tiene una malformación grave?",
       "ca": "Es permet si el fetus té una malformació greu?",
+      "gl": "Permítese se o feto ten unha malformación grave?",
+      "eu": "Baimentzen al da fetuak malformazio larria badu?",
+      "oc": "Se permet se eth fetus a ua malformacion grèu?",
       "en": "Is it allowed if the fetus has a serious malformation?"
     },
     "economicas": {
       "es": "¿Se permite por razones económicas o sociales?",
       "ca": "Es permet per raons econòmiques o socials?",
+      "gl": "Permítese por razóns económicas ou sociais?",
+      "eu": "Baimentzen al da arrazoi ekonomiko edo sozialengatik?",
+      "oc": "Se permet per rasons economiques o sociaus?",
       "en": "Is it allowed for economic or social reasons?"
     },
     "peticion": {
       "es": "¿Se permite a petición de la mujer?",
       "ca": "Es permet a petició de la dona?",
+      "gl": "Permítese a petición da muller?",
+      "eu": "Baimentzen al da emakumeak eskatuta?",
+      "oc": "Se permet a peticion dera hemna?",
       "en": "Is it allowed at the woman's request?"
     },
     "padres": {
       "es": "¿Las menores necesitan permiso de sus padres?",
       "ca": "Les menors necessiten permís dels seus pares?",
+      "gl": "As menores precisan permiso dos seus pais?",
+      "eu": "Adin txikikoek gurasoen baimena behar al dute?",
+      "oc": "Es menors an besonh deth permís des sues pairs?",
       "en": "Do minors need their parents' permission?"
     },
     "marido": {
       "es": "¿Las mujeres casadas necesitan permiso del marido?",
       "ca": "Les dones casades necessiten permís del marit?",
+      "gl": "As mulleres casadas precisan permiso do marido?",
+      "eu": "Emakume ezkonduek senarraren baimena behar al dute?",
+      "oc": "Es hemnes maridades an besonh deth permís deth marit?",
       "en": "Do married women need their husband's permission?"
     }
   },
   "detalleSinDato": {
     "es": "No especificado",
     "ca": "No especificat",
+    "gl": "Non especificado",
+    "eu": "Zehaztu gabe",
+    "oc": "Non especificat",
     "en": "Not specified"
   },
   "fuente": {
@@ -143,16 +206,22 @@
     "licencia": "CC BY 3.0 IGO (texto literal del propio fichero). Hay que citar la fuente e indicar los cambios: los datos se han agrupado en cuatro categorías y se han traducido.",
     "comprobado": "2026-11-22",
     "anio": 2017,
-    "nota": "La ONU etiqueta estos datos como 2017, pero el fichero es de 2019 y alguna fila parece reflejar cambios posteriores (p. ej. Irlanda, que permitió el aborto a petición en 2019). Mireia decidió usarlos y ponerlos como datos de 2017 (2026-11-22). Han cambiado leyes importantes desde entonces (Argentina, México, Colombia, Estados Unidos…)."
+    "nota": "La ONU etiqueta estos datos como 2017, pero el fichero es de 2019 y alguna fila parece reflejar cambios posteriores (p. ej. Irlanda, que permitió el aborto a petición en 2019). Mireia decidió usarlos y ponerlos como datos de 2017 (2026-11-22). Han cambiado leyes importantes desde entonces. Actualizados a mano el 2026-12-01 (Mireia lo aprobó): Colombia (sentencia C-055/2022) y Argentina (ley 27.610, 2021). Siguen sin revisar México, Estados Unidos y otros países."
   },
   "fuenteCorta": {
-    "es": "ONU, datos de 2017 (ver fuentes)",
-    "ca": "ONU, dades del 2017 (vegeu fonts)",
-    "en": "UN, 2017 data (see sources)"
+    "es": "ONU, datos de 2017; Colombia y Argentina actualizados (ver fuentes)",
+    "ca": "ONU, dades del 2017; Colòmbia i l'Argentina actualitzades (vegeu fonts)",
+    "gl": "ONU, datos de 2017; Colombia e Arxentina actualizadas (ver fontes)",
+    "eu": "NBE, 2017ko datuak; Kolonbia eta Argentina eguneratuak (ikus iturriak)",
+    "oc": "ONU, donades der 2017; Colómbia e Argentina actualizades (veir fonts)",
+    "en": "UN, 2017 data; Colombia and Argentina updated (see sources)"
   },
   "chip": {
     "es": "Aborto: ¿Qué dice la ley?",
     "ca": "Avortament: Què diu la llei?",
+    "gl": "Aborto: que di a lei?",
+    "eu": "Abortua: zer dio legeak?",
+    "oc": "Avortament: qué ditz era lei?",
     "en": "Abortion: What does the law say?"
   },
   "juego": {
@@ -161,43 +230,72 @@
     "pregunta": {
       "es": "¿Qué crees que dice la ley en los países marcados en azul?",
       "ca": "Què creus que diu la llei als països marcats en blau?",
+      "gl": "Que cres que di a lei nos países marcados en azul?",
+      "eu": "Zer uste duzu dioela legeak urdinez markatutako herrialdeetan?",
+      "oc": "Qué creies que ditz era lei enes païsi marcats en blau?",
       "en": "What do you think the law says in the countries marked in blue?"
     },
     "acierto": {
       "es": "¡Acertaste!",
       "ca": "Ho has encertat!",
+      "gl": "Acertaches!",
+      "eu": "Asmatu duzu!",
+      "oc": "Ac as encertat!",
       "en": "You got it!"
     },
     "fallo": {
       "es": "No era esa. ¡Ahora lo sabes!",
       "ca": "No era aquesta. Ara ja ho saps!",
+      "va": "No era esta. Ara ja ho saps!",
+      "gl": "Non era esa. Agora xa o sabes!",
+      "eu": "Ez zen hori. Orain badakizu!",
+      "oc": "Non èra aguesta. Ara ja ac sabes!",
       "en": "That wasn't it. Now you know!"
     },
     "explicaciones": {
       "R": {
         "es": "En estos países la ley prohíbe el aborto, o solo lo permite si la vida de la mujer corre peligro. Algunos añaden otras excepciones, como la violación: la ficha de cada país lo cuenta.",
         "ca": "En aquests països la llei prohibeix l'avortament, o només el permet si la vida de la dona corre perill. Alguns afegeixen altres excepcions, com la violació: la fitxa de cada país ho explica.",
+        "va": "En estos països la llei prohibeix l'avortament, o només el permet si la vida de la dona corre perill. Alguns afegeixen altres excepcions, com la violació: la fitxa de cada país ho explica.",
+        "gl": "Nestes países a lei prohibe o aborto, ou só o permite se a vida da muller corre perigo. Algúns engaden outras excepcións, como a violación: a ficha de cada país cóntao.",
+        "eu": "Herrialde hauetan legeak abortua debekatzen du, edo emakumearen bizia arriskuan badago soilik baimentzen du. Batzuek beste salbuespen batzuk gehitzen dituzte, adibidez bortxaketa: herrialde bakoitzaren fitxak kontatzen du.",
+        "oc": "En aguesti païsi era lei prohibís er avortament, o sonque ac permet se era vida dera hemna corre perilh. Qualqu'un hè afegir d'auti excepcions, coma era violacion: era fitxa de cada país ac conde.",
         "en": "In these countries the law bans abortion, or only allows it if the woman's life is in danger. Some add other exceptions, such as rape: each country's card explains this."
       },
       "S": {
         "es": "En estos países la ley lo permite si la salud de la mujer corre peligro, pero no por otras razones.",
         "ca": "En aquests països la llei ho permet si la salut de la dona corre perill, però no per altres raons.",
+        "va": "En estos països la llei ho permet si la salut de la dona corre perill, però no per altres raons.",
+        "gl": "Nestes países a lei permíteo se a saúde da muller corre perigo, pero non por outras razóns.",
+        "eu": "Herrialde hauetan legeak baimentzen du emakumearen osasuna arriskuan badago, baina ez beste arrazoi batzuengatik.",
+        "oc": "En aguesti païsi era lei ac permet se era salut dera hemna corre perilh, mès non per d'autes rasons.",
         "en": "In these countries the law allows it if the woman's health is in danger, but not for other reasons."
       },
       "E": {
         "es": "En estos países la ley lo permite si hay problemas económicos o sociales.",
         "ca": "En aquests països la llei ho permet si hi ha problemes econòmics o socials.",
+        "va": "En estos països la llei ho permet si hi ha problemes econòmics o socials.",
+        "gl": "Nestes países a lei permíteo se hai problemas económicos ou sociais.",
+        "eu": "Herrialde hauetan legeak baimentzen du arazo ekonomikoak edo sozialak badaude.",
+        "oc": "En aguesti païsi era lei ac permet se i a problèmes economics o sociaus.",
         "en": "In these countries the law allows it if there are economic or social problems."
       },
       "P": {
         "es": "En estos países la ley permite abortar a petición de la mujer, sin tener que dar un motivo. Suele haber un límite de semanas.",
         "ca": "En aquests països la llei permet avortar a petició de la dona, sense haver de donar cap motiu. Sol haver-hi un límit de setmanes.",
+        "va": "En estos països la llei permet avortar a petició de la dona, sense haver de donar cap motiu. Sol haver-hi un límit de setmanes.",
+        "gl": "Nestes países a lei permite abortar a petición da muller, sen ter que dar un motivo. Adoita haber un límite de semanas.",
+        "eu": "Herrialde hauetan legeak emakumeak eskatuta abortatzea baimentzen du, arrazoirik eman beharrik gabe. Normalean aste-muga bat egoten da.",
+        "oc": "En aguesti païsi era lei permet avortar a petición dera hemna, sense auer de balhar un motiu. Sol auer un limit de setmanes.",
         "en": "In these countries the law allows abortion at the woman's request, without having to give a reason. There is usually a limit on the number of weeks."
       }
     },
     "finalFrase": {
       "es": "Y los países que quedan son los de «{texto}».",
       "ca": "I els països que queden són els de «{texto}».",
+      "gl": "E os países que quedan son os de «{texto}».",
+      "eu": "Eta geratzen diren herrialdeak «{texto}» kategoriakoak dira.",
+      "oc": "E es païsi que demoren son es de «{texto}».",
       "en": "And the remaining countries are the ones in “{texto}”."
     }
   },
@@ -295,6 +393,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -339,6 +440,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -383,6 +488,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -440,6 +548,9 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU).",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra).",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU).",
         "en": "The law may differ depending on the region or state of the country (UN note)."
       }
     },
@@ -471,6 +582,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -528,6 +643,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -572,6 +690,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -590,6 +711,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -608,6 +733,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -639,6 +767,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -657,6 +788,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -688,6 +822,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -758,6 +896,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -789,6 +931,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -807,6 +952,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -838,6 +987,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -856,6 +1008,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -874,6 +1029,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -892,6 +1050,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -910,6 +1071,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -928,6 +1092,9 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "The law may differ depending on the region or state of the country (UN note). Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -946,6 +1113,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -964,6 +1134,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -982,6 +1155,9 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU).",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra).",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU).",
         "en": "The law may differ depending on the region or state of the country (UN note)."
       }
     },
@@ -1000,6 +1176,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -1018,6 +1197,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -1036,6 +1218,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -1054,6 +1239,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1072,6 +1261,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1090,6 +1283,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1108,6 +1305,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1126,6 +1327,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1144,6 +1349,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1162,6 +1371,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1180,6 +1393,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1198,6 +1415,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1242,6 +1463,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1273,6 +1498,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1291,6 +1520,9 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU).",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra).",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU).",
         "en": "The law may differ depending on the region or state of the country (UN note)."
       }
     },
@@ -1322,6 +1554,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -1340,6 +1575,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1384,6 +1623,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1415,6 +1658,9 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU).",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra).",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU).",
         "en": "The law may differ depending on the region or state of the country (UN note)."
       }
     },
@@ -1446,6 +1692,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1464,6 +1714,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -1495,6 +1748,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1513,6 +1770,9 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU).",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra).",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU).",
         "en": "The law may differ depending on the region or state of the country (UN note)."
       }
     },
@@ -1544,6 +1804,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1562,6 +1826,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1580,6 +1848,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1598,6 +1870,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1616,6 +1892,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1634,6 +1914,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -1743,6 +2026,9 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU).",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra).",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU).",
         "en": "The law may differ depending on the region or state of the country (UN note)."
       }
     },
@@ -1761,6 +2047,9 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU).",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra).",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU).",
         "en": "The law may differ depending on the region or state of the country (UN note)."
       }
     },
@@ -1779,6 +2068,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1823,6 +2116,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1841,6 +2138,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1859,6 +2160,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1877,6 +2182,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1908,6 +2217,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1926,6 +2239,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1944,6 +2261,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1962,6 +2283,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1980,6 +2305,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -1998,6 +2327,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2016,6 +2349,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2034,6 +2371,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2052,6 +2393,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2070,6 +2415,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2088,6 +2437,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2106,6 +2459,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2124,6 +2481,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2142,6 +2503,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2160,6 +2525,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2178,6 +2547,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2196,6 +2569,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -2214,6 +2590,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2232,6 +2612,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2250,6 +2634,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2281,6 +2669,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2312,6 +2704,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2330,6 +2726,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2348,6 +2748,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2366,6 +2770,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -2384,6 +2791,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2402,6 +2813,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2420,6 +2835,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2438,6 +2857,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2456,6 +2879,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2474,6 +2901,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2492,6 +2923,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2523,6 +2958,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2554,6 +2993,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2572,6 +3015,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2616,6 +3063,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2634,6 +3085,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2652,6 +3107,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -2670,6 +3128,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -2701,6 +3162,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -2784,6 +3248,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2828,6 +3296,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -2859,6 +3330,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -2889,21 +3364,24 @@
       "nombreONU": "Panama"
     },
     "ARG": {
-      "cat": "S",
+      "cat": "P",
       "vida": true,
       "salud": true,
       "violacion": true,
-      "incesto": false,
-      "malformacion": false,
-      "economicas": false,
-      "peticion": false,
+      "incesto": true,
+      "malformacion": true,
+      "economicas": true,
+      "peticion": true,
       "padres": true,
       "marido": false,
       "nombreONU": "Argentina",
       "nota": {
-        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU).",
-        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU).",
-        "en": "The law may differ depending on the region or state of the country (UN note)."
+        "es": "Dato actualizado: la ONU (2017) lo tenía como «solo en algunos casos», pero desde 2021 (ley 27.610) el aborto es legal hasta la semana 14 de embarazo. Después de la semana 14 se permite si hay violación o si la vida o la salud de la mujer corren peligro.",
+        "ca": "Dada actualitzada: l'ONU (2017) ho tenia com a «només en alguns casos», però des del 2021 (llei 27.610) l'avortament és legal fins a la setmana 14 d'embaràs. Després de la setmana 14 es permet si hi ha violació o si la vida o la salut de la dona corren perill.",
+        "gl": "Dato actualizado: a ONU (2017) tíñao como «só en algúns casos», pero desde 2021 (lei 27.610) o aborto é legal ata a semana 14 de embarazo. Despois da semana 14 permítese se hai violación ou se a vida ou a saúde da muller corren perigo.",
+        "eu": "Datu eguneratua: NBEk (2017) «kasu batzuetan bakarrik» sailkatzen zuen, baina 2021etik (27.610 legea) abortua legezkoa da haurdunaldiko 14. astera arte. 14. astetik aurrera, bortxaketa egonez gero edo emakumearen bizia edo osasuna arriskuan badago baimentzen da.",
+        "oc": "Dada actualizada: er ONU (2017) ac auie coma «sonque en quauqui cas», mès dempús der 2021 (lei 27.610) er avortament ei legau enquias era setmana 14 d'embaràs. Dempús dera setmana 14 se permet se i a violacion o se era vida o era salut dera hemna corren perilh.",
+        "en": "Updated data: the UN (2017) listed it as «only in some cases», but since 2021 (law 27.610) abortion has been legal up to week 14 of pregnancy. After week 14 it is allowed in cases of rape or when the woman's life or health is at risk."
       }
     },
     "BOL": {
@@ -2946,17 +3424,25 @@
       "nombreONU": "Chile"
     },
     "COL": {
-      "cat": "S",
+      "cat": "P",
       "vida": true,
       "salud": true,
       "violacion": true,
       "incesto": true,
       "malformacion": true,
-      "economicas": false,
-      "peticion": false,
+      "economicas": true,
+      "peticion": true,
       "padres": false,
       "marido": false,
-      "nombreONU": "Colombia"
+      "nombreONU": "Colombia",
+      "nota": {
+        "es": "Dato actualizado: la ONU (2017) lo tenía como «solo en algunos casos», pero desde 2022 el aborto es legal hasta la semana 24 de embarazo (sentencia C-055/2022 de la Corte Constitucional). Después de la semana 24 siguen vigentes los casos de 2006.",
+        "ca": "Dada actualitzada: l'ONU (2017) ho tenia com a «només en alguns casos», però des del 2022 l'avortament és legal fins a la setmana 24 d'embaràs (sentència C-055/2022 de la Cort Constitucional). Després de la setmana 24 continuen vigents els casos del 2006.",
+        "gl": "Dato actualizado: a ONU (2017) tíñao como «só en algúns casos», pero desde 2022 o aborto é legal ata a semana 24 de embarazo (sentenza C-055/2022 da Corte Constitucional). Despois da semana 24 seguen vixentes os casos de 2006.",
+        "eu": "Datu eguneratua: NBEk (2017) «kasu batzuetan bakarrik» sailkatzen zuen, baina 2022tik abortua legezkoa da haurdunaldiko 24. astera arte (Corte Constitucional-en C-055/2022 epaia). 24. astetik aurrera, 2006ko kasuek indarrean jarraitzen dute.",
+        "oc": "Dada actualizada: er ONU (2017) ac auie coma «sonque en quauqui cas», mès dempús der 2022 er avortament ei legau enquias era setmana 24 d'embaràs (senténcia C-055/2022 dera Corte Constitucional). Dempús dera setmana 24 contunhen en vigor es cas der 2006.",
+        "en": "Updated data: the UN (2017) listed it as «only in some cases», but since 2022 abortion has been legal up to week 24 of pregnancy (ruling C-055/2022 of the Constitutional Court). After week 24 the 2006 cases still apply."
+      }
     },
     "ECU": {
       "cat": "S",
@@ -2986,6 +3472,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -3030,6 +3520,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -3048,6 +3541,10 @@
       "nota": {
         "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -3066,6 +3563,9 @@
       "nota": {
         "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
         "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
         "en": "Abortion is allowed for therapeutic purposes (UN note)."
       }
     },
@@ -3084,6 +3584,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -3102,6 +3606,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -3120,6 +3628,10 @@
       "nota": {
         "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
         "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
         "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
       }
     },
@@ -3216,6 +3728,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -3234,6 +3749,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -3265,6 +3783,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },
@@ -3322,6 +3843,9 @@
       "nota": {
         "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
         "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
+        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
+        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
+        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
         "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
       }
     },

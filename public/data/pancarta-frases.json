@@ -1,5 +1,5 @@
 {
-  "aviso": "Frases de la actividad «Crea tu pancarta o camiseta». Recopilación de Mireia (CSV «frases_pancartas», 25-11-2026): lemas populares de manifestaciones feministas, sin autoría concreta salvo que se indique. Quitada la nº 10 (palabras malsonantes) y modificada la nº 19 por decisión de Mireia; corregida la errata «habrian» de la nº 40. Cada frase está en su idioma original; el resto de idiomas, pendiente de traducir y de revisión de Mireia. Estas frases no llevan referencias: son lemas reivindicativos, muchos inventados por Mireia (decisión de Mireia, 25-11-2026). Grupos y pared (25-11-2026): las 17 temáticas del CSV se juntan en 6 pestañas del popup «Elegir frase»; el popup es una «pared» negra de grafiti (como la puerta de un baño de sala de conciertos) con todas las frases mezcladas; cada frase lleva un «pared» (letra de rotulador o spray, curvatura —pocas curvadas—, color, giro, ancho, desplazamiento, alineación y orden) elegido al azar por Claude, pendiente de revisión de Mireia. Frases añadidas por Mireia el 25-11-2026 (nº 41 a 49): 6 de brujas («Brujas y aquelarre»), «¡Ha llegado el fin del patriarcado!», «La lucha será feminista o no será.» y «Si callamos, nos matan.»; se les ha puesto punto final a las que no lo llevaban, como al resto. La nº 40 pasa a la pestaña «Memoria y brujas» (su temática original no cambia). Quitada la nº 6 («No vull ser valenta, vull ser lliure.») por decisión de Mireia el 25-11-2026: es el mismo lema que la nº 16, que se queda en castellano; su texto en catalán pasa a ser la traducción de la nº 16 (pendiente de revisión de Mireia). Traducciones al catalán y al inglés hechas por Claude (25-11-2026), pendientes de revisión de Mireia; «Mujer a(r)mate.» (antes con una «c» de más) juega con «ámate» y «ármate»: se mantiene en castellano, en catalán «Dona, a(r)ma't.» y en inglés solo «Woman, love yourself.» (decisión de Mireia, 25-11-2026).",
+  "aviso": "Frases de la actividad «Crea tu pancarta o camiseta». Recopilación de Mireia (CSV «frases_pancartas», 25-11-2026): lemas populares de manifestaciones feministas, sin autoría concreta salvo que se indique. Quitada la nº 10 (palabras malsonantes) y modificada la nº 19 por decisión de Mireia; corregida la errata «habrian» de la nº 40. Cada frase está en su idioma original; el resto de idiomas, pendiente de traducir y de revisión de Mireia. Estas frases no llevan referencias: son lemas reivindicativos, muchos inventados por Mireia (decisión de Mireia, 25-11-2026). Grupos y pared (25-11-2026): las 17 temáticas del CSV se juntan en 6 pestañas del popup «Elegir frase»; el popup es una «pared» negra de grafiti (como la puerta de un baño de sala de conciertos) con todas las frases mezcladas; cada frase lleva un «pared» (letra de rotulador o spray, curvatura —pocas curvadas—, color, giro, ancho, desplazamiento, alineación y orden) elegido al azar por Claude, pendiente de revisión de Mireia. Frases añadidas por Mireia el 25-11-2026 (nº 41 a 49): 6 de brujas («Brujas y aquelarre»), «¡Ha llegado el fin del patriarcado!», «La lucha será feminista o no será.» y «Si callamos, nos matan.»; se les ha puesto punto final a las que no lo llevaban, como al resto. La nº 40 pasa a la pestaña «Memoria y brujas» (su temática original no cambia). Quitada la nº 6 («No vull ser valenta, vull ser lliure.») por decisión de Mireia el 25-11-2026: es el mismo lema que la nº 16, que se queda en castellano; su texto en catalán pasa a ser la traducción de la nº 16 (pendiente de revisión de Mireia). Traducciones al catalán y al inglés hechas por Claude (25-11-2026), pendientes de revisión de Mireia; «Mujer a(r)mate.» (antes con una «c» de más) juega con «ámate» y «ármate»: se mantiene en castellano, en catalán «Dona, a(r)ma't.» y en inglés solo «Woman, love yourself.» (decisión de Mireia, 25-11-2026). Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "frases": [
     {
       "id": "p-01",
@@ -9,6 +9,10 @@
       "texto": {
         "es": "Mi madre me dio la vida, el feminismo mi libertad.",
         "ca": "Ma mare em va donar la vida, el feminisme la meva llibertat.",
+        "va": "Ma mare em va donar la vida, el feminisme la meua llibertat.",
+        "gl": "A miña nai deume a vida; o feminismo, a miña liberdade.",
+        "eu": "Amak bizitza eman zidan; feminismoak, askatasuna.",
+        "oc": "Ma mair me dèc era vida; eth feminisme, era mia libertat.",
         "en": "My mother gave me life, feminism gave me my freedom."
       },
       "grupo": "voz",
@@ -32,6 +36,9 @@
       "texto": {
         "es": "Nos enseñaron a tenerle miedo a las brujas y no a la Iglesia, que las quemaba vivas.",
         "ca": "Ens van ensenyar a tenir por de les bruixes i no de l'Església, que les cremava vives.",
+        "gl": "Ensináronnos a ter medo das bruxas e non da Igrexa, que as queimaba vivas.",
+        "eu": "Sorginei beldurra izaten irakatsi ziguten, eta ez Elizari, bizirik erretzen baitzituen.",
+        "oc": "Mos ensenhèren a auer pòur des bruishes e non dera Glèisa, que les cremaue vives.",
         "en": "We were taught to fear witches, not the Church, which burned them alive."
       },
       "grupo": "memoria",
@@ -55,6 +62,9 @@
       "texto": {
         "es": "Somos las nietas de las brujas que no pudisteis quemar.",
         "ca": "Som les netes de les bruixes que no vau poder cremar.",
+        "gl": "Somos as netas das bruxas que non puidestes queimar.",
+        "eu": "Erre ezin izan zenituzten sorginen bilobak gara.",
+        "oc": "Èm es nètes des bruishes que non poderetz cremar.",
         "en": "We are the granddaughters of the witches you couldn't burn."
       },
       "grupo": "memoria",
@@ -78,6 +88,9 @@
       "texto": {
         "es": "Gritamos ahora para no callar para siempre.",
         "ca": "Cridem ara per no callar per sempre.",
+        "gl": "Berramos agora para non calar para sempre.",
+        "eu": "Orain oihu egiten dugu, betiko ez isiltzeko.",
+        "oc": "Cridam ara entà non calar-mos entà tostemps.",
         "en": "We shout now so we won't be silenced forever."
       },
       "grupo": "voz",
@@ -101,6 +114,9 @@
       "texto": {
         "es": "Somos el grito de las que no están. Y no nos vamos a callar.",
         "ca": "Som el crit de les que no hi són. I no ens callarem.",
+        "gl": "Somos o berro das que non están. E non imos calar.",
+        "eu": "Hemen ez daudenen oihua gara. Eta ez gara isilduko.",
+        "oc": "Èm eth crit des que non i son. E non mos calaram.",
         "en": "We are the cry of those who are no longer here. And we will not be silenced."
       },
       "grupo": "violencia",
@@ -124,6 +140,9 @@
       "texto": {
         "es": "Calladita no estoy más guapa.",
         "ca": "Calladeta no estic més guapa.",
+        "gl": "Caladiña non estou máis guapa.",
+        "eu": "Isilik ez naiz politagoa.",
+        "oc": "Calada non sò mès poleta.",
         "en": "I don't look prettier when I'm quiet."
       },
       "grupo": "voz",
@@ -147,6 +166,9 @@
       "texto": {
         "es": "Si los kilos son míos, ¿por qué te pesan tanto a ti?",
         "ca": "Si els quilos són meus, per què et pesen tant a tu?",
+        "gl": "Se os quilos son meus, por que che pesan tanto a ti?",
+        "eu": "Kiloak nireak badira, zergatik astuntzen zaituzte hainbeste?",
+        "oc": "Se es quilos son mèns, per qué te pesen tant a tu?",
         "en": "If the kilos are mine, why do they weigh so much on you?"
       },
       "grupo": "cuerpo",
@@ -170,6 +192,9 @@
       "texto": {
         "es": "Mujer a(r)mate.",
         "ca": "Dona, a(r)ma't.",
+        "gl": "Muller, á(r)mate.",
+        "eu": "Emakume, maitatu zaitez.",
+        "oc": "Hemna, a(r)ma-te.",
         "en": "Woman, love yourself."
       },
       "grupo": "voz",
@@ -198,6 +223,9 @@
       "texto": {
         "es": "Orgullosa pecadora.",
         "ca": "Pecadora orgullosa.",
+        "gl": "Pecadora orgullosa.",
+        "eu": "Bekatari harroa.",
+        "oc": "Pecadora orgulhosa.",
         "en": "Proud sinner."
       },
       "grupo": "libertad",
@@ -221,6 +249,9 @@
       "texto": {
         "es": "¿Por qué te espantas por las que luchan y no por las que mueren?",
         "ca": "Per què t'espantes per les que lluiten i no per les que moren?",
+        "gl": "Por que te espantas polas que loitan e non polas que morren?",
+        "eu": "Zergatik ikaratzen zara borrokan ari direnengatik, eta ez hiltzen direnengatik?",
+        "oc": "Per qué t'espaventes pes que luchen e non pes que mòren?",
         "en": "Why are you shocked by those who fight and not by those who die?"
       },
       "grupo": "violencia",
@@ -244,6 +275,9 @@
       "texto": {
         "es": "Yo no muero, a mí me matan.",
         "ca": "Jo no moro, a mi m'assassinen.",
+        "gl": "Eu non morro: a min mátanme.",
+        "eu": "Ni ez naiz hiltzen: ni hil egiten naute.",
+        "oc": "Jo non mòri: a jo me tuen.",
         "en": "I don't die, they kill me."
       },
       "grupo": "violencia",
@@ -267,6 +301,10 @@
       "texto": {
         "es": "Que la igualdad sea un hecho, no un derecho.",
         "ca": "Que la igualtat sigui un fet, no un dret.",
+        "va": "Que la igualtat siga un fet, no un dret.",
+        "gl": "Que a igualdade sexa un feito, non un dereito.",
+        "eu": "Berdintasuna egitate bat izan dadila, ez eskubide bat.",
+        "oc": "Qu'era egalitat sigue un hèt, non un dret.",
         "en": "May equality be a fact, not a right."
       },
       "grupo": "igualdad",
@@ -290,6 +328,10 @@
       "texto": {
         "es": "Por una educación que nos enseñe a pensar, no a obedecer.",
         "ca": "Per una educació que ens ensenyi a pensar, no a obeir.",
+        "va": "Per una educació que ens ensenye a pensar, no a obeir.",
+        "gl": "Por unha educación que nos ensine a pensar, non a obedecer.",
+        "eu": "Pentsatzen irakatsiko digun hezkuntzaren alde, ez obeditzen.",
+        "oc": "Per ua educacion que mos ensenhe a pensar, non a obedir.",
         "en": "For an education that teaches us to think, not to obey."
       },
       "grupo": "igualdad",
@@ -313,6 +355,9 @@
       "texto": {
         "es": "Camino a casa quiero ser libre, no valiente.",
         "ca": "No vull ser valenta, vull ser lliure.",
+        "gl": "De camiño á casa quero ser libre, non valente.",
+        "eu": "Etxerako bidean aske izan nahi dut, ez ausarta.",
+        "oc": "En camin de casa vòi èster liura, non valenta.",
         "en": "On my way home I want to be free, not brave."
       },
       "grupo": "libertad",
@@ -336,6 +381,9 @@
       "texto": {
         "es": "No es vocación, es explotación.",
         "ca": "No és vocació, és explotació.",
+        "gl": "Non é vocación, é explotación.",
+        "eu": "Ez da bokazioa, esplotazioa da.",
+        "oc": "Non ei vocacion, ei explotacion.",
         "en": "It's not a vocation, it's exploitation."
       },
       "grupo": "igualdad",
@@ -359,6 +407,9 @@
       "texto": {
         "es": "Opinas que el feminismo no te representa. Y olvidas que gracias al feminismo puedes opinar.",
         "ca": "Opines que el feminisme no et representa. I oblides que gràcies al feminisme pots opinar.",
+        "gl": "Opinas que o feminismo non te representa. E esqueces que grazas ao feminismo podes opinar.",
+        "eu": "Feminismoak ez zaituela ordezkatzen uste duzu. Eta ahazten duzu feminismoari esker eman dezakezula iritzia.",
+        "oc": "Penses qu'eth feminisme non te represente. E desbrembes que gràcies ath feminisme pòs opinar.",
         "en": "You say feminism doesn't represent you. And you forget that thanks to feminism you can have an opinion."
       },
       "grupo": "voz",
@@ -382,6 +433,10 @@
       "texto": {
         "es": "No es que yo vista provocativa, es que tú me ves como un violador.",
         "ca": "No és que jo vagi provocativa, és que tu em veus com un violador.",
+        "va": "No és que jo vaja provocativa, és que tu em veus com un violador.",
+        "gl": "Non é que eu vista provocativa, é que ti me ves como un violador.",
+        "eu": "Ez da ni probokatzaile janzten naizela: zuk bortxatzaile baten begiekin begiratzen didazula baizik.",
+        "oc": "Non ei que jo me vestisca provocativa, ei que tu me ves coma un violador.",
         "en": "It's not that I dress provocatively, it's that you see me like a rapist."
       },
       "grupo": "cuerpo",
@@ -405,6 +460,9 @@
       "texto": {
         "es": "Mejor rebelde que esclava y silenciada.",
         "ca": "Millor rebel que esclava i silenciada.",
+        "gl": "Mellor rebelde que escrava e silenciada.",
+        "eu": "Hobe matxinoa, esklaboa eta isilarazia baino.",
+        "oc": "Mès vau rebèla qu'esclava e silenciada.",
         "en": "Better a rebel than a slave and silenced."
       },
       "grupo": "libertad",
@@ -428,6 +486,9 @@
       "texto": {
         "es": "Más mujeres en la ciencia y menos en las estadísticas de violencia.",
         "ca": "Més dones a la ciència i menys a les estadístiques de violència.",
+        "gl": "Máis mulleres na ciencia e menos nas estatísticas de violencia.",
+        "eu": "Emakume gehiago zientzian eta gutxiago indarkeriaren estatistiketan.",
+        "oc": "Mès hemnes ena sciéncia e mens enes estadistiques de violéncia.",
         "en": "More women in science and fewer in the statistics of violence."
       },
       "grupo": "igualdad",
@@ -451,6 +512,9 @@
       "texto": {
         "es": "Si mañana soy yo, quiero ser la última.",
         "ca": "Si demà sóc jo, vull ser l'última.",
+        "gl": "Se mañá son eu, quero ser a última.",
+        "eu": "Bihar ni banaiz, azkena izan nahi dut.",
+        "oc": "Se deman sò jo, vòi èster era darrèra.",
         "en": "If tomorrow it's me, I want to be the last."
       },
       "grupo": "violencia",
@@ -474,6 +538,9 @@
       "texto": {
         "es": "Nos quitaron tanto, que terminaron quitándonos el miedo.",
         "ca": "Ens van treure tant, que van acabar traient-nos la por.",
+        "gl": "Quitáronnos tanto que acabaron quitándonos o medo.",
+        "eu": "Hainbeste kendu ziguten, ezen beldurra ere kendu baitziguten.",
+        "oc": "Mos treigueren tant que acabèren en tot trèir-mos era pòur.",
         "en": "They took so much from us that they ended up taking our fear away."
       },
       "grupo": "voz",
@@ -497,6 +564,10 @@
       "texto": {
         "es": "Que lo injusto no te sea indiferente.",
         "ca": "Que la injustícia no et sigui indiferent.",
+        "va": "Que la injustícia no et siga indiferent.",
+        "gl": "Que o inxusto non che sexa indiferente.",
+        "eu": "Bidegabekeria ez dakizula axolagabe izan.",
+        "oc": "Qu'era injustícia non te sigue indiferenta.",
         "en": "Don't let injustice leave you indifferent."
       },
       "grupo": "igualdad",
@@ -520,6 +591,9 @@
       "texto": {
         "es": "¿Te cansas de oírlo? Nosotras de vivirlo.",
         "ca": "Et cansa sentir-ho? Nosaltres de viure-ho.",
+        "gl": "Cánsaste de oílo? Nós de vivilo.",
+        "eu": "Entzuteaz nekatu zara? Gu, bizitzeaz.",
+        "oc": "Te canses d'enténer-ac? Nosates, de víuer-ac.",
         "en": "Tired of hearing it? We are tired of living it."
       },
       "grupo": "igualdad",
@@ -543,6 +617,10 @@
       "texto": {
         "es": "Que el privilegio no te nuble la empatía.",
         "ca": "Que el privilegi no t'enterboleixi l'empatia.",
+        "va": "Que el privilegi no t'enterbolisca l'empatia.",
+        "gl": "Que o privilexio non che nuble a empatía.",
+        "eu": "Pribilegioak ez dizula enpatia lainotu.",
+        "oc": "Qu'eth privilègi non t'enterbolisque era empatia.",
         "en": "Don't let privilege cloud your empathy."
       },
       "grupo": "igualdad",
@@ -566,6 +644,9 @@
       "texto": {
         "es": "Menos ropa no significa más consentimiento.",
         "ca": "Menys roba no vol dir més consentiment.",
+        "gl": "Menos roupa non significa máis consentimento.",
+        "eu": "Arropa gutxiagok ez du adostasun gehiago esan nahi.",
+        "oc": "Mens ròba non vò díder mès consentiment.",
         "en": "Less clothing does not mean more consent."
       },
       "grupo": "cuerpo",
@@ -589,6 +670,9 @@
       "texto": {
         "es": "Nadie me preguntó cómo vestía mi agresor.",
         "ca": "Ningú no em va preguntar com anava vestit el meu agressor.",
+        "gl": "Ninguén me preguntou como ía vestido o meu agresor.",
+        "eu": "Inork ez zidan galdetu nola zihoan jantzita nire erasotzailea.",
+        "oc": "Digun me demanèc com anaue vestit eth mèn agressor.",
         "en": "Nobody asked me what my attacker was wearing."
       },
       "grupo": "violencia",
@@ -612,6 +696,9 @@
       "texto": {
         "es": "Ni sumisa ni devota, te quiero libre, lista y loca.",
         "ca": "Ni submisa ni devota, et vull lliure, llesta i boja.",
+        "gl": "Nin submisa nin devota: quérote libre, lista e tola.",
+        "eu": "Ez otzana ez jainkozalea: aske, azkar eta ero nahi zaitut.",
+        "oc": "Ni somesa ni devòta: te vòi liura, desvelhada e hòla.",
         "en": "Neither submissive nor devout, I want you free, clever and crazy."
       },
       "grupo": "libertad",
@@ -635,6 +722,9 @@
       "texto": {
         "es": "De mi cuerpo y vestuario, resérvate el comentario.",
         "ca": "Del meu cos i vestuari, reserva't el comentari.",
+        "gl": "Do meu corpo e vestiario, resérvate o comentario.",
+        "eu": "Nire gorputzaz eta arropaz, gorde zuretzat iruzkina.",
+        "oc": "Deth mèn còs e vestiari, reserva-te eth comentari.",
         "en": "About my body and my clothes, keep your comments to yourself."
       },
       "grupo": "cuerpo",
@@ -658,6 +748,9 @@
       "texto": {
         "es": "Entre broma y broma, tu machismo asoma.",
         "ca": "Entre broma i broma, el teu masclisme assoma.",
+        "gl": "Entre broma e broma, o teu machismo asoma.",
+        "eu": "Txantxa batetik bestera, zure matxismoa agerian.",
+        "oc": "Entre broma e broma, eth tòn masclisme apareish.",
         "en": "Joke after joke, your sexism shows through."
       },
       "grupo": "voz",
@@ -681,6 +774,9 @@
       "texto": {
         "es": "Nos quisieron quemar y nos volvimos fuego.",
         "ca": "Ens van voler cremar i ens vam tornar foc.",
+        "gl": "Quixéronnos queimar e volvémonos lume.",
+        "eu": "Erre nahi izan gintuzten, eta su bihurtu ginen.",
+        "oc": "Volgueren cremar-mos e mos tornèrem huec.",
         "en": "They wanted to burn us and we became fire."
       },
       "grupo": "memoria",
@@ -704,6 +800,10 @@
       "texto": {
         "es": "Que ser mujer no nos cueste la vida.",
         "ca": "Que ser dona no ens costi la vida.",
+        "va": "Que ser dona no ens coste la vida.",
+        "gl": "Que ser muller non nos custe a vida.",
+        "eu": "Emakume izateak ez diezagula bizia kostatu.",
+        "oc": "Qu'èster hemna non mos coste era vida.",
         "en": "May being a woman not cost us our lives."
       },
       "grupo": "violencia",
@@ -727,6 +827,10 @@
       "texto": {
         "es": "Que seas la mujer que te da la gana ser.",
         "ca": "Que siguis la dona que et doni la gana ser.",
+        "va": "Que sigues la dona que et done la gana ser.",
+        "gl": "Que sexas a muller que che pete ser.",
+        "eu": "Izan zaitez izan nahi duzun emakumea.",
+        "oc": "Que sigues era hemna que te vengue de gust èster.",
         "en": "Be whatever woman you feel like being."
       },
       "grupo": "voz",
@@ -750,6 +854,10 @@
       "texto": {
         "es": "Con o sin ropa, este cuerpo no se toca.",
         "ca": "Amb roba o sense, aquest cos no es toca.",
+        "va": "Amb roba o sense, este cos no es toca.",
+        "gl": "Con ou sen roupa, este corpo non se toca.",
+        "eu": "Arroparekin edo gabe, gorputz hau ez da ukitzen.",
+        "oc": "Damb ròba o sense, aguest còs non se toque.",
         "en": "Clothed or not, this body is not to be touched."
       },
       "grupo": "cuerpo",
@@ -773,6 +881,10 @@
       "texto": {
         "es": "Muestra tus curvas con orgullo; para mostrar tus huesos tienes toda la eternidad.",
         "ca": "Mostra les teves corbes amb orgull; per mostrar els teus ossos tens tota l'eternitat.",
+        "va": "Mostra les teues corbes amb orgull; per mostrar els teus ossos tens tota l'eternitat.",
+        "gl": "Amosa as túas curvas con orgullo; para amosar os teus ósos tes toda a eternidade.",
+        "eu": "Erakutsi zure kurbak harrotasunez; hezurrak erakusteko betiko denbora duzu.",
+        "oc": "Mòstra es tues corbes damb orguelh; entà mostrar es tòns òssi as tota era eternitat.",
         "en": "Show your curves with pride; you have all eternity to show your bones."
       },
       "grupo": "cuerpo",
@@ -796,6 +908,10 @@
       "texto": {
         "es": "Yo elijo cómo me visto y con quién me desvisto.",
         "ca": "Jo trio com em vesteixo i amb qui em desvesteixo.",
+        "va": "Jo trie com em vestisc i amb qui em desvestisc.",
+        "gl": "Eu escollo como me visto e con quen me espido.",
+        "eu": "Nik erabakitzen dut nola janzten naizen eta norekin eranzten naizen.",
+        "oc": "Jo causissi com me vestisqui e damb qui me desvestisqui.",
         "en": "I choose how I dress and who I undress with."
       },
       "grupo": "cuerpo",
@@ -819,6 +935,9 @@
       "texto": {
         "es": "No es menor ambición, es mayor exclusión.",
         "ca": "No és menys ambició, és més exclusió.",
+        "gl": "Non é menor ambición, é maior exclusión.",
+        "eu": "Ez da asmo gutxiago, bazterketa gehiago baizik.",
+        "oc": "Non ei mens ambicion, ei mès exclusion.",
         "en": "It's not less ambition, it's more exclusion."
       },
       "grupo": "igualdad",
@@ -842,6 +961,9 @@
       "texto": {
         "es": "El talento no tiene género, pero la nómina sí.",
         "ca": "El talent no té gènere, però la nòmina sí.",
+        "gl": "O talento non ten xénero, pero a nómina si.",
+        "eu": "Talentuak ez du generorik, baina nominak bai.",
+        "oc": "Eth talent non a gènere, mès era nòmina òc.",
         "en": "Talent has no gender, but the paycheck does."
       },
       "grupo": "igualdad",
@@ -865,6 +987,9 @@
       "texto": {
         "es": "Me gusta juntarme con mujeres con las que sé que en otra época nos habrían quemado por brujas",
         "ca": "M'agrada ajuntar-me amb dones amb les quals sé que en una altra època ens haurien cremat per bruixes",
+        "gl": "Gústame xuntarme con mulleres coas que sei que noutra época nos queimarían por bruxas",
+        "eu": "Gustatzen zait beste garai batean sorgin gisa erreko gintuzketen emakumeekin elkartzea",
+        "oc": "M'agrade amassar-me damb hemnes que sai qu'en un aute temps mos aurien cremat per bruishes",
         "en": "I like to hang out with women with whom, I know, we would have been burned as witches in another age"
       },
       "grupo": "memoria",
@@ -888,6 +1013,9 @@
       "texto": {
         "es": "Las brujas no eran mujeres con poderes, sino mujeres de poder.",
         "ca": "Les bruixes no eren dones amb poders, sinó dones de poder.",
+        "gl": "As bruxas non eran mulleres con poderes, senón mulleres de poder.",
+        "eu": "Sorginak ez ziren botereak zituzten emakumeak, boteretsuak baizik.",
+        "oc": "Es bruishes non èren hemnes damb poders, senon hemnes de poder.",
         "en": "Witches were not women with powers, but women of power."
       },
       "grupo": "memoria",
@@ -911,6 +1039,9 @@
       "texto": {
         "es": "Habelas, hainas. Yo soy una de ellas.",
         "ca": "Habelas, hainas. Jo sóc una d'elles.",
+        "gl": "Habelas, hainas. Eu son unha delas.",
+        "eu": "Habelas, hainas. Ni horietako bat naiz.",
+        "oc": "Habelas, hainas. Jo sò ua d'eres.",
         "en": "Habelas, hainas. I am one of them."
       },
       "grupo": "memoria",
@@ -939,6 +1070,9 @@
       "texto": {
         "es": "Detrás de cada bruja presa, hay una mujer que se negó a ser sumisa.",
         "ca": "Darrere de cada bruixa presa, hi ha una dona que es va negar a ser submisa.",
+        "gl": "Detrás de cada bruxa presa hai unha muller que se negou a ser submisa.",
+        "eu": "Preso hartutako sorgin bakoitzaren atzean, otzana izateari uko egin zion emakume bat dago.",
+        "oc": "Darrèr de cada bruisha presonèra, i a ua hemna que refusèc d'èster somesa.",
         "en": "Behind every imprisoned witch, there is a woman who refused to be submissive."
       },
       "grupo": "memoria",
@@ -962,6 +1096,9 @@
       "texto": {
         "es": "A las mujeres que no pudieron controlar, las llamaron brujas.",
         "ca": "A les dones que no van poder controlar, les van anomenar bruixes.",
+        "gl": "Ás mulleres que non puideron controlar, chamáronlles bruxas.",
+        "eu": "Kontrolatu ezin izan zituzten emakumeei sorgin deitu zieten.",
+        "oc": "As hemnes que non poderen contrarotlar, les cridèren bruishes.",
         "en": "The women they could not control were called witches."
       },
       "grupo": "memoria",
@@ -985,6 +1122,9 @@
       "texto": {
         "es": "El aquelarre siempre vuelve.",
         "ca": "L'aquelarre sempre torna.",
+        "gl": "O aquelarre sempre volve.",
+        "eu": "Akelarrea beti itzultzen da.",
+        "oc": "Er aquelarre tostemps torne.",
         "en": "The coven always comes back."
       },
       "grupo": "memoria",
@@ -1008,6 +1148,10 @@
       "texto": {
         "es": "Que arda el patriarcado, no las brujas.",
         "ca": "Que cremi el patriarcat, no les bruixes.",
+        "va": "Que creme el patriarcat, no les bruixes.",
+        "gl": "Que arda o patriarcado, non as bruxas.",
+        "eu": "Erre dadila patriarkatua, ez sorginak.",
+        "oc": "Que creme eth patriarcat, non es bruishes.",
         "en": "Let the patriarchy burn, not the witches."
       },
       "grupo": "memoria",
@@ -1031,6 +1175,9 @@
       "texto": {
         "es": "¡Ha llegado el fin del patriarcado!",
         "ca": "Ha arribat la fi del patriarcat!",
+        "gl": "Chegou o fin do patriarcado!",
+        "eu": "Patriarkatuaren amaiera iritsi da!",
+        "oc": "A arribat era fin deth patriarcat!",
         "en": "The end of the patriarchy has arrived!"
       },
       "grupo": "voz",
@@ -1054,6 +1201,9 @@
       "texto": {
         "es": "La lucha será feminista o no será.",
         "ca": "La lluita serà feminista o no serà.",
+        "gl": "A loita será feminista ou non será.",
+        "eu": "Borroka feminista izango da, edo ez da izango.",
+        "oc": "Era lucha serà feminista o non serà.",
         "en": "The struggle will be feminist or it will not be."
       },
       "grupo": "voz",
@@ -1077,6 +1227,9 @@
       "texto": {
         "es": "Si callamos, nos matan.",
         "ca": "Si callem, ens maten.",
+        "gl": "Se calamos, mátannos.",
+        "eu": "Isiltzen bagara, hil egiten gaituzte.",
+        "oc": "Se mos calam, mos tuen.",
         "en": "If we stay silent, they kill us."
       },
       "grupo": "violencia",
@@ -1099,6 +1252,9 @@
       "nombre": {
         "es": "Libertad y seguridad",
         "ca": "Llibertat i seguretat",
+        "gl": "Liberdade e seguridade",
+        "eu": "Askatasuna eta segurtasuna",
+        "oc": "Libertat e seguretat",
         "en": "Freedom and safety"
       },
       "temas": [
@@ -1111,6 +1267,9 @@
       "nombre": {
         "es": "Cuerpo y consentimiento",
         "ca": "Cos i consentiment",
+        "gl": "Corpo e consentimento",
+        "eu": "Gorputza eta adostasuna",
+        "oc": "Còs e consentiment",
         "en": "Body and consent"
       },
       "temas": [
@@ -1123,6 +1282,9 @@
       "nombre": {
         "es": "Contra la violencia machista",
         "ca": "Contra la violència masclista",
+        "gl": "Contra a violencia machista",
+        "eu": "Indarkeria matxistaren aurka",
+        "oc": "Contra era violéncia masclista",
         "en": "Against gender-based violence"
       },
       "temas": [
@@ -1136,6 +1298,9 @@
       "nombre": {
         "es": "Memoria y brujas",
         "ca": "Memòria i bruixes",
+        "gl": "Memoria e bruxas",
+        "eu": "Memoria eta sorginak",
+        "oc": "Memòria e bruishes",
         "en": "Memory and witches"
       },
       "temas": [
@@ -1149,6 +1314,9 @@
       "nombre": {
         "es": "Voz y empoderamiento",
         "ca": "Veu i apoderament",
+        "gl": "Voz e empoderamento",
+        "eu": "Ahotsa eta ahalduntzea",
+        "oc": "Votz e apoderament",
         "en": "Voice and empowerment"
       },
       "temas": [
@@ -1163,6 +1331,10 @@
       "nombre": {
         "es": "Igualdad, trabajo y justicia",
         "ca": "Igualtat, feina i justícia",
+        "va": "Igualtat, faena i justícia",
+        "gl": "Igualdade, traballo e xustiza",
+        "eu": "Berdintasuna, lana eta justizia",
+        "oc": "Egalitat, trabalh e justícia",
         "en": "Equality, work and justice"
       },
       "temas": [
