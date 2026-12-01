@@ -22,7 +22,7 @@ const resto = publicados.filter((l) => !fijos.includes(l));
   ))}
   {resto.length > 0 && (
     <details class="idiomas-mas">
-      <summary aria-label={t('cabecera.masIdiomas')}><span aria-hidden="true">▾</span></summary>
+      <summary aria-label={t('cabecera.masIdiomas')}><span aria-hidden="true">+</span></summary>
       <ul>
         {resto.map((l) => (
           <li><a href={`/${l}/${ruta}`} hreflang={etiquetaIdioma(l)} lang={etiquetaIdioma(l)}>{nombreIdioma[l]}</a></li>
