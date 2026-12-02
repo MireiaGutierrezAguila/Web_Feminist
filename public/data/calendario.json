@@ -805,7 +805,7 @@
     "03-01": [
       {
         "principal": true, "tipo": "hito", "anio": 1919, "pais": "Corea", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Asia", "sensible": true,
-        "texto": { "es": "Comienza en Corea el Movimiento del 1 de Marzo, una oleada de protestas pacíficas contra el dominio japonés.", "ca": "Comença a Corea el Moviment de l'1 de Març, una onada de protestes pacífiques contra el domini japonès.", "en": "The March 1st Movement begins in Korea, a wave of peaceful protests against Japanese rule." },
+        "texto": { "es": "Comienza en Corea el Movimiento del 1 de Marzo, una oleada de protestas pacíficas contra el dominio japonés.", "ca": "Comença a Corea el Moviment de l'1 de Març, una onada de protestes pacífiques contra el domini japonès.", "gl": "Comeza en Corea o Movemento do 1 de Marzo, unha vaga de protestas pacíficas contra o dominio xaponés.", "eu": "Martxoaren 1eko Mugimendua hasi da Korean: Japoniaren nagusitasunaren aurkako protesta baketsuen olatua.", "oc": "Comence en Corèa eth Movement der 1 de Març, ua onada de protèstes pacifiques contra eth domèni japonés.", "en": "The March 1st Movement begins in Korea, a wave of peaceful protests against Japanese rule." },
         "fuentes": [
           { "nombre": "Korean Culture Project: este mes en la historia coreana", "url": "https://koreancultureproject.org/newsletter/this-month-in-korean-history-mar-2026" },
           { "nombre": "The Korea Times: mujeres del movimiento de independencia", "url": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20190303/woman-of-independence-movements" }
@@ -817,7 +817,7 @@
     "03-02": [
       {
         "principal": true, "tipo": "hito", "anio": 2017, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Sale a la venta «Lola Vendetta. Más vale Lola que mal acompañada», primer libro de la ilustradora Raquel Riba Rossy, una crítica con humor a los roles de género.", "ca": "Surt a la venda «Lola Vendetta. Más vale Lola que mal acompañada», primer llibre de la il·lustradora Raquel Riba Rossy, una crítica amb humor als rols de gènere.", "en": "«Lola Vendetta. Más vale Lola que mal acompañada», the first book by illustrator Raquel Riba Rossy, goes on sale: a humorous critique of gender roles." },
+        "texto": { "es": "Sale a la venta «Lola Vendetta. Más vale Lola que mal acompañada», primer libro de la ilustradora Raquel Riba Rossy, una crítica con humor a los roles de género.", "ca": "Surt a la venda «Lola Vendetta. Más vale Lola que mal acompañada», primer llibre de la il·lustradora Raquel Riba Rossy, una crítica amb humor als rols de gènere.", "va": "Ix a la venda «Lola Vendetta. Más vale Lola que mal acompañada», primer llibre de la il·lustradora Raquel Riba Rossy, una crítica amb humor als rols de gènere.", "gl": "Sae á venda «Lola Vendetta. Más vale Lola que mal acompañada», primeiro libro da ilustradora Raquel Riba Rossy, unha crítica con humor aos roles de xénero.", "eu": "Raquel Riba Rossy ilustratzailearen lehen liburua salgai jarri da, «Lola Vendetta. Más vale Lola que mal acompañada»: genero-rolen kritika umoretsua.", "oc": "Gèsse ara venda «Lola Vendetta. Más vale Lola que mal acompañada», prumèr libre dera illustradora Raquel Riba Rossy, ua critica damb umor as ròtles de genre.", "en": "«Lola Vendetta. Más vale Lola que mal acompañada», the first book by illustrator Raquel Riba Rossy, goes on sale: a humorous critique of gender roles." },
         "fuentes": [
           { "nombre": "todostuslibros (librerías CEGAL): ficha del libro, Lumen", "url": "https://www.todostuslibros.com/busquedas?keyword=9788426403995" },
           { "nombre": "Anika entre libros: reseña de «Lola Vendetta»", "url": "https://anikaentrelibros.com/lola-vendetta-mas-vale-lola-que-mal-acompanada" }
@@ -827,7 +827,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 1949, "pais": "India", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Muere Sarojini Naidu, poeta y activista india que presidió el Congreso Nacional Indio en 1925.", "ca": "Mor Sarojini Naidu, poeta i activista índia que va presidir el Congrés Nacional Indi el 1925.", "en": "Sarojini Naidu dies, an Indian poet and activist who presided over the Indian National Congress in 1925." },
+        "texto": { "es": "Muere Sarojini Naidu, poeta y activista india que presidió el Congreso Nacional Indio en 1925.", "ca": "Mor Sarojini Naidu, poeta i activista índia que va presidir el Congrés Nacional Indi el 1925.", "gl": "Morre Sarojini Naidu, poeta e activista india que presidiu o Congreso Nacional Indio en 1925.", "eu": "Sarojini Naidu poeta eta ekintzaile indiarra hil da; 1925ean Indiako Kongresu Nazionaleko presidente izan zen.", "oc": "Morís Sarojini Naidu, poètessa e activista india que presidic eth Congrés Nacionau Indian en 1925.", "en": "Sarojini Naidu dies, an Indian poet and activist who presided over the Indian National Congress in 1925." },
         "fuentes": [
           { "nombre": "EBSCO Research Starters: Sarojini Naidu", "url": "https://ebsco.com/research-starters/history/sarojini-naidu" },
           { "nombre": "Congreso Nacional Indio: presidentes anteriores, Sarojini Naidu", "url": "https://inc.in/leadership/past-party-presidents/mrs-sarojini-naidu" }
@@ -839,7 +839,7 @@
     "03-03": [
       {
         "principal": true, "tipo": "hito", "anio": 1913, "pais": "EE. UU.", "mujer": null, "tema": "voto y derechos políticos", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "Las sufragistas desfilan en Washington D. C. el día antes de la investidura del presidente Wilson, en un desfile concebido por Alice Paul.", "ca": "Les sufragistes desfilen a Washington D. C. el dia abans de la investidura del president Wilson, en una desfilada concebuda per Alice Paul.", "en": "Suffragists march in Washington D. C. the day before President Wilson's inauguration, in a parade conceived by Alice Paul." },
+        "texto": { "es": "Las sufragistas desfilan en Washington D. C. el día antes de la investidura del presidente Wilson, en un desfile concebido por Alice Paul.", "ca": "Les sufragistes desfilen a Washington D. C. el dia abans de la investidura del president Wilson, en una desfilada concebuda per Alice Paul.", "gl": "As sufraxistas desfilan en Washington D. C. o día antes da investidura do presidente Wilson, nun desfile concibido por Alice Paul.", "eu": "Sufragistek desfilea egin dute Washington D. C.n, Wilson presidentearen kargu-hartzearen bezperan; Alice Paulek asmatu zuen desfilea.", "oc": "Es sufragistes desfilen en Washington D. C. eth dia abans dera investidura deth president Wilson, en un desfile concebut per Alice Paul.", "en": "Suffragists march in Washington D. C. the day before President Wilson's inauguration, in a parade conceived by Alice Paul." },
         "fuentes": [
           { "nombre": "Servicio de Parques Nacionales de EE. UU.: el gran desfile sufragista de 1913", "url": "https://www.nps.gov/articles/000/the-great-suffrage-parade-of-1913.htm" },
           { "nombre": "Museo Nacional de Historia de la Mujer: el desfile sufragista de 1913", "url": "https://womenshistory.org/node/679" }
@@ -849,7 +849,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1887, "pais": "EE. UU.", "mujer": null, "tema": "educación", "region": "América del Norte",
-        "texto": { "es": "Anne Sullivan llega a Tuscumbia (Alabama) y empieza a enseñar a Helen Keller, sordociega, lengua de signos manual.", "ca": "Anne Sullivan arriba a Tuscumbia (Alabama) i comença a ensenyar llengua de signes manual a Helen Keller, sordcega.", "en": "Anne Sullivan arrives in Tuscumbia (Alabama) and begins teaching manual sign language to Helen Keller, who was deafblind." },
+        "texto": { "es": "Anne Sullivan llega a Tuscumbia (Alabama) y empieza a enseñar a Helen Keller, sordociega, lengua de signos manual.", "ca": "Anne Sullivan arriba a Tuscumbia (Alabama) i comença a ensenyar llengua de signes manual a Helen Keller, sordcega.", "gl": "Anne Sullivan chega a Tuscumbia (Alabama) e empeza a ensinarlle a Helen Keller, xordocega, lingua de signos manual.", "eu": "Anne Sullivan Tuscumbiara (Alabama) iritsi da eta Helen Keller gor-itsuari eskuzko zeinu-hizkuntza irakasten hasi da.", "oc": "Anne Sullivan arribe a Tuscumbia (Alabama) e comence a ensenhar lengua de signes manuau a Helen Keller, sordacèga.", "en": "Anne Sullivan arrives in Tuscumbia (Alabama) and begins teaching manual sign language to Helen Keller, who was deafblind." },
         "fuentes": [
           { "nombre": "American Foundation for the Blind: cronología de Helen Keller", "url": "https://afb.org/about-afb/history/helen-keller/biography-and-chronology/chronology" },
           { "nombre": "American Printing House for the Blind: cómo enseñó Anne Sullivan a Helen Keller", "url": "https://aph.org/blog/embarking-on-an-educational-journey-how-anne-sullivan-taught-helen-keller" }
@@ -859,7 +859,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 2016, "pais": "Honduras", "mujer": null, "tema": "medio ambiente y derechos", "region": "América Latina",
-        "texto": { "es": "Asesinan en su casa de La Esperanza (Honduras) a Berta Cáceres, líder del pueblo lenca y defensora del medio ambiente.", "ca": "Assassinen a casa seva, a La Esperanza (Hondures), Berta Cáceres, líder del poble lenca i defensora del medi ambient.", "en": "Berta Cáceres, a leader of the Lenca people and environmental defender, is murdered at her home in La Esperanza (Honduras)." },
+        "texto": { "es": "Asesinan en su casa de La Esperanza (Honduras) a Berta Cáceres, líder del pueblo lenca y defensora del medio ambiente.", "ca": "Assassinen a casa seva, a La Esperanza (Hondures), Berta Cáceres, líder del poble lenca i defensora del medi ambient.", "va": "Assassinen a casa seua, a La Esperanza (Hondures), Berta Cáceres, líder del poble lenca i defensora del medi ambient.", "gl": "Asasinan na súa casa de La Esperanza (Honduras) a Berta Cáceres, líder do pobo lenca e defensora do medio ambiente.", "eu": "Berta Cáceres erail dute La Esperanzako (Honduras) bere etxean; lenka herriaren buruzagia eta ingurumenaren defendatzailea zen.", "oc": "Assassinen ena sua casa de La Esperanza (Honduras) a Berta Cáceres, lidèra deth pòble lenca e defensora deth miei ambient.", "en": "Berta Cáceres, a leader of the Lenca people and environmental defender, is murdered at her home in La Esperanza (Honduras)." },
         "fuentes": [
           { "nombre": "Human Rights Watch: Honduras debe investigar el asesinato", "url": "https://www.hrw.org/es/news/2016/03/07/honduras-debe-investigar-asesinato-de-activista-ambiental" },
           { "nombre": "Amnistía Internacional: asesinato de Berta Cáceres", "url": "https://www.amnesty.org/fr/latest/news/2016/03/honduras-brutal-murder-of-indigenous-leader-a-tragedy-waiting-to-happen/" }
@@ -871,7 +871,7 @@
     "03-04": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1932, "pais": "Sudáfrica", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Nace Miriam Makeba, cantante sudafricana que denunció el apartheid ante la ONU y fue la primera africana en recibir un Grammy.", "ca": "Neix Miriam Makeba, cantant sud-africana que va denunciar l'apartheid davant l'ONU i va ser la primera africana a rebre un Grammy.", "en": "Miriam Makeba is born, a South African singer who denounced apartheid before the UN and was the first African woman to receive a Grammy." },
+        "texto": { "es": "Nace Miriam Makeba, cantante sudafricana que denunció el apartheid ante la ONU y fue la primera africana en recibir un Grammy.", "ca": "Neix Miriam Makeba, cantant sud-africana que va denunciar l'apartheid davant l'ONU i va ser la primera africana a rebre un Grammy.", "va": "Naix Miriam Makeba, cantant sud-africana que va denunciar l'apartheid davant l'ONU i va ser la primera africana a rebre un Grammy.", "gl": "Nace Miriam Makeba, cantante surafricana que denunciou o apartheid ante a ONU e foi a primeira africana en recibir un Grammy.", "eu": "Miriam Makeba abeslari hegoafrikarra jaio da; apartheida salatu zuen NBEren aurrean eta Grammy saria jaso zuen lehen afrikarra izan zen.", "oc": "Nèish Miriam Makeba, cantaira sudafricana que denoncièc er apartheid dauant dera ONU e siguec era prumèra africana a recéber un Grammy.", "en": "Miriam Makeba is born, a South African singer who denounced apartheid before the UN and was the first African woman to receive a Grammy." },
         "fuentes": [
           { "nombre": "South African History Online: Miriam Makeba", "url": "https://sahistory.org.za/people/miriam-makeba" },
           { "nombre": "EBSCO Research Starters: Miriam Makeba", "url": "https://www.ebsco.com/research-starters/womens-studies-and-feminism/miriam-makeba" }
@@ -883,7 +883,7 @@
     "03-05": [
       {
         "principal": true, "tipo": "muerte", "anio": 1966, "pais": "URSS (Rusia)", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Muere Anna Ajmátova, poeta rusa; su ciclo «Réquiem» recoge el sufrimiento de las mujeres bajo Stalin y se publicó en Rusia en 1987.", "ca": "Mor Anna Akhmàtova, poeta russa; el seu cicle «Rèquiem» recull el sofriment de les dones sota Stalin i es va publicar a Rússia el 1987.", "en": "Anna Akhmatova dies, a Russian poet; her cycle «Requiem» records the suffering of women under Stalin and was published in Russia in 1987." },
+        "texto": { "es": "Muere Anna Ajmátova, poeta rusa; su ciclo «Réquiem» recoge el sufrimiento de las mujeres bajo Stalin y se publicó en Rusia en 1987.", "ca": "Mor Anna Akhmàtova, poeta russa; el seu cicle «Rèquiem» recull el sofriment de les dones sota Stalin i es va publicar a Rússia el 1987.", "gl": "Morre Anna Akhmátova, poeta rusa; o seu ciclo «Réquiem» recolle o sufrimento das mulleres baixo Stalin e publicouse en Rusia en 1987.", "eu": "Anna Akhmatova poeta errusiarra hil da; haren «Requiem» zikloak Stalinen garaiko emakumeen sufrimendua jasotzen du, eta 1987an argitaratu zen Errusian.", "oc": "Morís Anna Akhmatova, poètessa russa; eth sòn cicle «Requiem» recuelh eth patiment des hemnes jos Stalin e se publiquèc en Russia en 1987.", "en": "Anna Akhmatova dies, a Russian poet; her cycle «Requiem» records the suffering of women under Stalin and was published in Russia in 1987." },
         "fuentes": [
           { "nombre": "Store norske leksikon: Anna Akhmatova", "url": "https://snl.no/Anna_Akhmatova" },
           { "nombre": "Encyclopedia.com: Anna Akhmatova", "url": "https://encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/akhmatova-anna" }
@@ -895,7 +895,7 @@
     "03-06": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1806, "pais": "Reino Unido", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Elizabeth Barrett Browning, poeta inglesa cuyos «Sonetos del portugués» son de los poemarios de amor más conocidos en inglés.", "ca": "Neix Elizabeth Barrett Browning, poeta anglesa els «Sonets del portuguès» de la qual són dels poemaris d'amor més coneguts en anglès.", "en": "Elizabeth Barrett Browning is born, an English poet whose «Sonnets from the Portuguese» are among the best-known collections of love poetry in English." },
+        "texto": { "es": "Nace Elizabeth Barrett Browning, poeta inglesa cuyos «Sonetos del portugués» son de los poemarios de amor más conocidos en inglés.", "ca": "Neix Elizabeth Barrett Browning, poeta anglesa els «Sonets del portuguès» de la qual són dels poemaris d'amor més coneguts en anglès.", "va": "Naix Elizabeth Barrett Browning, poeta anglesa els «Sonets del portuguès» de la qual són dels poemaris d'amor més coneguts en anglès.", "gl": "Nace Elizabeth Barrett Browning, poeta inglesa cuxos «Sonetos do portugués» son dos poemarios de amor máis coñecidos en inglés.", "eu": "Elizabeth Barrett Browning poeta ingelesa jaio da; haren «Portugesezko sonetoak» ingelesezko maitasun-poema bilduma ezagunenetakoak dira.", "oc": "Nèish Elizabeth Barrett Browning, poètessa anglesa qu'es sòns «Sonets deth portugués» son des recuelhs de poèmes d'amor mès coneishudi en anglés.", "en": "Elizabeth Barrett Browning is born, an English poet whose «Sonnets from the Portuguese» are among the best-known collections of love poetry in English." },
         "fuentes": [
           { "nombre": "Poets.org (Academy of American Poets): Elizabeth Barrett Browning", "url": "https://poets.org/poet/elizabeth-barrett-browning" }
         ],
@@ -906,7 +906,7 @@
     "03-07": [
       {
         "principal": true, "tipo": "muerte", "anio": 1897, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte", "sensible": true,
-        "texto": { "es": "Muere Harriet Jacobs, escritora estadounidense que publicó en 1860 su autobiografía «Incidentes en la vida de una esclava».", "ca": "Mor Harriet Jacobs, escriptora estatunidenca que va publicar el 1860 la seva autobiografia «Incidents en la vida d'una esclava».", "en": "Harriet Jacobs dies, an American writer who published her autobiography «Incidents in the Life of a Slave Girl» in 1860." },
+        "texto": { "es": "Muere Harriet Jacobs, escritora estadounidense que publicó en 1860 su autobiografía «Incidentes en la vida de una esclava».", "ca": "Mor Harriet Jacobs, escriptora estatunidenca que va publicar el 1860 la seva autobiografia «Incidents en la vida d'una esclava».", "va": "Mor Harriet Jacobs, escriptora estatunidenca que va publicar el 1860 la seua autobiografia «Incidents en la vida d'una esclava».", "gl": "Morre Harriet Jacobs, escritora estadounidense que publicou en 1860 a súa autobiografía «Incidentes na vida dunha escrava».", "eu": "Harriet Jacobs idazle estatubatuarra hil da; 1860an «Neska esklabo baten bizitzako pasadizoak» autobiografia argitaratu zuen.", "oc": "Morís Harriet Jacobs, escrivana estatunidenca que publiquèc en 1860 era sua autobiografia «Incidents ena vida d'ua esclava».", "en": "Harriet Jacobs dies, an American writer who published her autobiography «Incidents in the Life of a Slave Girl» in 1860." },
         "fuentes": [
           { "nombre": "Documenting the American South (Univ. de Carolina del Norte): Harriet Jacobs", "url": "https://docsouth.unc.edu/fpn/jacobs/bio.html" }
         ],
@@ -915,7 +915,7 @@
       },
       {
         "principal": false, "tipo": "premio", "anio": 2010, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Kathryn Bigelow gana el Óscar a la mejor dirección por «En tierra hostil».", "ca": "Kathryn Bigelow guanya l'Oscar a la millor direcció per «En terra hostil».", "en": "Kathryn Bigelow wins the Oscar for Best Director for «The Hurt Locker»." },
+        "texto": { "es": "Kathryn Bigelow gana el Óscar a la mejor dirección por «En tierra hostil».", "ca": "Kathryn Bigelow guanya l'Oscar a la millor direcció per «En terra hostil».", "gl": "Kathryn Bigelow gaña o Óscar á mellor dirección por «En terra hostil».", "eu": "Kathryn Bigelowek zuzendari onenaren Oscar saria irabazi du, «Lur etsaian» filmagatik.", "oc": "Kathryn Bigelow ganhe er Òscar ara mielhor direccion per «En tèrra ostila».", "en": "Kathryn Bigelow wins the Oscar for Best Director for «The Hurt Locker»." },
         "fuentes": [
           { "nombre": "Academia de Hollywood: ceremonia de los Óscar de 2010", "url": "https://www.oscars.org/oscars/ceremonies/2010" }
         ],
@@ -926,7 +926,7 @@
     "03-08": [
       {
         "principal": true, "tipo": "hito", "anio": 1975, "pais": "ONU (internacional)", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Mundial", "ancla": true, "precision": "dia",
-        "texto": { "es": "La ONU celebra por primera vez el 8 de marzo el Día Internacional de la Mujer, dentro del Año Internacional de la Mujer.", "ca": "L'ONU celebra per primera vegada el 8 de març el Dia Internacional de la Dona, dins de l'Any Internacional de la Dona.", "en": "The UN celebrates International Women's Day on 8 March for the first time, as part of International Women's Year." },
+        "texto": { "es": "La ONU celebra por primera vez el 8 de marzo el Día Internacional de la Mujer, dentro del Año Internacional de la Mujer.", "ca": "L'ONU celebra per primera vegada el 8 de març el Dia Internacional de la Dona, dins de l'Any Internacional de la Dona.", "gl": "A ONU celebra por primeira vez o 8 de marzo o Día Internacional da Muller, dentro do Ano Internacional da Muller.", "eu": "NBEk lehen aldiz ospatu du martxoaren 8an Emakumeen Nazioarteko Eguna, Emakumearen Nazioarteko Urtearen barruan.", "oc": "Era ONU celèbre per prumèr viatge eth 8 de març eth Dia Internacionau dera Hemna, laguens der An Internacionau dera Hemna.", "en": "The UN celebrates International Women's Day on 8 March for the first time, as part of International Women's Year." },
         "fuentes": [
           { "nombre": "ONU Women Watch: historia del Día Internacional de la Mujer", "url": "https://www.un.org/womenwatch/feature/iwd/history.html" },
           { "nombre": "ONU: Día Internacional de la Mujer, antecedentes", "url": "https://www.un.org/en/observances/womens-day/background" }
@@ -936,7 +936,7 @@
       },
       {
         "principal": false, "tipo": "curiosidad", "anio": 1910, "pais": "Dinamarca", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "El Día de la Mujer nace en los movimientos obreros y socialistas de principios del siglo XX; según investigadoras, el relato de 1857 en Nueva York no tiene pruebas.", "ca": "El Dia de la Dona neix en els moviments obrers i socialistes de principis del segle XX; segons investigadores, el relat de 1857 a Nova York no té proves.", "en": "Women's Day originates in the labour and socialist movements of the early 20th century; according to researchers, the 1857 story from New York has no evidence behind it." },
+        "texto": { "es": "El Día de la Mujer nace en los movimientos obreros y socialistas de principios del siglo XX; según investigadoras, el relato de 1857 en Nueva York no tiene pruebas.", "ca": "El Dia de la Dona neix en els moviments obrers i socialistes de principis del segle XX; segons investigadores, el relat de 1857 a Nova York no té proves.", "gl": "O Día da Muller nace nos movementos obreiros e socialistas de principios do século XX; segundo investigadoras, o relato de 1857 en Nova York non ten probas.", "eu": "Emakumeen Eguna XX. mendearen hasierako langile-mugimendu eta mugimendu sozialistetan sortu zen; ikertzaileen arabera, 1857ko New Yorkeko kontakizunak ez du frogarik.", "oc": "Eth Dia dera Hemna nèish enes movements obrèrs e socialistes de principis deth sègle XX; segontes investigadores, eth racònte de 1857 en Nòva York non a pròves.", "en": "Women's Day originates in the labour and socialist movements of the early 20th century; according to researchers, the 1857 story from New York has no evidence behind it." },
         "fuentes": [
           { "nombre": "CNRS: la verdadera historia del 8 de marzo", "url": "https://news.cnrs.fr/articles/womens-day-the-true-story-of-march-8th" },
           { "nombre": "ONU: Día Internacional de la Mujer, antecedentes", "url": "https://www.un.org/en/observances/womens-day/background" }
@@ -946,7 +946,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2018, "pais": "España", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se celebra en España la huelga feminista del 8M, con paros de dos horas (CCOO y UGT) y huelga de 24 horas (CGT).", "ca": "Se celebra a Espanya la vaga feminista del 8M, amb aturades de dues hores (CCOO i UGT) i vaga de 24 hores (CGT).", "en": "The 8M feminist strike takes place in Spain, with two-hour stoppages (CCOO and UGT) and a 24-hour strike (CGT)." },
+        "texto": { "es": "Se celebra en España la huelga feminista del 8M, con paros de dos horas (CCOO y UGT) y huelga de 24 horas (CGT).", "ca": "Se celebra a Espanya la vaga feminista del 8M, amb aturades de dues hores (CCOO i UGT) i vaga de 24 hores (CGT).", "va": "Se celebra a Espanya la vaga feminista del 8M, amb aturades de dos hores (CCOO i UGT) i vaga de 24 hores (CGT).", "gl": "Celébrase en España a folga feminista do 8M, con paros de dúas horas (CCOO e UGT) e folga de 24 horas (CGT).", "eu": "M8ko greba feminista egin da Espainian: 2 orduko lanuzteak (CCOO eta UGT) eta 24 orduko greba (CGT).", "oc": "Se celèbre en Espanha era grèva feminista deth 8M, damb arturades de dues ores (CCOO e UGT) e grèva de 24 ores (CGT).", "en": "The 8M feminist strike takes place in Spain, with two-hour stoppages (CCOO and UGT) and a 24-hour strike (CGT)." },
         "fuentes": [
           { "nombre": "UGT: 8M, huelga histórica y alto seguimiento", "url": "https://ugt.es/8m-huelga-historica-y-alto-seguimiento-en-las-grandes-empresas-y-administraciones-publicas" },
           { "nombre": "Público: los sindicatos calculan seis millones de trabajadoras en los paros", "url": "https://www.publico.es/sociedad/sindicatos-calculan-seis-millones-trabajadoras-secundan-paros-dos-horas.html" }
@@ -958,7 +958,7 @@
     "03-09": [
       {
         "principal": true, "tipo": "muerte", "anio": 1847, "pais": "Reino Unido", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Muere Mary Anning, paleontóloga autodidacta que halló fósiles clave, como plesiosaurios, en Lyme Regis.", "ca": "Mor Mary Anning, paleontòloga autodidacta que va trobar fòssils clau, com plesiosaures, a Lyme Regis.", "en": "Mary Anning dies, a self-taught palaeontologist who found key fossils, such as plesiosaurs, at Lyme Regis." },
+        "texto": { "es": "Muere Mary Anning, paleontóloga autodidacta que halló fósiles clave, como plesiosaurios, en Lyme Regis.", "ca": "Mor Mary Anning, paleontòloga autodidacta que va trobar fòssils clau, com plesiosaures, a Lyme Regis.", "gl": "Morre Mary Anning, paleontóloga autodidacta que achou fósiles clave, como plesiosauros, en Lyme Regis.", "eu": "Mary Anning paleontologo autodidakta hil da; Lyme Regisen funtsezko fosilak aurkitu zituen, hala nola plesiosauroak.", "oc": "Morís Mary Anning, paleontològa autodidacta que trapèc fossils clau, coma plesiosaures, en Lyme Regis.", "en": "Mary Anning dies, a self-taught palaeontologist who found key fossils, such as plesiosaurs, at Lyme Regis." },
         "fuentes": [
           { "nombre": "San Diego Supercomputer Center: mujeres en la ciencia, Mary Anning", "url": "https://www.sdsc.edu/sciencewomen/anning.html" },
           { "nombre": "Dorset History Centre: Mary Anning", "url": "https://news.dorsetcouncil.gov.uk/dorset-history-centre-blog/?p=2306" }
@@ -970,7 +970,7 @@
     "03-10": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1993, "pais": "Irak", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Asia", "viva": true,
-        "texto": { "es": "Nace en Kocho (Irak) Nadia Murad, activista yazidí que denuncia la violencia sexual en la guerra; recibió el Premio Nobel de la Paz en 2018.", "ca": "Neix a Kocho (Iraq) Nadia Murad, activista iazidita que denuncia la violència sexual a la guerra; va rebre el Premi Nobel de la Pau el 2018.", "en": "Nadia Murad, a Yazidi activist who denounces sexual violence in war, is born in Kocho (Iraq); she received the Nobel Peace Prize in 2018." },
+        "texto": { "es": "Nace en Kocho (Irak) Nadia Murad, activista yazidí que denuncia la violencia sexual en la guerra; recibió el Premio Nobel de la Paz en 2018.", "ca": "Neix a Kocho (Iraq) Nadia Murad, activista iazidita que denuncia la violència sexual a la guerra; va rebre el Premi Nobel de la Pau el 2018.", "va": "Naix a Kocho (Iraq) Nadia Murad, activista iazidita que denuncia la violència sexual a la guerra; va rebre el Premi Nobel de la Pau el 2018.", "gl": "Nace en Kocho (Iraq) Nadia Murad, activista iazidí que denuncia a violencia sexual na guerra; recibiu o Premio Nobel da Paz en 2018.", "eu": "Nadia Murad Kochon (Irak) jaio da, gerrako sexu-indarkeria salatzen duen ekintzaile yazidia; 2018an Bakearen Nobel saria jaso zuen.", "oc": "Nèish en Kocho (Irak) Nadia Murad, activista yazidita que denóncie era violéncia sexuau ena guèrra; recebec eth Prèmi Nobel dera Patz en 2018.", "en": "Nadia Murad, a Yazidi activist who denounces sexual violence in war, is born in Kocho (Iraq); she received the Nobel Peace Prize in 2018." },
         "fuentes": [
           { "nombre": "Visuotinė lietuvių enciklopedija: Nadia Murad", "url": "https://www.vle.lt/straipsnis/nadia-murad/" },
           { "nombre": "Wikipedia: Nadia Murad", "url": "https://en.wikipedia.org/wiki/Nadia_Murad" }
@@ -980,7 +980,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 1897, "pais": "India", "mujer": null, "tema": "educación", "region": "Asia",
-        "texto": { "es": "Muere Savitribai Phule, maestra india que en 1848 abrió en Pune lo que pudo ser la primera escuela para niñas del país.", "ca": "Mor Savitribai Phule, mestra índia que el 1848 va obrir a Pune el que podria haver estat la primera escola per a nenes del país.", "en": "Savitribai Phule dies, an Indian teacher who in 1848 opened in Pune what may have been the country's first school for girls." },
+        "texto": { "es": "Muere Savitribai Phule, maestra india que en 1848 abrió en Pune lo que pudo ser la primera escuela para niñas del país.", "ca": "Mor Savitribai Phule, mestra índia que el 1848 va obrir a Pune el que podria haver estat la primera escola per a nenes del país.", "gl": "Morre Savitribai Phule, mestra india que en 1848 abriu en Pune a que puido ser a primeira escola para nenas do país.", "eu": "Savitribai Phule maistra indiarra hil da; 1848an Punen ireki zuena herrialdeko neskentzako lehen eskola izan liteke.", "oc": "Morís Savitribai Phule, mèstra india qu'en 1848 dauric en Pune çò que poderie èster era prumèra escòla entà mainades deth país.", "en": "Savitribai Phule dies, an Indian teacher who in 1848 opened in Pune what may have been the country's first school for girls." },
         "fuentes": [
           { "nombre": "The News Minute: Savitribai Phule", "url": "https://www.thenewsminute.com/news/remembering-savitribai-phule-one-india-s-earliest-women-educators-her-119th-death" },
           { "nombre": "Forward Press: Savitribai Phule", "url": "https://www.forwardpress.in/2021/01/savitribai-not-laxmibai-is-the-great-heroine-of-modern-india/" },
@@ -993,7 +993,7 @@
     "03-11": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1832, "pais": "Reino Unido", "mujer": null, "tema": "educación", "region": "Europa",
-        "texto": { "es": "Nace Mary Everest Boole, matemática británica que inventó el «curve stitching» para enseñar geometría a niñas y niños.", "ca": "Neix Mary Everest Boole, matemàtica britànica que va inventar el «curve stitching» per ensenyar geometria a nenes i nens.", "en": "Mary Everest Boole is born, a British mathematician who invented «curve stitching» to teach geometry to girls and boys." },
+        "texto": { "es": "Nace Mary Everest Boole, matemática británica que inventó el «curve stitching» para enseñar geometría a niñas y niños.", "ca": "Neix Mary Everest Boole, matemàtica britànica que va inventar el «curve stitching» per ensenyar geometria a nenes i nens.", "va": "Naix Mary Everest Boole, matemàtica britànica que va inventar el «curve stitching» per a ensenyar geometria a nenes i nens.", "gl": "Nace Mary Everest Boole, matemática británica que inventou o «curve stitching» para ensinar xeometría a nenas e nenos.", "eu": "Mary Everest Boole matematikari britainiarra jaio da; «curve stitching» asmatu zuen neska-mutikoei geometria irakasteko.", "oc": "Nèish Mary Everest Boole, matematica britanica qu'inventèc eth «curve stitching» entà ensenhar geometria a mainades e mainatges.", "en": "Mary Everest Boole is born, a British mathematician who invented «curve stitching» to teach geometry to girls and boys." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Mary Everest Boole", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole_Mary/" }
         ],
@@ -1004,7 +1004,7 @@
     "03-12": [
       {
         "principal": true, "tipo": "hito", "anio": 1912, "pais": "EE. UU.", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América del Norte",
-        "texto": { "es": "Juliette Gordon Low funda en Savannah (Georgia) la primera tropa de Girl Guides de EE. UU., con 18 niñas.", "ca": "Juliette Gordon Low funda a Savannah (Geòrgia) la primera tropa de Girl Guides dels Estats Units, amb 18 nenes.", "en": "Juliette Gordon Low founds the first Girl Guides troop in the United States in Savannah (Georgia), with 18 girls." },
+        "texto": { "es": "Juliette Gordon Low funda en Savannah (Georgia) la primera tropa de Girl Guides de EE. UU., con 18 niñas.", "ca": "Juliette Gordon Low funda a Savannah (Geòrgia) la primera tropa de Girl Guides dels Estats Units, amb 18 nenes.", "gl": "Juliette Gordon Low funda en Savannah (Xeorxia) a primeira tropa de Girl Guides dos EUA, con 18 nenas.", "eu": "Juliette Gordon Lowek AEBko lehen Girl Guides taldea sortu du Savannahn (Georgia), 18 neskarekin.", "oc": "Juliette Gordon Low fonde en Savannah (Georgia) era prumèra tropa de Girl Guides des EE. UU., damb 18 mainades.", "en": "Juliette Gordon Low founds the first Girl Guides troop in the United States in Savannah (Georgia), with 18 girls." },
         "fuentes": [
           { "nombre": "National Women's History Museum: Juliette Gordon Low", "url": "https://www.womenshistory.org/education-resources/biographies/juliette-gordon-low" },
           { "nombre": "Georgia Historical Society: primera sede de las Girl Scouts", "url": "https://www.georgiahistory.com/marker-monday-first-girl-scout-headquarters-in-america/" }
@@ -1016,7 +1016,7 @@
     "03-13": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1907, "pais": "Australia", "mujer": null, "tema": "voto y derechos políticos", "region": "Oceanía",
-        "texto": { "es": "Nace Dorothy Tangney, política australiana, la primera mujer elegida senadora de Australia (1943).", "ca": "Neix Dorothy Tangney, política australiana, la primera dona elegida senadora d'Austràlia (1943).", "en": "Dorothy Tangney is born, an Australian politician, the first woman elected senator in Australia (1943)." },
+        "texto": { "es": "Nace Dorothy Tangney, política australiana, la primera mujer elegida senadora de Australia (1943).", "ca": "Neix Dorothy Tangney, política australiana, la primera dona elegida senadora d'Austràlia (1943).", "va": "Naix Dorothy Tangney, política australiana, la primera dona elegida senadora d'Austràlia (1943).", "gl": "Nace Dorothy Tangney, política australiana, a primeira muller elixida senadora de Australia (1943).", "eu": "Dorothy Tangney politikari australiarra jaio da, Australiako senatari hautatu zuten lehen emakumea (1943).", "oc": "Nèish Dorothy Tangney, politica australiana, era prumèra hemna elegida senadora d'Australia (1943).", "en": "Dorothy Tangney is born, an Australian politician, the first woman elected senator in Australia (1943)." },
         "fuentes": [
           { "nombre": "Diccionario biográfico del Senado de Australia: Dorothy Tangney", "url": "https://biography.senate.gov.au/tangney-dorothy-margaret" }
         ],
@@ -1025,7 +1025,7 @@
       },
       {
         "principal": false, "tipo": "premio", "anio": 2013, "pais": "EE. UU. / Israel", "mujer": null, "tema": "ciencia y tecnología", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Shafi Goldwasser recibe, junto a Silvio Micali, el Premio Turing (edición de 2012) por su trabajo en criptografía.", "ca": "Shafi Goldwasser rep, juntament amb Silvio Micali, el Premi Turing (edició del 2012) pel seu treball en criptografia.", "en": "Shafi Goldwasser receives, together with Silvio Micali, the Turing Award (2012 edition) for her work in cryptography." },
+        "texto": { "es": "Shafi Goldwasser recibe, junto a Silvio Micali, el Premio Turing (edición de 2012) por su trabajo en criptografía.", "ca": "Shafi Goldwasser rep, juntament amb Silvio Micali, el Premi Turing (edició del 2012) pel seu treball en criptografia.", "gl": "Shafi Goldwasser recibe, xunto a Silvio Micali, o Premio Turing (edición de 2012) polo seu traballo en criptografía.", "eu": "Shafi Goldwasserrek Turing saria jaso du Silvio Micalirekin batera (2012ko edizioa), kriptografian egindako lanagatik.", "oc": "Shafi Goldwasser receb, amassa damb Silvio Micali, eth Prèmi Turing (edicion de 2012) peth sòn trabalh en criptografia.", "en": "Shafi Goldwasser receives, together with Silvio Micali, the Turing Award (2012 edition) for her work in cryptography." },
         "fuentes": [
           { "nombre": "MIT News: Goldwasser y Micali ganan el Premio Turing", "url": "https://news.mit.edu/2013/goldwasser-and-micali-win-turing-award-0313" }
         ],
@@ -1036,7 +1036,7 @@
     "03-14": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1978, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Nace en Barcelona María Casado, periodista y presentadora de televisión.", "ca": "Neix a Barcelona María Casado, periodista i presentadora de televisió.", "en": "María Casado, journalist and television presenter, is born in Barcelona." },
+        "texto": { "es": "Nace en Barcelona María Casado, periodista y presentadora de televisión.", "ca": "Neix a Barcelona María Casado, periodista i presentadora de televisió.", "va": "Naix a Barcelona María Casado, periodista i presentadora de televisió.", "gl": "Nace en Barcelona María Casado, xornalista e presentadora de televisión.", "eu": "María Casado kazetari eta telebista-aurkezlea Bartzelonan jaio da.", "oc": "Nèish en Barcelona María Casado, jornalista e presentadora de television.", "en": "María Casado, journalist and television presenter, is born in Barcelona." },
         "fuentes": [
           { "nombre": "FormulaTV: María Casado", "url": "https://www.formulatv.com/personas/maria-casado/" },
           { "nombre": "Libertad Digital: María Casado", "url": "https://www.libertaddigital.com/personajes/maria-casado/" }
@@ -1048,7 +1048,7 @@
     "03-15": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1868, "pais": "Reino Unido", "mujer": null, "tema": "educación", "region": "Europa",
-        "texto": { "es": "Nace Grace Chisholm Young, matemática inglesa, la primera mujer en obtener oficialmente un doctorado en Alemania (Gotinga, 1895).", "ca": "Neix Grace Chisholm Young, matemàtica anglesa, la primera dona a obtenir oficialment un doctorat a Alemanya (Göttingen, 1895).", "en": "Grace Chisholm Young is born, an English mathematician, the first woman to officially obtain a doctorate in Germany (Göttingen, 1895)." },
+        "texto": { "es": "Nace Grace Chisholm Young, matemática inglesa, la primera mujer en obtener oficialmente un doctorado en Alemania (Gotinga, 1895).", "ca": "Neix Grace Chisholm Young, matemàtica anglesa, la primera dona a obtenir oficialment un doctorat a Alemanya (Göttingen, 1895).", "va": "Naix Grace Chisholm Young, matemàtica anglesa, la primera dona a obtenir oficialment un doctorat a Alemanya (Göttingen, 1895).", "gl": "Nace Grace Chisholm Young, matemática inglesa, a primeira muller en obter oficialmente un doutoramento en Alemaña (Gotinga, 1895).", "eu": "Grace Chisholm Young matematikari ingelesa jaio da, Alemanian doktoretza ofizialki lortu zuen lehen emakumea (Göttingen, 1895).", "oc": "Nèish Grace Chisholm Young, matematica anglesa, era prumèra hemna a obtier oficiaument un doctorat en Alemanha (Göttingen, 1895).", "en": "Grace Chisholm Young is born, an English mathematician, the first woman to officially obtain a doctorate in Germany (Göttingen, 1895)." },
         "fuentes": [
           { "nombre": "Agnes Scott College: Grace Chisholm Young", "url": "https://mathwomen.agnesscott.org/women/young.htm" },
           { "nombre": "MacTutor (Universidad de St Andrews): Grace Chisholm Young", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Chisholm_Young/" }
@@ -1060,7 +1060,7 @@
     "03-16": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1750, "pais": "Alemania", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Caroline Herschel, astrónoma alemana que descubrió ocho cometas entre 1786 y 1797.", "ca": "Neix Caroline Herschel, astrònoma alemanya que va descobrir vuit cometes entre el 1786 i el 1797.", "en": "Caroline Herschel is born, a German astronomer who discovered eight comets between 1786 and 1797." },
+        "texto": { "es": "Nace Caroline Herschel, astrónoma alemana que descubrió ocho cometas entre 1786 y 1797.", "ca": "Neix Caroline Herschel, astrònoma alemanya que va descobrir vuit cometes entre el 1786 i el 1797.", "va": "Naix Caroline Herschel, astrònoma alemanya que va descobrir huit cometes entre el 1786 i el 1797.", "gl": "Nace Caroline Herschel, astrónoma alemá que descubriu oito cometas entre 1786 e 1797.", "eu": "Caroline Herschel astronomo alemaniarra jaio da; zortzi kometa aurkitu zituen 1786 eta 1797 artean.", "oc": "Nèish Caroline Herschel, astronòma alemanda que descurbic ueit cometes entre 1786 e 1797.", "en": "Caroline Herschel is born, a German astronomer who discovered eight comets between 1786 and 1797." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Caroline Herschel", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Herschel_Caroline/" },
           { "nombre": "Encyclopedia.com: Caroline Herschel", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/herschel-caroline-1750-1848" }
@@ -1070,7 +1070,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1933, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Teresa Berganza, mezzosoprano española, la primera mujer académica de número de la Real Academia de Bellas Artes de San Fernando (1995).", "ca": "Neix Teresa Berganza, mezzosoprano espanyola, la primera dona acadèmica numerària de la Real Academia de Bellas Artes de San Fernando (1995).", "en": "Teresa Berganza is born, a Spanish mezzo-soprano, the first woman full member (académica de número) of the Real Academia de Bellas Artes de San Fernando (1995)." },
+        "texto": { "es": "Nace Teresa Berganza, mezzosoprano española, la primera mujer académica de número de la Real Academia de Bellas Artes de San Fernando (1995).", "ca": "Neix Teresa Berganza, mezzosoprano espanyola, la primera dona acadèmica numerària de la Real Academia de Bellas Artes de San Fernando (1995).", "va": "Naix Teresa Berganza, mezzosoprano espanyola, la primera dona acadèmica numerària de la Real Academia de Bellas Artes de San Fernando (1995).", "gl": "Nace Teresa Berganza, mezzosoprano española, a primeira muller académica numeraria da Real Academia de Bellas Artes de San Fernando (1995).", "eu": "Teresa Berganza mezzosoprano espainiarra jaio da, Real Academia de Bellas Artes de San Fernando erakundeko lehen emakume akademiko osoa (1995).", "oc": "Nèish Teresa Berganza, mezzosoprano espanhòla, era prumèra hemna academica numerària dera Real Academia de Bellas Artes de San Fernando (1995).", "en": "Teresa Berganza is born, a Spanish mezzo-soprano, the first woman full member (académica de número) of the Real Academia de Bellas Artes de San Fernando (1995)." },
         "fuentes": [
           { "nombre": "Real Academia de Bellas Artes de San Fernando: en memoria de Teresa Berganza", "url": "https://www.realacademiabellasartessanfernando.com/noticias/academia/en-memoria-deteresa-berganza/" },
           { "nombre": "Gran Enciclopèdia Catalana: Teresa Berganza", "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/teresa-berganza" }
@@ -1080,7 +1080,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1919, "pais": "Egipto", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "África",
-        "texto": { "es": "Cientos de mujeres egipcias se manifiestan en El Cairo, con Huda Shaarawi al frente, contra la ocupación británica.", "ca": "Centenars de dones egípcies es manifesten al Caire, amb Huda Shaarawi al capdavant, contra l'ocupació britànica.", "en": "Hundreds of Egyptian women demonstrate in Cairo, led by Huda Shaarawi, against the British occupation." },
+        "texto": { "es": "Cientos de mujeres egipcias se manifiestan en El Cairo, con Huda Shaarawi al frente, contra la ocupación británica.", "ca": "Centenars de dones egípcies es manifesten al Caire, amb Huda Shaarawi al capdavant, contra l'ocupació britànica.", "gl": "Centos de mulleres exipcias maniféstanse no Cairo, con Huda Shaarawi á fronte, contra a ocupación británica.", "eu": "Ehunka emakume egiptoarrek manifestazioa egin dute Kairon britainiarren okupazioaren aurka, Huda Shaarawi buru dutela.", "oc": "Centenats de hemnes egipcies se manifèsten en Caire, damb Huda Shaarawi ath cap, contra era ocupacion britanica.", "en": "Hundreds of Egyptian women demonstrate in Cairo, led by Huda Shaarawi, against the British occupation." },
         "fuentes": [
           { "nombre": "Women's eNews: una líder feminista egipcia encabeza la marcha de 1919", "url": "https://womensenews.org/2012/07/1919-egyptian-feminist-leads-liberation-march/" },
           { "nombre": "Egyptian Streets: por qué Egipto celebra su propio Día de la Mujer", "url": "https://egyptianstreets.com/2022/03/16/why-does-egypt-celebrate-its-own-womens-day/" }
@@ -1092,7 +1092,7 @@
     "03-17": [
       {
         "principal": true, "tipo": "hito", "anio": 1921, "pais": "Reino Unido", "mujer": null, "tema": "salud y derechos reproductivos", "region": "Europa",
-        "texto": { "es": "Se abre en Londres la Mothers' Clinic de Marie Stopes, la primera clínica de control de natalidad de Inglaterra.", "ca": "S'obre a Londres la Mothers' Clinic de Marie Stopes, la primera clínica de control de natalitat d'Anglaterra.", "en": "Marie Stopes's Mothers' Clinic opens in London, the first birth control clinic in England." },
+        "texto": { "es": "Se abre en Londres la Mothers' Clinic de Marie Stopes, la primera clínica de control de natalidad de Inglaterra.", "ca": "S'obre a Londres la Mothers' Clinic de Marie Stopes, la primera clínica de control de natalitat d'Anglaterra.", "va": "S'obri a Londres la Mothers' Clinic de Marie Stopes, la primera clínica de control de natalitat d'Anglaterra.", "gl": "Ábrese en Londres a Mothers' Clinic de Marie Stopes, a primeira clínica de control de natalidade de Inglaterra.", "eu": "Marie Stopesen Mothers' Clinic ireki dute Londresen, Ingalaterrako lehen jaiotza-kontroleko klinika.", "oc": "Se daurís en Londres era Mothers' Clinic de Marie Stopes, era prumèra clinica de contròl de natalitat d'Anglatèrra.", "en": "Marie Stopes's Mothers' Clinic opens in London, the first birth control clinic in England." },
         "fuentes": [
           { "nombre": "Wellcome Collection: Mothers' Clinic, Holloway", "url": "https://content.www.wellcomecollection.org/works/se5tgmja" },
           { "nombre": "Women's History Network: Marie Stopes", "url": "https://womenshistorynetwork.org/womens-history-month-marie-stopes/" }
@@ -1104,7 +1104,7 @@
     "03-18": [
       {
         "principal": true, "tipo": "muerte", "anio": 2015, "pais": "Kenia", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Muere Grace Ogot, escritora y política keniana que defendió la educación de las niñas.", "ca": "Mor Grace Ogot, escriptora i política kenyana que va defensar l'educació de les nenes.", "en": "Grace Ogot dies, a Kenyan writer and politician who championed girls' education." },
+        "texto": { "es": "Muere Grace Ogot, escritora y política keniana que defendió la educación de las niñas.", "ca": "Mor Grace Ogot, escriptora i política kenyana que va defensar l'educació de les nenes.", "gl": "Morre Grace Ogot, escritora e política kenyana que defendeu a educación das nenas.", "eu": "Grace Ogot idazle eta politikari kenyarra hil da; neskatoen hezkuntza defendatu zuen.", "oc": "Morís Grace Ogot, escrivana e politica keniana que defenec era educacion des mainades.", "en": "Grace Ogot dies, a Kenyan writer and politician who championed girls' education." },
         "fuentes": [
           { "nombre": "Capital FM (Kenia): muere Grace Ogot", "url": "https://capitalfm.africa/ex-assistant-minister-and-author-grace-ogot-dies/" }
         ],
@@ -1113,7 +1113,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1870, "pais": "Canadá", "mujer": null, "tema": "ciencia y tecnología", "region": "América del Norte",
-        "texto": { "es": "Nace Agnes Baxter, matemática canadiense, la segunda canadiense con doctorado en Matemáticas (Cornell, 1895).", "ca": "Neix Agnes Baxter, matemàtica canadenca, la segona canadenca amb doctorat en Matemàtiques (Cornell, 1895).", "en": "Agnes Baxter is born, a Canadian mathematician, the second Canadian woman with a doctorate in Mathematics (Cornell, 1895)." },
+        "texto": { "es": "Nace Agnes Baxter, matemática canadiense, la segunda canadiense con doctorado en Matemáticas (Cornell, 1895).", "ca": "Neix Agnes Baxter, matemàtica canadenca, la segona canadenca amb doctorat en Matemàtiques (Cornell, 1895).", "va": "Naix Agnes Baxter, matemàtica canadenca, la segona canadenca amb doctorat en Matemàtiques (Cornell, 1895).", "gl": "Nace Agnes Baxter, matemática canadense, a segunda canadense con doutoramento en Matemáticas (Cornell, 1895).", "eu": "Agnes Baxter matematikari kanadarra jaio da, Matematikan doktoretza lortu zuen bigarren kanadarra (Cornell, 1895).", "oc": "Nèish Agnes Baxter, matematica canadenca, era dusau canadenca damb doctorat en Matematiques (Cornell, 1895).", "en": "Agnes Baxter is born, a Canadian mathematician, the second Canadian woman with a doctorate in Mathematics (Cornell, 1895)." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Agnes Sime Baxter", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baxter/" }
         ],
@@ -1124,7 +1124,7 @@
     "03-19": [
       {
         "principal": true, "tipo": "hito", "anio": 1911, "pais": "Alemania y otros países europeos", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se celebra por primera vez el Día Internacional de la Mujer, con manifestaciones en varios países europeos, sobre todo por el voto femenino.", "ca": "Se celebra per primera vegada el Dia Internacional de la Dona, amb manifestacions a diversos països europeus, sobretot pel vot femení.", "en": "International Women's Day is celebrated for the first time, with demonstrations in several European countries, mainly for women's suffrage." },
+        "texto": { "es": "Se celebra por primera vez el Día Internacional de la Mujer, con manifestaciones en varios países europeos, sobre todo por el voto femenino.", "ca": "Se celebra per primera vegada el Dia Internacional de la Dona, amb manifestacions a diversos països europeus, sobretot pel vot femení.", "gl": "Celébrase por primeira vez o Día Internacional da Muller, con manifestacións en varios países europeos, sobre todo polo voto feminino.", "eu": "Emakumeen Nazioarteko Eguna lehen aldiz ospatu da, manifestazioekin Europako hainbat herrialdetan, batez ere emakumeen botoaren alde.", "oc": "Se celèbre per prumèr viatge eth Dia Internacionau dera Hemna, damb manifestacions en diuèrsi païsi europèus, mès que mès peth vòt femenin.", "en": "International Women's Day is celebrated for the first time, with demonstrations in several European countries, mainly for women's suffrage." },
         "fuentes": [
           { "nombre": "Museo de Historia Alemana (LeMO): Día Internacional de la Mujer", "url": "https://www.dhm.de/lemo/rueckblick/internationaler-frauentag" },
           { "nombre": "Universidad Johannes Kepler de Linz: historia del Día de la Mujer", "url": "https://www.jku.at/gleichstellung-chancengerechtigkeit-und-vielfalt/arbeitsfelder/gleichstellung/weltfrauentag-8-maerz/geschichte-des-weltfrauentags/" }
@@ -1136,7 +1136,7 @@
     "03-20": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1900, "pais": "Bolivia", "mujer": null, "tema": "salud", "region": "América Latina",
-        "texto": { "es": "Nace Amelia Chopitea, primera médica de Bolivia, titulada en 1926 con una tesis sobre mortalidad infantil.", "ca": "Neix Amelia Chopitea, primera metgessa de Bolívia, titulada el 1926 amb una tesi sobre mortalitat infantil.", "en": "Amelia Chopitea is born, Bolivia's first woman doctor, who graduated in 1926 with a thesis on infant mortality." },
+        "texto": { "es": "Nace Amelia Chopitea, primera médica de Bolivia, titulada en 1926 con una tesis sobre mortalidad infantil.", "ca": "Neix Amelia Chopitea, primera metgessa de Bolívia, titulada el 1926 amb una tesi sobre mortalitat infantil.", "va": "Naix Amelia Chopitea, primera metgessa de Bolívia, titulada el 1926 amb una tesi sobre mortalitat infantil.", "gl": "Nace Amelia Chopitea, primeira médica de Bolivia, titulada en 1926 cunha tese sobre mortalidade infantil.", "eu": "Amelia Chopitea jaio da, Boliviako lehen emakume medikua; 1926an lortu zuen titulua, haurren heriotza-tasari buruzko tesi batekin.", "oc": "Nèish Amelia Chopitea, prumèra mètgessa de Bolivia, titulada en 1926 damb ua tèsi sus mortalitat infantila.", "en": "Amelia Chopitea is born, Bolivia's first woman doctor, who graduated in 1926 with a thesis on infant mortality." },
         "fuentes": [
           { "nombre": "Correo del Sur: Amelia Chopitea", "url": "https://correodelsur.com/ecos/20221009/mujeres-divinas.html" }
         ],
@@ -1145,7 +1145,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1852, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte",
-        "texto": { "es": "Se publica en forma de libro «La cabaña del tío Tom», de Harriet Beecher Stowe, en Boston.", "ca": "Es publica en forma de llibre «La cabana de l'oncle Tom», de Harriet Beecher Stowe, a Boston.", "en": "Harriet Beecher Stowe's «Uncle Tom's Cabin» is published in book form in Boston." },
+        "texto": { "es": "Se publica en forma de libro «La cabaña del tío Tom», de Harriet Beecher Stowe, en Boston.", "ca": "Es publica en forma de llibre «La cabana de l'oncle Tom», de Harriet Beecher Stowe, a Boston.", "gl": "Publícase en forma de libro «A cabana do tío Tom», de Harriet Beecher Stowe, en Boston.", "eu": "Harriet Beecher Stoweren «Tom osabaren etxola» liburu gisa argitaratu da Bostonen.", "oc": "Se publique en forma de libre «Era cabana der oncle Tom», de Harriet Beecher Stowe, en Boston.", "en": "Harriet Beecher Stowe's «Uncle Tom's Cabin» is published in book form in Boston." },
         "fuentes": [
           { "nombre": "Vassar College: Harriet Beecher Stowe", "url": "https://www.vassar.edu/specialcollections/exhibit-highlights/2001-2005/stowe/essay2.html" }
         ],
@@ -1156,7 +1156,7 @@
     "03-21": [
       {
         "principal": true, "tipo": "hito", "anio": 1960, "pais": "Sudáfrica", "mujer": null, "tema": "derechos e igualdad", "region": "África",
-        "texto": { "es": "La policía dispara contra una protesta pacífica en Sharpeville (Sudáfrica); en su recuerdo, la ONU proclamó en 1966 el 21 de marzo Día Internacional de la Eliminación de la Discriminación Racial.", "ca": "La policia dispara contra una protesta pacífica a Sharpeville (Sud-àfrica); en record seu, l'ONU va proclamar el 1966 el 21 de març Dia Internacional de l'Eliminació de la Discriminació Racial.", "en": "Police open fire on a peaceful protest in Sharpeville (South Africa); in its memory, in 1966 the UN proclaimed 21 March the International Day for the Elimination of Racial Discrimination." },
+        "texto": { "es": "La policía dispara contra una protesta pacífica en Sharpeville (Sudáfrica); en su recuerdo, la ONU proclamó en 1966 el 21 de marzo Día Internacional de la Eliminación de la Discriminación Racial.", "ca": "La policia dispara contra una protesta pacífica a Sharpeville (Sud-àfrica); en record seu, l'ONU va proclamar el 1966 el 21 de març Dia Internacional de l'Eliminació de la Discriminació Racial.", "gl": "A policía dispara contra unha protesta pacífica en Sharpeville (Suráfrica); na súa lembranza, a ONU proclamou en 1966 o 21 de marzo Día Internacional da Eliminación da Discriminación Racial.", "eu": "Poliziak protesta baketsu baten aurka tiro egin du Sharpevillen (Hegoafrika); haren oroimenez, NBEk 1966an martxoaren 21a Arraza Diskriminazioa Ezabatzeko Nazioarteko Eguna aldarrikatu zuen.", "oc": "Era policia tire contra ua protèsta pacifica en Sharpeville (Sudafrica); en sòn rebrembe, era ONU proclamèc en 1966 eth 21 de març Dia Internacionau dera Eliminacion dera Discriminacion Raciau.", "en": "Police open fire on a peaceful protest in Sharpeville (South Africa); in its memory, in 1966 the UN proclaimed 21 March the International Day for the Elimination of Racial Discrimination." },
         "fuentes": [
           { "nombre": "UNESCO: Día Internacional de la Eliminación de la Discriminación Racial", "url": "https://www.unesco.org/es/days/racial-discrimination-elimination-day" },
           { "nombre": "Gobierno de Sudáfrica: 21 de marzo", "url": "https://www.gov.za/EliminationofRacialDiscrimination2023" }
@@ -1166,7 +1166,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 2021, "pais": "Egipto", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Muere Nawal El Saadawi, médica y escritora egipcia, autora de «Mujer en punto cero».", "ca": "Mor Nawal El Saadawi, metgessa i escriptora egípcia, autora de «Dona al punt zero».", "en": "Nawal El Saadawi dies, an Egyptian doctor and writer, author of “Woman at Point Zero”." },
+        "texto": { "es": "Muere Nawal El Saadawi, médica y escritora egipcia, autora de «Mujer en punto cero».", "ca": "Mor Nawal El Saadawi, metgessa i escriptora egípcia, autora de «Dona al punt zero».", "gl": "Morre Nawal El Saadawi, médica e escritora exipcia, autora de «Muller en punto cero».", "eu": "Nawal El Saadawi mediku eta idazle egiptoarra hil da, «Emakumea zero puntuan» lanaren egilea.", "oc": "Morís Nawal El Saadawi, mètgessa e escrivana egipcia, autora de «Hemna en punt zèro».", "en": "Nawal El Saadawi dies, an Egyptian doctor and writer, author of “Woman at Point Zero”." },
         "fuentes": [
           { "nombre": "Egyptian Streets: muere Nawal El Saadawi", "url": "https://egyptianstreets.com/2021/03/21/pioneering-egyptian-feminist-nawal-el-saadawi-dies-aged-89/" }
         ],
@@ -1177,7 +1177,7 @@
     "03-22": [
       {
         "principal": true, "tipo": "derecho", "anio": 2007, "pais": "España", "mujer": null, "tema": "derechos e igualdad", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "España aprueba la Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres; se publica en el BOE al día siguiente.", "ca": "Espanya aprova la Llei orgànica 3/2007 per a la igualtat efectiva de dones i homes; es publica al BOE (Butlletí Oficial de l'Estat) l'endemà.", "en": "Spain passes Organic Law 3/2007 for the effective equality of women and men; it is published in the BOE (Official State Gazette) the following day." },
+        "texto": { "es": "España aprueba la Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres; se publica en el BOE al día siguiente.", "ca": "Espanya aprova la Llei orgànica 3/2007 per a la igualtat efectiva de dones i homes; es publica al BOE (Butlletí Oficial de l'Estat) l'endemà.", "gl": "España aproba a Lei Orgánica 3/2007 para a igualdade efectiva de mulleres e homes; publícase no BOE ao día seguinte.", "eu": "Espainiak emakumeen eta gizonen berdintasun eraginkorrerako 3/2007 Lege Organikoa onartu du; biharamunean argitaratu da BOEn.", "oc": "Espanha apròve era Lei Organica 3/2007 entara egalitat efectiva de hemnes e òmes; se publique en BOE londeman.", "en": "Spain passes Organic Law 3/2007 for the effective equality of women and men; it is published in the BOE (Official State Gazette) the following day." },
         "fuentes": [
           { "nombre": "BOE: Ley Orgánica 3/2007, de 22 de marzo (BOE-A-2007-6115)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115" },
           { "nombre": "Ministerio de Trabajo: texto de la Ley Orgánica 3/2007", "url": "https://www.mites.gob.es/ficheros/ministerio/igualdad/LEY_ORGANICA_3_2007.pdf" }
@@ -1189,7 +1189,7 @@
     "03-23": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1882, "pais": "Alemania", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Emmy Noether, matemática alemana cuyo teorema une simetrías y leyes de conservación en física.", "ca": "Neix Emmy Noether, matemàtica alemanya el teorema de la qual uneix simetries i lleis de conservació en física.", "en": "Emmy Noether is born, a German mathematician whose theorem links symmetries and conservation laws in physics." },
+        "texto": { "es": "Nace Emmy Noether, matemática alemana cuyo teorema une simetrías y leyes de conservación en física.", "ca": "Neix Emmy Noether, matemàtica alemanya el teorema de la qual uneix simetries i lleis de conservació en física.", "va": "Naix Emmy Noether, matemàtica alemanya el teorema de la qual uneix simetries i lleis de conservació en física.", "gl": "Nace Emmy Noether, matemática alemá cuxo teorema une simetrías e leis de conservación en física.", "eu": "Emmy Noether matematikari alemaniarra jaio da; haren teoremak simetriak eta fisikako kontserbazio-legeak lotzen ditu.", "oc": "Nèish Emmy Noether, matematica alemanda qu'eth sòn teorèma amasse simetries e leis de conservacion en fisica.", "en": "Emmy Noether is born, a German mathematician whose theorem links symmetries and conservation laws in physics." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Emmy Noether", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/" },
           { "nombre": "Encyclopedia.com: Emmy Noether", "url": "https://www.encyclopedia.com/people/science-and-technology/mathematics-biographies/emmy-noether" }
@@ -1201,7 +1201,7 @@
     "03-24": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1855, "pais": "Sudáfrica", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Nace Olive Schreiner, escritora sudafricana, autora de «The Story of an African Farm» y de «Women and Labour».", "ca": "Neix Olive Schreiner, escriptora sud-africana, autora de «The Story of an African Farm» i de «Women and Labour».", "en": "Olive Schreiner is born, a South African writer, author of «The Story of an African Farm» and «Women and Labour»." },
+        "texto": { "es": "Nace Olive Schreiner, escritora sudafricana, autora de «The Story of an African Farm» y de «Women and Labour».", "ca": "Neix Olive Schreiner, escriptora sud-africana, autora de «The Story of an African Farm» i de «Women and Labour».", "va": "Naix Olive Schreiner, escriptora sud-africana, autora de «The Story of an African Farm» i de «Women and Labour».", "gl": "Nace Olive Schreiner, escritora surafricana, autora de «The Story of an African Farm» e de «Women and Labour».", "eu": "Olive Schreiner idazle hegoafrikarra jaio da, «The Story of an African Farm» eta «Women and Labour» lanen egilea.", "oc": "Nèish Olive Schreiner, escrivana sudafricana, autora de «The Story of an African Farm» e de «Women and Labour».", "en": "Olive Schreiner is born, a South African writer, author of «The Story of an African Farm» and «Women and Labour»." },
         "fuentes": [
           { "nombre": "South African History Online: Olive Schreiner", "url": "https://www.sahistory.org.za/people/olive-schreiner" },
           { "nombre": "Encyclopedia.com: Olive Schreiner", "url": "https://www.encyclopedia.com/people/literature-and-arts/south-african-literature-biographies/olive-schreiner" }
@@ -1213,7 +1213,7 @@
     "03-25": [
       {
         "principal": true, "tipo": "hito", "anio": 1911, "pais": "EE. UU.", "mujer": null, "tema": "trabajo y economía", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "Un incendio en la fábrica Triangle Shirtwaist de Nueva York causa 146 muertes, en su mayoría de trabajadoras, y lleva a nuevas normas de seguridad laboral.", "ca": "Un incendi a la fàbrica Triangle Shirtwaist de Nova York causa 146 morts, la majoria treballadores, i porta a noves normes de seguretat laboral.", "en": "A fire at the Triangle Shirtwaist factory in New York causes 146 deaths, mostly of women workers, and leads to new workplace safety regulations." },
+        "texto": { "es": "Un incendio en la fábrica Triangle Shirtwaist de Nueva York causa 146 muertes, en su mayoría de trabajadoras, y lleva a nuevas normas de seguridad laboral.", "ca": "Un incendi a la fàbrica Triangle Shirtwaist de Nova York causa 146 morts, la majoria treballadores, i porta a noves normes de seguretat laboral.", "gl": "Un incendio na fábrica Triangle Shirtwaist de Nova York causa 146 mortes, na súa maioría de traballadoras, e leva a novas normas de seguridade laboral.", "eu": "New Yorkeko Triangle Shirtwaist lantegiko sute batek 146 hildako eragin ditu, gehienak emakume langileak, eta laneko segurtasun-arau berriak ekarri ditu.", "oc": "Un incendi ena fabrica Triangle Shirtwaist de Nòva York cause 146 mòrts, era màger part de trabalhadores, e pòrte a naues normes de seguretat laborau.", "en": "A fire at the Triangle Shirtwaist factory in New York causes 146 deaths, mostly of women workers, and leads to new workplace safety regulations." },
         "fuentes": [
           { "nombre": "Universidad de Cornell: Triangle Fire", "url": "https://trianglefire.ilr.cornell.edu/" },
           { "nombre": "Departamento de Trabajo de EE. UU.: historia de la seguridad laboral", "url": "https://www.dol.gov/general/aboutdol/history/mono-regsafepart07" }
@@ -1225,7 +1225,7 @@
     "03-26": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1907, "pais": "India", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Mahadevi Varma, poeta india figura del Chhayavad en la poesía hindi y premio Jnanpith en 1982.", "ca": "Neix Mahadevi Varma, poeta índia, figura del Chhayavad en la poesia hindi i premi Jnanpith el 1982.", "en": "Mahadevi Varma is born, an Indian poet, a leading figure of Chhayavad in Hindi poetry and Jnanpith Award winner in 1982." },
+        "texto": { "es": "Nace Mahadevi Varma, poeta india figura del Chhayavad en la poesía hindi y premio Jnanpith en 1982.", "ca": "Neix Mahadevi Varma, poeta índia, figura del Chhayavad en la poesia hindi i premi Jnanpith el 1982.", "va": "Naix Mahadevi Varma, poeta índia, figura del Chhayavad en la poesia hindi i premi Jnanpith el 1982.", "gl": "Nace Mahadevi Varma, poeta india, figura do Chhayavad na poesía hindi e premio Jnanpith en 1982.", "eu": "Mahadevi Varma poeta indiarra jaio da, hindi poesiako Chhayavad mugimenduko figura; 1982an Jnanpith saria jaso zuen.", "oc": "Nèish Mahadevi Varma, poètessa india, figura deth Chhayavad ena poesia hindi e prèmi Jnanpith en 1982.", "en": "Mahadevi Varma is born, an Indian poet, a leading figure of Chhayavad in Hindi poetry and Jnanpith Award winner in 1982." },
         "fuentes": [
           { "nombre": "New World Encyclopedia: Mahadevi Varma", "url": "https://www.newworldencyclopedia.org/entry/Mahadevi_Varma" }
         ],
@@ -1234,7 +1234,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1974, "pais": "India", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Asia",
-        "texto": { "es": "Gaura Devi y otras mujeres de la aldea de Reni abrazan los árboles para frenar una tala, en un episodio clave del movimiento Chipko.", "ca": "Gaura Devi i altres dones del poble de Reni abracen els arbres per frenar una tala, en un episodi clau del moviment Chipko.", "en": "Gaura Devi and other women from the village of Reni hug the trees to stop logging, in a key episode of the Chipko movement." },
+        "texto": { "es": "Gaura Devi y otras mujeres de la aldea de Reni abrazan los árboles para frenar una tala, en un episodio clave del movimiento Chipko.", "ca": "Gaura Devi i altres dones del poble de Reni abracen els arbres per frenar una tala, en un episodi clau del moviment Chipko.", "va": "Gaura Devi i altres dones del poble de Reni abracen els arbres per a frenar una tala, en un episodi clau del moviment Chipko.", "gl": "Gaura Devi e outras mulleres da aldea de Reni abrazan as árbores para frear unha corta, nun episodio clave do movemento Chipko.", "eu": "Gaura Devik eta Reni herrixkako beste emakume batzuek zuhaitzak besarkatu dituzte moztea geldiarazteko, Chipko mugimenduaren funtsezko pasarte batean.", "oc": "Gaura Devi e d'autes hemnes deth pòble de Reni abracen es arbes entà frenar ua talha, en un episòdi clau deth movement Chipko.", "en": "Gaura Devi and other women from the village of Reni hug the trees to stop logging, in a key episode of the Chipko movement." },
         "fuentes": [
           { "nombre": "The Leaflet: el legado del movimiento Chipko", "url": "https://theleaflet.in/environment/from-hugs-to-rights-the-chipko-movements-legacy-in-forest-conservation-and-governance" },
           { "nombre": "Down To Earth: Chipko, un recuerdo lejano", "url": "https://www.downtoearth.org.in/amp/story/forests/chipko-a-distant-memory-95618" }
@@ -1246,7 +1246,7 @@
     "03-27": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1905, "pais": "Canadá", "mujer": null, "tema": "ciencia y tecnología", "region": "América del Norte",
-        "texto": { "es": "Nace Elsie MacGill, ingeniera canadiense, primera mujer graduada en Ingeniería Eléctrica en Canadá y diseñadora de aviones.", "ca": "Neix Elsie MacGill, enginyera canadenca, primera dona graduada en Enginyeria Elèctrica al Canadà i dissenyadora d'avions.", "en": "Elsie MacGill is born, a Canadian engineer, the first woman to graduate in Electrical Engineering in Canada and an aircraft designer." },
+        "texto": { "es": "Nace Elsie MacGill, ingeniera canadiense, primera mujer graduada en Ingeniería Eléctrica en Canadá y diseñadora de aviones.", "ca": "Neix Elsie MacGill, enginyera canadenca, primera dona graduada en Enginyeria Elèctrica al Canadà i dissenyadora d'avions.", "va": "Naix Elsie MacGill, enginyera canadenca, primera dona graduada en Enginyeria Elèctrica al Canadà i dissenyadora d'avions.", "gl": "Nace Elsie MacGill, enxeñeira canadense, primeira muller graduada en Enxeñaría Eléctrica en Canadá e deseñadora de avións.", "eu": "Elsie MacGill ingeniari kanadarra jaio da, Kanadan Ingeniaritza Elektrikoan graduatu zen lehen emakumea eta hegazkin-diseinatzailea.", "oc": "Nèish Elsie MacGill, engenhaira canadenca, prumèra hemna graduada en Engenharia Electrica en Canadà e dessenhaira d'avions.", "en": "Elsie MacGill is born, a Canadian engineer, the first woman to graduate in Electrical Engineering in Canada and an aircraft designer." },
         "fuentes": [
           { "nombre": "Real Casa de la Moneda de Canadá: Elsie MacGill", "url": "https://www.mint.ca/en/discover/canadian-commemorative-circulation-program/2023/elsie-macgill" }
         ],
@@ -1257,7 +1257,7 @@
     "03-28": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1886, "pais": "España", "mujer": null, "tema": "educación", "region": "Europa",
-        "texto": { "es": "Nace en Madrid Gloria Giner de los Ríos, profesora vinculada a la Institución Libre de Enseñanza.", "ca": "Neix a Madrid Gloria Giner de los Ríos, professora vinculada a la Institución Libre de Enseñanza.", "en": "Gloria Giner de los Ríos is born in Madrid, a teacher linked to the Institución Libre de Enseñanza." },
+        "texto": { "es": "Nace en Madrid Gloria Giner de los Ríos, profesora vinculada a la Institución Libre de Enseñanza.", "ca": "Neix a Madrid Gloria Giner de los Ríos, professora vinculada a la Institución Libre de Enseñanza.", "va": "Naix a Madrid Gloria Giner de los Ríos, professora vinculada a la Institución Libre de Enseñanza.", "gl": "Nace en Madrid Gloria Giner de los Ríos, profesora vinculada á Institución Libre de Enseñanza.", "eu": "Gloria Giner de los Ríos irakaslea Madrilen jaio da; Institución Libre de Enseñanza erakundeari lotua egon zen.", "oc": "Nèish en Madrid Gloria Giner de los Ríos, professora vinculada ara Institución Libre de Enseñanza.", "en": "Gloria Giner de los Ríos is born in Madrid, a teacher linked to the Institución Libre de Enseñanza." },
         "fuentes": [
           { "nombre": "Wikipedia: Gloria Giner de los Ríos García", "url": "https://en.wikipedia.org/wiki/Gloria_Giner_de_los_R%C3%ADos_Garc%C3%ADa" },
           { "nombre": "Ruiz-Manjón, Cuadernos de Historia Contemporánea (UCM, 2007)", "url": "https://revistas.ucm.es/index.php/CHCO/article/view/CHCO0707220265A" }
@@ -1269,7 +1269,7 @@
     "03-29": [
       {
         "principal": true, "tipo": "premio", "anio": 1982, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte",
-        "texto": { "es": "Katharine Hepburn gana el Óscar a la mejor actriz por «En el estanque dorado»: su cuarto Óscar, el primero de una intérprete.", "ca": "Katharine Hepburn guanya l'Oscar a la millor actriu per «On Golden Pond»: el seu quart Oscar, el primer d'una intèrpret.", "en": "Katharine Hepburn wins the Oscar for Best Actress for «On Golden Pond»: her fourth Oscar, the first for any performer." },
+        "texto": { "es": "Katharine Hepburn gana el Óscar a la mejor actriz por «En el estanque dorado»: su cuarto Óscar, el primero de una intérprete.", "ca": "Katharine Hepburn guanya l'Oscar a la millor actriu per «On Golden Pond»: el seu quart Oscar, el primer d'una intèrpret.", "gl": "Katharine Hepburn gaña o Óscar á mellor actriz por «No estanque dourado»: o seu cuarto Óscar, o primeiro dunha intérprete.", "eu": "Katharine Hepburnek aktore onenaren Oscar saria irabazi du, «Urrezko urmaelean» filmagatik: bere laugarren Oscarra, antzezle batek lortu duen lehena.", "oc": "Katharine Hepburn ganhe er Òscar ara mielhor actritz per «En estanh daurat»: eth sòn quatau Òscar, eth prumèr d'ua interprèt.", "en": "Katharine Hepburn wins the Oscar for Best Actress for «On Golden Pond»: her fourth Oscar, the first for any performer." },
         "fuentes": [
           { "nombre": "Academia de Hollywood: ceremonia de los Óscar de 1982", "url": "https://www.oscars.org/oscars/ceremonies/1982" },
           { "nombre": "Academia de Hollywood: momentos memorables de 1982", "url": "https://www.oscars.org/oscars/ceremonies/1982/memorable-moments" }
@@ -1281,7 +1281,7 @@
     "03-30": [
       {
         "principal": true, "tipo": "hito", "anio": 2022, "pais": "España", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "91.553 personas ven en el Camp Nou el Barcelona–Real Madrid de la Champions femenina, entonces récord de asistencia en un partido de fútbol femenino.", "ca": "91.553 persones veuen al Camp Nou el Barcelona–Reial Madrid de la Champions femenina, aleshores rècord d'assistència en un partit de futbol femení.", "en": "91,553 people watch the Barcelona–Real Madrid Women's Champions League match at the Camp Nou, at the time an attendance record for a women's football match." },
+        "texto": { "es": "91.553 personas ven en el Camp Nou el Barcelona–Real Madrid de la Champions femenina, entonces récord de asistencia en un partido de fútbol femenino.", "ca": "91.553 persones veuen al Camp Nou el Barcelona–Reial Madrid de la Champions femenina, aleshores rècord d'assistència en un partit de futbol femení.", "gl": "91.553 persoas ven no Camp Nou o Barcelona–Real Madrid da Champions feminina, entón récord de asistencia nun partido de fútbol feminino.", "eu": "91.553 lagunek ikusi dute Camp Noun emakumeen Txapeldunen Ligako Barcelona–Real Madrid partida: orduan, emakumeen futbol-partida bateko ikusle-errekorra.", "oc": "91.553 persones veden en Camp Nou eth Barcelona–Real Madrid dera Champions femenina, alavetz recòrd d'assisténcia en un partit de fotbòl femenin.", "en": "91,553 people watch the Barcelona–Real Madrid Women's Champions League match at the Camp Nou, at the time an attendance record for a women's football match." },
         "fuentes": [
           { "nombre": "UEFA: Barcelona 5-2 Real Madrid, Champions League femenina", "url": "https://www.uefa.com/womenschampionsleague/news/0273-14ca7a6d177a-1c4b8d54f3eb-1000--barcelona-5-2-real-madrid-8-3-agg-holders-progress-with-sho/" },
           { "nombre": "FC Barcelona: récord mundial de asistencia con 91.553 personas", "url": "https://www.fcbarcelona.com/en/news/2555074/the-crowd-also-make-history-as-camp-nou-sees-a-world-record-attendance-of-91553" }
@@ -1293,7 +1293,7 @@
     "03-31": [
       {
         "principal": true, "tipo": "muerte", "anio": 2020, "pais": "Sudáfrica (nacida en Uganda)", "mujer": null, "tema": "ciencia y tecnología", "region": "África",
-        "texto": { "es": "Muere Gita Ramjee, científica que investigó la prevención del VIH en mujeres y dirigió ensayos clínicos en Sudáfrica.", "ca": "Mor Gita Ramjee, científica que va investigar la prevenció del VIH en dones i va dirigir assaigs clínics a Sud-àfrica.", "en": "Gita Ramjee dies, a scientist who researched HIV prevention in women and led clinical trials in South Africa." },
+        "texto": { "es": "Muere Gita Ramjee, científica que investigó la prevención del VIH en mujeres y dirigió ensayos clínicos en Sudáfrica.", "ca": "Mor Gita Ramjee, científica que va investigar la prevenció del VIH en dones i va dirigir assaigs clínics a Sud-àfrica.", "gl": "Morre Gita Ramjee, científica que investigou a prevención do VIH en mulleres e dirixiu ensaios clínicos en Suráfrica.", "eu": "Gita Ramjee zientzialaria hil da; emakumeen GIBaren prebentzioa ikertu zuen eta entsegu klinikoak zuzendu zituen Hegoafrikan.", "oc": "Morís Gita Ramjee, scientifica qu'investiguèc era prevencion deth VIH en hemnes e dirigic assagi clinics en Sudafrica.", "en": "Gita Ramjee dies, a scientist who researched HIV prevention in women and led clinical trials in South Africa." },
         "fuentes": [
           { "nombre": "The Lancet (obituario, PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7252176" },
           { "nombre": "EDCTP: fallece la profesora Gita Ramjee", "url": "https://www.edctp.org/news/professor-gita-ramjee-passed-away-on-31-march-2020/" }
@@ -1303,7 +1303,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1865, "pais": "India", "mujer": null, "tema": "salud", "region": "Asia",
-        "texto": { "es": "Nace Anandi Gopal Joshi, médica india, considerada la primera médica de su país; se graduó en 1886 en Pensilvania.", "ca": "Neix Anandi Gopal Joshi, metgessa índia, considerada la primera metgessa del seu país; es va graduar el 1886 a Pennsilvània.", "en": "Anandi Gopal Joshi is born, an Indian doctor, considered the first woman doctor in her country; she graduated in 1886 in Pennsylvania." },
+        "texto": { "es": "Nace Anandi Gopal Joshi, médica india, considerada la primera médica de su país; se graduó en 1886 en Pensilvania.", "ca": "Neix Anandi Gopal Joshi, metgessa índia, considerada la primera metgessa del seu país; es va graduar el 1886 a Pennsilvània.", "va": "Naix Anandi Gopal Joshi, metgessa índia, considerada la primera metgessa del seu país; es va graduar el 1886 a Pennsilvània.", "gl": "Nace Anandi Gopal Joshi, médica india, considerada a primeira médica do seu país; graduouse en 1886 en Pensilvania.", "eu": "Anandi Gopal Joshi mediku indiarra jaio da, bere herrialdeko lehen emakume medikutzat jotzen dena; 1886an graduatu zen Pennsylvanian.", "oc": "Nèish Anandi Gopal Joshi, mètgessa india, considerada era prumèra mètgessa deth sòn país; se graduèc en 1886 en Pennsilvania.", "en": "Anandi Gopal Joshi is born, an Indian doctor, considered the first woman doctor in her country; she graduated in 1886 in Pennsylvania." },
         "fuentes": [
           { "nombre": "Journal of Medical Biography (PMC): Anandi Gopal Joshi", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11566070" }
         ],
