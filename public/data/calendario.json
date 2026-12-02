@@ -2098,7 +2098,7 @@
     "06-01": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1937, "pais": "Australia", "mujer": null, "tema": "arte y literatura", "region": "Oceanía",
-        "texto": { "es": "Nace Colleen McCullough, neurofisióloga y novelista australiana. Con «El pájaro espino» (1977) pudo dedicarse a escribir.", "ca": "Neix Colleen McCullough, neurofisiòloga i novel·lista australiana. Amb «Els ocells coronats» (1977) va poder dedicar-se a escriure.", "en": "Colleen McCullough, an Australian neurophysiologist and novelist, is born. With \"The Thorn Birds\" (1977) she was able to devote herself to writing." },
+        "texto": { "es": "Nace Colleen McCullough, neurofisióloga y novelista australiana. Con «El pájaro espino» (1977) pudo dedicarse a escribir.", "ca": "Neix Colleen McCullough, neurofisiòloga i novel·lista australiana. Amb «Els ocells coronats» (1977) va poder dedicar-se a escriure.", "va": "Naix Colleen McCullough, neurofisiòloga i novel·lista australiana. Amb «Els ocells coronats» (1977) va poder dedicar-se a escriure.", "gl": "Nace Colleen McCullough, neurofisióloga e novelista australiana. Con «O paxaro espiño» (1977) puido dedicarse a escribir.", "eu": "Colleen McCullough neurofisiologo eta nobelagile australiarra jaio da. «Arantzako txoria» (1977) lanari esker idaztera dedikatu ahal izan zen.", "oc": "Nèish Colleen McCullough, neurofisiològa e novelista australiana. Damb «Er audèth espin» (1977) poguec dedicar-se a escríuer.", "en": "Colleen McCullough, an Australian neurophysiologist and novelist, is born. With \"The Thorn Birds\" (1977) she was able to devote herself to writing." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: McCullough, Colleen", "url": "https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/mccullough-colleen-1937" },
           { "nombre": "The Irish Times: Colleen McCullough", "url": "https://www.irishtimes.com/life-and-style/people/australian-novelist-whose-huge-success-saw-her-give-up-a-career-in-science-1.2085878" }
@@ -2110,7 +2110,7 @@
     "06-02": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1868, "pais": "Sierra Leona", "mujer": null, "tema": "educación", "region": "África",
-        "texto": { "es": "Nace Adelaide Casely-Hayford, educadora. En 1923 fundó en Freetown una escuela de formación profesional para niñas.", "ca": "Neix Adelaide Casely-Hayford, educadora. El 1923 va fundar a Freetown una escola de formació professional per a nenes.", "en": "Adelaide Casely-Hayford is born, an educator. In 1923 she founded a vocational training school for girls in Freetown." },
+        "texto": { "es": "Nace Adelaide Casely-Hayford, educadora. En 1923 fundó en Freetown una escuela de formación profesional para niñas.", "ca": "Neix Adelaide Casely-Hayford, educadora. El 1923 va fundar a Freetown una escola de formació professional per a nenes.", "va": "Naix Adelaide Casely-Hayford, educadora. El 1923 va fundar a Freetown una escola de formació professional per a nenes.", "gl": "Nace Adelaide Casely-Hayford, educadora. En 1923 fundou en Freetown unha escola de formación profesional para nenas.", "eu": "Adelaide Casely-Hayford hezitzailea jaio da. 1923an neskentzako lanbide-heziketako eskola bat sortu zuen Freetownen.", "oc": "Nèish Adelaide Casely-Hayford, educadora. En 1923 fondèc en Freetown ua escòla de formacion professionau entà mainades.", "en": "Adelaide Casely-Hayford is born, an educator. In 1923 she founded a vocational training school for girls in Freetown." },
         "fuentes": [
           { "nombre": "African American Registry: Adelaide Casely-Hayford", "url": "https://aaregistry.org/story/adelaide-casely-hayford-writer-born/" },
           { "nombre": "Universidad de Glasgow: Casely-Hayford", "url": "https://www.gla.ac.uk/research/az/slavery/news/internationalwomensday2021/headline_779319_en.html" }
@@ -2122,7 +2122,7 @@
     "06-03": [
       {
         "principal": true, "tipo": "hito", "anio": 2015, "pais": "Argentina", "mujer": null, "tema": "violencia y justicia", "region": "América Latina", "ancla": true, "precision": "dia",
-        "texto": { "es": "Miles de personas se manifiestan en Buenos Aires y otras ciudades en la primera marcha Ni Una Menos, contra la violencia hacia las mujeres.", "ca": "Milers de persones es manifesten a Buenos Aires i altres ciutats en la primera marxa Ni Una Menos, contra la violència envers les dones.", "en": "Thousands of people demonstrate in Buenos Aires and other cities in the first Ni Una Menos march, against violence towards women." },
+        "texto": { "es": "Miles de personas se manifiestan en Buenos Aires y otras ciudades en la primera marcha Ni Una Menos, contra la violencia hacia las mujeres.", "ca": "Milers de persones es manifesten a Buenos Aires i altres ciutats en la primera marxa Ni Una Menos, contra la violència envers les dones.", "gl": "Miles de persoas maniféstanse en Buenos Aires e outras cidades na primeira marcha Ni Una Menos, contra a violencia cara ás mulleres.", "eu": "Milaka lagunek manifestazioa egin dute Buenos Airesen eta beste hiri batzuetan, emakumeen aurkako indarkeriaren kontrako lehen Ni Una Menos martxan.", "oc": "Milèrs de persones se manifèsten en Buenos Aires e d'autes ciutats ena prumèra marcha Ni Una Menos, contra era violéncia entàs hemnes.", "en": "Thousands of people demonstrate in Buenos Aires and other cities in the first Ni Una Menos march, against violence towards women." },
         "fuentes": [
           { "nombre": "Universidad de Buenos Aires, Facultad de Derecho: 3 de junio, Ni Una Menos", "url": "https://www.derecho.uba.ar/noticias/2023/3-de-junio-ni-una-menos-vivas-nos-queremos" },
           { "nombre": "Latin American Research Review (Cambridge): Ni Una Menos", "url": "https://www.cambridge.org/core/product/identifier/S1542427822000062/type/journal_article" }
@@ -2134,7 +2134,7 @@
     "06-04": [
       {
         "principal": true, "tipo": "hito", "anio": 1913, "pais": "Reino Unido", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Emily Wilding Davison, sufragista británica, resulta herida en el Derby de Epsom y fallece días después; el sentido de su acción es debatido.", "ca": "Emily Wilding Davison, sufragista britànica, resulta ferida al Derby d'Epsom i mor dies després; el sentit de la seva acció és debatut.", "en": "Emily Wilding Davison, a British suffragette, is injured at the Epsom Derby and dies days later; the meaning of her action is debated." },
+        "texto": { "es": "Emily Wilding Davison, sufragista británica, resulta herida en el Derby de Epsom y fallece días después; el sentido de su acción es debatido.", "ca": "Emily Wilding Davison, sufragista britànica, resulta ferida al Derby d'Epsom i mor dies després; el sentit de la seva acció és debatut.", "va": "Emily Wilding Davison, sufragista britànica, resulta ferida al Derby d'Epsom i mor dies després; el sentit de la seua acció és debatut.", "gl": "Emily Wilding Davison, sufraxista británica, resulta ferida no Derby de Epsom e falece días despois; o sentido da súa acción é debatido.", "eu": "Emily Wilding Davison sufragista britainiarra zauritu egin da Epsomeko Derbyn, eta egun batzuk geroago hil da; haren ekintzaren esanahia eztabaidatua da.", "oc": "Emily Wilding Davison, sufragista britanica, resulte herida en Derby d'Epsom e morís dies dempús; eth sens dera sua accion ei debatut.", "en": "Emily Wilding Davison, a British suffragette, is injured at the Epsom Derby and dies days later; the meaning of her action is debated." },
         "fuentes": [
           { "nombre": "Museo de Londres: ¿quién fue la sufragista Emily Davison?", "url": "https://londonmuseum.org.uk/collections/london-stories/who-was-suffragette-emily-davison" },
           { "nombre": "Co-Curate (Universidad de Newcastle): Emily Davison", "url": "https://co-curate.ncl.ac.uk/emily-davison/" }
@@ -2146,7 +2146,7 @@
     "06-05": [
       {
         "principal": true, "tipo": "hito", "anio": 1977, "pais": "Kenia", "mujer": null, "tema": "medio ambiente y derechos", "region": "África",
-        "texto": { "es": "Wangari Maathai y el Consejo Nacional de Mujeres de Kenia plantan siete árboles en Nairobi: nace el Movimiento Cinturón Verde.", "ca": "Wangari Maathai i el Consell Nacional de Dones de Kenya planten set arbres a Nairobi: neix el Moviment Cinturó Verd.", "en": "Wangari Maathai and the National Council of Women of Kenya plant seven trees in Nairobi: the Green Belt Movement is born." },
+        "texto": { "es": "Wangari Maathai y el Consejo Nacional de Mujeres de Kenia plantan siete árboles en Nairobi: nace el Movimiento Cinturón Verde.", "ca": "Wangari Maathai i el Consell Nacional de Dones de Kenya planten set arbres a Nairobi: neix el Moviment Cinturó Verd.", "gl": "Wangari Maathai e o Consello Nacional de Mulleres de Kenya plantan sete árbores en Nairobi: nace o Movemento Cinto Verde.", "eu": "Wangari Maathaik eta Kenyako Emakumeen Kontseilu Nazionalak zazpi zuhaitz landatu dituzte Nairobin: Gerriko Berdea mugimendua sortu da.", "oc": "Wangari Maathai e eth Conselh Nacionau de Hemnes de Kenia planten sèt arbes en Nairobi: nèish eth Movement Cintura Verda.", "en": "Wangari Maathai and the National Council of Women of Kenya plant seven trees in Nairobi: the Green Belt Movement is born." },
         "fuentes": [
           { "nombre": "African Feminist Forum: Wangari Muta Maathai", "url": "http://www.africanfeministforum.com/wangari-muta-maathai-kenya/" },
           { "nombre": "Goldman Prize: Green Belt Movement", "url": "https://www.goldmanprize.org/blog/green-belt-movement-wangari-maathai/" }
@@ -2158,7 +2158,7 @@
     "06-06": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1841, "pais": "Polonia", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Eliza Orzeszkowa, escritora polaca que defendió la educación de las mujeres.", "ca": "Neix Eliza Orzeszkowa, escriptora polonesa que va defensar l'educació de les dones.", "en": "Eliza Orzeszkowa is born, a Polish writer who championed women's education." },
+        "texto": { "es": "Nace Eliza Orzeszkowa, escritora polaca que defendió la educación de las mujeres.", "ca": "Neix Eliza Orzeszkowa, escriptora polonesa que va defensar l'educació de les dones.", "va": "Naix Eliza Orzeszkowa, escriptora polonesa que va defensar l'educació de les dones.", "gl": "Nace Eliza Orzeszkowa, escritora polaca que defendeu a educación das mulleres.", "eu": "Eliza Orzeszkowa idazle poloniarra jaio da; emakumeen hezkuntza defendatu zuen.", "oc": "Nèish Eliza Orzeszkowa, escrivana polonesa que defenec era educacion des hemnes.", "en": "Eliza Orzeszkowa is born, a Polish writer who championed women's education." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Orzeszkowa, Eliza", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/orzeszkowa-eliza-1841-1910" }
         ],
@@ -2169,7 +2169,7 @@
     "06-07": [
       {
         "principal": true, "tipo": "hito", "anio": 421, "pais": "Imperio bizantino", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Eudocia, poeta, se casa con el emperador Teodosio II en Constantinopla. Se conservan fragmentos de su poesía.", "ca": "Eudòcia, poeta, es casa amb l'emperador Teodosi II a Constantinoble. Es conserven fragments de la seva poesia.", "en": "Eudocia, a poet, marries Emperor Theodosius II in Constantinople. Fragments of her poetry survive." },
+        "texto": { "es": "Eudocia, poeta, se casa con el emperador Teodosio II en Constantinopla. Se conservan fragmentos de su poesía.", "ca": "Eudòcia, poeta, es casa amb l'emperador Teodosi II a Constantinoble. Es conserven fragments de la seva poesia.", "va": "Eudòcia, poeta, es casa amb l'emperador Teodosi II a Constantinoble. Es conserven fragments de la seua poesia.", "gl": "Eudocia, poeta, casa co emperador Teodosio II en Constantinopla. Consérvanse fragmentos da súa poesía.", "eu": "Eudokia poeta Teodosio II.a enperadorearekin ezkondu da Konstantinopolan. Haren poesiaren zatiak gordetzen dira.", "oc": "Eudòcia, poètessa, se maride damb er emperaire Teodòsi II en Constantinòble. Se conserven fragments dera sua poesia.", "en": "Eudocia, a poet, marries Emperor Theodosius II in Constantinople. Fragments of her poetry survive." },
         "fuentes": [
           { "nombre": "New Advent (Catholic Encyclopedia): Eudocia", "url": "https://www.newadvent.org/cathen/05597a.htm" },
           { "nombre": "Encyclopedia.com: Eudocia", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/eudocia-c-400-460" }
@@ -2181,7 +2181,7 @@
     "06-08": [
       {
         "principal": false, "tipo": "muerte", "anio": 1913, "pais": "Reino Unido", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Muere Emily Wilding Davison, sufragista británica, días después del Derby de Epsom; el 14 de junio se celebra su funeral en Londres.", "ca": "Mor Emily Wilding Davison, sufragista britànica, dies després del Derby d'Epsom; el 14 de juny se celebra el seu funeral a Londres.", "en": "Emily Wilding Davison, a British suffragette, dies days after the Epsom Derby; her funeral is held in London on 14 June." },
+        "texto": { "es": "Muere Emily Wilding Davison, sufragista británica, días después del Derby de Epsom; el 14 de junio se celebra su funeral en Londres.", "ca": "Mor Emily Wilding Davison, sufragista britànica, dies després del Derby d'Epsom; el 14 de juny se celebra el seu funeral a Londres.", "gl": "Morre Emily Wilding Davison, sufraxista británica, días despois do Derby de Epsom; o 14 de xuño celébrase o seu funeral en Londres.", "eu": "Emily Wilding Davison sufragista britainiarra hil da, Epsomeko Derbyaren handik egun batzuetara; ekainaren 14an egin dute haren hileta Londresen.", "oc": "Morís Emily Wilding Davison, sufragista britanica, dies dempús deth Derby d'Epsom; eth 14 de junh se celèbre eth sòn funerau en Londres.", "en": "Emily Wilding Davison, a British suffragette, dies days after the Epsom Derby; her funeral is held in London on 14 June." },
         "fuentes": [
           { "nombre": "Museo de Londres: ¿quién fue la sufragista Emily Davison?", "url": "https://londonmuseum.org.uk/collections/london-stories/who-was-suffragette-emily-davison" },
           { "nombre": "Museo de Londres: funeral de Emily Wilding Davison", "url": "https://londonmuseum.org.uk/collections/v/object-294307/funeral-of-emily-wilding-davison" }
@@ -2193,7 +2193,7 @@
     "06-10": [
       {
         "principal": true, "tipo": "hito", "anio": 1692, "pais": "EE. UU. (colonia de Massachusetts)", "mujer": null, "tema": "justicia y violencia", "region": "América del Norte",
-        "texto": { "es": "Es ahorcada en Salem Bridget Bishop, la primera condenada en los juicios por brujería de 1692.", "ca": "És penjada a Salem Bridget Bishop, la primera condemnada en els judicis per bruixeria de 1692.", "en": "Bridget Bishop is hanged in Salem, the first person condemned in the witchcraft trials of 1692." },
+        "texto": { "es": "Es ahorcada en Salem Bridget Bishop, la primera condenada en los juicios por brujería de 1692.", "ca": "És penjada a Salem Bridget Bishop, la primera condemnada en els judicis per bruixeria de 1692.", "gl": "É aforcada en Salem Bridget Bishop, a primeira condenada nos xuízos por bruxería de 1692.", "eu": "Bridget Bishop urkatu dute Salemen, 1692ko sorginkeria-epaiketetan kondenatu zuten lehena.", "oc": "Ei penjada en Salem Bridget Bishop, era prumèra condemnada enes judicis per bruisheria de 1692.", "en": "Bridget Bishop is hanged in Salem, the first person condemned in the witchcraft trials of 1692." },
         "fuentes": [
           { "nombre": "Salem Witch Trials Documentary Archive (Univ. de Virginia): Bridget Bishop", "url": "https://salem.lib.virginia.edu/people/bishop.html" },
           { "nombre": "Oxford University Press (blog): Bridget Bishop, primera víctima de Salem", "url": "https://blog.oup.com/2015/06/bridget-bishop-first-victim-salem-witch-trials/" }
@@ -2205,7 +2205,7 @@
     "06-11": [
       {
         "principal": true, "tipo": "hito", "anio": 2013, "pais": "China", "mujer": null, "tema": "ciencia y exploración", "region": "Asia", "viva": true,
-        "texto": { "es": "Wang Yaping despega en la Shenzhou-10 y es la segunda mujer china en viajar al espacio.", "ca": "Wang Yaping s'enlaira a la Shenzhou-10 i és la segona dona xinesa a viatjar a l'espai.", "en": "Wang Yaping lifts off aboard Shenzhou-10 and becomes the second Chinese woman to travel to space." },
+        "texto": { "es": "Wang Yaping despega en la Shenzhou-10 y es la segunda mujer china en viajar al espacio.", "ca": "Wang Yaping s'enlaira a la Shenzhou-10 i és la segona dona xinesa a viatjar a l'espai.", "gl": "Wang Yaping despega na Shenzhou-10 e é a segunda muller chinesa en viaxar ao espazo.", "eu": "Wang Yaping Shenzhou-10 ontzian aireratu da: espaziora bidaiatu duen bigarren emakume txinatarra da.", "oc": "Wang Yaping s'enlaire ena Shenzhou-10 e ei era dusau hemna chinesa a viatjar en espaci.", "en": "Wang Yaping lifts off aboard Shenzhou-10 and becomes the second Chinese woman to travel to space." },
         "fuentes": [
           { "nombre": "Space.com: Shenzhou-10", "url": "https://www.space.com/21644-china-astronauts-science-lesson-shenzhou10.html" },
           { "nombre": "NBC News: Shenzhou-10", "url": "https://www.nbcnews.com/news/amp/wbna52264928" }
@@ -2217,7 +2217,7 @@
     "06-12": [
       {
         "principal": true, "tipo": "derecho", "anio": 1902, "pais": "Australia", "mujer": null, "tema": "voto y derechos políticos", "region": "Oceanía", "ancla": true, "precision": "dia",
-        "texto": { "es": "La ley federal australiana da a las mujeres el voto y el derecho a presentarse al Parlamento, pero excluye a buena parte de la población aborigen y de otros orígenes.", "ca": "La llei federal australiana dona a les dones el vot i el dret a presentar-se al Parlament, però exclou bona part de la població aborigen i d'altres orígens.", "en": "Australian federal law gives women the vote and the right to stand for Parliament, but excludes a large part of the Aboriginal population and of other backgrounds." },
+        "texto": { "es": "La ley federal australiana da a las mujeres el voto y el derecho a presentarse al Parlamento, pero excluye a buena parte de la población aborigen y de otros orígenes.", "ca": "La llei federal australiana dona a les dones el vot i el dret a presentar-se al Parlament, però exclou bona part de la població aborigen i d'altres orígens.", "gl": "A lei federal australiana dá ás mulleres o voto e o dereito a presentarse ao Parlamento, pero exclúe a boa parte da poboación aborixe e doutras orixes.", "eu": "Australiako lege federalak botoa emateko eta Parlamenturako aurkezteko eskubidea eman die emakumeei, baina biztanleria aborigenaren eta beste jatorri batzuetakoen zati handi bat kanpoan utzi du.", "oc": "Era lei federau australiana balhe as hemnes eth vòt e eth dret a presentar-se entath Parlament, mès excluís ua bona part dera poblacion aborigèn e d'auti origèns.", "en": "Australian federal law gives women the vote and the right to stand for Parliament, but excludes a large part of the Aboriginal population and of other backgrounds." },
         "fuentes": [
           { "nombre": "Parlamento de Australia: Commonwealth Franchise Act 1902", "url": "https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/events/commonwealth-franchise-act-1902" },
           { "nombre": "Museo de la Democracia Australiana: el derecho al voto", "url": "https://explore.moadoph.gov.au/timelines/the-right-to-vote.html" }
@@ -2229,7 +2229,7 @@
     "06-13": [
       {
         "principal": true, "tipo": "hito", "anio": 2015, "pais": "España", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Ada Colau es investida alcaldesa de Barcelona, el primer caso de una mujer en ese cargo.", "ca": "Ada Colau és investida alcaldessa de Barcelona, el primer cas d'una dona en aquest càrrec.", "en": "Ada Colau is sworn in as mayor of Barcelona, the first woman in that post." },
+        "texto": { "es": "Ada Colau es investida alcaldesa de Barcelona, el primer caso de una mujer en ese cargo.", "ca": "Ada Colau és investida alcaldessa de Barcelona, el primer cas d'una dona en aquest càrrec.", "va": "Ada Colau és investida alcaldessa de Barcelona, el primer cas d'una dona en este càrrec.", "gl": "Ada Colau é investida alcaldesa de Barcelona, o primeiro caso dunha muller nese cargo.", "eu": "Ada Colau Bartzelonako alkate izendatu dute: kargu horretan dagoen lehen emakumea da.", "oc": "Ada Colau ei investida alcaldessa de Barcelona, eth prumèr cas d'ua hemna en aguest cargue.", "en": "Ada Colau is sworn in as mayor of Barcelona, the first woman in that post." },
         "fuentes": [
           { "nombre": "Ayuntamiento de Barcelona: investidura de Ada Colau", "url": "https://ajuntament.barcelona.cat/premsa/2015/06/13/ada-colau-som-aqui-per-manar-obeint-la-ciutadania-com-hauria-dhaver-estat-sempre/" },
           { "nombre": "Betevé: resultados municipales 2015", "url": "https://beteve.cat/politica/resultats-eleccions-municipals-2015-barcelona/" }
@@ -2241,7 +2241,7 @@
     "06-15": [
       {
         "principal": true, "tipo": "derecho", "anio": 2000, "pais": "Internacional (OIT)", "mujer": null, "tema": "trabajo y economía", "region": "Mundial",
-        "texto": { "es": "La OIT adopta en Ginebra el Convenio 183 sobre la protección de la maternidad.", "ca": "L'OIT adopta a Ginebra el Conveni 183 sobre la protecció de la maternitat.", "en": "The ILO adopts Convention 183 on maternity protection in Geneva." },
+        "texto": { "es": "La OIT adopta en Ginebra el Convenio 183 sobre la protección de la maternidad.", "ca": "L'OIT adopta a Ginebra el Conveni 183 sobre la protecció de la maternitat.", "gl": "A OIT adopta en Xenebra o Convenio 183 sobre a protección da maternidade.", "eu": "LANEk amatasunaren babesari buruzko 183. Hitzarmena onartu du Genevan.", "oc": "Era OIT adòpte en Genèva eth Conveni 183 sus era proteccion dera mairetat.", "en": "The ILO adopts Convention 183 on maternity protection in Geneva." },
         "fuentes": [
           { "nombre": "Tratados de los Países Bajos: Convenio 183", "url": "https://wetten.overheid.nl/BWBV0003153/2010-01-15/0/Verdrag_1" },
           { "nombre": "OIT: 88.ª Conferencia Internacional del Trabajo", "url": "https://webapps.ilo.org/public/english/standards/relm/ilc/ilc88/rep-iv2b.htm" }
@@ -2253,7 +2253,7 @@
     "06-16": [
       {
         "principal": true, "tipo": "hito", "anio": 1963, "pais": "Unión Soviética", "mujer": null, "tema": "ciencia y exploración", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Valentina Tereshkova despega en la nave Vostok 6 y se convierte en la primera mujer en viajar al espacio.", "ca": "Valentina Tereshkova s'enlaira a la nau Vostok 6 i es converteix en la primera dona a viatjar a l'espai.", "en": "Valentina Tereshkova lifts off aboard Vostok 6 and becomes the first woman to travel to space." },
+        "texto": { "es": "Valentina Tereshkova despega en la nave Vostok 6 y se convierte en la primera mujer en viajar al espacio.", "ca": "Valentina Tereshkova s'enlaira a la nau Vostok 6 i es converteix en la primera dona a viatjar a l'espai.", "gl": "Valentina Tereshkova despega na nave Vostok 6 e convértese na primeira muller en viaxar ao espazo.", "eu": "Valentina Tereshkova Vostok 6 ontzian aireratu da eta espaziora bidaiatu duen lehen emakumea bihurtu da.", "oc": "Valentina Tereshkova s'enlaire ena nau Vostok 6 e se convertís ena prumèra hemna a viatjar en espaci.", "en": "Valentina Tereshkova lifts off aboard Vostok 6 and becomes the first woman to travel to space." },
         "fuentes": [
           { "nombre": "NASA: Valentina Tereshkova", "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html" },
           { "nombre": "ESA: la primera mujer en el espacio", "url": "https://www.esa.int/About_Us/50_years_of_ESA/50_years_of_humans_in_space/First_woman_in_space_Valentina" }
@@ -2265,7 +2265,7 @@
     "06-17": [
       {
         "principal": true, "tipo": "hito", "anio": 1733, "pais": "Colombia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América Latina",
-        "texto": { "es": "Se funda la parroquia que dio origen a Cúcuta, sobre tierras donadas por Juana Rangel de Cuéllar.", "ca": "Es funda la parròquia que va donar origen a Cúcuta, sobre terres donades per Juana Rangel de Cuéllar.", "en": "The parish that gave rise to Cúcuta is founded, on land donated by Juana Rangel de Cuéllar." },
+        "texto": { "es": "Se funda la parroquia que dio origen a Cúcuta, sobre tierras donadas por Juana Rangel de Cuéllar.", "ca": "Es funda la parròquia que va donar origen a Cúcuta, sobre terres donades per Juana Rangel de Cuéllar.", "gl": "Fúndase a parroquia que deu orixe a Cúcuta, sobre terras doadas por Juana Rangel de Cuéllar.", "eu": "Cúcuta hiriaren jatorria izan zen parrokia sortu da, Juana Rangel de Cuéllarrek emandako lurretan.", "oc": "Se fonde era parròquia que dèc origina a Cúcuta, sus tèrres dades per Juana Rangel de Cuéllar.", "en": "The parish that gave rise to Cúcuta is founded, on land donated by Juana Rangel de Cuéllar." },
         "fuentes": [
           { "nombre": "Wikipedia: Juana Rangel de Cuéllar", "url": "https://en.wikipedia.org/wiki/Juana_Rangel_de_Cu%C3%A9llar" }
         ],
@@ -2274,7 +2274,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1945, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Nace en Barcelona Rosa María Calaf, periodista y corresponsal de TVE.", "ca": "Neix a Barcelona Rosa María Calaf, periodista i corresponsal de TVE.", "en": "Rosa María Calaf is born in Barcelona, a journalist and foreign correspondent for TVE." },
+        "texto": { "es": "Nace en Barcelona Rosa María Calaf, periodista y corresponsal de TVE.", "ca": "Neix a Barcelona Rosa María Calaf, periodista i corresponsal de TVE.", "va": "Naix a Barcelona Rosa María Calaf, periodista i corresponsal de TVE.", "gl": "Nace en Barcelona Rosa María Calaf, xornalista e correspondente de TVE.", "eu": "Rosa María Calaf kazetari eta TVEko berriemailea Bartzelonan jaio da.", "oc": "Nèish en Barcelona Rosa María Calaf, jornalista e corresponsau de TVE.", "en": "Rosa María Calaf is born in Barcelona, a journalist and foreign correspondent for TVE." },
         "fuentes": [
           { "nombre": "Wikipedia: Rosa María Calaf", "url": "https://es.wikipedia.org/wiki/Rosa_María_Calaf" },
           { "nombre": "Ajuntament de Barcelona: Rosa Maria Calaf i Solé", "url": "https://ajuntament.barcelona.cat/dones/ca/rosa-maria-calaf-sole" }
@@ -2286,7 +2286,7 @@
     "06-18": [
       {
         "principal": true, "tipo": "hito", "anio": 1983, "pais": "EE. UU.", "mujer": null, "tema": "ciencia y exploración", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "Sally Ride viaja a bordo del Challenger (misión STS-7) y es la primera mujer estadounidense en el espacio, según la NASA.", "ca": "Sally Ride viatja a bord del Challenger (missió STS-7) i és la primera dona estatunidenca a l'espai, segons la NASA.", "en": "Sally Ride flies aboard Challenger (mission STS-7) and is the first American woman in space, according to NASA." },
+        "texto": { "es": "Sally Ride viaja a bordo del Challenger (misión STS-7) y es la primera mujer estadounidense en el espacio, según la NASA.", "ca": "Sally Ride viatja a bord del Challenger (missió STS-7) i és la primera dona estatunidenca a l'espai, segons la NASA.", "gl": "Sally Ride viaxa a bordo do Challenger (misión STS-7) e é a primeira muller estadounidense no espazo, segundo a NASA.", "eu": "Sally Ride Challenger ontzian (STS-7 misioa) bidaiatu du: NASAren arabera, espazioan izan den lehen emakume estatubatuarra da.", "oc": "Sally Ride viatge a bòrd deth Challenger (mission STS-7) e ei era prumèra hemna estatunidenca en espaci, segontes era NASA.", "en": "Sally Ride flies aboard Challenger (mission STS-7) and is the first American woman in space, according to NASA." },
         "fuentes": [
           { "nombre": "NASA: Sally Ride, primera mujer estadounidense en el espacio", "url": "https://www.nasa.gov/feature/sally-ride-first-american-woman-in-space" },
           { "nombre": "Smithsonian National Air and Space Museum: Sally Ride", "url": "https://airandspace.si.edu/explore/stories/sally-ride" }
@@ -2298,7 +2298,7 @@
     "06-19": [
       {
         "principal": true, "tipo": "hito", "anio": 1975, "pais": "México", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América Latina", "ancla": true, "precision": "dia",
-        "texto": { "es": "Comienza en Ciudad de México la primera conferencia mundial de la ONU sobre la condición de la mujer, que dura hasta el 2 de julio.", "ca": "Comença a Ciutat de Mèxic la primera conferència mundial de l'ONU sobre la condició de la dona, que dura fins al 2 de juliol.", "en": "The first UN world conference on the status of women begins in Mexico City, lasting until 2 July." },
+        "texto": { "es": "Comienza en Ciudad de México la primera conferencia mundial de la ONU sobre la condición de la mujer, que dura hasta el 2 de julio.", "ca": "Comença a Ciutat de Mèxic la primera conferència mundial de l'ONU sobre la condició de la dona, que dura fins al 2 de juliol.", "gl": "Comeza en Cidade de México a primeira conferencia mundial da ONU sobre a condición da muller, que dura ata o 2 de xullo.", "eu": "Emakumearen egoerari buruzko NBEren lehen mundu-konferentzia hasi da Mexiko Hirian; uztailaren 2ra arte iraungo du.", "oc": "Comence en Ciutat de Mexic era prumèra conferéncia mondiau dera ONU sus era condicion dera hemna, que dure enquiath 2 de junhsèga.", "en": "The first UN world conference on the status of women begins in Mexico City, lasting until 2 July." },
         "fuentes": [
           { "nombre": "ONU: Conferencia Mundial de Ciudad de México, 1975", "url": "https://www.un.org/en/conferences/women/mexico-city1975" },
           { "nombre": "ONU Mujeres: conferencias mundiales sobre las mujeres", "url": "https://www.unwomen.org/en/how-we-work/intergovernmental-support/world-conferences-on-women" }
@@ -2310,7 +2310,7 @@
     "06-20": [
       {
         "principal": true, "tipo": "muerte", "anio": 1933, "pais": "Alemania", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa",
-        "texto": { "es": "Muere cerca de Moscú Clara Zetkin, política alemana que en 1910 propuso crear un Día Internacional de la Mujer.", "ca": "Mor a prop de Moscou Clara Zetkin, política alemanya que el 1910 va proposar crear un Dia Internacional de la Dona.", "en": "Clara Zetkin, the German politician who in 1910 proposed creating an International Women's Day, dies near Moscow." },
+        "texto": { "es": "Muere cerca de Moscú Clara Zetkin, política alemana que en 1910 propuso crear un Día Internacional de la Mujer.", "ca": "Mor a prop de Moscou Clara Zetkin, política alemanya que el 1910 va proposar crear un Dia Internacional de la Dona.", "gl": "Morre preto de Moscova Clara Zetkin, política alemá que en 1910 propuxo crear un Día Internacional da Muller.", "eu": "Clara Zetkin politikari alemaniarra Mosku inguruan hil da; 1910ean Emakumeen Nazioarteko Egun bat sortzea proposatu zuen.", "oc": "Morís apròp de Moscòu Clara Zetkin, politica alemanda qu'en 1910 prepausèc crear un Dia Internacionau dera Hemna.", "en": "Clara Zetkin, the German politician who in 1910 proposed creating an International Women's Day, dies near Moscow." },
         "fuentes": [
           { "nombre": "Museo Histórico Alemán (LeMO): Clara Zetkin", "url": "https://www.dhm.de/lemo/biografie/clara-zetkin.html" },
           { "nombre": "Agencia Federal de Educación Cívica (bpb): Clara Zetkin", "url": "https://www.bpb.de/gesellschaft/gender/frauenbewegung/35316/clara-zetkin" }
@@ -2320,7 +2320,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1914, "pais": "Turquía", "mujer": null, "tema": "ciencia", "region": "Asia",
-        "texto": { "es": "Nace Muazzez İlmiye Çığ, sumeróloga turca. Estudió tablillas cuneiformes del museo de Estambul.", "ca": "Neix Muazzez İlmiye Çığ, sumeròloga turca. Va estudiar tauletes cuneïformes del museu d'Istanbul.", "en": "Muazzez İlmiye Çığ is born, a Turkish Sumerologist. She studied cuneiform tablets at the Istanbul museum." },
+        "texto": { "es": "Nace Muazzez İlmiye Çığ, sumeróloga turca. Estudió tablillas cuneiformes del museo de Estambul.", "ca": "Neix Muazzez İlmiye Çığ, sumeròloga turca. Va estudiar tauletes cuneïformes del museu d'Istanbul.", "va": "Naix Muazzez İlmiye Çığ, sumeròloga turca. Va estudiar tauletes cuneïformes del museu d'Istanbul.", "gl": "Nace Muazzez İlmiye Çığ, sumerióloga turca. Estudou taboíñas cuneiformes do museo de Istanbul.", "eu": "Muazzez İlmiye Çığ sumeriologo turkiarra jaio da. Istanbulgo museoko ohol kuneiformeak ikertu zituen.", "oc": "Nèish Muazzez İlmiye Çığ, sumeriològa turca. Estudièc tauletes cuneïformes deth musèu d'Istanbul.", "en": "Muazzez İlmiye Çığ is born, a Turkish Sumerologist. She studied cuneiform tablets at the Istanbul museum." },
         "fuentes": [
           { "nombre": "Biyografya: Muazzez İlmiye Çığ", "url": "https://www.biyografya.com/biyografi/16493" },
           { "nombre": "Wikipedia: Muazzez İlmiye Çığ", "url": "https://en.wikipedia.org/wiki/Muazzez_%C4%B0lmiye_%C3%87%C4%B1%C4%9F" }
@@ -2332,7 +2332,7 @@
     "06-21": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1947, "pais": "Irán", "mujer": null, "tema": "justicia y derechos humanos", "region": "Asia", "viva": true,
-        "texto": { "es": "Nace Shirin Ebadi, abogada iraní. En 2003 recibió el Premio Nobel de la Paz.", "ca": "Neix Shirin Ebadi, advocada iraniana. El 2003 va rebre el Premi Nobel de la Pau.", "en": "Shirin Ebadi is born, an Iranian lawyer. In 2003 she received the Nobel Peace Prize." },
+        "texto": { "es": "Nace Shirin Ebadi, abogada iraní. En 2003 recibió el Premio Nobel de la Paz.", "ca": "Neix Shirin Ebadi, advocada iraniana. El 2003 va rebre el Premi Nobel de la Pau.", "va": "Naix Shirin Ebadi, advocada iraniana. El 2003 va rebre el Premi Nobel de la Pau.", "gl": "Nace Shirin Ebadi, avogada iraniana. En 2003 recibiu o Premio Nobel da Paz.", "eu": "Shirin Ebadi abokatu irandarra jaio da. 2003an Bakearen Nobel saria jaso zuen.", "oc": "Nèish Shirin Ebadi, avocada iraniana. En 2003 recebec eth Prèmi Nobel dera Patz.", "en": "Shirin Ebadi is born, an Iranian lawyer. In 2003 she received the Nobel Peace Prize." },
         "fuentes": [
           { "nombre": "Wikipedia: Shirin Ebadi", "url": "https://en.wikipedia.org/wiki/Shirin_Ebadi" },
           { "nombre": "Encyclopaedia Universalis: Shirin Ebadi", "url": "https://www.universalis.fr/encyclopedie/shirin-ebadi/" }
@@ -2342,7 +2342,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1981, "pais": "Latinoamérica", "mujer": null, "tema": "educación", "region": "América Latina",
-        "texto": { "es": "Se celebra el Día Internacional de la Educación No Sexista, impulsado por la Red de Educación Popular entre Mujeres de Latinoamérica y el Caribe (REPEM).", "ca": "Se celebra el Dia Internacional de l'Educació No Sexista, impulsat per la Xarxa d'Educació Popular entre Dones de l'Amèrica Llatina i el Carib (REPEM).", "en": "The International Day of Non-Sexist Education is held, promoted by the Network of Popular Education among Women of Latin America and the Caribbean (REPEM)." },
+        "texto": { "es": "Se celebra el Día Internacional de la Educación No Sexista, impulsado por la Red de Educación Popular entre Mujeres de Latinoamérica y el Caribe (REPEM).", "ca": "Se celebra el Dia Internacional de l'Educació No Sexista, impulsat per la Xarxa d'Educació Popular entre Dones de l'Amèrica Llatina i el Carib (REPEM).", "gl": "Celébrase o Día Internacional da Educación Non Sexista, impulsado pola Rede de Educación Popular entre Mulleres de Latinoamérica e o Caribe (REPEM).", "eu": "Hezkuntza Ez-sexistaren Nazioarteko Eguna ospatu da, Latinoamerikako eta Karibeko Emakumeen arteko Herri Hezkuntzako Sareak (REPEM) sustatua.", "oc": "Se celèbre eth Dia Internacionau dera Educacion Non Sexista, impulsat per Hilat d'Educacion Populara entre Hemnes de Latinoamerica e eth Carib (REPEM).", "en": "The International Day of Non-Sexist Education is held, promoted by the Network of Popular Education among Women of Latin America and the Caribbean (REPEM)." },
         "fuentes": [
           { "nombre": "Gobierno de Argentina: Día Internacional por la Educación No Sexista", "url": "https://www.argentina.gob.ar/noticias/21-de-junio-dia-internacional-por-la-educacion-no-sexista" },
           { "nombre": "diainternacionalde.com: Educación No Sexista", "url": "https://www.diainternacionalde.com/ficha/dia-internacional-educacion-no-sexista" }
@@ -2354,7 +2354,7 @@
     "06-22": [
       {
         "principal": true, "tipo": "hito", "anio": 2022, "pais": "Chile", "mujer": null, "tema": "educación", "region": "América Latina", "viva": true,
-        "texto": { "es": "Rosa Devés asume como rectora de la Universidad de Chile, la primera mujer en el cargo.", "ca": "Rosa Devés assumeix el càrrec de rectora de la Universitat de Xile, la primera dona en el càrrec.", "en": "Rosa Devés takes office as rector of the University of Chile, the first woman in the post." },
+        "texto": { "es": "Rosa Devés asume como rectora de la Universidad de Chile, la primera mujer en el cargo.", "ca": "Rosa Devés assumeix el càrrec de rectora de la Universitat de Xile, la primera dona en el càrrec.", "gl": "Rosa Devés asume como reitora da Universidade de Chile, a primeira muller no cargo.", "eu": "Rosa Devés Txileko Unibertsitateko errektore kargua hartu du: kargu horretan dagoen lehen emakumea da.", "oc": "Rosa Devés assumís coma rectora dera Universitat de Chile, era prumèra hemna en cargue.", "en": "Rosa Devés takes office as rector of the University of Chile, the first woman in the post." },
         "fuentes": [
           { "nombre": "CNN Chile: Rosa Devés, primera rectora", "url": "https://www.cnnchile.com/pais/rosa-deves-primera-rectora-universidad-de-chile_20220622/" },
           { "nombre": "Universidad de Chile: Rosa Devés Alessandri", "url": "https://uchile.cl/presentacion/historia/rectores-de-la-u-de-chile/rosa-deves-alessandri" }
@@ -2366,7 +2366,7 @@
     "06-23": [
       {
         "principal": true, "tipo": "hito", "anio": 1986, "pais": "Polonia / Pakistán", "mujer": null, "tema": "exploración y aventura", "region": "Asia",
-        "texto": { "es": "Wanda Rutkiewicz, alpinista polaca, es la primera mujer que alcanza la cima del K2.", "ca": "Wanda Rutkiewicz, alpinista polonesa, és la primera dona que assoleix el cim del K2.", "en": "Wanda Rutkiewicz, a Polish mountaineer, is the first woman to reach the summit of K2." },
+        "texto": { "es": "Wanda Rutkiewicz, alpinista polaca, es la primera mujer que alcanza la cima del K2.", "ca": "Wanda Rutkiewicz, alpinista polonesa, és la primera dona que assoleix el cim del K2.", "gl": "Wanda Rutkiewicz, alpinista polaca, é a primeira muller que acada o cumio do K2.", "eu": "Wanda Rutkiewicz alpinista poloniarra K2ren gailurrera iritsi den lehen emakumea da.", "oc": "Wanda Rutkiewicz, alpinista polonesa, ei era prumèra hemna qu'artenh eth som deth K2.", "en": "Wanda Rutkiewicz, a Polish mountaineer, is the first woman to reach the summit of K2." },
         "fuentes": [
           { "nombre": "Guinness World Records: primera ascensión femenina al K2", "url": "https://www.guinnessworldrecords.com/world-records/first-ascent-of-k2-by-a-woman" },
           { "nombre": "American Alpine Club: K2 1986", "url": "https://publications.americanalpineclub.org/articles/12198727302" }
@@ -2378,7 +2378,7 @@
     "06-24": [
       {
         "principal": true, "tipo": "derecho", "anio": 2018, "pais": "Arabia Saudí", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Asia", "ancla": true, "precision": "dia",
-        "texto": { "es": "Arabia Saudí permite que las mujeres obtengan licencia y conduzcan; el decreto real es de septiembre de 2017.", "ca": "Aràbia Saudita permet que les dones obtinguin llicència i condueixin; el decret reial és de setembre de 2017.", "en": "Saudi Arabia allows women to obtain licences and drive; the royal decree dates from September 2017." },
+        "texto": { "es": "Arabia Saudí permite que las mujeres obtengan licencia y conduzcan; el decreto real es de septiembre de 2017.", "ca": "Aràbia Saudita permet que les dones obtinguin llicència i condueixin; el decret reial és de setembre de 2017.", "va": "Aràbia Saudita permet que les dones obtinguen llicència i conduïsquen; el decret reial és de setembre de 2017.", "gl": "Arabia Saudita permite que as mulleres obteñan licenza e conduzan; o decreto real é de setembro de 2017.", "eu": "Saudi Arabiak emakumeei gidabaimena lortzen eta gidatzen utzi die; errege-dekretua 2017ko irailekoa da.", "oc": "Arabia Saudita permet qu'es hemnes obtenguen licéncia e condusisquen; eth decrèt reiau ei de seteme de 2017.", "en": "Saudi Arabia allows women to obtain licences and drive; the royal decree dates from September 2017." },
         "fuentes": [
           { "nombre": "Al Jazeera: las saudíes salen a la carretera al levantarse la prohibición de conducir", "url": "https://www.aljazeera.com/amp/news/2018/6/24/saudi-women-hit-the-road-as-driving-ban-is-lifted" },
           { "nombre": "Arab News: el día en que las saudíes pudieron conducir", "url": "https://www.arabnews.com/news/the-day-saudi-women-could-drive-1661511" }
@@ -2388,7 +2388,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2022, "pais": "EE. UU.", "mujer": null, "tema": "salud y derechos reproductivos", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "El Tribunal Supremo de EE. UU. resuelve Dobbs contra Jackson y anula la sentencia Roe contra Wade; la regulación del aborto pasa a los legisladores.", "ca": "El Tribunal Suprem dels EUA resol Dobbs contra Jackson i anul·la la sentència Roe contra Wade; la regulació de l'avortament passa als legisladors.", "en": "The US Supreme Court rules in Dobbs v. Jackson and overturns Roe v. Wade; the regulation of abortion passes to legislators." },
+        "texto": { "es": "El Tribunal Supremo de EE. UU. resuelve Dobbs contra Jackson y anula la sentencia Roe contra Wade; la regulación del aborto pasa a los legisladores.", "ca": "El Tribunal Suprem dels EUA resol Dobbs contra Jackson i anul·la la sentència Roe contra Wade; la regulació de l'avortament passa als legisladors.", "gl": "O Tribunal Supremo dos EUA resolve Dobbs contra Jackson e anula a sentenza Roe contra Wade; a regulación do aborto pasa aos lexisladores.", "eu": "AEBko Auzitegi Gorenak Dobbs versus Jackson auzia ebatzi eta Roe versus Wade epaia baliogabetu du; abortuaren arauketa legegileen esku geratu da.", "oc": "Eth Tribunau Suprèm des EE. UU. resòlv Dobbs contra Jackson e anulle era senténcia Roe contra Wade; era regulacion der avortament passe as legisladors.", "en": "The US Supreme Court rules in Dobbs v. Jackson and overturns Roe v. Wade; the regulation of abortion passes to legislators." },
         "fuentes": [
           { "nombre": "Cornell Law School: Dobbs v. Jackson Women's Health Organization (2022)", "url": "https://www.law.cornell.edu/supremecourt/text/19-1392" },
           { "nombre": "Congressional Research Service (copia en EveryCRSReport): Dobbs v. Jackson", "url": "https://www.everycrsreport.com/reports/LSB10768.html" }
@@ -2400,7 +2400,7 @@
     "06-25": [
       {
         "principal": true, "tipo": "hito", "anio": 1678, "pais": "Italia", "mujer": null, "tema": "educación", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Elena Cornaro Piscopia se doctora en Filosofía en la Universidad de Padua, una de las primeras mujeres con título universitario.", "ca": "Elena Cornaro Piscopia es doctora en Filosofia a la Universitat de Pàdua, una de les primeres dones amb títol universitari.", "en": "Elena Cornaro Piscopia receives her doctorate in Philosophy from the University of Padua, one of the first women with a university degree." },
+        "texto": { "es": "Elena Cornaro Piscopia se doctora en Filosofía en la Universidad de Padua, una de las primeras mujeres con título universitario.", "ca": "Elena Cornaro Piscopia es doctora en Filosofia a la Universitat de Pàdua, una de les primeres dones amb títol universitari.", "gl": "Elena Cornaro Piscopia doutórase en Filosofía na Universidade de Padua, unha das primeiras mulleres con título universitario.", "eu": "Elena Cornaro Piscopiak Filosofiako doktoretza lortu du Paduako Unibertsitatean: unibertsitate-titulua izan zuen lehen emakumeetako bat da.", "oc": "Elena Cornaro Piscopia se doctore en Filosofia ena Universitat de Padua, ua des prumères hemnes damb títol universitari.", "en": "Elena Cornaro Piscopia receives her doctorate in Philosophy from the University of Padua, one of the first women with a university degree." },
         "fuentes": [
           { "nombre": "Università di Padova: Elena Lucrezia Cornaro Piscopia", "url": "https://www.unipd.it/elena-lucrezia-cornaro-piscopia" },
           { "nombre": "Il Post: Elena Cornaro Piscopia", "url": "https://www.ilpost.it/2019/06/05/elena-cornaro-piscopia/" }
@@ -2412,7 +2412,7 @@
     "06-26": [
       {
         "principal": true, "tipo": "hito", "anio": 1945, "pais": "Internacional (San Francisco)", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Mundial",
-        "texto": { "es": "Se firma la Carta de la ONU; Minerva Bernardino y Bertha Lutz impulsaron que mencionara la igualdad de mujeres y hombres.", "ca": "Se signa la Carta de l'ONU; Minerva Bernardino i Bertha Lutz van impulsar que esmentés la igualtat de dones i homes.", "en": "The UN Charter is signed; Minerva Bernardino and Bertha Lutz pushed for it to mention the equality of women and men." },
+        "texto": { "es": "Se firma la Carta de la ONU; Minerva Bernardino y Bertha Lutz impulsaron que mencionara la igualdad de mujeres y hombres.", "ca": "Se signa la Carta de l'ONU; Minerva Bernardino i Bertha Lutz van impulsar que esmentés la igualtat de dones i homes.", "va": "Se signa la Carta de l'ONU; Minerva Bernardino i Bertha Lutz van impulsar que esmentara la igualtat de dones i homes.", "gl": "Asínase a Carta da ONU; Minerva Bernardino e Bertha Lutz impulsaron que mencionase a igualdade de mulleres e homes.", "eu": "NBEren Gutuna sinatu da; Minerva Bernardinok eta Bertha Lutzek bultzatu zuten emakumeen eta gizonen berdintasuna aipa zezan.", "oc": "Se signe era Carta dera ONU; Minerva Bernardino e Bertha Lutz impulsèren que mencionèsse era egalitat de hemnes e òmes.", "en": "The UN Charter is signed; Minerva Bernardino and Bertha Lutz pushed for it to mention the equality of women and men." },
         "fuentes": [
           { "nombre": "ONU: «We the Peoples»", "url": "https://media.un.org/photo/en/photo-essays/we-peoples-united-nations" },
           { "nombre": "Noticias ONU: Bertha Lutz", "url": "https://news.un.org/es/story/2018/05/1434531" }
@@ -2424,7 +2424,7 @@
     "06-27": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1880, "pais": "EE. UU.", "mujer": null, "tema": "educación", "region": "América del Norte",
-        "texto": { "es": "Nace Helen Keller, escritora y activista. Fue la primera persona sordociega de EE. UU. con título universitario.", "ca": "Neix Helen Keller, escriptora i activista. Va ser la primera persona sordcega dels EUA amb títol universitari.", "en": "Helen Keller is born, a writer and activist. She was the first deafblind person in the US to earn a university degree." },
+        "texto": { "es": "Nace Helen Keller, escritora y activista. Fue la primera persona sordociega de EE. UU. con título universitario.", "ca": "Neix Helen Keller, escriptora i activista. Va ser la primera persona sordcega dels EUA amb títol universitari.", "va": "Naix Helen Keller, escriptora i activista. Va ser la primera persona sordcega dels EUA amb títol universitari.", "gl": "Nace Helen Keller, escritora e activista. Foi a primeira persoa xordocega dos EUA con título universitario.", "eu": "Helen Keller idazle eta ekintzailea jaio da. AEBn unibertsitate-titulua lortu zuen lehen pertsona gor-itsua izan zen.", "oc": "Nèish Helen Keller, escrivana e activista. Siguec era prumèra persona sordacèga des EE. UU. damb títol universitari.", "en": "Helen Keller is born, a writer and activist. She was the first deafblind person in the US to earn a university degree." },
         "fuentes": [
           { "nombre": "American Foundation for the Blind: Helen Keller", "url": "https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology/biography" },
           { "nombre": "Wikipedia: Helen Keller", "url": "https://en.wikipedia.org/wiki/Helen_Keller" }
@@ -2436,7 +2436,7 @@
     "06-28": [
       {
         "principal": true, "tipo": "derecho", "anio": 1919, "pais": "Francia", "mujer": null, "tema": "trabajo y economía", "region": "Europa",
-        "texto": { "es": "Se firma el Tratado de Versalles, que incluye el principio de igual salario por trabajo de igual valor para mujeres y hombres.", "ca": "Se signa el Tractat de Versalles, que inclou el principi d'igual salari per treball d'igual valor per a dones i homes.", "en": "The Treaty of Versailles is signed, including the principle of equal pay for work of equal value for women and men." },
+        "texto": { "es": "Se firma el Tratado de Versalles, que incluye el principio de igual salario por trabajo de igual valor para mujeres y hombres.", "ca": "Se signa el Tractat de Versalles, que inclou el principi d'igual salari per treball d'igual valor per a dones i homes.", "gl": "Asínase o Tratado de Versalles, que inclúe o principio de igual salario por traballo de igual valor para mulleres e homes.", "eu": "Versaillesko Ituna sinatu da; emakumeentzat eta gizonentzat balio bereko lanagatik soldata berdina izateko printzipioa jasotzen du.", "oc": "Se signe eth Tractat de Versalhes, qu'includís eth principi de salari egau per trabalh d'egau valor entà hemnes e òmes.", "en": "The Treaty of Versailles is signed, including the principle of equal pay for work of equal value for women and men." },
         "fuentes": [
           { "nombre": "Oficina del Historiador (EE. UU.): Tratado de Versalles", "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch22subch2" },
           { "nombre": "OIT: Tratado de Versalles", "url": "https://libguides.ilo.org/c.php?g=657806&p=4636553" }
@@ -2448,7 +2448,7 @@
     "06-29": [
       {
         "principal": true, "tipo": "hito", "anio": 1980, "pais": "Islandia", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Vigdís Finnbogadóttir es elegida presidenta de Islandia y ejerce el cargo hasta 1996.", "ca": "Vigdís Finnbogadóttir és elegida presidenta d'Islàndia i exerceix el càrrec fins al 1996.", "en": "Vigdís Finnbogadóttir is elected president of Iceland and holds the office until 1996." },
+        "texto": { "es": "Vigdís Finnbogadóttir es elegida presidenta de Islandia y ejerce el cargo hasta 1996.", "ca": "Vigdís Finnbogadóttir és elegida presidenta d'Islàndia i exerceix el càrrec fins al 1996.", "gl": "Vigdís Finnbogadóttir é elixida presidenta de Islandia e exerce o cargo ata 1996.", "eu": "Vigdís Finnbogadóttir Islandiako presidente hautatu dute; 1996ra arte izan zen karguan.", "oc": "Vigdís Finnbogadóttir ei elegida presidenta d'Islàndia e exercís eth cargue enquia 1996.", "en": "Vigdís Finnbogadóttir is elected president of Iceland and holds the office until 1996." },
         "fuentes": [
           { "nombre": "Presidencia de Islandia: Vigdís Finnbogadóttir", "url": "https://www.forseti.is/en/former-presidents/vigdis-finnbogadottir" },
           { "nombre": "Biblioteca del Congreso de EE. UU.: Vigdís Finnbogadóttir, primera presidenta elegida", "url": "https://blogs.loc.gov/law/2020/07/vigds-finnbogadttir-the-worlds-first-female-elected-president/" }
@@ -2460,7 +2460,7 @@
     "06-30": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1936, "pais": "Argelia", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Nace Assia Djebar, escritora y cineasta argelina. En 2005 entró en la Academia Francesa.", "ca": "Neix Assia Djebar, escriptora i cineasta algeriana. El 2005 va entrar a l'Acadèmia Francesa.", "en": "Assia Djebar is born, an Algerian writer and filmmaker. In 2005 she joined the Académie française." },
+        "texto": { "es": "Nace Assia Djebar, escritora y cineasta argelina. En 2005 entró en la Academia Francesa.", "ca": "Neix Assia Djebar, escriptora i cineasta algeriana. El 2005 va entrar a l'Acadèmia Francesa.", "va": "Naix Assia Djebar, escriptora i cineasta algeriana. El 2005 va entrar a l'Acadèmia Francesa.", "gl": "Nace Assia Djebar, escritora e cineasta alxeriana. En 2005 entrou na Academia Francesa.", "eu": "Assia Djebar idazle eta zinemagile aljeriarra jaio da. 2005ean Frantses Akademian sartu zen.", "oc": "Nèish Assia Djebar, escrivana e cineasta algeriana. En 2005 entrèc ena Acadèmia Francesa.", "en": "Assia Djebar is born, an Algerian writer and filmmaker. In 2005 she joined the Académie française." },
         "fuentes": [
           { "nombre": "Encyclopaedia Universalis: Assia Djebar", "url": "https://www.universalis.fr/encyclopedie/assia-djebar/" },
           { "nombre": "Encyclopedia.com: Djebar, Assia", "url": "https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/djebar-assia-1936" }

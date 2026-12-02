@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Datos (bloque 2): calendario, junio.** `public/data/calendario.json`: las 32 efemérides de junio ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 30 días en las 4 lenguas a 390 y 1280 px.
 - **Datos (bloque 2): calendario, mayo.** `public/data/calendario.json`: las 37 efemérides de mayo ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 31 días en las 4 lenguas a 390 y 1280 px.
 - **Datos (bloque 2): calendario, abril.** `public/data/calendario.json`: las 30 efemérides de abril ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 30 días en las 4 lenguas a 390 y 1280 px.
 - **Datos (bloque 2): calendario, marzo.** `public/data/calendario.json`: las 46 efemérides de marzo ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 31 días en las 4 lenguas a 390 y 1280 px.
