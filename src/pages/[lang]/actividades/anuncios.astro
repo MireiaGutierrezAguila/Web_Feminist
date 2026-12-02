@@ -24,17 +24,29 @@ const moviles = [
   <Fragment slot="head">
     <link rel="stylesheet" href="/css/actividad.css" />
     <link rel="stylesheet" href="/css/actividad-anuncios.css" />
+    <link rel="stylesheet" href="/css/anuncios.css" />
   </Fragment>
 
   <Fragment slot="cabecera">
     <h1 id="titulo">{a('titulo')}</h1>
-    <p class="sub" id="subtitulo">{a('subtitulo')}</p>
+    <p class="sub" id="subtitulo" hidden>{a('subtitulo')}</p>
   </Fragment>
 
   <main class="envoltorio">
-    <section class="pantalla" id="pIntro" aria-labelledby="hIntro">
+    {/* Pantalla 1: «¿Por qué hay anuncios?» (texto de Mireia, sin cambios). Es a donde llevan la actividad y el pie */}
+    <section class="pantalla" id="pPorQue" aria-labelledby="hPorQue">
+      <h2 class="porque-tit" id="hPorQue">{t('anunciosPagina.titulo')}</h2>
+      <div class="caja-anuncios">
+        <p>{t('anunciosPagina.p1')}</p>
+        <p>{t('anunciosPagina.p2')}</p>
+        <p>{t('anunciosPagina.p3')}</p>
+      </div>
+      <button class="btn primario" id="btnPorQue" type="button">{a('empezarActividad')}</button>
+    </section>
+
+    <section class="pantalla" id="pIntro" hidden aria-labelledby="hIntro">
       <div class="caja-mensaje">
-        <h2 id="hIntro">{a('introTit')}</h2>
+        <h2 id="hIntro" tabindex="-1">{a('introTit')}</h2>
         <img class="corona" src="/img/opt/espiral.webp" alt="" width="700" height="621">
         <div id="introTxt">
           <p>{a('intro1')}</p>

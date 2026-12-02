@@ -1,7 +1,8 @@
-/* Página «¿Por qué hay anuncios?»: el texto de Mireia en una caja sencilla de borde dorado fino
-   (la misma que «Para reflexionar» en la actividad de anuncios), sin la corona: ocupa menos de alto. */
-main { padding-block: 18px 40px; }
-.caja-anuncios { max-width: 820px; padding: 18px 24px; border: 1px solid rgba(232, 206, 134, .35); border-radius: 12px; background: rgba(255, 255, 255, .04); }
+/* Pantalla 1 de «¿Qué anuncios te salen?»: «¿Por qué hay anuncios?», el texto de Mireia en una caja sencilla de borde
+   dorado fino (la misma que «Para reflexionar»), sin la corona: ocupa menos de alto. */
+.porque-tit { max-width: 820px; margin: 0 auto 12px; }
+#pPorQue .btn.primario { display: block; margin: 20px auto 0; }
+.caja-anuncios { max-width: 820px; margin-inline: auto; padding: 18px 24px; border: 1px solid rgba(232, 206, 134, .35); border-radius: 12px; background: rgba(255, 255, 255, .04); }
 .caja-anuncios p { margin: 0 0 12px; max-width: 75ch; }
 .caja-anuncios p:last-child { margin-bottom: 0; }
 @media (max-width: 560px) {

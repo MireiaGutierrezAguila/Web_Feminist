@@ -128,7 +128,8 @@
 
   /* ---------- Resultados ---------- */
   function verPantalla(id) {
-    ['pIntro', 'pJuego', 'pResultados'].forEach(function (p) { $(p).hidden = p !== id; });
+    ['pPorQue', 'pIntro', 'pJuego', 'pResultados'].forEach(function (p) { $(p).hidden = p !== id; });
+    $('subtitulo').hidden = id === 'pPorQue';   // en la pantalla 1 el subtítulo es «¿Por qué hay anuncios?»
     $(id).scrollIntoView({ block: 'start' });
   }
 
@@ -421,6 +422,13 @@
   [1, 2].forEach(function (m) {
     $('nuevo' + m).addEventListener('click', function () { nuevoAnuncio(m); });
     $('completar' + m).addEventListener('click', function () { completar(m); });
+  });
+
+  // Pantalla 1 → «Cómo se juega» (siempre se empieza por la 1, aunque haya anuncios guardados)
+  $('btnPorQue').addEventListener('click', function () {
+    verPantalla('pIntro');
+    window.scrollTo(0, 0);
+    $('hIntro').focus({ preventScroll: true });
   });
 
   $('btnEmpezar').addEventListener('click', function () {
