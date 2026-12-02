@@ -128,8 +128,10 @@
 
   /* ---------- Resultados ---------- */
   function verPantalla(id) {
-    ['pPorQue', 'pIntro', 'pJuego', 'pResultados'].forEach(function (p) { $(p).hidden = p !== id; });
-    $('subtitulo').hidden = id === 'pPorQue';   // en la pantalla 1 el subtítulo es «¿Por qué hay anuncios?»
+    ['pPorQue', 'pHistoria', 'pIntro', 'pJuego', 'pResultados'].forEach(function (p) { $(p).hidden = p !== id; });
+    // en las pantallas 1 y 2 todavía no se ha presentado el juego: sin su subtítulo
+    $('subtitulo').hidden = id === 'pPorQue' || id === 'pHistoria';
+    if (id !== 'pHistoria') { $('video').pause(); }
     $(id).scrollIntoView({ block: 'start' });
   }
 
@@ -424,12 +426,32 @@
     $('completar' + m).addEventListener('click', function () { completar(m); });
   });
 
-  // Pantalla 1 → «Cómo se juega» (siempre se empieza por la 1, aunque haya anuncios guardados)
-  $('btnPorQue').addEventListener('click', function () {
-    verPantalla('pIntro');
+  // Pantalla 1 → vídeo → «Cómo se juega» (siempre se empieza por la 1, aunque haya anuncios guardados)
+  function pasarA(pantalla, foco) {
+    verPantalla(pantalla);
     window.scrollTo(0, 0);
-    $('hIntro').focus({ preventScroll: true });
-  });
+    $(foco).focus({ preventScroll: true });
+  }
+  $('btnPorQue').addEventListener('click', function () { pasarA('pHistoria', 'historiaIntro'); });
+  $('btnContinuar').addEventListener('click', function () { pasarA('pIntro', 'hIntro'); });
+
+  /* Subtítulos del vídeo: se enseña la frase que toca según el segundo por el que va */
+  var subtitulos = [], textoSub = '';
+  function pintarSubtitulo() {
+    var s = $('video').currentTime, nuevo = '';
+    if (s > 0) {
+      subtitulos.forEach(function (x) { if (s >= x.inicio && s < x.fin) { nuevo = L(x.texto); } });
+      var ultimo = subtitulos[subtitulos.length - 1];
+      if (ultimo && s >= ultimo.fin) { nuevo = L(ultimo.texto); }   // el vídeo dura unas décimas más que el último tramo
+    }
+    if (nuevo !== textoSub) { textoSub = nuevo; $('videoSub').textContent = nuevo; }
+  }
+  $('video').addEventListener('timeupdate', pintarSubtitulo);
+  $('video').addEventListener('seeked', pintarSubtitulo);
+  fetch('/data/anuncios-video.json')
+    .then(function (r) { if (!r.ok) { throw new Error(r.status); } return r.json(); })
+    .then(function (d) { subtitulos = d.subtitulos; })
+    .catch(function () { $('videoSub').textContent = t('errorCarga'); });
 
   $('btnEmpezar').addEventListener('click', function () {
     // si ya se habían guardado los dos móviles (y se vuelve a la página), se va directo a los resultados

@@ -8,3 +8,12 @@
 @media (max-width: 560px) {
   .caja-anuncios { padding: 14px 16px; }
 }
+
+/* ---------- Pantalla 2: vídeo con subtítulos ---------- */
+.historia-txt { max-width: 70ch; margin: 0 auto 14px; font-size: clamp(1rem, 3.3vw, 1.12rem); }
+.video-caja { position: relative; width: min(100%, 600px, max(320px, 72vh)); margin: 6px auto 18px;   /* cuadrado: que quepa entero en la pantalla */
+  container-type: inline-size; border-radius: 12px; overflow: hidden; }
+.video-caja video { display: block; width: 100%; height: auto; aspect-ratio: 1; background: #e6e4d6; }
+/* El texto va en el hueco de abajo del vídeo, por encima de la barra de controles; no tapa los toques */
+.video-sub { position: absolute; left: 4%; right: 4%; top: 62%; bottom: 14%; display: flex; align-items: center; justify-content: center; margin: 0; text-align: center; color: #1d1726; font-weight: 700; font-size: clamp(.82rem, 3.9cqw, 1.3rem); line-height: 1.3; pointer-events: none; }
+#pHistoria .btn.primario { display: block; margin: 20px auto 0; }

@@ -44,6 +44,20 @@ const moviles = [
       <button class="btn primario" id="btnPorQue" type="button">{a('empezarActividad')}</button>
     </section>
 
+    {/* Pantalla 2: la historia de un anuncio. El vídeo no lleva texto: los subtítulos (data/anuncios-video.json) se
+        escriben encima del hueco que Mireia dejó abajo, para poder traducirlos. El vídeo solo se descarga al darle al play */}
+    <section class="pantalla" id="pHistoria" hidden aria-label={a('historiaAria')}>
+      <p class="historia-txt" id="historiaIntro" tabindex="-1">{a('historiaIntro')}</p>
+      <div class="video-caja">
+        <video id="video" controls playsinline preload="none" controlslist="nofullscreen nodownload" disablepictureinpicture
+          width="720" height="720" src="/video/anuncios.mp4" poster="/video/anuncios-portada.jpg" aria-label={a('videoAria')}></video>
+        <p class="video-sub" id="videoSub"></p>
+      </div>
+      <p class="historia-txt">{a('historiaDespues1')}</p>
+      <p class="historia-txt">{a('historiaDespues2')}</p>
+      <button class="btn primario" id="btnContinuar" type="button">{a('continuar')}</button>
+    </section>
+
     <section class="pantalla" id="pIntro" hidden aria-labelledby="hIntro">
       <div class="caja-mensaje">
         <h2 id="hIntro" tabindex="-1">{a('introTit')}</h2>

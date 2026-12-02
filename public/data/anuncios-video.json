@@ -1,0 +1,74 @@
+{
+  "aviso": "Subtítulos del vídeo de la actividad «¿Qué anuncios te salen?». Texto y tiempos (en segundos) de Mireia, 02-12-2026; no se cambian sus palabras. Las fuentes respaldan el texto en su conjunto. Traducciones pendientes.",
+  "video": "/video/anuncios.mp4",
+  "portada": "/video/anuncios-portada.jpg",
+  "fuentes": [
+    "https://underpinningsmuseum.com/guest-post-depilation-in-the-1920s-by-lucy-jane-santos/",
+    "https://suricatadigital.com/blog/2018/08/16/se-inventaron-la-depilacion-una-buena-estrategia-marketing/"
+  ],
+  "subtitulos": [
+    {
+      "inicio": 0,
+      "fin": 12,
+      "texto": {
+        "es": "Hasta 1915, ninguna mujer en Estados Unidos se depilaba las axilas y a nadie le parecía un problema."
+      }
+    },
+    {
+      "inicio": 12,
+      "fin": 19,
+      "texto": {
+        "es": "Todo cambió cuando Gillette aprovechó la moda de los vestidos sin mangas y lanzó la campaña “Milady Décolleté”"
+      }
+    },
+    {
+      "inicio": 19,
+      "fin": 27,
+      "texto": {
+        "es": "Llamó al vello \"embarazoso\", \"poco higiénico\" y \"antiestético\", vendiendo su maquinilla como la solución."
+      }
+    },
+    {
+      "inicio": 27,
+      "fin": 35,
+      "texto": {
+        "es": "En una sola campaña, se inventaron un complejo que no existía para crear una necesidad. ¿El resultado?"
+      }
+    },
+    {
+      "inicio": 35,
+      "fin": 42,
+      "texto": {
+        "es": "En apenas 10 años, convencieron a millones de mujeres de que algo completamente natural era vergonzoso."
+      }
+    },
+    {
+      "inicio": 42,
+      "fin": 50,
+      "texto": {
+        "es": "Años después con la moda de vestidos más cortos, también crearon la necesidad de depilarse las piernas."
+      }
+    },
+    {
+      "inicio": 50,
+      "fin": 58,
+      "texto": {
+        "es": "Un solo anuncio cambió para siempre cómo miramos nuestro propio cuerpo y levantó una industria millonaria."
+      }
+    },
+    {
+      "inicio": 58,
+      "fin": 62,
+      "texto": {
+        "es": "Más de 110 años después ¿Crees que seguimos alimentando esa industria?"
+      }
+    },
+    {
+      "inicio": 62,
+      "fin": 78,
+      "texto": {
+        "es": "¿Crees que es el único producto con el que nos han manipulado?"
+      }
+    }
+  ]
+}

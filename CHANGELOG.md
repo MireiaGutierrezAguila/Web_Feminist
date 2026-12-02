@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Actividad de anuncios, paso 2:** nueva pantalla con la introducción de Mireia, su vídeo (copia ligera de 4,4 MB en `public/video/`) y los subtítulos sincronizados desde `public/data/anuncios-video.json`. En castellano; faltan las traducciones y las fuentes en la página de referencias.
 - **Actividad de anuncios, paso 1:** «¿Por qué hay anuncios?» pasa a ser la primera pantalla de «¿Qué anuncios te salen?», con el botón «Empezar actividad». El enlace del pie lleva a la actividad y `/anuncios/` redirige a ella.
 - **Glosario: aviso en gallego, euskera y aranés.** Las definiciones siguen en castellano y una nota explica que la traducción está pendiente del permiso del Ajuntament de Barcelona (`glosario.astro`, `glosario.css`, `gl/eu/oc.json`).
 - **Datos (bloque 4): referencias del mapa.** `public/data/fuentes-actividades.json`: las 97 filas del mapa ganan `gl`, `eu`, `oc` y `va` (donde difiere), montadas con los países, cargos y notas ya traducidos en los datos del mapa; pendientes de revisión. Comprobada la página de referencias en las 4 lenguas a 390 y 1280 px. Con esto termina el bloque 4.
