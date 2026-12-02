@@ -1,5 +1,5 @@
 {
-  "aviso": "Subtítulos del vídeo de la actividad «¿Qué anuncios te salen?». Texto y tiempos (en segundos) de Mireia, 02-12-2026; el 02-12-2026 Mireia aprobó suavizar cinco frases para que se sostengan con sus fuentes. Las fuentes respaldan el texto en su conjunto. Traducciones pendientes.",
+  "aviso": "Subtítulos del vídeo de la actividad «¿Qué anuncios te salen?». Texto y tiempos (en segundos) de Mireia, 02-12-2026; el 02-12-2026 Mireia aprobó suavizar cinco frases para que se sostengan con sus fuentes. Las fuentes respaldan el texto en su conjunto. Traducciones de Claude (02-12-2026), pendientes de revisión.",
   "video": "/video/anuncios.mp4",
   "portada": "/video/anuncios-portada.jpg",
   "fuentes": [
@@ -11,63 +11,111 @@
       "inicio": 0,
       "fin": 12,
       "texto": {
-        "es": "A principios del siglo XX, para la mayoría de las mujeres de Estados Unidos quitarse el vello no era una prioridad."
+        "es": "A principios del siglo XX, para la mayoría de las mujeres de Estados Unidos quitarse el vello no era una prioridad.",
+        "ca": "A principis del segle XX, per a la majoria de les dones dels Estats Units treure's el pèl no era una prioritat.",
+        "gl": "A principios do século XX, para a maioría das mulleres dos Estados Unidos quitar o pelo non era unha prioridade.",
+        "eu": "XX. mendearen hasieran, Estatu Batuetako emakume gehienentzat ilea kentzea ez zen lehentasuna.",
+        "oc": "A principis deth sègle XX, entara majoritat des hemnes des Estats Units trèir-se eth peu non ère ua prioritat.",
+        "en": "In the early 20th century, removing body hair was not a priority for most women in the United States."
       }
     },
     {
       "inicio": 12,
       "fin": 19,
       "texto": {
-        "es": "Todo cambió cuando Gillette aprovechó la moda de los vestidos sin mangas y lanzó la campaña “Milady Décolleté”"
+        "es": "Todo cambió cuando Gillette aprovechó la moda de los vestidos sin mangas y lanzó la campaña “Milady Décolleté”",
+        "ca": "Tot va canviar quan Gillette va aprofitar la moda dels vestits sense mànigues i va llançar la campanya “Milady Décolleté”",
+        "gl": "Todo cambiou cando Gillette aproveitou a moda dos vestidos sen mangas e lanzou a campaña “Milady Décolleté”",
+        "eu": "Dena aldatu zen Gillettek mahukarik gabeko soinekoen moda baliatu eta “Milady Décolleté” kanpaina abiarazi zuenean",
+        "oc": "Tot cambièc quan Gillette profitèc era mòda des vestits sense margues e lancèc era campanha “Milady Décolleté”",
+        "en": "Everything changed when Gillette seized on the fashion for sleeveless dresses and launched the “Milady Décolleté” campaign"
       }
     },
     {
       "inicio": 19,
       "fin": 27,
       "texto": {
-        "es": "Se presentó el vello como un problema vergonzoso, y la maquinilla como la solución."
+        "es": "Se presentó el vello como un problema vergonzoso, y la maquinilla como la solución.",
+        "ca": "Es va presentar el pèl com un problema vergonyós, i la maquineta com la solució.",
+        "gl": "Presentouse o pelo como un problema vergoñento, e a maquiniña como a solución.",
+        "eu": "Ilea lotsagarrizko arazo gisa aurkeztu zen, eta bizar-makina konponbide gisa.",
+        "oc": "Se presentèc eth peu coma un problèma vergonhós, e era maquineta coma era solucion.",
+        "en": "Body hair was presented as an embarrassing problem, and the razor as the solution."
       }
     },
     {
       "inicio": 27,
       "fin": 35,
       "texto": {
-        "es": "La publicidad convirtió algo natural en un complejo para crear una necesidad. ¿El resultado?"
+        "es": "La publicidad convirtió algo natural en un complejo para crear una necesidad. ¿El resultado?",
+        "ca": "La publicitat va convertir una cosa natural en un complex per crear una necessitat. El resultat?",
+        "va": "La publicitat va convertir una cosa natural en un complex per a crear una necessitat. El resultat?",
+        "gl": "A publicidade converteu algo natural nun complexo para crear unha necesidade. O resultado?",
+        "eu": "Publizitateak zerbait naturala konplexu bihurtu zuen, beharrizan bat sortzeko. Emaitza?",
+        "oc": "Era publicitat convertic ua causa naturau en un complèxe entà crear ua necessitat. Eth resultat?",
+        "en": "Advertising turned something natural into a hang-up in order to create a need. The result?"
       }
     },
     {
       "inicio": 35,
       "fin": 42,
       "texto": {
-        "es": "Con los años, depilarse acabó siendo lo normal para la mayoría de las mujeres."
+        "es": "Con los años, depilarse acabó siendo lo normal para la mayoría de las mujeres.",
+        "ca": "Amb els anys, depilar-se va acabar sent el normal per a la majoria de les dones.",
+        "va": "Amb els anys, depilar-se va acabar sent el que és normal per a la majoria de les dones.",
+        "gl": "Cos anos, depilarse acabou sendo o normal para a maioría das mulleres.",
+        "eu": "Urteen poderioz, depilatzea ohikoa bihurtu zen emakume gehienentzat.",
+        "oc": "Damb es ans, depilar-se acabèc essent çò de normau entara majoritat des hemnes.",
+        "en": "Over the years, hair removal became the norm for most women."
       }
     },
     {
       "inicio": 42,
       "fin": 50,
       "texto": {
-        "es": "Años después con la moda de vestidos más cortos, también crearon la necesidad de depilarse las piernas."
+        "es": "Años después con la moda de vestidos más cortos, también crearon la necesidad de depilarse las piernas.",
+        "ca": "Anys després, amb la moda dels vestits més curts, també van crear la necessitat de depilar-se les cames.",
+        "gl": "Anos despois, coa moda dos vestidos máis curtos, tamén crearon a necesidade de depilar as pernas.",
+        "eu": "Urte batzuk geroago, soineko motzagoen modarekin, hankak depilatzeko beharrizana ere sortu zuten.",
+        "oc": "Ans dempús, damb era mòda des vestits mès corts, tanben creèren era necessitat de depilar-se es cames.",
+        "en": "Years later, with the fashion for shorter dresses, they also created the need to remove leg hair."
       }
     },
     {
       "inicio": 50,
       "fin": 58,
       "texto": {
-        "es": "La publicidad cambió cómo miramos nuestro propio cuerpo y ayudó a levantar un gran negocio."
+        "es": "La publicidad cambió cómo miramos nuestro propio cuerpo y ayudó a levantar un gran negocio.",
+        "ca": "La publicitat va canviar com mirem el nostre propi cos i va ajudar a aixecar un gran negoci.",
+        "gl": "A publicidade cambiou como miramos o noso propio corpo e axudou a levantar un gran negocio.",
+        "eu": "Publizitateak geure gorputza begiratzeko modua aldatu zuen eta negozio handi bat eraikitzen lagundu zuen.",
+        "oc": "Era publicitat cambièc com guardam eth nòste pròpi còs e ajudèc a lheuar un gran negòci.",
+        "en": "Advertising changed how we look at our own bodies and helped build a big business."
       }
     },
     {
       "inicio": 58,
       "fin": 62,
       "texto": {
-        "es": "Más de 110 años después ¿Crees que seguimos alimentando esa industria?"
+        "es": "Más de 110 años después ¿Crees que seguimos alimentando esa industria?",
+        "ca": "Més de 110 anys després, creus que continuem alimentant aquesta indústria?",
+        "va": "Més de 110 anys després, creus que continuem alimentant esta indústria?",
+        "gl": "Máis de 110 anos despois, cres que seguimos alimentando esa industria?",
+        "eu": "110 urte baino gehiago geroago, uste duzu industria hori elikatzen jarraitzen dugula?",
+        "oc": "Mès de 110 ans dempús, creds que contunham d'alimentar aguesta industria?",
+        "en": "More than 110 years later, do you think we are still feeding that industry?"
       }
     },
     {
       "inicio": 62,
       "fin": 78,
       "texto": {
-        "es": "¿Crees que es el único producto con el que nos han manipulado?"
+        "es": "¿Crees que es el único producto con el que nos han manipulado?",
+        "ca": "Creus que és l'únic producte amb què ens han manipulat?",
+        "gl": "Cres que é o único produto co que nos manipularon?",
+        "eu": "Uste duzu manipulatu gaituzten produktu bakarra dela?",
+        "oc": "Creds qu'ei er unic producte damb eth quau mos an manipulat?",
+        "en": "Do you think it is the only product they have used to manipulate us?"
       }
     }
   ]

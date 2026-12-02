@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Actividad de anuncios, paso 4:** la pantalla del vídeo y los nueve subtítulos, en las 7 lenguas (traducciones pendientes de revisión). El filtro de referencias en valenciano usa el título valenciano.
 - **Texto del vídeo de anuncios (aprobado por Mireia):** cinco subtítulos reescritos para no afirmar más de lo que dicen las fuentes (`public/data/anuncios-video.json`).
 - **Actividad de anuncios, paso 3:** las dos fuentes del vídeo salen en la página de referencias (marcadas como provisionales), con filtro propio, y el pie de la actividad enlaza a ellas.
 - **Actividad de anuncios, paso 2:** nueva pantalla con la introducción de Mireia, su vídeo (copia ligera de 4,4 MB en `public/video/`) y los subtítulos sincronizados desde `public/data/anuncios-video.json`. En castellano; faltan las traducciones y las fuentes en la página de referencias.
