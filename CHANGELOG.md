@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Datos (bloque 3): «Mujeres de hoy» en gallego, euskera y aranés, 1.ª tanda.** `public/data/mujeres-hoy.json`: de Henar Álvarez a Helena Sotoca (7 fichas) ganan `gl`, `eu` y `oc`, con `revisada: false`. Títulos de obras en su original. Comprobadas las páginas y el carrusel a 390 y 1280 px.
 - **Texto de Inés Hernand (a petición de Mireia):** «su canal Inés responde» pasa a «redes sociales», en castellano, catalán, valenciano e inglés (`public/data/mujeres-hoy.json`).
 - **Datos (bloque 3): «Mujeres de hoy» en catalán, valenciano e inglés.** `public/data/mujeres-hoy.json`: las 13 fichas ganan `ca`, `en` y `va` (solo lo que difiere del catalán), con `revisada: false`. Títulos de programas, libros, pódcast y canciones en su original. El castellano no cambia. Comprobadas las páginas y el carrusel a 390 y 1280 px. Faltan gallego, euskera y aranés.
 - **Datos (bloque 3): fichas de las mujeres de la historia, 2.ª tanda.** `public/data/mujeres.json`: Ada Lovelace, Lynn Margulis, Julia Hermosilla, Emma Goldman y Hedy Lamarr ganan `gl`, `eu`, `oc` y `va` (solo lo que difiere del catalán), con `revisada: false`. Con esto las 11 fichas están en las 7 lenguas. Comprobadas las páginas y el carrusel en las 4 lenguas a 390 y 1280 px.
