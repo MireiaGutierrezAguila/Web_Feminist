@@ -5,6 +5,8 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Texto del vídeo de anuncios (aprobado por Mireia):** cinco subtítulos reescritos para no afirmar más de lo que dicen las fuentes (`public/data/anuncios-video.json`).
+- **Actividad de anuncios, paso 3:** las dos fuentes del vídeo salen en la página de referencias (marcadas como provisionales), con filtro propio, y el pie de la actividad enlaza a ellas.
 - **Actividad de anuncios, paso 2:** nueva pantalla con la introducción de Mireia, su vídeo (copia ligera de 4,4 MB en `public/video/`) y los subtítulos sincronizados desde `public/data/anuncios-video.json`. En castellano; faltan las traducciones y las fuentes en la página de referencias.
 - **Actividad de anuncios, paso 1:** «¿Por qué hay anuncios?» pasa a ser la primera pantalla de «¿Qué anuncios te salen?», con el botón «Empezar actividad». El enlace del pie lleva a la actividad y `/anuncios/` redirige a ella.
 - **Glosario: aviso en gallego, euskera y aranés.** Las definiciones siguen en castellano y una nota explica que la traducción está pendiente del permiso del Ajuntament de Barcelona (`glosario.astro`, `glosario.css`, `gl/eu/oc.json`).

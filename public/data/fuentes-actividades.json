@@ -4972,6 +4972,49 @@
           "url": "https://ajuntament.barcelona.cat/dones/es/aviso-legal"
         }
       ]
+    },
+    {
+      "donde": {
+        "tipo": "actividad",
+        "actividad": "anuncios",
+        "etiqueta": "Actividad · ¿Qué anuncios te salen? · Vídeo",
+        "detalle": "",
+        "mes": null,
+        "orden": 9100
+      },
+      "dato": {
+        "es": "Vídeo: cómo la publicidad convirtió la depilación femenina en una necesidad (Gillette, «Milady Décolleté»)",
+        "ca": "Vídeo: com la publicitat va convertir la depilació femenina en una necessitat (Gillette, «Milady Décolleté»)",
+        "gl": "Vídeo: como a publicidade converteu a depilación feminina nunha necesidade (Gillette, «Milady Décolleté»)",
+        "eu": "Bideoa: publizitateak emakumeen depilazioa nola bihurtu zuen beharrizan (Gillette, «Milady Décolleté»)",
+        "oc": "Vidèo: com era publicitat convertic era depilacion femenina en ua necessitat (Gillette, «Milady Décolleté»)",
+        "en": "Video: how advertising turned women's hair removal into a need (Gillette, “Milady Décolleté”)"
+      },
+      "sub": {
+        "es": "Las fuentes respaldan el relato en su conjunto, no cada frase.",
+        "ca": "Les fonts avalen el relat en conjunt, no cada frase.",
+        "gl": "As fontes apoian o relato no seu conxunto, non cada frase.",
+        "eu": "Iturriek kontakizuna bere osotasunean babesten dute, ez esaldi bakoitza.",
+        "oc": "Es hònts avalen eth relat en sòn ensem, non cada frasa.",
+        "en": "The sources support the story as a whole, not each sentence."
+      },
+      "region": "",
+      "fuentes": [
+        {
+          "nombre": "The Underpinnings Museum: Lucy Jane Santos, «Depilation in the 1920s» (9-3-2018, en inglés)",
+          "url": "https://underpinningsmuseum.com/guest-post-depilation-in-the-1920s-by-lucy-jane-santos/"
+        },
+        {
+          "nombre": "Suricata: Federico Weidemann, «Cómo se inventaron la depilación con una buena estrategia de marketing» (16-8-2018)",
+          "url": "https://suricatadigital.com/blog/2018/08/16/se-inventaron-la-depilacion-una-buena-estrategia-marketing/"
+        }
+      ],
+      "comprobado": "2026-12-02",
+      "provisional": true,
+      "interno": {
+        "estado": "parcial",
+        "nota": "Redacción suavizada el 02-12-2026. Las fuentes no dan cifras del negocio («un gran negocio»). Suricata da 1917 para Milady; Underpinnings, 1915."
+      }
     }
   ]
 }

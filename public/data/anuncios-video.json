@@ -1,5 +1,5 @@
 {
-  "aviso": "Subtítulos del vídeo de la actividad «¿Qué anuncios te salen?». Texto y tiempos (en segundos) de Mireia, 02-12-2026; no se cambian sus palabras. Las fuentes respaldan el texto en su conjunto. Traducciones pendientes.",
+  "aviso": "Subtítulos del vídeo de la actividad «¿Qué anuncios te salen?». Texto y tiempos (en segundos) de Mireia, 02-12-2026; el 02-12-2026 Mireia aprobó suavizar cinco frases para que se sostengan con sus fuentes. Las fuentes respaldan el texto en su conjunto. Traducciones pendientes.",
   "video": "/video/anuncios.mp4",
   "portada": "/video/anuncios-portada.jpg",
   "fuentes": [
@@ -11,7 +11,7 @@
       "inicio": 0,
       "fin": 12,
       "texto": {
-        "es": "Hasta 1915, ninguna mujer en Estados Unidos se depilaba las axilas y a nadie le parecía un problema."
+        "es": "A principios del siglo XX, para la mayoría de las mujeres de Estados Unidos quitarse el vello no era una prioridad."
       }
     },
     {
@@ -25,21 +25,21 @@
       "inicio": 19,
       "fin": 27,
       "texto": {
-        "es": "Llamó al vello \"embarazoso\", \"poco higiénico\" y \"antiestético\", vendiendo su maquinilla como la solución."
+        "es": "Se presentó el vello como un problema vergonzoso, y la maquinilla como la solución."
       }
     },
     {
       "inicio": 27,
       "fin": 35,
       "texto": {
-        "es": "En una sola campaña, se inventaron un complejo que no existía para crear una necesidad. ¿El resultado?"
+        "es": "La publicidad convirtió algo natural en un complejo para crear una necesidad. ¿El resultado?"
       }
     },
     {
       "inicio": 35,
       "fin": 42,
       "texto": {
-        "es": "En apenas 10 años, convencieron a millones de mujeres de que algo completamente natural era vergonzoso."
+        "es": "Con los años, depilarse acabó siendo lo normal para la mayoría de las mujeres."
       }
     },
     {
@@ -53,7 +53,7 @@
       "inicio": 50,
       "fin": 58,
       "texto": {
-        "es": "Un solo anuncio cambió para siempre cómo miramos nuestro propio cuerpo y levantó una industria millonaria."
+        "es": "La publicidad cambió cómo miramos nuestro propio cuerpo y ayudó a levantar un gran negocio."
       }
     },
     {

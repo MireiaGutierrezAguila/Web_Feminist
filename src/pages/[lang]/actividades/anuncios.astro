@@ -5,6 +5,7 @@
 // Las etiquetas están en public/data/anuncios-categorias.json; el funcionamiento en public/js/actividad-anuncios.js.
 // No se envía nada: lo apuntado solo se queda en el navegador.
 import Subpagina from '../../../layouts/Subpagina.astro';
+import RefPie from '../../../components/RefPie.astro';
 import { idiomas, usarTextos } from '../../../i18n';
 
 export function getStaticPaths() {
@@ -175,6 +176,8 @@ const moviles = [
       <p class="res-nota">{a('resGuardado')}</p>
     </section>
   </main>
+
+  <RefPie slot="pie" lang={lang} actividad="anuncios" />
 
   <script slot="scripts" is:inline src="/js/actividad-anuncios.js"></script>
 </Subpagina>
