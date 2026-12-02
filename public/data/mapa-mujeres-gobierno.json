@@ -1,15 +1,22 @@
 {
   "id": "mujeres-gobierno",
-  "aviso": "Tema del mapa «La mujer en el mundo»: mujeres que mandan de verdad en su país. Datos comprobados el 22-11-2026 con agentes de investigación (cinco regiones) a partir de fuentes abiertas; criterio y opción A decididos por Mireia (2026-11-22). Los textos son un borrador redactado por Claude, pendiente de revisión de Mireia.",
+  "aviso": "Tema del mapa «La mujer en el mundo»: mujeres que mandan de verdad en su país. Datos comprobados el 22-11-2026 con agentes de investigación (cinco regiones) a partir de fuentes abiertas; criterio y opción A decididos por Mireia (2026-11-22). Los textos son un borrador redactado por Claude, pendiente de revisión de Mireia. Traducciones gl, eu, oc y va (Claude, 02-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "tipo": "categorias",
   "titulo": {
     "es": "¿Dónde ha mandado una mujer?",
     "ca": "On ha manat una dona?",
+    "gl": "Onde mandou unha muller?",
+    "eu": "Non agindu du emakume batek?",
+    "oc": "A on a manat ua hemna?",
     "en": "Where has a woman been in charge?"
   },
   "subtitulo": {
     "es": "En cada país hay un cargo que manda de verdad: la presidenta o presidente, o la primera ministra o primer ministro. Mira dónde ocupa ese cargo una mujer hoy, dónde lo ocupó antes y dónde no ha pasado nunca.",
     "ca": "A cada país hi ha un càrrec que mana de veritat: la presidenta o president, o la primera ministra o primer ministre. Mira on ocupa aquest càrrec una dona avui, on el va ocupar abans i on no ha passat mai.",
+    "va": "A cada país hi ha un càrrec que mana de veritat: la presidenta o president, o la primera ministra o primer ministre. Mira on ocupa este càrrec una dona hui, on el va ocupar abans i on no ha passat mai.",
+    "gl": "En cada país hai un cargo que manda de verdade: a presidenta ou presidente, ou a primeira ministra ou primeiro ministro. Mira onde ocupa ese cargo unha muller hoxe, onde o ocupou antes e onde non pasou nunca.",
+    "eu": "Herrialde bakoitzean benetan agintzen duen kargu bat dago: presidentea edo lehen ministroa. Begiratu non duen gaur emakume batek kargu hori, non izan zuen lehen eta non ez den inoiz gertatu.",
+    "oc": "En cada país i a un carg que mane de vertat: era presidenta o president, o era prumèra ministra o prumèr ministre. Guarda a on aucupe aguest carg ua hemna aué, a on l'aucupèc abans e a on non a passat jamès.",
     "en": "In every country there is one position that really runs things: the president, or the prime minister. See where a woman holds that position today, where she held it before and where it has never happened."
   },
   "criterio": {
@@ -25,6 +32,10 @@
       "texto": {
         "es": "Hoy manda una mujer",
         "ca": "Avui mana una dona",
+        "va": "Hui mana una dona",
+        "gl": "Hoxe manda unha muller",
+        "eu": "Gaur emakume batek agintzen du",
+        "oc": "Aué mane ua hemna",
         "en": "A woman is in charge today"
       },
       "orden": 1
@@ -36,6 +47,10 @@
       "texto": {
         "es": "Hoy manda un hombre, pero ya ha mandado una mujer",
         "ca": "Avui mana un home, però ja ha manat una dona",
+        "va": "Hui mana un home, però ja ha manat una dona",
+        "gl": "Hoxe manda un home, pero xa mandou unha muller",
+        "eu": "Gaur gizon batek agintzen du, baina emakume batek agindu du jada",
+        "oc": "Aué mane un òme, mès ja a manat ua hemna",
         "en": "A man is in charge today, but a woman has been in charge before"
       },
       "orden": 2
@@ -47,6 +62,9 @@
       "texto": {
         "es": "El poder está repartido o es difícil de decir",
         "ca": "El poder està repartit o és difícil de dir",
+        "gl": "O poder está repartido ou é difícil de dicir",
+        "eu": "Boterea banatuta dago edo zaila da esatea",
+        "oc": "Eth poder ei repartit o ei de mau díder",
         "en": "Power is shared or hard to pin down"
       },
       "orden": 3
@@ -58,6 +76,9 @@
       "texto": {
         "es": "Nunca ha mandado una mujer desde 1960",
         "ca": "Mai no ha manat una dona des del 1960",
+        "gl": "Nunca mandou unha muller desde 1960",
+        "eu": "1960tik ez du inoiz emakume batek agindu",
+        "oc": "Jamès a manat ua hemna dempús 1960",
         "en": "No woman has been in charge since 1960"
       },
       "orden": 4
@@ -68,17 +89,28 @@
     "texto": {
       "es": "No tenemos datos de este país",
       "ca": "No tenim dades d'aquest país",
+      "va": "No tenim dades d'este país",
+      "gl": "Non temos datos deste país",
+      "eu": "Ez dugu herrialde honen daturik",
+      "oc": "Non auem donades d'aguest país",
       "en": "We have no data for this country"
     }
   },
   "avisoLeyes": {
     "es": "Este mapa muestra quién manda de verdad en cada país: la presidenta o presidente si gobierna, o la primera ministra o primer ministro si dirige el gobierno. Las reinas y los cargos simbólicos no cuentan.",
     "ca": "Aquest mapa mostra qui mana de veritat a cada país: la presidenta o president si governa, o la primera ministra o primer ministre si dirigeix el govern. Les reines i els càrrecs simbòlics no compten.",
+    "va": "Este mapa mostra qui mana de veritat a cada país: la presidenta o president si governa, o la primera ministra o primer ministre si dirigeix el govern. Les reines i els càrrecs simbòlics no compten.",
+    "gl": "Este mapa mostra quen manda de verdade en cada país: a presidenta ou presidente se goberna, ou a primeira ministra ou primeiro ministro se dirixe o goberno. As raíñas e os cargos simbólicos non contan.",
+    "eu": "Mapa honek erakusten du nork agintzen duen benetan herrialde bakoitzean: presidenteak, gobernatzen badu, edo lehen ministroak, gobernua zuzentzen badu. Erreginak eta kargu sinbolikoak ez dira kontatzen.",
+    "oc": "Aguest mapa mòstre qui mane de vertat en cada país: era presidenta o president se governe, o era prumèra ministra o prumèr ministre se dirigís eth govèrn. Es reines e es cargs simbolics non compden.",
     "en": "This map shows who really runs each country: the president if they govern, or the prime minister if they lead the government. Queens and symbolic roles do not count."
   },
   "avisoRegiones": {
     "es": "Se cuenta desde 1960 y los datos son de noviembre de 2026: cambian con las elecciones. En los países donde el poder se reparte entre varios cargos, el mapa lo dice aparte.",
     "ca": "Es compta des del 1960 i les dades són de novembre de 2026: canvien amb les eleccions. Als països on el poder es reparteix entre diversos càrrecs, el mapa ho diu a part.",
+    "gl": "Cóntase desde 1960 e os datos son de novembro de 2026: cambian coas eleccións. Nos países onde o poder se reparte entre varios cargos, o mapa dío á parte.",
+    "eu": "1960tik aurrera kontatzen da, eta datuak 2026ko azarokoak dira: hauteskundeekin aldatzen dira. Boterea hainbat karguren artean banatzen den herrialdeetan, mapak aparte adierazten du.",
+    "oc": "Se compde dempús 1960 e es donades son de nouème de 2026: càmbien damb es eleccions. Enes païsi a on eth poder se repartís entre diuèrsi cargs, eth mapa ac ditz a part.",
     "en": "We count from 1960 and the data is from November 2026: it changes with elections. In countries where power is shared between several positions, the map says so separately."
   },
   "detalleModo": "mujeres",
@@ -96,11 +128,17 @@
   "fuenteCorta": {
     "es": "las fuentes de cada país, en la página de referencias",
     "ca": "les fonts de cada país, a la pàgina de referències",
+    "gl": "as fontes de cada país, na páxina de referencias",
+    "eu": "herrialde bakoitzeko iturriak, erreferentzien orrian",
+    "oc": "es fonts de cada país, ena pagina de referéncies",
     "en": "the sources for each country, on the references page"
   },
   "chip": {
     "es": "Mujeres al frente del país",
     "ca": "Dones al capdavant del país",
+    "gl": "Mulleres á fronte do país",
+    "eu": "Emakumeak herrialdearen buru",
+    "oc": "Hemnes ath cap deth país",
     "en": "Women at the head of the country"
   },
   "juego": {
@@ -109,43 +147,72 @@
     "pregunta": {
       "es": "¿Qué crees que pasa en los países marcados en azul?",
       "ca": "Què creus que passa als països marcats en blau?",
+      "gl": "Que cres que pasa nos países marcados en azul?",
+      "eu": "Zer uste duzu gertatzen dela urdinez markatutako herrialdeetan?",
+      "oc": "Qué creies que passe enes païsi marcats en blau?",
       "en": "What do you think happens in the countries marked in blue?"
     },
     "acierto": {
       "es": "¡Acertaste!",
       "ca": "Ho has encertat!",
+      "gl": "Acertaches!",
+      "eu": "Asmatu duzu!",
+      "oc": "Ac as encertat!",
       "en": "You got it!"
     },
     "fallo": {
       "es": "No era esa. ¡Ahora lo sabes!",
       "ca": "No era aquesta. Ara ja ho saps!",
+      "va": "No era esta. Ara ja ho saps!",
+      "gl": "Non era esa. Agora xa o sabes!",
+      "eu": "Ez zen hori. Orain badakizu!",
+      "oc": "Non èra aguesta. Ara ja ac sabes!",
       "en": "That wasn't it. Now you know!"
     },
     "explicaciones": {
       "A": {
         "es": "En estos países manda hoy una mujer: es presidenta o primera ministra.",
         "ca": "En aquests països mana avui una dona: és presidenta o primera ministra.",
+        "va": "En estos països mana hui una dona: és presidenta o primera ministra.",
+        "gl": "Nestes países manda hoxe unha muller: é presidenta ou primeira ministra.",
+        "eu": "Herrialde hauetan gaur emakume batek agintzen du: presidentea edo lehen ministroa da.",
+        "oc": "En aguesti païsi mane aué ua hemna: ei presidenta o prumèra ministra.",
         "en": "In these countries a woman is in charge today: she is president or prime minister."
       },
       "B": {
         "es": "En estos países hoy manda un hombre, pero desde 1960 ya ha mandado alguna mujer.",
         "ca": "En aquests països avui mana un home, però des del 1960 ja ha manat alguna dona.",
+        "va": "En estos països hui mana un home, però des del 1960 ja ha manat alguna dona.",
+        "gl": "Nestes países hoxe manda un home, pero desde 1960 xa mandou algunha muller.",
+        "eu": "Herrialde hauetan gaur gizon batek agintzen du, baina 1960tik emakumeren batek agindu du jada.",
+        "oc": "En aguesti païsi aué mane un òme, mès dempús 1960 ja a manat bèra hemna.",
         "en": "In these countries a man is in charge today, but since 1960 a woman has already been in charge."
       },
       "C": {
         "es": "En estos países el poder está repartido entre varios cargos (por ejemplo, un presidente y un primer ministro) o es difícil decir quién manda de verdad.",
         "ca": "En aquests països el poder està repartit entre diversos càrrecs (per exemple, un president i un primer ministre) o és difícil dir qui mana de veritat.",
+        "va": "En estos països el poder està repartit entre diversos càrrecs (per exemple, un president i un primer ministre) o és difícil dir qui mana de veritat.",
+        "gl": "Nestes países o poder está repartido entre varios cargos (por exemplo, un presidente e un primeiro ministro) ou é difícil dicir quen manda de verdade.",
+        "eu": "Herrialde hauetan boterea hainbat karguren artean banatuta dago (adibidez, presidente bat eta lehen ministro bat), edo zaila da esatea nork agintzen duen benetan.",
+        "oc": "En aguesti païsi eth poder ei repartit entre diuèrsi cargs (per exemple, un president e un prumèr ministre) o ei de mau díder qui mane de vertat.",
         "en": "In these countries power is shared between several positions (for example, a president and a prime minister) or it is hard to say who really is in charge."
       },
       "D": {
         "es": "En estos países nunca ha mandado una mujer desde 1960.",
         "ca": "En aquests països mai no ha manat una dona des del 1960.",
+        "va": "En estos països mai no ha manat una dona des del 1960.",
+        "gl": "Nestes países nunca mandou unha muller desde 1960.",
+        "eu": "Herrialde hauetan 1960tik ez du inoiz emakume batek agindu.",
+        "oc": "En aguesti païsi jamès a manat ua hemna dempús 1960.",
         "en": "In these countries no woman has been in charge since 1960."
       }
     },
     "finalFrase": {
       "es": "Y los países que quedan son los de «{texto}».",
       "ca": "I els països que queden són els de «{texto}».",
+      "gl": "E os países que quedan son os de «{texto}».",
+      "eu": "Eta geratzen diren herrialdeak «{texto}» kategoriakoak dira.",
+      "oc": "E es païsi que demoren son es de «{texto}».",
       "en": "And the remaining countries are the ones in “{texto}”."
     }
   },
@@ -156,11 +223,17 @@
         {
           "es": "Isabel Perón, presidenta (1974-1976)",
           "ca": "Isabel Perón, presidenta (1974-1976)",
+          "gl": "Isabel Perón, presidenta (1974-1976)",
+          "eu": "Isabel Perón, presidentea (1974-1976)",
+          "oc": "Isabel Perón, presidenta (1974-1976)",
           "en": "Isabel Perón, president (1974-1976)"
         },
         {
           "es": "Cristina Fernández de Kirchner, presidenta (2007-2015)",
           "ca": "Cristina Fernández de Kirchner, presidenta (2007-2015)",
+          "gl": "Cristina Fernández de Kirchner, presidenta (2007-2015)",
+          "eu": "Cristina Fernández de Kirchner, presidentea (2007-2015)",
+          "oc": "Cristina Fernández de Kirchner, presidenta (2007-2015)",
           "en": "Cristina Fernández de Kirchner, president (2007-2015)"
         }
       ]
@@ -171,6 +244,9 @@
         {
           "es": "Mia Mottley, primera ministra (desde 2018)",
           "ca": "Mia Mottley, primera ministra (des del 2018)",
+          "gl": "Mia Mottley, primeira ministra (desde 2018)",
+          "eu": "Mia Mottley, lehen ministroa (2018tik)",
+          "oc": "Mia Mottley, prumèra ministra (dempús 2018)",
           "en": "Mia Mottley, prime minister (since 2018)"
         }
       ]
@@ -181,17 +257,27 @@
         {
           "es": "Lidia Gueiler Tejada, presidenta (interina, 1979-1980)",
           "ca": "Lidia Gueiler Tejada, presidenta (interina, 1979-1980)",
+          "gl": "Lidia Gueiler Tejada, presidenta (interina, 1979-1980)",
+          "eu": "Lidia Gueiler Tejada, presidentea (bitarteko, 1979-1980)",
+          "oc": "Lidia Gueiler Tejada, presidenta (interina, 1979-1980)",
           "en": "Lidia Gueiler Tejada, president (interim, 1979-1980)"
         },
         {
           "es": "Jeanine Áñez, presidenta (interina, 2019-2020)",
           "ca": "Jeanine Áñez, presidenta (interina, 2019-2020)",
+          "gl": "Jeanine Áñez, presidenta (interina, 2019-2020)",
+          "eu": "Jeanine Áñez, presidentea (bitarteko, 2019-2020)",
+          "oc": "Jeanine Áñez, presidenta (interina, 2019-2020)",
           "en": "Jeanine Áñez, president (interim, 2019-2020)"
         }
       ],
       "nota": {
         "es": "Las dos presidieron el país de forma interina durante varios meses.",
         "ca": "Totes dues van presidir el país de manera interina durant uns quants mesos.",
+        "va": "Les dos van presidir el país de manera interina durant uns quants mesos.",
+        "gl": "As dúas presidiron o país de forma interina durante varios meses.",
+        "eu": "Biek hainbat hilabetez zuzendu zuten herrialdea bitarteko gisa.",
+        "oc": "Es dues presidiren eth país de manèra interina pendent diuèrsi mesi.",
         "en": "Both led the country on an interim basis for several months."
       }
     },
@@ -201,6 +287,9 @@
         {
           "es": "Dilma Rousseff, presidenta (2011-2016)",
           "ca": "Dilma Rousseff, presidenta (2011-2016)",
+          "gl": "Dilma Rousseff, presidenta (2011-2016)",
+          "eu": "Dilma Rousseff, presidentea (2011-2016)",
+          "oc": "Dilma Rousseff, presidenta (2011-2016)",
           "en": "Dilma Rousseff, president (2011-2016)"
         }
       ]
@@ -211,6 +300,9 @@
         {
           "es": "Kim Campbell, primera ministra (1993)",
           "ca": "Kim Campbell, primera ministra (1993)",
+          "gl": "Kim Campbell, primeira ministra (1993)",
+          "eu": "Kim Campbell, lehen ministroa (1993)",
+          "oc": "Kim Campbell, prumèra ministra (1993)",
           "en": "Kim Campbell, prime minister (1993)"
         }
       ]
@@ -221,6 +313,9 @@
         {
           "es": "Michelle Bachelet, presidenta (2006-2010 y 2014-2018)",
           "ca": "Michelle Bachelet, presidenta (2006-2010 i 2014-2018)",
+          "gl": "Michelle Bachelet, presidenta (2006-2010 e 2014-2018)",
+          "eu": "Michelle Bachelet, presidentea (2006-2010 eta 2014-2018)",
+          "oc": "Michelle Bachelet, presidenta (2006-2010 e 2014-2018)",
           "en": "Michelle Bachelet, president (2006-2010 and 2014-2018)"
         }
       ]
@@ -231,11 +326,17 @@
         {
           "es": "Laura Fernández Delgado, presidenta (desde mayo de 2026)",
           "ca": "Laura Fernández Delgado, presidenta (des del maig del 2026)",
+          "gl": "Laura Fernández Delgado, presidenta (desde maio de 2026)",
+          "eu": "Laura Fernández Delgado, presidentea (2026ko maiatzetik)",
+          "oc": "Laura Fernández Delgado, presidenta (dempús mai de 2026)",
           "en": "Laura Fernández Delgado, president (since May 2026)"
         },
         {
           "es": "Laura Chinchilla, presidenta (2010-2014)",
           "ca": "Laura Chinchilla, presidenta (2010-2014)",
+          "gl": "Laura Chinchilla, presidenta (2010-2014)",
+          "eu": "Laura Chinchilla, presidentea (2010-2014)",
+          "oc": "Laura Chinchilla, presidenta (2010-2014)",
           "en": "Laura Chinchilla, president (2010-2014)"
         }
       ]
@@ -246,6 +347,9 @@
         {
           "es": "Eugenia Charles, primera ministra (1980-1995)",
           "ca": "Eugenia Charles, primera ministra (1980-1995)",
+          "gl": "Eugenia Charles, primeira ministra (1980-1995)",
+          "eu": "Eugenia Charles, lehen ministroa (1980-1995)",
+          "oc": "Eugenia Charles, prumèra ministra (1980-1995)",
           "en": "Eugenia Charles, prime minister (1980-1995)"
         }
       ]
@@ -256,6 +360,9 @@
         {
           "es": "Janet Jagan, primera ministra y luego presidenta (1997-1999)",
           "ca": "Janet Jagan, primera ministra i després presidenta (1997-1999)",
+          "gl": "Janet Jagan, primeira ministra e logo presidenta (1997-1999)",
+          "eu": "Janet Jagan, lehen ministroa eta gero presidentea (1997-1999)",
+          "oc": "Janet Jagan, prumèra ministra e dempús presidenta (1997-1999)",
           "en": "Janet Jagan, prime minister and then president (1997-1999)"
         }
       ]
@@ -266,22 +373,34 @@
         {
           "es": "Ertha Pascal-Trouillot, presidenta provisional (1990-1991)",
           "ca": "Ertha Pascal-Trouillot, presidenta provisional (1990-1991)",
+          "gl": "Ertha Pascal-Trouillot, presidenta provisional (1990-1991)",
+          "eu": "Ertha Pascal-Trouillot, behin-behineko presidentea (1990-1991)",
+          "oc": "Ertha Pascal-Trouillot, presidenta provisionau (1990-1991)",
           "en": "Ertha Pascal-Trouillot, provisional president (1990-1991)"
         },
         {
           "es": "Claudette Werleigh, primera ministra (1995-1996)",
           "ca": "Claudette Werleigh, primera ministra (1995-1996)",
+          "gl": "Claudette Werleigh, primeira ministra (1995-1996)",
+          "eu": "Claudette Werleigh, lehen ministroa (1995-1996)",
+          "oc": "Claudette Werleigh, prumèra ministra (1995-1996)",
           "en": "Claudette Werleigh, prime minister (1995-1996)"
         },
         {
           "es": "Michèle Pierre-Louis, primera ministra (2008-2009)",
           "ca": "Michèle Pierre-Louis, primera ministra (2008-2009)",
+          "gl": "Michèle Pierre-Louis, primeira ministra (2008-2009)",
+          "eu": "Michèle Pierre-Louis, lehen ministroa (2008-2009)",
+          "oc": "Michèle Pierre-Louis, prumèra ministra (2008-2009)",
           "en": "Michèle Pierre-Louis, prime minister (2008-2009)"
         }
       ],
       "nota": {
         "es": "Haití ha tenido presidentes provisionales, primeros ministros y consejos de transición, y el poder real ha cambiado de manos. Las fechas exactas de Werleigh y Pierre-Louis no están confirmadas.",
         "ca": "Haití ha tingut presidents provisionals, primers ministres i consells de transició, i el poder real ha canviat de mans. Les dates exactes de Werleigh i Pierre-Louis no estan confirmades.",
+        "gl": "Haití tivo presidentes provisionais, primeiros ministros e consellos de transición, e o poder real cambiou de mans. As datas exactas de Werleigh e Pierre-Louis non están confirmadas.",
+        "eu": "Haitik behin-behineko presidenteak, lehen ministroak eta trantsizio-kontseiluak izan ditu, eta benetako boterea eskuz aldatu da. Werleighen eta Pierre-Louisen data zehatzak ez daude baieztatuta.",
+        "oc": "Haití a auut presidents provisionaus, prumèrs ministres e conselhs de transicion, e eth poder reau a cambiat de mans. Es dates exactes de Werleigh e Pierre-Louis non son confirmades.",
         "en": "Haiti has had provisional presidents, prime ministers and transition councils, and real power has changed hands. The exact dates for Werleigh and Pierre-Louis are not confirmed."
       }
     },
@@ -291,6 +410,9 @@
         {
           "es": "Xiomara Castro, presidenta (2022-2026)",
           "ca": "Xiomara Castro, presidenta (2022-2026)",
+          "gl": "Xiomara Castro, presidenta (2022-2026)",
+          "eu": "Xiomara Castro, presidentea (2022-2026)",
+          "oc": "Xiomara Castro, presidenta (2022-2026)",
           "en": "Xiomara Castro, president (2022-2026)"
         }
       ]
@@ -301,6 +423,9 @@
         {
           "es": "Portia Simpson-Miller, primera ministra (2006-2007 y 2012-2016)",
           "ca": "Portia Simpson-Miller, primera ministra (2006-2007 i 2012-2016)",
+          "gl": "Portia Simpson-Miller, primeira ministra (2006-2007 e 2012-2016)",
+          "eu": "Portia Simpson-Miller, lehen ministroa (2006-2007 eta 2012-2016)",
+          "oc": "Portia Simpson-Miller, prumèra ministra (2006-2007 e 2012-2016)",
           "en": "Portia Simpson-Miller, prime minister (2006-2007 and 2012-2016)"
         }
       ]
@@ -311,6 +436,9 @@
         {
           "es": "Claudia Sheinbaum, presidenta (desde octubre de 2024)",
           "ca": "Claudia Sheinbaum, presidenta (des de l'octubre del 2024)",
+          "gl": "Claudia Sheinbaum, presidenta (desde outubro de 2024)",
+          "eu": "Claudia Sheinbaum, presidentea (2024ko urritik)",
+          "oc": "Claudia Sheinbaum, presidenta (dempús octobre de 2024)",
           "en": "Claudia Sheinbaum, president (since October 2024)"
         }
       ]
@@ -321,17 +449,27 @@
         {
           "es": "Violeta Chamorro, presidenta (1990-1997)",
           "ca": "Violeta Chamorro, presidenta (1990-1997)",
+          "gl": "Violeta Chamorro, presidenta (1990-1997)",
+          "eu": "Violeta Chamorro, presidentea (1990-1997)",
+          "oc": "Violeta Chamorro, presidenta (1990-1997)",
           "en": "Violeta Chamorro, president (1990-1997)"
         },
         {
           "es": "Rosario Murillo, copresidenta junto a Daniel Ortega (desde 2025)",
           "ca": "Rosario Murillo, copresidenta al costat de Daniel Ortega (des del 2025)",
+          "gl": "Rosario Murillo, copresidenta xunto a Daniel Ortega (desde 2025)",
+          "eu": "Rosario Murillo, presidentekidea Daniel Ortegarekin (2025etik)",
+          "oc": "Rosario Murillo, copresidenta damb Daniel Ortega (dempús 2025)",
           "en": "Rosario Murillo, co-president alongside Daniel Ortega (since 2025)"
         }
       ],
       "nota": {
         "es": "Desde 2025 el cargo más alto lo comparten dos personas (copresidencia).",
         "ca": "Des del 2025 el càrrec més alt el comparteixen dues persones (copresidència).",
+        "va": "Des del 2025 el càrrec més alt el comparteixen dos persones (copresidència).",
+        "gl": "Desde 2025 o cargo máis alto compárteno dúas persoas (copresidencia).",
+        "eu": "2025etik kargu gorena bi pertsonak partekatzen dute (presidentekidetza).",
+        "oc": "Dempús 2025 eth carg mès naut lo compartissen dues persones (copresidéncia).",
         "en": "Since 2025 the highest office has been shared by two people (co-presidency)."
       }
     },
@@ -341,6 +479,9 @@
         {
           "es": "Mireya Moscoso, presidenta (1999-2004)",
           "ca": "Mireya Moscoso, presidenta (1999-2004)",
+          "gl": "Mireya Moscoso, presidenta (1999-2004)",
+          "eu": "Mireya Moscoso, presidentea (1999-2004)",
+          "oc": "Mireya Moscoso, presidenta (1999-2004)",
           "en": "Mireya Moscoso, president (1999-2004)"
         }
       ]
@@ -351,17 +492,26 @@
         {
           "es": "Keiko Fujimori, presidenta (desde julio de 2026)",
           "ca": "Keiko Fujimori, presidenta (des del juliol del 2026)",
+          "gl": "Keiko Fujimori, presidenta (desde xullo de 2026)",
+          "eu": "Keiko Fujimori, presidentea (2026ko uztailetik)",
+          "oc": "Keiko Fujimori, presidenta (dempús junhsèga de 2026)",
           "en": "Keiko Fujimori, president (since July 2026)"
         },
         {
           "es": "Dina Boluarte, presidenta (2022-2025)",
           "ca": "Dina Boluarte, presidenta (2022-2025)",
+          "gl": "Dina Boluarte, presidenta (2022-2025)",
+          "eu": "Dina Boluarte, presidentea (2022-2025)",
+          "oc": "Dina Boluarte, presidenta (2022-2025)",
           "en": "Dina Boluarte, president (2022-2025)"
         }
       ],
       "nota": {
         "es": "En Perú manda el presidente; también ha habido varias mujeres primeras ministras, que no se cuentan aquí.",
         "ca": "Al Perú mana el president; també hi ha hagut diverses dones primeres ministres, que aquí no es compten.",
+        "gl": "En Perú manda o presidente; tamén houbo varias mulleres primeiras ministras, que non se contan aquí.",
+        "eu": "Perun presidenteak agintzen du; lehen ministro emakume batzuk ere izan dira, hemen kontatzen ez direnak.",
+        "oc": "En Perú mane eth president; tanben i a auut diuèrses hemnes prumères ministres, que non se compden aciu.",
         "en": "In Peru the president is in charge; there have also been several women prime ministers, who are not counted here."
       }
     },
@@ -371,6 +521,9 @@
         {
           "es": "Jennifer Geerlings-Simons, presidenta (desde julio de 2025)",
           "ca": "Jennifer Geerlings-Simons, presidenta (des del juliol del 2025)",
+          "gl": "Jennifer Geerlings-Simons, presidenta (desde xullo de 2025)",
+          "eu": "Jennifer Geerlings-Simons, presidentea (2025eko uztailetik)",
+          "oc": "Jennifer Geerlings-Simons, presidenta (dempús junhsèga de 2025)",
           "en": "Jennifer Geerlings-Simons, president (since July 2025)"
         }
       ]
@@ -381,12 +534,18 @@
         {
           "es": "Kamla Persad-Bissessar, primera ministra (2010-2015 y desde 2025)",
           "ca": "Kamla Persad-Bissessar, primera ministra (2010-2015 i des del 2025)",
+          "gl": "Kamla Persad-Bissessar, primeira ministra (2010-2015 e desde 2025)",
+          "eu": "Kamla Persad-Bissessar, lehen ministroa (2010-2015 eta 2025etik)",
+          "oc": "Kamla Persad-Bissessar, prumèra ministra (2010-2015 e dempús 2025)",
           "en": "Kamla Persad-Bissessar, prime minister (2010-2015 and since 2025)"
         }
       ],
       "nota": {
         "es": "La presidenta del país (Christine Kangaloo) tiene un cargo ceremonial.",
         "ca": "La presidenta del país (Christine Kangaloo) té un càrrec cerimonial.",
+        "gl": "A presidenta do país (Christine Kangaloo) ten un cargo cerimonial.",
+        "eu": "Herrialdeko presidenteak (Christine Kangaloo) kargu zeremoniala du.",
+        "oc": "Era presidenta deth país (Christine Kangaloo) a un carg ceremoniau.",
         "en": "The country's president (Christine Kangaloo) holds a ceremonial office."
       }
     },
@@ -396,12 +555,19 @@
         {
           "es": "Delcy Rodríguez, presidenta encargada (desde enero de 2026)",
           "ca": "Delcy Rodríguez, presidenta encarregada (des del gener del 2026)",
+          "gl": "Delcy Rodríguez, presidenta encargada (desde xaneiro de 2026)",
+          "eu": "Delcy Rodríguez, karguan dagoen presidentea (2026ko urtarriletik)",
+          "oc": "Delcy Rodríguez, presidenta encargada (dempús gèr de 2026)",
           "en": "Delcy Rodríguez, acting president (since January 2026)"
         }
       ],
       "nota": {
         "es": "Es presidenta encargada (interina) y su situación legal es discutida.",
         "ca": "És presidenta encarregada (interina) i la seva situació legal és discutida.",
+        "va": "És presidenta encarregada (interina) i la seua situació legal és discutida.",
+        "gl": "É presidenta encargada (interina) e a súa situación legal é discutida.",
+        "eu": "Karguan dagoen presidentea da (bitartekoa), eta haren egoera legala eztabaidatua da.",
+        "oc": "Ei presidenta encargada (interina) e era sua situacion legau ei discutida.",
         "en": "She is acting (interim) president and her legal status is disputed."
       }
     },
@@ -446,6 +612,9 @@
       "nota": {
         "es": "Kamala Harris estuvo unos 85 minutos como presidenta en funciones en 2021: no cuenta.",
         "ca": "Kamala Harris va ser uns 85 minuts presidenta en funcions el 2021: no compta.",
+        "gl": "Kamala Harris estivo uns 85 minutos como presidenta en funcións en 2021: non conta.",
+        "eu": "Kamala Harris 85 minutu inguru izan zen jarduneko presidente 2021ean: ez da kontatzen.",
+        "oc": "Kamala Harris estèc uns 85 minutes coma presidenta en foncions en 2021: non compde.",
         "en": "Kamala Harris was acting president for about 85 minutes in 2021: it doesn't count."
       }
     },
@@ -454,6 +623,9 @@
       "nota": {
         "es": "Cynthia Pratt fue primera ministra en funciones unas siete semanas en 2005, mientras el titular estaba enfermo: no cuenta.",
         "ca": "Cynthia Pratt va ser primera ministra en funcions unes set setmanes el 2005, mentre el titular estava malalt: no compta.",
+        "gl": "Cynthia Pratt foi primeira ministra en funcións unhas sete semanas en 2005, mentres o titular estaba enfermo: non conta.",
+        "eu": "Cynthia Pratt zazpi bat astez izan zen jarduneko lehen ministro 2005ean, titularra gaixorik zegoen bitartean: ez da kontatzen.",
+        "oc": "Cynthia Pratt siguec prumèra ministra en foncions ues sèt setmanes en 2005, mentre eth titular ère malaut: non compde.",
         "en": "Cynthia Pratt was acting prime minister for about seven weeks in 2005, while the office holder was ill: it doesn't count."
       }
     },
@@ -462,6 +634,9 @@
       "nota": {
         "es": "Rosalía Arteaga fue presidenta solo dos días en 1997: no cuenta.",
         "ca": "Rosalía Arteaga va ser presidenta només dos dies el 1997: no compta.",
+        "gl": "Rosalía Arteaga foi presidenta só dous días en 1997: non conta.",
+        "eu": "Rosalía Arteaga bi egunez bakarrik izan zen presidente 1997an: ez da kontatzen.",
+        "oc": "Rosalía Arteaga siguec presidenta sonque dus dies en 1997: non compde.",
         "en": "Rosalía Arteaga was president for only two days in 1997: it doesn't count."
       }
     },
@@ -470,6 +645,9 @@
       "nota": {
         "es": "Claudia Rodríguez de Guevara fue presidenta en funciones unos meses en 2023-2024 mientras el titular pedía licencia: no se cuenta.",
         "ca": "Claudia Rodríguez de Guevara va ser presidenta en funcions uns mesos el 2023-2024 mentre el titular demanava llicència: no es compta.",
+        "gl": "Claudia Rodríguez de Guevara foi presidenta en funcións uns meses en 2023-2024 mentres o titular pedía licenza: non se conta.",
+        "eu": "Claudia Rodríguez de Guevara hilabete batzuez izan zen jarduneko presidente 2023-2024an, titularrak baimena hartu zuen bitartean: ez da kontatzen.",
+        "oc": "Claudia Rodríguez de Guevara siguec presidenta en foncions uns mesi en 2023-2024 mentre eth titular demanaue licéncia: non se compde.",
         "en": "Claudia Rodríguez de Guevara was acting president for a few months in 2023-2024 while the office holder was on leave: it isn't counted."
       }
     },
@@ -479,6 +657,9 @@
         {
           "es": "Angela Merkel, canciller (2005-2021)",
           "ca": "Angela Merkel, cancellera (2005-2021)",
+          "gl": "Angela Merkel, chanceler (2005-2021)",
+          "eu": "Angela Merkel, kantzilerra (2005-2021)",
+          "oc": "Angela Merkel, cancelèra (2005-2021)",
           "en": "Angela Merkel, chancellor (2005-2021)"
         }
       ]
@@ -489,12 +670,18 @@
         {
           "es": "Brigitte Bierlein, canciller (2019-2020)",
           "ca": "Brigitte Bierlein, cancellera (2019-2020)",
+          "gl": "Brigitte Bierlein, chanceler (2019-2020)",
+          "eu": "Brigitte Bierlein, kantzilerra (2019-2020)",
+          "oc": "Brigitte Bierlein, cancelèra (2019-2020)",
           "en": "Brigitte Bierlein, chancellor (2019-2020)"
         }
       ],
       "nota": {
         "es": "Dirigió un gobierno de expertos de transición.",
         "ca": "Va dirigir un govern d'experts de transició.",
+        "gl": "Dirixiu un goberno de expertos de transición.",
+        "eu": "Trantsiziorako adituen gobernu bat zuzendu zuen.",
+        "oc": "Dirigic un govèrn d'expèrts de transicion.",
         "en": "She led a transitional government of experts."
       }
     },
@@ -504,12 +691,18 @@
         {
           "es": "Reneta Indzhova, primera ministra de un gobierno de transición (1994-1995)",
           "ca": "Reneta Indzhova, primera ministra d'un govern de transició (1994-1995)",
+          "gl": "Reneta Indzhova, primeira ministra dun goberno de transición (1994-1995)",
+          "eu": "Reneta Indzhova, trantsizio-gobernu bateko lehen ministroa (1994-1995)",
+          "oc": "Reneta Indzhova, prumèra ministra d'un govèrn de transicion (1994-1995)",
           "en": "Reneta Indzhova, prime minister of a transitional government (1994-1995)"
         }
       ],
       "nota": {
         "es": "Dirigió el gobierno unos tres meses.",
         "ca": "Va dirigir el govern uns tres mesos.",
+        "gl": "Dirixiu o goberno uns tres meses.",
+        "eu": "Hiru bat hilabetez zuzendu zuen gobernua.",
+        "oc": "Dirigic eth govèrn uns tres mesi.",
         "en": "She led the government for about three months."
       }
     },
@@ -519,14 +712,12 @@
         {
           "es": "Sophie Wilmès, primera ministra (2019-2020)",
           "ca": "Sophie Wilmès, primera ministra (2019-2020)",
+          "gl": "Sophie Wilmès, primeira ministra (2019-2020)",
+          "eu": "Sophie Wilmès, lehen ministroa (2019-2020)",
+          "oc": "Sophie Wilmès, prumèra ministra (2019-2020)",
           "en": "Sophie Wilmès, prime minister (2019-2020)"
         }
-      ],
-      "nota": {
-        "es": "Solo una fuente abierta.",
-        "ca": "Només una font oberta.",
-        "en": "Only one open source."
-      }
+      ]
     },
     "HRV": {
       "cat": "B",
@@ -534,6 +725,9 @@
         {
           "es": "Jadranka Kosor, primera ministra (2009-2011)",
           "ca": "Jadranka Kosor, primera ministra (2009-2011)",
+          "gl": "Jadranka Kosor, primeira ministra (2009-2011)",
+          "eu": "Jadranka Kosor, lehen ministroa (2009-2011)",
+          "oc": "Jadranka Kosor, prumèra ministra (2009-2011)",
           "en": "Jadranka Kosor, prime minister (2009-2011)"
         }
       ]
@@ -544,11 +738,17 @@
         {
           "es": "Mette Frederiksen, primera ministra (desde 2019)",
           "ca": "Mette Frederiksen, primera ministra (des del 2019)",
+          "gl": "Mette Frederiksen, primeira ministra (desde 2019)",
+          "eu": "Mette Frederiksen, lehen ministroa (2019tik)",
+          "oc": "Mette Frederiksen, prumèra ministra (dempús 2019)",
           "en": "Mette Frederiksen, prime minister (since 2019)"
         },
         {
           "es": "Helle Thorning-Schmidt, primera ministra (2011-2015)",
           "ca": "Helle Thorning-Schmidt, primera ministra (2011-2015)",
+          "gl": "Helle Thorning-Schmidt, primeira ministra (2011-2015)",
+          "eu": "Helle Thorning-Schmidt, lehen ministroa (2011-2015)",
+          "oc": "Helle Thorning-Schmidt, prumèra ministra (2011-2015)",
           "en": "Helle Thorning-Schmidt, prime minister (2011-2015)"
         }
       ]
@@ -559,14 +759,12 @@
         {
           "es": "Iveta Radičová, primera ministra (2010-2012)",
           "ca": "Iveta Radičová, primera ministra (2010-2012)",
+          "gl": "Iveta Radičová, primeira ministra (2010-2012)",
+          "eu": "Iveta Radičová, lehen ministroa (2010-2012)",
+          "oc": "Iveta Radičová, prumèra ministra (2010-2012)",
           "en": "Iveta Radičová, prime minister (2010-2012)"
         }
-      ],
-      "nota": {
-        "es": "Solo una fuente abierta.",
-        "ca": "Només una font oberta.",
-        "en": "Only one open source."
-      }
+      ]
     },
     "SVN": {
       "cat": "B",
@@ -574,12 +772,19 @@
         {
           "es": "Alenka Bratušek, primera ministra (2013-2014)",
           "ca": "Alenka Bratušek, primera ministra (2013-2014)",
+          "gl": "Alenka Bratušek, primeira ministra (2013-2014)",
+          "eu": "Alenka Bratušek, lehen ministroa (2013-2014)",
+          "oc": "Alenka Bratušek, prumèra ministra (2013-2014)",
           "en": "Alenka Bratušek, prime minister (2013-2014)"
         }
       ],
       "nota": {
         "es": "Anunció su dimisión el 5-5-2014 y siguió en funciones hasta que se formó el nuevo gobierno.",
         "ca": "Va anunciar la seva dimissió el 5-5-2014 i va continuar en funcions fins que es va formar el nou govern.",
+        "va": "Va anunciar la seua dimissió el 5-5-2014 i va continuar en funcions fins que es va formar el nou govern.",
+        "gl": "Anunciou a súa dimisión o 5-5-2014 e seguiu en funcións ata que se formou o novo goberno.",
+        "eu": "2014-5-5ean iragarri zuen dimisioa, eta jardunean jarraitu zuen gobernu berria osatu arte.",
+        "oc": "Anoncièc era sua dimission eth 5-5-2014 e seguic en foncions enquia que se formèc eth nau govèrn.",
         "en": "She announced her resignation on 5-5-2014 and stayed on as caretaker until the new government was formed."
       }
     },
@@ -589,6 +794,9 @@
         {
           "es": "Kaja Kallas, primera ministra (2021-2024)",
           "ca": "Kaja Kallas, primera ministra (2021-2024)",
+          "gl": "Kaja Kallas, primeira ministra (2021-2024)",
+          "eu": "Kaja Kallas, lehen ministroa (2021-2024)",
+          "oc": "Kaja Kallas, prumèra ministra (2021-2024)",
           "en": "Kaja Kallas, prime minister (2021-2024)"
         }
       ]
@@ -599,16 +807,25 @@
         {
           "es": "Anneli Jäätteenmäki, primera ministra (2003)",
           "ca": "Anneli Jäätteenmäki, primera ministra (2003)",
+          "gl": "Anneli Jäätteenmäki, primeira ministra (2003)",
+          "eu": "Anneli Jäätteenmäki, lehen ministroa (2003)",
+          "oc": "Anneli Jäätteenmäki, prumèra ministra (2003)",
           "en": "Anneli Jäätteenmäki, prime minister (2003)"
         },
         {
           "es": "Mari Kiviniemi, primera ministra (2010-2011)",
           "ca": "Mari Kiviniemi, primera ministra (2010-2011)",
+          "gl": "Mari Kiviniemi, primeira ministra (2010-2011)",
+          "eu": "Mari Kiviniemi, lehen ministroa (2010-2011)",
+          "oc": "Mari Kiviniemi, prumèra ministra (2010-2011)",
           "en": "Mari Kiviniemi, prime minister (2010-2011)"
         },
         {
           "es": "Sanna Marin, primera ministra (2019-2023)",
           "ca": "Sanna Marin, primera ministra (2019-2023)",
+          "gl": "Sanna Marin, primeira ministra (2019-2023)",
+          "eu": "Sanna Marin, lehen ministroa (2019-2023)",
+          "oc": "Sanna Marin, prumèra ministra (2019-2023)",
           "en": "Sanna Marin, prime minister (2019-2023)"
         }
       ]
@@ -619,22 +836,34 @@
         {
           "es": "Kristrún Frostadóttir, primera ministra (desde diciembre de 2024)",
           "ca": "Kristrún Frostadóttir, primera ministra (des del desembre del 2024)",
+          "gl": "Kristrún Frostadóttir, primeira ministra (desde decembro de 2024)",
+          "eu": "Kristrún Frostadóttir, lehen ministroa (2024ko abendutik)",
+          "oc": "Kristrún Frostadóttir, prumèra ministra (dempús deseme de 2024)",
           "en": "Kristrún Frostadóttir, prime minister (since December 2024)"
         },
         {
           "es": "Jóhanna Sigurðardóttir, primera ministra (2009-2013)",
           "ca": "Jóhanna Sigurðardóttir, primera ministra (2009-2013)",
+          "gl": "Jóhanna Sigurðardóttir, primeira ministra (2009-2013)",
+          "eu": "Jóhanna Sigurðardóttir, lehen ministroa (2009-2013)",
+          "oc": "Jóhanna Sigurðardóttir, prumèra ministra (2009-2013)",
           "en": "Jóhanna Sigurðardóttir, prime minister (2009-2013)"
         },
         {
           "es": "Katrín Jakobsdóttir, primera ministra (2017-2024)",
           "ca": "Katrín Jakobsdóttir, primera ministra (2017-2024)",
+          "gl": "Katrín Jakobsdóttir, primeira ministra (2017-2024)",
+          "eu": "Katrín Jakobsdóttir, lehen ministroa (2017-2024)",
+          "oc": "Katrín Jakobsdóttir, prumèra ministra (2017-2024)",
           "en": "Katrín Jakobsdóttir, prime minister (2017-2024)"
         }
       ],
       "nota": {
         "es": "La presidenta de Islandia tiene un cargo ceremonial; manda la primera ministra.",
         "ca": "La presidenta d'Islàndia té un càrrec cerimonial; mana la primera ministra.",
+        "gl": "A presidenta de Islandia ten un cargo cerimonial; manda a primeira ministra.",
+        "eu": "Islandiako presidenteak kargu zeremoniala du; lehen ministroak agintzen du.",
+        "oc": "Era presidenta d'Islàndia a un carg ceremoniau; mane era prumèra ministra.",
         "en": "Iceland's president holds a ceremonial office; the prime minister is in charge."
       }
     },
@@ -644,6 +873,9 @@
         {
           "es": "Giorgia Meloni, presidenta del Consejo de Ministros (desde 2022)",
           "ca": "Giorgia Meloni, presidenta del Consell de Ministres (des del 2022)",
+          "gl": "Giorgia Meloni, presidenta do Consello de Ministros (desde 2022)",
+          "eu": "Giorgia Meloni, Ministro Kontseiluko presidentea (2022tik)",
+          "oc": "Giorgia Meloni, presidenta deth Conselh de Ministres (dempús 2022)",
           "en": "Giorgia Meloni, President of the Council of Ministers (since 2022)"
         }
       ]
@@ -654,11 +886,17 @@
         {
           "es": "Laimdota Straujuma, primera ministra (2014-2016)",
           "ca": "Laimdota Straujuma, primera ministra (2014-2016)",
+          "gl": "Laimdota Straujuma, primeira ministra (2014-2016)",
+          "eu": "Laimdota Straujuma, lehen ministroa (2014-2016)",
+          "oc": "Laimdota Straujuma, prumèra ministra (2014-2016)",
           "en": "Laimdota Straujuma, prime minister (2014-2016)"
         },
         {
           "es": "Evika Siliņa, primera ministra (2023-2026)",
           "ca": "Evika Siliņa, primera ministra (2023-2026)",
+          "gl": "Evika Siliņa, primeira ministra (2023-2026)",
+          "eu": "Evika Siliņa, lehen ministroa (2023-2026)",
+          "oc": "Evika Siliņa, prumèra ministra (2023-2026)",
           "en": "Evika Siliņa, prime minister (2023-2026)"
         }
       ]
@@ -668,6 +906,10 @@
       "nota": {
         "es": "Radmila Šekerinska fue primera ministra en funciones menos de un mes en dos ocasiones en 2004 (mayo-junio y noviembre-diciembre): no cuenta.",
         "ca": "Radmila Šekerinska va ser primera ministra en funcions menys d'un mes en dues ocasions el 2004 (maig-juny i novembre-desembre): no compta.",
+        "va": "Radmila Šekerinska va ser primera ministra en funcions menys d'un mes en dos ocasions el 2004 (maig-juny i novembre-desembre): no compta.",
+        "gl": "Radmila Šekerinska foi primeira ministra en funcións menos dun mes en dúas ocasións en 2004 (maio-xuño e novembro-decembro): non conta.",
+        "eu": "Radmila Šekerinska bitan izan zen jarduneko lehen ministro hilabete baino gutxiagoz 2004an (maiatza-ekaina eta azaroa-abendua): ez da kontatzen.",
+        "oc": "Radmila Šekerinska siguec prumèra ministra en foncions mens d'un mes en dues escadences en 2004 (mai-junh e nouème-deseme): non compde.",
         "en": "Radmila Šekerinska was acting prime minister for less than a month on two occasions in 2004 (May-June and November-December): it doesn't count."
       }
     },
@@ -677,11 +919,17 @@
         {
           "es": "Gro Harlem Brundtland, primera ministra (1981, 1986-1989 y 1990-1996)",
           "ca": "Gro Harlem Brundtland, primera ministra (1981, 1986-1989 i 1990-1996)",
+          "gl": "Gro Harlem Brundtland, primeira ministra (1981, 1986-1989 e 1990-1996)",
+          "eu": "Gro Harlem Brundtland, lehen ministroa (1981, 1986-1989 eta 1990-1996)",
+          "oc": "Gro Harlem Brundtland, prumèra ministra (1981, 1986-1989 e 1990-1996)",
           "en": "Gro Harlem Brundtland, prime minister (1981, 1986-1989 and 1990-1996)"
         },
         {
           "es": "Erna Solberg, primera ministra (2013-2021)",
           "ca": "Erna Solberg, primera ministra (2013-2021)",
+          "gl": "Erna Solberg, primeira ministra (2013-2021)",
+          "eu": "Erna Solberg, lehen ministroa (2013-2021)",
+          "oc": "Erna Solberg, prumèra ministra (2013-2021)",
           "en": "Erna Solberg, prime minister (2013-2021)"
         }
       ]
@@ -692,16 +940,25 @@
         {
           "es": "Margaret Thatcher, primera ministra (1979-1990)",
           "ca": "Margaret Thatcher, primera ministra (1979-1990)",
+          "gl": "Margaret Thatcher, primeira ministra (1979-1990)",
+          "eu": "Margaret Thatcher, lehen ministroa (1979-1990)",
+          "oc": "Margaret Thatcher, prumèra ministra (1979-1990)",
           "en": "Margaret Thatcher, prime minister (1979-1990)"
         },
         {
           "es": "Theresa May, primera ministra (2016-2019)",
           "ca": "Theresa May, primera ministra (2016-2019)",
+          "gl": "Theresa May, primeira ministra (2016-2019)",
+          "eu": "Theresa May, lehen ministroa (2016-2019)",
+          "oc": "Theresa May, prumèra ministra (2016-2019)",
           "en": "Theresa May, prime minister (2016-2019)"
         },
         {
           "es": "Liz Truss, primera ministra (2022)",
           "ca": "Liz Truss, primera ministra (2022)",
+          "gl": "Liz Truss, primeira ministra (2022)",
+          "eu": "Liz Truss, lehen ministroa (2022)",
+          "oc": "Liz Truss, prumèra ministra (2022)",
           "en": "Liz Truss, prime minister (2022)"
         }
       ]
@@ -712,12 +969,18 @@
         {
           "es": "Magdalena Andersson, primera ministra (2021-2022)",
           "ca": "Magdalena Andersson, primera ministra (2021-2022)",
+          "gl": "Magdalena Andersson, primeira ministra (2021-2022)",
+          "eu": "Magdalena Andersson, lehen ministroa (2021-2022)",
+          "oc": "Magdalena Andersson, prumèra ministra (2021-2022)",
           "en": "Magdalena Andersson, prime minister (2021-2022)"
         }
       ],
       "nota": {
         "es": "En noviembre de 2026 el gobierno sueco está en funciones y puede cambiar en pocas semanas.",
         "ca": "El novembre del 2026 el govern suec està en funcions i pot canviar en poques setmanes.",
+        "gl": "En novembro de 2026 o goberno sueco está en funcións e pode cambiar en poucas semanas.",
+        "eu": "2026ko azaroan Suediako gobernua jardunean dago eta aste gutxitan alda daiteke.",
+        "oc": "En nouème de 2026 eth govèrn suèc ei en foncions e pòt cambiar en pòques setmanes.",
         "en": "In November 2026 the Swedish government is a caretaker government and may change within a few weeks."
       }
     },
@@ -727,17 +990,26 @@
         {
           "es": "Édith Cresson, primera ministra (1991-1992)",
           "ca": "Édith Cresson, primera ministra (1991-1992)",
+          "gl": "Édith Cresson, primeira ministra (1991-1992)",
+          "eu": "Édith Cresson, lehen ministroa (1991-1992)",
+          "oc": "Édith Cresson, prumèra ministra (1991-1992)",
           "en": "Édith Cresson, prime minister (1991-1992)"
         },
         {
           "es": "Élisabeth Borne, primera ministra (2022-2024)",
           "ca": "Élisabeth Borne, primera ministra (2022-2024)",
+          "gl": "Élisabeth Borne, primeira ministra (2022-2024)",
+          "eu": "Élisabeth Borne, lehen ministroa (2022-2024)",
+          "oc": "Élisabeth Borne, prumèra ministra (2022-2024)",
           "en": "Élisabeth Borne, prime minister (2022-2024)"
         }
       ],
       "nota": {
         "es": "En Francia el poder lo comparten el presidente y el primer ministro. Nunca ha habido una presidenta.",
         "ca": "A França el poder el comparteixen el president i el primer ministre. Mai no hi ha hagut cap presidenta.",
+        "gl": "En Francia o poder compárteno o presidente e o primeiro ministro. Nunca houbo unha presidenta.",
+        "eu": "Frantzian presidenteak eta lehen ministroak partekatzen dute boterea. Inoiz ez da emakume presidenterik izan.",
+        "oc": "En França eth poder lo compartissen eth president e eth prumèr ministre. Jamès i a auut ua presidenta.",
         "en": "In France power is shared between the president and the prime minister. There has never been a woman president."
       }
     },
@@ -747,27 +1019,42 @@
         {
           "es": "Kazimira Prunskienė, primera ministra (1990-1991)",
           "ca": "Kazimira Prunskienė, primera ministra (1990-1991)",
+          "gl": "Kazimira Prunskienė, primeira ministra (1990-1991)",
+          "eu": "Kazimira Prunskienė, lehen ministroa (1990-1991)",
+          "oc": "Kazimira Prunskienė, prumèra ministra (1990-1991)",
           "en": "Kazimira Prunskienė, prime minister (1990-1991)"
         },
         {
           "es": "Ingrida Šimonytė, primera ministra (2020-2024)",
           "ca": "Ingrida Šimonytė, primera ministra (2020-2024)",
+          "gl": "Ingrida Šimonytė, primeira ministra (2020-2024)",
+          "eu": "Ingrida Šimonytė, lehen ministroa (2020-2024)",
+          "oc": "Ingrida Šimonytė, prumèra ministra (2020-2024)",
           "en": "Ingrida Šimonytė, prime minister (2020-2024)"
         },
         {
           "es": "Inga Ruginienė, primera ministra (2025-2026)",
           "ca": "Inga Ruginienė, primera ministra (2025-2026)",
+          "gl": "Inga Ruginienė, primeira ministra (2025-2026)",
+          "eu": "Inga Ruginienė, lehen ministroa (2025-2026)",
+          "oc": "Inga Ruginienė, prumèra ministra (2025-2026)",
           "en": "Inga Ruginienė, prime minister (2025-2026)"
         },
         {
           "es": "Dalia Grybauskaitė, presidenta (2009-2019)",
           "ca": "Dalia Grybauskaitė, presidenta (2009-2019)",
+          "gl": "Dalia Grybauskaitė, presidenta (2009-2019)",
+          "eu": "Dalia Grybauskaitė, presidentea (2009-2019)",
+          "oc": "Dalia Grybauskaitė, presidenta (2009-2019)",
           "en": "Dalia Grybauskaitė, president (2009-2019)"
         }
       ],
       "nota": {
         "es": "Lituania reparte el poder entre la presidencia y la primera ministra.",
         "ca": "Lituània reparteix el poder entre la presidència i la primera ministra.",
+        "gl": "Lituania reparte o poder entre a presidencia e a primeira ministra.",
+        "eu": "Lituaniak presidentetzaren eta lehen ministroaren artean banatzen du boterea.",
+        "oc": "Lituània repartís eth poder entre era presidéncia e era prumèra ministra.",
         "en": "Lithuania divides power between the presidency and the prime minister."
       }
     },
@@ -777,22 +1064,34 @@
         {
           "es": "Maia Sandu, presidenta (desde 2020) y antes primera ministra (2019)",
           "ca": "Maia Sandu, presidenta (des del 2020) i abans primera ministra (2019)",
+          "gl": "Maia Sandu, presidenta (desde 2020) e antes primeira ministra (2019)",
+          "eu": "Maia Sandu, presidentea (2020tik) eta lehenago lehen ministroa (2019)",
+          "oc": "Maia Sandu, presidenta (dempús 2020) e abans prumèra ministra (2019)",
           "en": "Maia Sandu, president (since 2020) and before that prime minister (2019)"
         },
         {
           "es": "Zinaida Greceanîi, primera ministra (2008-2009)",
           "ca": "Zinaida Greceanîi, primera ministra (2008-2009)",
+          "gl": "Zinaida Greceanîi, primeira ministra (2008-2009)",
+          "eu": "Zinaida Greceanîi, lehen ministroa (2008-2009)",
+          "oc": "Zinaida Greceanîi, prumèra ministra (2008-2009)",
           "en": "Zinaida Greceanîi, prime minister (2008-2009)"
         },
         {
           "es": "Natalia Gavrilița, primera ministra (2021-2023)",
           "ca": "Natalia Gavrilița, primera ministra (2021-2023)",
+          "gl": "Natalia Gavrilița, primeira ministra (2021-2023)",
+          "eu": "Natalia Gavrilița, lehen ministroa (2021-2023)",
+          "oc": "Natalia Gavrilița, prumèra ministra (2021-2023)",
           "en": "Natalia Gavrilița, prime minister (2021-2023)"
         }
       ],
       "nota": {
         "es": "En Moldavia el poder se reparte entre la presidenta y el primer ministro.",
         "ca": "A Moldàvia el poder es reparteix entre la presidenta i el primer ministre.",
+        "gl": "En Moldavia o poder repártese entre a presidenta e o primeiro ministro.",
+        "eu": "Moldavian presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Moldàvia eth poder se repartís entre era presidenta e eth prumèr ministre.",
         "en": "In Moldova power is divided between the president and the prime minister."
       }
     },
@@ -802,12 +1101,18 @@
         {
           "es": "Brigitte Haas, jefa del gobierno (desde abril de 2025)",
           "ca": "Brigitte Haas, cap del govern (des de l'abril del 2025)",
+          "gl": "Brigitte Haas, xefa do goberno (desde abril de 2025)",
+          "eu": "Brigitte Haas, gobernuburua (2025eko apiriletik)",
+          "oc": "Brigitte Haas, caps deth govèrn (dempús abriu de 2025)",
           "en": "Brigitte Haas, head of government (since April 2025)"
         }
       ],
       "nota": {
         "es": "El príncipe conserva gran parte del poder real.",
         "ca": "El príncep conserva gran part del poder real.",
+        "gl": "O príncipe conserva gran parte do poder real.",
+        "eu": "Printzeak benetako boterearen zati handi bat gordetzen du.",
+        "oc": "Eth prince consèrve ua grana part deth poder reau.",
         "en": "The prince keeps much of the real power."
       }
     },
@@ -817,12 +1122,18 @@
         {
           "es": "Borjana Krišto, presidenta del Consejo de Ministros (desde 2023)",
           "ca": "Borjana Krišto, presidenta del Consell de Ministres (des del 2023)",
+          "gl": "Borjana Krišto, presidenta do Consello de Ministros (desde 2023)",
+          "eu": "Borjana Krišto, Ministro Kontseiluko presidentea (2023tik)",
+          "oc": "Borjana Krišto, presidenta deth Conselh de Ministres (dempús 2023)",
           "en": "Borjana Krišto, Chair of the Council of Ministers (since 2023)"
         }
       ],
       "nota": {
         "es": "El país lo dirige una presidencia de tres personas, con un alto representante internacional.",
         "ca": "El país el dirigeix una presidència de tres persones, amb un alt representant internacional.",
+        "gl": "O país diríxeo unha presidencia de tres persoas, cun alto representante internacional.",
+        "eu": "Herrialdea hiru pertsonako presidentetza batek zuzentzen du, nazioarteko ordezkari goren batekin.",
+        "oc": "Eth país lo dirigís ua presidéncia de tres persones, damb un naut representant internacionau.",
         "en": "The country is led by a three-member presidency, with an international High Representative."
       }
     },
@@ -832,12 +1143,18 @@
         {
           "es": "Ana Brnabić, primera ministra (2017-2024) y presidenta interina (2026)",
           "ca": "Ana Brnabić, primera ministra (2017-2024) i presidenta interina (2026)",
+          "gl": "Ana Brnabić, primeira ministra (2017-2024) e presidenta interina (2026)",
+          "eu": "Ana Brnabić, lehen ministroa (2017-2024) eta bitarteko presidentea (2026)",
+          "oc": "Ana Brnabić, prumèra ministra (2017-2024) e presidenta interina (2026)",
           "en": "Ana Brnabić, prime minister (2017-2024) and interim president (2026)"
         }
       ],
       "nota": {
         "es": "En Serbia el poder se reparte entre el presidente y la primera ministra.",
         "ca": "A Sèrbia el poder es reparteix entre el president i la primera ministra.",
+        "gl": "En Serbia o poder repártese entre o presidente e a primeira ministra.",
+        "eu": "Serbian presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Sèrbia eth poder se repartís entre eth president e era prumèra ministra.",
         "en": "In Serbia power is divided between the president and the prime minister."
       }
     },
@@ -847,17 +1164,26 @@
         {
           "es": "Yulia Tymoshenko, primera ministra (2005 y 2007-2010)",
           "ca": "Yulia Tymoshenko, primera ministra (2005 i 2007-2010)",
+          "gl": "Yulia Tymoshenko, primeira ministra (2005 e 2007-2010)",
+          "eu": "Yulia Tymoshenko, lehen ministroa (2005 eta 2007-2010)",
+          "oc": "Yulia Tymoshenko, prumèra ministra (2005 e 2007-2010)",
           "en": "Yulia Tymoshenko, prime minister (2005 and 2007-2010)"
         },
         {
           "es": "Yulia Svyrydenko, primera ministra (2025-2026)",
           "ca": "Yulia Svyrydenko, primera ministra (2025-2026)",
+          "gl": "Yulia Svyrydenko, primeira ministra (2025-2026)",
+          "eu": "Yulia Svyrydenko, lehen ministroa (2025-2026)",
+          "oc": "Yulia Svyrydenko, prumèra ministra (2025-2026)",
           "en": "Yulia Svyrydenko, prime minister (2025-2026)"
         }
       ],
       "nota": {
         "es": "En Ucrania el poder se reparte entre el presidente y el primer ministro.",
         "ca": "A Ucraïna el poder es reparteix entre el president i el primer ministre.",
+        "gl": "En Ucraína o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Ukrainan presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Ucraïna eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "In Ukraine power is divided between the president and the prime minister."
       }
     },
@@ -867,12 +1193,18 @@
         {
           "es": "Maria de Lourdes Pintasilgo, primera ministra (1979-1980)",
           "ca": "Maria de Lourdes Pintasilgo, primera ministra (1979-1980)",
+          "gl": "Maria de Lourdes Pintasilgo, primeira ministra (1979-1980)",
+          "eu": "Maria de Lourdes Pintasilgo, lehen ministroa (1979-1980)",
+          "oc": "Maria de Lourdes Pintasilgo, prumèra ministra (1979-1980)",
           "en": "Maria de Lourdes Pintasilgo, prime minister (1979-1980)"
         }
       ],
       "nota": {
         "es": "En Portugal el poder se reparte entre el presidente y el primer ministro.",
         "ca": "A Portugal el poder es reparteix entre el president i el primer ministre.",
+        "gl": "En Portugal o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Portugalen presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Portugal eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "In Portugal power is divided between the president and the prime minister."
       }
     },
@@ -882,22 +1214,34 @@
         {
           "es": "Hanna Suchocka, primera ministra (1992-1993)",
           "ca": "Hanna Suchocka, primera ministra (1992-1993)",
+          "gl": "Hanna Suchocka, primeira ministra (1992-1993)",
+          "eu": "Hanna Suchocka, lehen ministroa (1992-1993)",
+          "oc": "Hanna Suchocka, prumèra ministra (1992-1993)",
           "en": "Hanna Suchocka, prime minister (1992-1993)"
         },
         {
           "es": "Ewa Kopacz, primera ministra (2014-2015)",
           "ca": "Ewa Kopacz, primera ministra (2014-2015)",
+          "gl": "Ewa Kopacz, primeira ministra (2014-2015)",
+          "eu": "Ewa Kopacz, lehen ministroa (2014-2015)",
+          "oc": "Ewa Kopacz, prumèra ministra (2014-2015)",
           "en": "Ewa Kopacz, prime minister (2014-2015)"
         },
         {
           "es": "Beata Szydło, primera ministra (2015-2017)",
           "ca": "Beata Szydło, primera ministra (2015-2017)",
+          "gl": "Beata Szydło, primeira ministra (2015-2017)",
+          "eu": "Beata Szydło, lehen ministroa (2015-2017)",
+          "oc": "Beata Szydło, prumèra ministra (2015-2017)",
           "en": "Beata Szydło, prime minister (2015-2017)"
         }
       ],
       "nota": {
         "es": "En Polonia el poder se reparte entre el presidente y el primer ministro.",
         "ca": "A Polònia el poder es reparteix entre el president i el primer ministre.",
+        "gl": "En Polonia o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Polonian presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Polonha eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "In Poland power is divided between the president and the prime minister."
       }
     },
@@ -907,12 +1251,18 @@
         {
           "es": "Viorica Dăncilă, primera ministra (2018-2019)",
           "ca": "Viorica Dăncilă, primera ministra (2018-2019)",
+          "gl": "Viorica Dăncilă, primeira ministra (2018-2019)",
+          "eu": "Viorica Dăncilă, lehen ministroa (2018-2019)",
+          "oc": "Viorica Dăncilă, prumèra ministra (2018-2019)",
           "en": "Viorica Dăncilă, prime minister (2018-2019)"
         }
       ],
       "nota": {
         "es": "En Rumanía el poder se reparte entre el presidente y el primer ministro.",
         "ca": "A Romania el poder es reparteix entre el president i el primer ministre.",
+        "gl": "En Romanía o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Errumanian presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Romania eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "In Romania power is divided between the president and the prime minister."
       }
     },
@@ -922,12 +1272,18 @@
         {
           "es": "Varias mujeres han presidido la Confederación Suiza (por turnos de un año), entre ellas Ruth Dreifuss (1999), Doris Leuthard (2010 y 2017), Simonetta Sommaruga (2015 y 2020) y Karin Keller-Sutter (2025)",
           "ca": "Diverses dones han presidit la Confederació Suïssa (per torns d'un any), entre les quals Ruth Dreifuss (1999), Doris Leuthard (2010 i 2017), Simonetta Sommaruga (2015 i 2020) i Karin Keller-Sutter (2025)",
+          "gl": "Varias mulleres presidiron a Confederación Suíza (por quendas dun ano), entre elas Ruth Dreifuss (1999), Doris Leuthard (2010 e 2017), Simonetta Sommaruga (2015 e 2020) e Karin Keller-Sutter (2025)",
+          "eu": "Hainbat emakume izan dira Suitzako Konfederazioko presidente (urtebeteko txandetan), besteak beste: Ruth Dreifuss (1999), Doris Leuthard (2010 eta 2017), Simonetta Sommaruga (2015 eta 2020) eta Karin Keller-Sutter (2025)",
+          "oc": "Diuèrses hemnes an presidit era Confederacion Soïssa (per torns d'un an), entre eres Ruth Dreifuss (1999), Doris Leuthard (2010 e 2017), Simonetta Sommaruga (2015 e 2020) e Karin Keller-Sutter (2025)",
           "en": "Several women have been President of the Swiss Confederation (in one-year turns), among them Ruth Dreifuss (1999), Doris Leuthard (2010 and 2017), Simonetta Sommaruga (2015 and 2020) and Karin Keller-Sutter (2025)"
         }
       ],
       "nota": {
         "es": "Suiza la gobierna un consejo de siete personas; la presidencia rota cada año.",
         "ca": "Suïssa la governa un consell de set persones; la presidència canvia cada any.",
+        "gl": "Suíza gobérnaa un consello de sete persoas; a presidencia rota cada ano.",
+        "eu": "Suitza zazpi pertsonako kontseilu batek gobernatzen du; presidentetza urtero txandakatzen da.",
+        "oc": "Soïssa la governe un conselh de sèt persones; era presidéncia vire cada an.",
         "en": "Switzerland is governed by a council of seven people; the presidency rotates every year."
       }
     },
@@ -937,12 +1293,19 @@
         {
           "es": "Desde 1981 ha habido capitanas regentes (el cargo lo ocupan dos personas durante seis meses)",
           "ca": "Des del 1981 hi ha hagut capitanes regents (el càrrec l'ocupen dues persones durant sis mesos)",
+          "va": "Des del 1981 hi ha hagut capitanes regents (el càrrec l'ocupen dos persones durant sis mesos)",
+          "gl": "Desde 1981 houbo capitás rexentes (o cargo ocúpano dúas persoas durante seis meses)",
+          "eu": "1981etik kapitain erregente emakumeak izan dira (kargua bi pertsonak betetzen dute sei hilabetez)",
+          "oc": "Dempús 1981 i a auut capitanes regentes (eth carg l'aucupen dues persones pendent sies mesi)",
           "en": "Since 1981 there have been women Captains Regent (the office is held by two people for six months)"
         }
       ],
       "nota": {
         "es": "San Marino tiene dos jefes de Estado a la vez, que cambian cada seis meses.",
         "ca": "San Marino té dos caps d'Estat alhora, que canvien cada sis mesos.",
+        "gl": "San Marino ten dous xefes de Estado á vez, que cambian cada seis meses.",
+        "eu": "San Marinok bi estatuburu ditu aldi berean, sei hilean behin aldatzen direnak.",
+        "oc": "San Marino a dus caps d'Estat ath còp, que càmbien cada sies mesi.",
         "en": "San Marino has two heads of state at the same time, who change every six months."
       }
     },
@@ -952,12 +1315,18 @@
         {
           "es": "Raffaella Petrini, presidenta de la Gobernación (desde 2025)",
           "ca": "Raffaella Petrini, presidenta de la Governació (des del 2025)",
+          "gl": "Raffaella Petrini, presidenta da Gobernación (desde 2025)",
+          "eu": "Raffaella Petrini, Gobernazioko presidentea (2025etik)",
+          "oc": "Raffaella Petrini, presidenta dera Governacion (dempús 2025)",
           "en": "Raffaella Petrini, President of the Governorate (since 2025)"
         }
       ],
       "nota": {
         "es": "En el Vaticano el poder lo tiene el papa.",
         "ca": "Al Vaticà el poder el té el papa.",
+        "gl": "No Vaticano o poder teno o papa.",
+        "eu": "Vatikanoan aita santuak du boterea.",
+        "oc": "En Vatican eth poder l'a eth papa.",
         "en": "In the Vatican, power lies with the Pope."
       }
     },
@@ -967,12 +1336,18 @@
         {
           "es": "Isabelle Berro-Amadeï, ministra de Estado en funciones (2025)",
           "ca": "Isabelle Berro-Amadeï, ministra d'Estat en funcions (2025)",
+          "gl": "Isabelle Berro-Amadeï, ministra de Estado en funcións (2025)",
+          "eu": "Isabelle Berro-Amadeï, jarduneko Estatu ministroa (2025)",
+          "oc": "Isabelle Berro-Amadeï, ministra d'Estat en foncions (2025)",
           "en": "Isabelle Berro-Amadeï, acting Minister of State (2025)"
         }
       ],
       "nota": {
         "es": "En Mónaco el príncipe conserva el poder real. Ocupó el cargo en funciones desde el 10-1-2025, cuando el ministro de Estado fue hospitalizado, hasta el 21-7-2025.",
         "ca": "A Mònaco el príncep conserva el poder real. Va ocupar el càrrec en funcions des del 10-1-2025, quan el ministre d'Estat va ser hospitalitzat, fins al 21-7-2025.",
+        "gl": "En Mónaco o príncipe conserva o poder real. Ocupou o cargo en funcións desde o 10-1-2025, cando o ministro de Estado foi hospitalizado, ata o 21-7-2025.",
+        "eu": "Monakon printzeak gordetzen du benetako boterea. Jarduneko kargua 2025-1-10etik, Estatu ministroa ospitaleratu zutenetik, 2025-7-21 arte bete zuen.",
+        "oc": "En Mónaco eth prince consèrve eth poder reau. Aucupèc eth carg en foncions dempús deth 10-1-2025, quan eth ministre d'Estat siguec espitalizat, enquiath 21-7-2025.",
         "en": "In Monaco the prince keeps the real power. She held the office in an acting capacity from 10-1-2025, when the Minister of State was taken to hospital, until 21-7-2025."
       }
     },
@@ -993,6 +1368,9 @@
       "nota": {
         "es": "Katalin Novák (presidenta, 2022-2024) tuvo un cargo ceremonial.",
         "ca": "Katalin Novák (presidenta, 2022-2024) va tenir un càrrec cerimonial.",
+        "gl": "Katalin Novák (presidenta, 2022-2024) tivo un cargo cerimonial.",
+        "eu": "Katalin Novákek (presidentea, 2022-2024) kargu zeremoniala izan zuen.",
+        "oc": "Katalin Novák (presidenta, 2022-2024) auec un carg ceremoniau.",
         "en": "Katalin Novák (president, 2022-2024) held a ceremonial office."
       }
     },
@@ -1001,6 +1379,9 @@
       "nota": {
         "es": "Las presidentas de Irlanda tienen un cargo ceremonial.",
         "ca": "Les presidentes d'Irlanda tenen un càrrec cerimonial.",
+        "gl": "As presidentas de Irlanda teñen un cargo cerimonial.",
+        "eu": "Irlandako presidente emakumeek kargu zeremoniala dute.",
+        "oc": "Es presidentes d'Irlanda an un carg ceremoniau.",
         "en": "Ireland's women presidents hold a ceremonial office."
       }
     },
@@ -1012,6 +1393,9 @@
       "nota": {
         "es": "Las presidentas de Malta tienen un cargo ceremonial.",
         "ca": "Les presidentes de Malta tenen un càrrec cerimonial.",
+        "gl": "As presidentas de Malta teñen un cargo cerimonial.",
+        "eu": "Maltako presidente emakumeek kargu zeremoniala dute.",
+        "oc": "Es presidentes de Malta an un carg ceremoniau.",
         "en": "Malta's women presidents hold a ceremonial office."
       }
     },
@@ -1032,6 +1416,9 @@
       "nota": {
         "es": "Vasiliki Thanou-Christophilou dirigió un gobierno de transición menos de un mes en 2015 y la presidenta Sakellaropoulou tiene un cargo ceremonial: no cuentan.",
         "ca": "Vasiliki Thanou-Christophilou va dirigir un govern de transició menys d'un mes el 2015 i la presidenta Sakellaropoulou té un càrrec cerimonial: no compten.",
+        "gl": "Vasiliki Thanou-Christophilou dirixiu un goberno de transición menos dun mes en 2015 e a presidenta Sakellaropoulou ten un cargo cerimonial: non contan.",
+        "eu": "Vasiliki Thanou-Christophilouk hilabete baino gutxiagoz zuzendu zuen trantsizio-gobernu bat 2015ean, eta Sakellaropoulou presidenteak kargu zeremoniala du: ez dira kontatzen.",
+        "oc": "Vasiliki Thanou-Christophilou dirigic un govèrn de transicion mens d'un mes en 2015 e era presidenta Sakellaropoulou a un carg ceremoniau: non compden.",
         "en": "Vasiliki Thanou-Christophilou led a transitional government for less than a month in 2015, and President Sakellaropoulou holds a ceremonial office: they don't count."
       }
     },
@@ -1041,11 +1428,17 @@
         {
           "es": "Khaleda Zia, primera ministra (1991-1996 y 2001-2006)",
           "ca": "Khaleda Zia, primera ministra (1991-1996 i 2001-2006)",
+          "gl": "Khaleda Zia, primeira ministra (1991-1996 e 2001-2006)",
+          "eu": "Khaleda Zia, lehen ministroa (1991-1996 eta 2001-2006)",
+          "oc": "Khaleda Zia, prumèra ministra (1991-1996 e 2001-2006)",
           "en": "Khaleda Zia, prime minister (1991-1996 and 2001-2006)"
         },
         {
           "es": "Sheikh Hasina, primera ministra (1996-2001 y 2009-2024)",
           "ca": "Sheikh Hasina, primera ministra (1996-2001 i 2009-2024)",
+          "gl": "Sheikh Hasina, primeira ministra (1996-2001 e 2009-2024)",
+          "eu": "Sheikh Hasina, lehen ministroa (1996-2001 eta 2009-2024)",
+          "oc": "Sheikh Hasina, prumèra ministra (1996-2001 e 2009-2024)",
           "en": "Sheikh Hasina, prime minister (1996-2001 and 2009-2024)"
         }
       ]
@@ -1056,6 +1449,9 @@
         {
           "es": "Megawati Sukarnoputri, presidenta (2001-2004)",
           "ca": "Megawati Sukarnoputri, presidenta (2001-2004)",
+          "gl": "Megawati Sukarnoputri, presidenta (2001-2004)",
+          "eu": "Megawati Sukarnoputri, presidentea (2001-2004)",
+          "oc": "Megawati Sukarnoputri, presidenta (2001-2004)",
           "en": "Megawati Sukarnoputri, president (2001-2004)"
         }
       ]
@@ -1066,12 +1462,18 @@
         {
           "es": "Indira Gandhi, primera ministra (1966-1977 y 1980-1984)",
           "ca": "Indira Gandhi, primera ministra (1966-1977 i 1980-1984)",
+          "gl": "Indira Gandhi, primeira ministra (1966-1977 e 1980-1984)",
+          "eu": "Indira Gandhi, lehen ministroa (1966-1977 eta 1980-1984)",
+          "oc": "Indira Gandhi, prumèra ministra (1966-1977 e 1980-1984)",
           "en": "Indira Gandhi, prime minister (1966-1977 and 1980-1984)"
         }
       ],
       "nota": {
         "es": "La presidenta de la India (Droupadi Murmu) tiene un cargo ceremonial; manda el primer ministro.",
         "ca": "La presidenta de l'Índia (Droupadi Murmu) té un càrrec cerimonial; mana el primer ministre.",
+        "gl": "A presidenta da India (Droupadi Murmu) ten un cargo cerimonial; manda o primeiro ministro.",
+        "eu": "Indiako presidenteak (Droupadi Murmu) kargu zeremoniala du; lehen ministroak agintzen du.",
+        "oc": "Era presidenta dera Índia (Droupadi Murmu) a un carg ceremoniau; mane eth prumèr ministre.",
         "en": "India's president (Droupadi Murmu) holds a ceremonial office; the prime minister is in charge."
       }
     },
@@ -1081,6 +1483,9 @@
         {
           "es": "Golda Meir, primera ministra (1969-1974)",
           "ca": "Golda Meir, primera ministra (1969-1974)",
+          "gl": "Golda Meir, primeira ministra (1969-1974)",
+          "eu": "Golda Meir, lehen ministroa (1969-1974)",
+          "oc": "Golda Meir, prumèra ministra (1969-1974)",
           "en": "Golda Meir, prime minister (1969-1974)"
         }
       ]
@@ -1091,6 +1496,9 @@
         {
           "es": "Sanae Takaichi, primera ministra (desde octubre de 2025)",
           "ca": "Sanae Takaichi, primera ministra (des de l'octubre del 2025)",
+          "gl": "Sanae Takaichi, primeira ministra (desde outubro de 2025)",
+          "eu": "Sanae Takaichi, lehen ministroa (2025eko urritik)",
+          "oc": "Sanae Takaichi, prumèra ministra (dempús octobre de 2025)",
           "en": "Sanae Takaichi, prime minister (since October 2025)"
         }
       ]
@@ -1101,6 +1509,9 @@
         {
           "es": "Park Geun-hye, presidenta (2013-2017)",
           "ca": "Park Geun-hye, presidenta (2013-2017)",
+          "gl": "Park Geun-hye, presidenta (2013-2017)",
+          "eu": "Park Geun-hye, presidentea (2013-2017)",
+          "oc": "Park Geun-hye, presidenta (2013-2017)",
           "en": "Park Geun-hye, president (2013-2017)"
         }
       ]
@@ -1111,17 +1522,26 @@
         {
           "es": "Sirimavo Bandaranaike, primera ministra (1960-1965 y 1970-1977)",
           "ca": "Sirimavo Bandaranaike, primera ministra (1960-1965 i 1970-1977)",
+          "gl": "Sirimavo Bandaranaike, primeira ministra (1960-1965 e 1970-1977)",
+          "eu": "Sirimavo Bandaranaike, lehen ministroa (1960-1965 eta 1970-1977)",
+          "oc": "Sirimavo Bandaranaike, prumèra ministra (1960-1965 e 1970-1977)",
           "en": "Sirimavo Bandaranaike, prime minister (1960-1965 and 1970-1977)"
         },
         {
           "es": "Chandrika Kumaratunga, presidenta (1994-2005)",
           "ca": "Chandrika Kumaratunga, presidenta (1994-2005)",
+          "gl": "Chandrika Kumaratunga, presidenta (1994-2005)",
+          "eu": "Chandrika Kumaratunga, presidentea (1994-2005)",
+          "oc": "Chandrika Kumaratunga, presidenta (1994-2005)",
           "en": "Chandrika Kumaratunga, president (1994-2005)"
         }
       ],
       "nota": {
         "es": "Sirimavo Bandaranaike fue la primera mujer del mundo primera ministra (1960).",
         "ca": "Sirimavo Bandaranaike va ser la primera dona del món primera ministra (1960).",
+        "gl": "Sirimavo Bandaranaike foi a primeira muller do mundo primeira ministra (1960).",
+        "eu": "Sirimavo Bandaranaike munduko lehen emakume lehen ministroa izan zen (1960).",
+        "oc": "Sirimavo Bandaranaike siguec era prumèra hemna deth mon prumèra ministra (1960).",
         "en": "Sirimavo Bandaranaike was the world's first woman prime minister (1960)."
       }
     },
@@ -1131,12 +1551,18 @@
         {
           "es": "Aung San Suu Kyi, consejera de Estado y jefa de facto del gobierno (2016-2021)",
           "ca": "Aung San Suu Kyi, consellera d'Estat i cap de facto del govern (2016-2021)",
+          "gl": "Aung San Suu Kyi, conselleira de Estado e xefa de facto do goberno (2016-2021)",
+          "eu": "Aung San Suu Kyi, Estatu-kontseilaria eta gobernuko de facto burua (2016-2021)",
+          "oc": "Aung San Suu Kyi, conselhèra d'Estat e caps de facto deth govèrn (2016-2021)",
           "en": "Aung San Suu Kyi, State Counsellor and de facto head of government (2016-2021)"
         }
       ],
       "nota": {
         "es": "Se creó para ella el cargo de consejera de Estado.",
         "ca": "Es va crear per a ella el càrrec de consellera d'Estat.",
+        "gl": "Creouse para ela o cargo de conselleira de Estado.",
+        "eu": "Harentzat sortu zen Estatu-kontseilari kargua.",
+        "oc": "Se creèc entada era eth carg de conselhèra d'Estat.",
         "en": "The office of State Counsellor was created for her."
       }
     },
@@ -1146,12 +1572,18 @@
         {
           "es": "Sushila Karki, primera ministra de un gobierno interino (2025-2026)",
           "ca": "Sushila Karki, primera ministra d'un govern interí (2025-2026)",
+          "gl": "Sushila Karki, primeira ministra dun goberno interino (2025-2026)",
+          "eu": "Sushila Karki, bitarteko gobernu bateko lehen ministroa (2025-2026)",
+          "oc": "Sushila Karki, prumèra ministra d'un govèrn interin (2025-2026)",
           "en": "Sushila Karki, prime minister of an interim government (2025-2026)"
         }
       ],
       "nota": {
         "es": "Dirigió unos seis meses el gobierno interino que convocó elecciones.",
         "ca": "Va dirigir uns sis mesos el govern interí que va convocar eleccions.",
+        "gl": "Dirixiu uns seis meses o goberno interino que convocou eleccións.",
+        "eu": "Sei bat hilabetez zuzendu zuen hauteskundeak deitu zituen bitarteko gobernua.",
+        "oc": "Dirigic uns sies mesi eth govèrn interin que convoquèc eleccions.",
         "en": "She led the interim government that called elections for about six months."
       }
     },
@@ -1161,6 +1593,9 @@
         {
           "es": "Benazir Bhutto, primera ministra (1988-1990 y 1993-1996)",
           "ca": "Benazir Bhutto, primera ministra (1988-1990 i 1993-1996)",
+          "gl": "Benazir Bhutto, primeira ministra (1988-1990 e 1993-1996)",
+          "eu": "Benazir Bhutto, lehen ministroa (1988-1990 eta 1993-1996)",
+          "oc": "Benazir Bhutto, prumèra ministra (1988-1990 e 1993-1996)",
           "en": "Benazir Bhutto, prime minister (1988-1990 and 1993-1996)"
         }
       ]
@@ -1171,11 +1606,17 @@
         {
           "es": "Corazon Aquino, presidenta (1986-1992)",
           "ca": "Corazon Aquino, presidenta (1986-1992)",
+          "gl": "Corazon Aquino, presidenta (1986-1992)",
+          "eu": "Corazon Aquino, presidentea (1986-1992)",
+          "oc": "Corazon Aquino, presidenta (1986-1992)",
           "en": "Corazon Aquino, president (1986-1992)"
         },
         {
           "es": "Gloria Macapagal Arroyo, presidenta (2001-2010)",
           "ca": "Gloria Macapagal Arroyo, presidenta (2001-2010)",
+          "gl": "Gloria Macapagal Arroyo, presidenta (2001-2010)",
+          "eu": "Gloria Macapagal Arroyo, presidentea (2001-2010)",
+          "oc": "Gloria Macapagal Arroyo, presidenta (2001-2010)",
           "en": "Gloria Macapagal Arroyo, president (2001-2010)"
         }
       ]
@@ -1186,11 +1627,17 @@
         {
           "es": "Yingluck Shinawatra, primera ministra (2011-2014)",
           "ca": "Yingluck Shinawatra, primera ministra (2011-2014)",
+          "gl": "Yingluck Shinawatra, primeira ministra (2011-2014)",
+          "eu": "Yingluck Shinawatra, lehen ministroa (2011-2014)",
+          "oc": "Yingluck Shinawatra, prumèra ministra (2011-2014)",
           "en": "Yingluck Shinawatra, prime minister (2011-2014)"
         },
         {
           "es": "Paetongtarn Shinawatra, primera ministra (2024-2025)",
           "ca": "Paetongtarn Shinawatra, primera ministra (2024-2025)",
+          "gl": "Paetongtarn Shinawatra, primeira ministra (2024-2025)",
+          "eu": "Paetongtarn Shinawatra, lehen ministroa (2024-2025)",
+          "oc": "Paetongtarn Shinawatra, prumèra ministra (2024-2025)",
           "en": "Paetongtarn Shinawatra, prime minister (2024-2025)"
         }
       ]
@@ -1201,6 +1648,9 @@
         {
           "es": "Tansu Çiller, primera ministra (1993-1996)",
           "ca": "Tansu Çiller, primera ministra (1993-1996)",
+          "gl": "Tansu Çiller, primeira ministra (1993-1996)",
+          "eu": "Tansu Çiller, lehen ministroa (1993-1996)",
+          "oc": "Tansu Çiller, prumèra ministra (1993-1996)",
           "en": "Tansu Çiller, prime minister (1993-1996)"
         }
       ]
@@ -1211,12 +1661,19 @@
         {
           "es": "Nino Burjanadze, presidenta interina (2003-2004 y 2007-2008)",
           "ca": "Nino Burjanadze, presidenta interina (2003-2004 i 2007-2008)",
+          "gl": "Nino Burjanadze, presidenta interina (2003-2004 e 2007-2008)",
+          "eu": "Nino Burjanadze, bitarteko presidentea (2003-2004 eta 2007-2008)",
+          "oc": "Nino Burjanadze, presidenta interina (2003-2004 e 2007-2008)",
           "en": "Nino Burjanadze, interim president (2003-2004 and 2007-2008)"
         }
       ],
       "nota": {
         "es": "Georgia cambió de sistema de gobierno y sus presidentas interinas lo fueron solo unos meses.",
         "ca": "Geòrgia va canviar de sistema de govern i les seves presidentes interines ho van ser només uns mesos.",
+        "va": "Geòrgia va canviar de sistema de govern i les seues presidentes interines ho van ser només uns mesos.",
+        "gl": "Xeorxia cambiou de sistema de goberno e as súas presidentas interinas foron só uns meses.",
+        "eu": "Georgiak gobernu-sistema aldatu zuen, eta bitarteko presidente emakumeak hilabete batzuez baino ez ziren izan.",
+        "oc": "Georgia cambièc de sistèma de govèrn e es sues presidentes interines ac sigueren sonque uns mesi.",
         "en": "Georgia changed its system of government, and its interim women presidents held office for only a few months."
       }
     },
@@ -1226,12 +1683,18 @@
         {
           "es": "Roza Otunbayeva, presidenta (interina, 2010-2011)",
           "ca": "Roza Otunbayeva, presidenta (interina, 2010-2011)",
+          "gl": "Roza Otunbayeva, presidenta (interina, 2010-2011)",
+          "eu": "Roza Otunbayeva, presidentea (bitarteko, 2010-2011)",
+          "oc": "Roza Otunbayeva, presidenta (interina, 2010-2011)",
           "en": "Roza Otunbayeva, president (interim, 2010-2011)"
         }
       ],
       "nota": {
         "es": "Durante su mandato el poder pasó de la presidencia al gobierno.",
         "ca": "Durant el seu mandat el poder va passar de la presidència al govern.",
+        "gl": "Durante o seu mandato o poder pasou da presidencia ao goberno.",
+        "eu": "Haren agintaldian boterea presidentetzatik gobernura pasatu zen.",
+        "oc": "Pendent eth sòn mandat eth poder passèc dera presidéncia ath govèrn.",
         "en": "During her term, power passed from the presidency to the government."
       }
     },
@@ -1241,12 +1704,19 @@
         {
           "es": "Tsai Ing-wen, presidenta (2016-2024)",
           "ca": "Tsai Ing-wen, presidenta (2016-2024)",
+          "gl": "Tsai Ing-wen, presidenta (2016-2024)",
+          "eu": "Tsai Ing-wen, presidentea (2016-2024)",
+          "oc": "Tsai Ing-wen, presidenta (2016-2024)",
           "en": "Tsai Ing-wen, president (2016-2024)"
         }
       ],
       "nota": {
         "es": "En Taiwán el poder se reparte entre la presidencia y el primer ministro (nunca una mujer en este cargo).",
         "ca": "A Taiwan el poder es reparteix entre la presidència i el primer ministre (mai una dona en aquest càrrec).",
+        "va": "A Taiwan el poder es reparteix entre la presidència i el primer ministre (mai una dona en este càrrec).",
+        "gl": "En Taiwán o poder repártese entre a presidencia e o primeiro ministro (nunca unha muller neste cargo).",
+        "eu": "Taiwanen presidentetzaren eta lehen ministroaren artean banatzen da boterea (kargu horretan inoiz ez da emakumerik izan).",
+        "oc": "En Taiwan eth poder se repartís entre era presidéncia e eth prumèr ministre (jamès ua hemna en aguest carg).",
         "en": "In Taiwan power is divided between the presidency and the premier (never a woman in this office)."
       }
     },
@@ -1276,6 +1746,9 @@
       "nota": {
         "es": "Soong Ching-ling fue presidenta honoraria, un cargo ceremonial.",
         "ca": "Soong Ching-ling va ser presidenta honorària, un càrrec cerimonial.",
+        "gl": "Soong Ching-ling foi presidenta honoraria, un cargo cerimonial.",
+        "eu": "Soong Ching-ling ohorezko presidentea izan zen, kargu zeremoniala.",
+        "oc": "Soong Ching-ling siguec presidenta onorària, un carg ceremoniau.",
         "en": "Soong Ching-ling was honorary president, a ceremonial office."
       }
     },
@@ -1326,6 +1799,9 @@
       "nota": {
         "es": "Halimah Yacob (presidenta 2017-2023) tuvo un cargo ceremonial.",
         "ca": "Halimah Yacob (presidenta 2017-2023) va tenir un càrrec cerimonial.",
+        "gl": "Halimah Yacob (presidenta 2017-2023) tivo un cargo cerimonial.",
+        "eu": "Halimah Yacobek (presidentea, 2017-2023) kargu zeremoniala izan zuen.",
+        "oc": "Halimah Yacob (presidenta 2017-2023) auec un carg ceremoniau.",
         "en": "Halimah Yacob (president 2017-2023) held a ceremonial office."
       }
     },
@@ -1358,6 +1834,10 @@
       "nota": {
         "es": "Nyam-Osoryn Tuyaa fue primera ministra en funciones solo ocho días en 1999: no cuenta.",
         "ca": "Nyam-Osoryn Tuyaa va ser primera ministra en funcions només vuit dies el 1999: no compta.",
+        "va": "Nyam-Osoryn Tuyaa va ser primera ministra en funcions només huit dies el 1999: no compta.",
+        "gl": "Nyam-Osoryn Tuyaa foi primeira ministra en funcións só oito días en 1999: non conta.",
+        "eu": "Nyam-Osoryn Tuyaa zortzi egunez bakarrik izan zen jarduneko lehen ministro 1999an: ez da kontatzen.",
+        "oc": "Nyam-Osoryn Tuyaa siguec prumèra ministra en foncions sonque ueit dies en 1999: non compde.",
         "en": "Nyam-Osoryn Tuyaa was acting prime minister for only eight days in 1999: it doesn't count."
       }
     },
@@ -1367,12 +1847,18 @@
         {
           "es": "Sylvie Kinigi, primera ministra (1993-1994), asumió el control del gobierno tras el asesinato del presidente",
           "ca": "Sylvie Kinigi, primera ministra (1993-1994), va assumir el control del govern després de l'assassinat del president",
+          "gl": "Sylvie Kinigi, primeira ministra (1993-1994), asumiu o control do goberno tras o asasinato do presidente",
+          "eu": "Sylvie Kinigi, lehen ministroa (1993-1994); presidentea hil ondoren, gobernuaren kontrola hartu zuen",
+          "oc": "Sylvie Kinigi, prumèra ministra (1993-1994), assumic eth contraròtle deth govèrn dempús der assassinat deth president",
           "en": "Sylvie Kinigi, prime minister (1993-1994), took control of the government after the president's assassination"
         }
       ],
       "nota": {
         "es": "Dirigió el país unos meses tras el asesinato del presidente Ndadaye (octubre de 1993).",
         "ca": "Va dirigir el país uns mesos després de l'assassinat del president Ndadaye (octubre del 1993).",
+        "gl": "Dirixiu o país uns meses tras o asasinato do presidente Ndadaye (outubro de 1993).",
+        "eu": "Hilabete batzuez zuzendu zuen herrialdea Ndadaye presidentea hil ondoren (1993ko urria).",
+        "oc": "Dirigic eth país uns mesi dempús der assassinat deth president Ndadaye (octobre de 1993).",
         "en": "She led the country for a few months after the assassination of President Ndadaye (October 1993)."
       }
     },
@@ -1382,12 +1868,18 @@
         {
           "es": "Rose Francine Rogombé, presidenta interina (2009)",
           "ca": "Rose Francine Rogombé, presidenta interina (2009)",
+          "gl": "Rose Francine Rogombé, presidenta interina (2009)",
+          "eu": "Rose Francine Rogombé, bitarteko presidentea (2009)",
+          "oc": "Rose Francine Rogombé, presidenta interina (2009)",
           "en": "Rose Francine Rogombé, interim president (2009)"
         }
       ],
       "nota": {
         "es": "Presidió la transición unos cuatro meses.",
         "ca": "Va presidir la transició uns quatre mesos.",
+        "gl": "Presidiu a transición uns catro meses.",
+        "eu": "Lau bat hilabetez izan zen trantsizioko buru.",
+        "oc": "Presidic era transicion uns quate mesi.",
         "en": "She presided over the transition for about four months."
       }
     },
@@ -1397,17 +1889,27 @@
         {
           "es": "Ellen Johnson Sirleaf, presidenta (2006-2018)",
           "ca": "Ellen Johnson Sirleaf, presidenta (2006-2018)",
+          "gl": "Ellen Johnson Sirleaf, presidenta (2006-2018)",
+          "eu": "Ellen Johnson Sirleaf, presidentea (2006-2018)",
+          "oc": "Ellen Johnson Sirleaf, presidenta (2006-2018)",
           "en": "Ellen Johnson Sirleaf, president (2006-2018)"
         },
         {
           "es": "Ruth Perry, presidenta del Consejo de Estado (1996-1997)",
           "ca": "Ruth Perry, presidenta del Consell d'Estat (1996-1997)",
+          "gl": "Ruth Perry, presidenta do Consello de Estado (1996-1997)",
+          "eu": "Ruth Perry, Estatu Kontseiluko presidentea (1996-1997)",
+          "oc": "Ruth Perry, presidenta deth Conselh d'Estat (1996-1997)",
           "en": "Ruth Perry, Chair of the Council of State (1996-1997)"
         }
       ],
       "nota": {
         "es": "Ellen Johnson Sirleaf fue la primera mujer elegida presidenta en África.",
         "ca": "Ellen Johnson Sirleaf va ser la primera dona escollida presidenta a l'Àfrica.",
+        "va": "Ellen Johnson Sirleaf va ser la primera dona triada presidenta a l'Àfrica.",
+        "gl": "Ellen Johnson Sirleaf foi a primeira muller elixida presidenta en África.",
+        "eu": "Ellen Johnson Sirleaf Afrikan presidente hautatu zuten lehen emakumea izan zen.",
+        "oc": "Ellen Johnson Sirleaf siguec era prumèra hemna elegida presidenta en Africa.",
         "en": "Ellen Johnson Sirleaf was the first woman elected president in Africa."
       }
     },
@@ -1417,6 +1919,9 @@
         {
           "es": "Joyce Banda, presidenta (2012-2014)",
           "ca": "Joyce Banda, presidenta (2012-2014)",
+          "gl": "Joyce Banda, presidenta (2012-2014)",
+          "eu": "Joyce Banda, presidentea (2012-2014)",
+          "oc": "Joyce Banda, presidenta (2012-2014)",
           "en": "Joyce Banda, president (2012-2014)"
         }
       ]
@@ -1427,6 +1932,9 @@
         {
           "es": "Catherine Samba-Panza, presidenta de la transición (2014-2016)",
           "ca": "Catherine Samba-Panza, presidenta de la transició (2014-2016)",
+          "gl": "Catherine Samba-Panza, presidenta da transición (2014-2016)",
+          "eu": "Catherine Samba-Panza, trantsizioko presidentea (2014-2016)",
+          "oc": "Catherine Samba-Panza, presidenta dera transicion (2014-2016)",
           "en": "Catherine Samba-Panza, transitional president (2014-2016)"
         }
       ]
@@ -1437,6 +1945,9 @@
         {
           "es": "Netumbo Nandi-Ndaitwah, presidenta (desde marzo de 2025)",
           "ca": "Netumbo Nandi-Ndaitwah, presidenta (des del març del 2025)",
+          "gl": "Netumbo Nandi-Ndaitwah, presidenta (desde marzo de 2025)",
+          "eu": "Netumbo Nandi-Ndaitwah, presidentea (2025eko martxotik)",
+          "oc": "Netumbo Nandi-Ndaitwah, presidenta (dempús març de 2025)",
           "en": "Netumbo Nandi-Ndaitwah, president (since March 2025)"
         }
       ]
@@ -1447,12 +1958,19 @@
         {
           "es": "Samia Suluhu Hassan, presidenta (desde marzo de 2021)",
           "ca": "Samia Suluhu Hassan, presidenta (des del març del 2021)",
+          "gl": "Samia Suluhu Hassan, presidenta (desde marzo de 2021)",
+          "eu": "Samia Suluhu Hassan, presidentea (2021eko martxotik)",
+          "oc": "Samia Suluhu Hassan, presidenta (dempús març de 2021)",
           "en": "Samia Suluhu Hassan, president (since March 2021)"
         }
       ],
       "nota": {
         "es": "Su reelección de 2025 fue discutida.",
         "ca": "La seva reelecció del 2025 va ser discutida.",
+        "va": "La seua reelecció del 2025 va ser discutida.",
+        "gl": "A súa reelección de 2025 foi discutida.",
+        "eu": "2025eko berrautaketa eztabaidatua izan zen.",
+        "oc": "Era sua reeleccion de 2025 siguec discutida.",
         "en": "Her 2025 re-election was disputed."
       }
     },
@@ -1462,12 +1980,18 @@
         {
           "es": "Fatima Ezzahra El Mansouri, primera ministra (desde septiembre de 2026)",
           "ca": "Fatima Ezzahra El Mansouri, primera ministra (des del setembre del 2026)",
+          "gl": "Fatima Ezzahra El Mansouri, primeira ministra (desde setembro de 2026)",
+          "eu": "Fatima Ezzahra El Mansouri, lehen ministroa (2026ko irailetik)",
+          "oc": "Fatima Ezzahra El Mansouri, prumèra ministra (dempús seteme de 2026)",
           "en": "Fatima Ezzahra El Mansouri, prime minister (since September 2026)"
         }
       ],
       "nota": {
         "es": "En Marruecos el rey es la máxima autoridad y nombra a la primera ministra.",
         "ca": "Al Marroc el rei és la màxima autoritat i nomena la primera ministra.",
+        "gl": "En Marrocos o rei é a máxima autoridade e nomea a primeira ministra.",
+        "eu": "Marokon erregea da agintari gorena, eta berak izendatzen du lehen ministroa.",
+        "oc": "En Marròc eth rei ei era maxima autoritat e nomene era prumèra ministra.",
         "en": "In Morocco the king is the highest authority and appoints the prime minister."
       }
     },
@@ -1477,12 +2001,18 @@
         {
           "es": "Janira Hopffer Almada, presidenta interina (septiembre-noviembre de 2026)",
           "ca": "Janira Hopffer Almada, presidenta interina (setembre-novembre del 2026)",
+          "gl": "Janira Hopffer Almada, presidenta interina (setembro-novembro de 2026)",
+          "eu": "Janira Hopffer Almada, bitarteko presidentea (2026ko iraila-azaroa)",
+          "oc": "Janira Hopffer Almada, presidenta interina (seteme-nouème de 2026)",
           "en": "Janira Hopffer Almada, interim president (September-November 2026)"
         }
       ],
       "nota": {
         "es": "En Cabo Verde el poder se reparte entre la presidencia y el primer ministro.",
         "ca": "A Cap Verd el poder es reparteix entre la presidència i el primer ministre.",
+        "gl": "En Cabo Verde o poder repártese entre a presidencia e o primeiro ministro.",
+        "eu": "Cabo Verden presidentetzaren eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Cap Verd eth poder se repartís entre era presidéncia e eth prumèr ministre.",
         "en": "In Cape Verde power is divided between the presidency and the prime minister."
       }
     },
@@ -1492,12 +2022,18 @@
         {
           "es": "Cissé Mariam Kaïdama Sidibé, primera ministra (2011-2012)",
           "ca": "Cissé Mariam Kaïdama Sidibé, primera ministra (2011-2012)",
+          "gl": "Cissé Mariam Kaïdama Sidibé, primeira ministra (2011-2012)",
+          "eu": "Cissé Mariam Kaïdama Sidibé, lehen ministroa (2011-2012)",
+          "oc": "Cissé Mariam Kaïdama Sidibé, prumèra ministra (2011-2012)",
           "en": "Cissé Mariam Kaïdama Sidibé, prime minister (2011-2012)"
         }
       ],
       "nota": {
         "es": "En Malí el poder se ha repartido entre el presidente y el primer ministro.",
         "ca": "A Mali el poder s'ha repartit entre el president i el primer ministre.",
+        "gl": "En Malí o poder repartiuse entre o presidente e o primeiro ministro.",
+        "eu": "Malin presidentearen eta lehen ministroaren artean banatu izan da boterea.",
+        "oc": "En Mali eth poder s'a repartit entre eth president e eth prumèr ministre.",
         "en": "In Mali power has been divided between the president and the prime minister."
       }
     },
@@ -1507,12 +2043,18 @@
         {
           "es": "Judith Suminwa Tuluka, primera ministra (desde 2024)",
           "ca": "Judith Suminwa Tuluka, primera ministra (des del 2024)",
+          "gl": "Judith Suminwa Tuluka, primeira ministra (desde 2024)",
+          "eu": "Judith Suminwa Tuluka, lehen ministroa (2024tik)",
+          "oc": "Judith Suminwa Tuluka, prumèra ministra (dempús 2024)",
           "en": "Judith Suminwa Tuluka, prime minister (since 2024)"
         }
       ],
       "nota": {
         "es": "En la República Democrática del Congo el poder se reparte entre el presidente y el primer ministro.",
         "ca": "A la República Democràtica del Congo el poder es reparteix entre el president i el primer ministre.",
+        "gl": "Na República Democrática do Congo o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Kongoko Errepublika Demokratikoan presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Ena Republica Democratica deth Còngo eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "In the Democratic Republic of the Congo power is divided between the president and the prime minister."
       }
     },
@@ -1522,12 +2064,18 @@
         {
           "es": "Agathe Uwilingiyimana, primera ministra (1993-1994)",
           "ca": "Agathe Uwilingiyimana, primera ministra (1993-1994)",
+          "gl": "Agathe Uwilingiyimana, primeira ministra (1993-1994)",
+          "eu": "Agathe Uwilingiyimana, lehen ministroa (1993-1994)",
+          "oc": "Agathe Uwilingiyimana, prumèra ministra (1993-1994)",
           "en": "Agathe Uwilingiyimana, prime minister (1993-1994)"
         }
       ],
       "nota": {
         "es": "En Ruanda el poder se repartía entre el presidente y el primer ministro.",
         "ca": "A Ruanda el poder es repartia entre el president i el primer ministre.",
+        "gl": "En Ruanda o poder repartíase entre o presidente e o primeiro ministro.",
+        "eu": "Ruandan presidentearen eta lehen ministroaren artean banatzen zen boterea.",
+        "oc": "En Ruanda eth poder se repartie entre eth president e eth prumèr ministre.",
         "en": "In Rwanda power was divided between the president and the prime minister."
       }
     },
@@ -1537,17 +2085,26 @@
         {
           "es": "Maria das Neves, primera ministra (2002-2004)",
           "ca": "Maria das Neves, primera ministra (2002-2004)",
+          "gl": "Maria das Neves, primeira ministra (2002-2004)",
+          "eu": "Maria das Neves, lehen ministroa (2002-2004)",
+          "oc": "Maria das Neves, prumèra ministra (2002-2004)",
           "en": "Maria das Neves, prime minister (2002-2004)"
         },
         {
           "es": "Maria do Carmo Silveira, primera ministra (2005-2006)",
           "ca": "Maria do Carmo Silveira, primera ministra (2005-2006)",
+          "gl": "Maria do Carmo Silveira, primeira ministra (2005-2006)",
+          "eu": "Maria do Carmo Silveira, lehen ministroa (2005-2006)",
+          "oc": "Maria do Carmo Silveira, prumèra ministra (2005-2006)",
           "en": "Maria do Carmo Silveira, prime minister (2005-2006)"
         }
       ],
       "nota": {
         "es": "En Santo Tomé y Príncipe el poder se reparte entre el presidente y el primer ministro.",
         "ca": "A São Tomé i Príncipe el poder es reparteix entre el president i el primer ministre.",
+        "gl": "En San Tomé e Príncipe o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "São Tomé eta Príncipen presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En São Tomé e Principe eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "In São Tomé and Príncipe power is divided between the president and the prime minister."
       }
     },
@@ -1557,17 +2114,26 @@
         {
           "es": "Mame Madior Boye, primera ministra (2001-2002)",
           "ca": "Mame Madior Boye, primera ministra (2001-2002)",
+          "gl": "Mame Madior Boye, primeira ministra (2001-2002)",
+          "eu": "Mame Madior Boye, lehen ministroa (2001-2002)",
+          "oc": "Mame Madior Boye, prumèra ministra (2001-2002)",
           "en": "Mame Madior Boye, prime minister (2001-2002)"
         },
         {
           "es": "Aminata Touré, primera ministra (2013-2014)",
           "ca": "Aminata Touré, primera ministra (2013-2014)",
+          "gl": "Aminata Touré, primeira ministra (2013-2014)",
+          "eu": "Aminata Touré, lehen ministroa (2013-2014)",
+          "oc": "Aminata Touré, prumèra ministra (2013-2014)",
           "en": "Aminata Touré, prime minister (2013-2014)"
         }
       ],
       "nota": {
         "es": "En Senegal el poder se reparte entre el presidente y el primer ministro.",
         "ca": "Al Senegal el poder es reparteix entre el president i el primer ministre.",
+        "gl": "En Senegal o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Senegalen presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Senegal eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "In Senegal power is divided between the president and the prime minister."
       }
     },
@@ -1577,12 +2143,19 @@
         {
           "es": "Victoire Tomegah Dogbé, primera ministra (2020-2025)",
           "ca": "Victoire Tomegah Dogbé, primera ministra (2020-2025)",
+          "gl": "Victoire Tomegah Dogbé, primeira ministra (2020-2025)",
+          "eu": "Victoire Tomegah Dogbé, lehen ministroa (2020-2025)",
+          "oc": "Victoire Tomegah Dogbé, prumèra ministra (2020-2025)",
           "en": "Victoire Tomegah Dogbé, prime minister (2020-2025)"
         }
       ],
       "nota": {
         "es": "Togo cambió su sistema de gobierno en 2025: hoy manda el presidente del Consejo de Ministros. La primera ministra dimitió el 2-5-2025.",
         "ca": "Togo va canviar el seu sistema de govern el 2025: avui mana el president del Consell de Ministres. La primera ministra va dimitir el 2-5-2025.",
+        "va": "Togo va canviar el seu sistema de govern el 2025: hui mana el president del Consell de Ministres. La primera ministra va dimitir el 2-5-2025.",
+        "gl": "Togo cambiou o seu sistema de goberno en 2025: hoxe manda o presidente do Consello de Ministros. A primeira ministra dimitiu o 2-5-2025.",
+        "eu": "Togok gobernu-sistema aldatu zuen 2025ean: gaur Ministro Kontseiluko presidenteak agintzen du. Lehen ministroak 2025-5-2an utzi zuen kargua.",
+        "oc": "Togo cambièc eth sòn sistèma de govèrn en 2025: aué mane eth president deth Conselh de Ministres. Era prumèra ministra dimitic eth 2-5-2025.",
         "en": "Togo changed its system of government in 2025: today the President of the Council of Ministers is in charge. The prime minister resigned on 2-5-2025."
       }
     },
@@ -1592,17 +2165,26 @@
         {
           "es": "Adiato Djaló Nandigna, primera ministra en funciones (2012)",
           "ca": "Adiato Djaló Nandigna, primera ministra en funcions (2012)",
+          "gl": "Adiato Djaló Nandigna, primeira ministra en funcións (2012)",
+          "eu": "Adiato Djaló Nandigna, jarduneko lehen ministroa (2012)",
+          "oc": "Adiato Djaló Nandigna, prumèra ministra en foncions (2012)",
           "en": "Adiato Djaló Nandigna, acting prime minister (2012)"
         },
         {
           "es": "Carmen Pereira, presidenta en funciones dos días (1984)",
           "ca": "Carmen Pereira, presidenta en funcions dos dies (1984)",
+          "gl": "Carmen Pereira, presidenta en funcións dous días (1984)",
+          "eu": "Carmen Pereira, jarduneko presidentea bi egunez (1984)",
+          "oc": "Carmen Pereira, presidenta en foncions dus dies (1984)",
           "en": "Carmen Pereira, acting president for two days (1984)"
         }
       ],
       "nota": {
         "es": "En Guinea-Bisáu el poder se reparte entre el presidente y el primer ministro.",
         "ca": "A Guinea Bissau el poder es reparteix entre el president i el primer ministre.",
+        "gl": "En Guinea Bissau o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Guinea Bissaun presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "En Guinea Bissau eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "In Guinea-Bissau power is divided between the president and the prime minister."
       }
     },
@@ -1611,6 +2193,9 @@
       "nota": {
         "es": "Manuela Roka Botey fue primera ministra (2023-2024), pero en Guinea Ecuatorial manda el presidente.",
         "ca": "Manuela Roka Botey va ser primera ministra (2023-2024), però a Guinea Equatorial mana el president.",
+        "gl": "Manuela Roka Botey foi primeira ministra (2023-2024), pero en Guinea Ecuatorial manda o presidente.",
+        "eu": "Manuela Roka Botey lehen ministroa izan zen (2023-2024), baina Ekuatore Ginean presidenteak agintzen du.",
+        "oc": "Manuela Roka Botey siguec prumèra ministra (2023-2024), mès en Guinea Eqüatoriau mane eth president.",
         "en": "Manuela Roka Botey was prime minister (2023-2024), but in Equatorial Guinea the president is in charge."
       }
     },
@@ -1619,6 +2204,9 @@
       "nota": {
         "es": "Luísa Dias Diogo y Maria Benvinda Levi fueron primeras ministras, pero en Mozambique manda el presidente.",
         "ca": "Luísa Dias Diogo i Maria Benvinda Levi van ser primeres ministres, però a Moçambic mana el president.",
+        "gl": "Luísa Dias Diogo e Maria Benvinda Levi foron primeiras ministras, pero en Mozambique manda o presidente.",
+        "eu": "Luísa Dias Diogo eta Maria Benvinda Levi lehen ministroak izan ziren, baina Mozambiken presidenteak agintzen du.",
+        "oc": "Luísa Dias Diogo e Maria Benvinda Levi sigueren prumères ministres, mès en Moçambic mane eth president.",
         "en": "Luísa Dias Diogo and Maria Benvinda Levi were prime ministers, but in Mozambique the president is in charge."
       }
     },
@@ -1627,6 +2215,9 @@
       "nota": {
         "es": "Najla Bouden y Sara Zaafarani han sido primeras ministras, pero en Túnez manda el presidente.",
         "ca": "Najla Bouden i Sara Zaafarani han estat primeres ministres, però a Tunísia mana el president.",
+        "gl": "Najla Bouden e Sara Zaafarani foron primeiras ministras, pero en Tunisia manda o presidente.",
+        "eu": "Najla Bouden eta Sara Zaafarani lehen ministroak izan dira, baina Tunisian presidenteak agintzen du.",
+        "oc": "Najla Bouden e Sara Zaafarani an estat prumères ministres, mès en Tunisia mane eth president.",
         "en": "Najla Bouden and Sara Zaafarani have been prime ministers, but in Tunisia the president is in charge."
       }
     },
@@ -1635,6 +2226,9 @@
       "nota": {
         "es": "Robinah Nabbanja es primera ministra, pero en Uganda manda el presidente.",
         "ca": "Robinah Nabbanja és primera ministra, però a Uganda mana el president.",
+        "gl": "Robinah Nabbanja é primeira ministra, pero en Uganda manda o presidente.",
+        "eu": "Robinah Nabbanja lehen ministroa da, baina Ugandan presidenteak agintzen du.",
+        "oc": "Robinah Nabbanja ei prumèra ministra, mès en Uganda mane eth president.",
         "en": "Robinah Nabbanja is prime minister, but in Uganda the president is in charge."
       }
     },
@@ -1643,6 +2237,9 @@
       "nota": {
         "es": "Ivy Matsepe-Casaburri fue presidenta en funciones unas horas en 2005: no cuenta.",
         "ca": "Ivy Matsepe-Casaburri va ser presidenta en funcions unes hores el 2005: no compta.",
+        "gl": "Ivy Matsepe-Casaburri foi presidenta en funcións unhas horas en 2005: non conta.",
+        "eu": "Ivy Matsepe-Casaburri ordu batzuez izan zen jarduneko presidente 2005ean: ez da kontatzen.",
+        "oc": "Ivy Matsepe-Casaburri siguec presidenta en foncions ues ores en 2005: non compde.",
         "en": "Ivy Matsepe-Casaburri was acting president for a few hours in 2005: it doesn't count."
       }
     },
@@ -1651,6 +2248,9 @@
       "nota": {
         "es": "Cécile Manorohanta fue primera ministra en funciones dos días en 2009: no cuenta.",
         "ca": "Cécile Manorohanta va ser primera ministra en funcions dos dies el 2009: no compta.",
+        "gl": "Cécile Manorohanta foi primeira ministra en funcións dous días en 2009: non conta.",
+        "eu": "Cécile Manorohanta bi egunez izan zen jarduneko lehen ministro 2009an: ez da kontatzen.",
+        "oc": "Cécile Manorohanta siguec prumèra ministra en foncions dus dies en 2009: non compde.",
         "en": "Cécile Manorohanta was acting prime minister for two days in 2009: it doesn't count."
       }
     },
@@ -1659,6 +2259,9 @@
       "nota": {
         "es": "Hay mujeres en el Consejo Soberano (jefatura de varias personas), pero no dirigen el gobierno.",
         "ca": "Hi ha dones al Consell Sobirà (direcció de diverses persones), però no dirigeixen el govern.",
+        "gl": "Hai mulleres no Consello Soberano (xefatura de varias persoas), pero non dirixen o goberno.",
+        "eu": "Kontseilu Subiranoan (hainbat pertsonako buruzagitza) emakumeak daude, baina ez dute gobernua zuzentzen.",
+        "oc": "I a hemnes en Conselh Sobeiran (direccion de diuèrses persones), mès non dirigissen eth govèrn.",
         "en": "There are women on the Sovereignty Council (a collective leadership), but they don't lead the government."
       }
     },
@@ -1667,6 +2270,9 @@
       "nota": {
         "es": "Sahle-Work Zewde (presidenta 2018-2024) tuvo un cargo ceremonial.",
         "ca": "Sahle-Work Zewde (presidenta 2018-2024) va tenir un càrrec cerimonial.",
+        "gl": "Sahle-Work Zewde (presidenta 2018-2024) tivo un cargo cerimonial.",
+        "eu": "Sahle-Work Zewdek (presidentea, 2018-2024) kargu zeremoniala izan zuen.",
+        "oc": "Sahle-Work Zewde (presidenta 2018-2024) auec un carg ceremoniau.",
         "en": "Sahle-Work Zewde (president 2018-2024) held a ceremonial office."
       }
     },
@@ -1763,6 +2369,9 @@
         {
           "es": "Julia Gillard, primera ministra (2010-2013)",
           "ca": "Julia Gillard, primera ministra (2010-2013)",
+          "gl": "Julia Gillard, primeira ministra (2010-2013)",
+          "eu": "Julia Gillard, lehen ministroa (2010-2013)",
+          "oc": "Julia Gillard, prumèra ministra (2010-2013)",
           "en": "Julia Gillard, prime minister (2010-2013)"
         }
       ]
@@ -1773,16 +2382,25 @@
         {
           "es": "Jenny Shipley, primera ministra (1997-1999)",
           "ca": "Jenny Shipley, primera ministra (1997-1999)",
+          "gl": "Jenny Shipley, primeira ministra (1997-1999)",
+          "eu": "Jenny Shipley, lehen ministroa (1997-1999)",
+          "oc": "Jenny Shipley, prumèra ministra (1997-1999)",
           "en": "Jenny Shipley, prime minister (1997-1999)"
         },
         {
           "es": "Helen Clark, primera ministra (1999-2008)",
           "ca": "Helen Clark, primera ministra (1999-2008)",
+          "gl": "Helen Clark, primeira ministra (1999-2008)",
+          "eu": "Helen Clark, lehen ministroa (1999-2008)",
+          "oc": "Helen Clark, prumèra ministra (1999-2008)",
           "en": "Helen Clark, prime minister (1999-2008)"
         },
         {
           "es": "Jacinda Ardern, primera ministra (2017-2023)",
           "ca": "Jacinda Ardern, primera ministra (2017-2023)",
+          "gl": "Jacinda Ardern, primeira ministra (2017-2023)",
+          "eu": "Jacinda Ardern, lehen ministroa (2017-2023)",
+          "oc": "Jacinda Ardern, prumèra ministra (2017-2023)",
           "en": "Jacinda Ardern, prime minister (2017-2023)"
         }
       ]
@@ -1793,6 +2411,9 @@
         {
           "es": "Hilda Heine, presidenta (2016-2020 y desde 2024)",
           "ca": "Hilda Heine, presidenta (2016-2020 i des del 2024)",
+          "gl": "Hilda Heine, presidenta (2016-2020 e desde 2024)",
+          "eu": "Hilda Heine, presidentea (2016-2020 eta 2024tik)",
+          "oc": "Hilda Heine, presidenta (2016-2020 e dempús 2024)",
           "en": "Hilda Heine, president (2016-2020 and since 2024)"
         }
       ]
@@ -1803,6 +2424,9 @@
         {
           "es": "Fiamē Naomi Mataʻafa, primera ministra (2021-2025)",
           "ca": "Fiamē Naomi Mataʻafa, primera ministra (2021-2025)",
+          "gl": "Fiamē Naomi Mataʻafa, primeira ministra (2021-2025)",
+          "eu": "Fiamē Naomi Mataʻafa, lehen ministroa (2021-2025)",
+          "oc": "Fiamē Naomi Mataʻafa, prumèra ministra (2021-2025)",
           "en": "Fiamē Naomi Mataʻafa, prime minister (2021-2025)"
         }
       ]
@@ -1842,6 +2466,9 @@
       "nota": {
         "es": "Las presidentas de Mauricio (Ameenah Gurib-Fakim, 2015-2018) tuvieron un cargo ceremonial.",
         "ca": "Les presidentes de Maurici (Ameenah Gurib-Fakim, 2015-2018) van tenir un càrrec cerimonial.",
+        "gl": "As presidentas de Mauricio (Ameenah Gurib-Fakim, 2015-2018) tiveron un cargo cerimonial.",
+        "eu": "Maurizioko presidente emakumeek (Ameenah Gurib-Fakim, 2015-2018) kargu zeremoniala izan zuten.",
+        "oc": "Es presidentes de Maurici (Ameenah Gurib-Fakim, 2015-2018) aueren un carg ceremoniau.",
         "en": "Mauritius's women presidents (Ameenah Gurib-Fakim, 2015-2018) held a ceremonial office."
       }
     },
@@ -1856,6 +2483,9 @@
       "nota": {
         "es": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) y Justina Shiroka Pula (desde octubre de 2026) han sido presidentas con poderes limitados. Manda el primer ministro, y nunca lo ha sido una mujer.",
         "ca": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) i Justina Shiroka Pula (des de l'octubre del 2026) han estat presidentes amb poders limitats. Mana el primer ministre, i mai no ho ha estat cap dona.",
+        "gl": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) e Justina Shiroka Pula (desde outubro de 2026) foron presidentas con poderes limitados. Manda o primeiro ministro, e nunca o foi unha muller.",
+        "eu": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) eta Justina Shiroka Pula (2026ko urritik) botere mugatuko presidenteak izan dira. Lehen ministroak agintzen du, eta inoiz ez da emakumerik izan kargu horretan.",
+        "oc": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) e Justina Shiroka Pula (dempús octobre de 2026) an estat presidentes damb poders limitadi. Mane eth prumèr ministre, e jamès ac a estat ua hemna.",
         "en": "Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) and Justina Shiroka Pula (since October 2026) have been presidents with limited powers. The prime minister is in charge, and no woman has ever held that office."
       }
     }

@@ -1,684 +1,1194 @@
 {
-  "aviso": "Nombres en catalán e inglés de los países, temas y regiones de data/calendario.json (y los países de las parejas de data/timeline.json), para la página de referencias. Los países que también salen en el mapa toman su nombre de data/mapa-paises.json (Natural Earth); el resto, los temas y las regiones los traduce Claude (28-11-2026), el catalán pendiente de revisión de Mireia.",
+  "aviso": "Nombres en catalán e inglés de los países, temas y regiones de data/calendario.json (y los países de las parejas de data/timeline.json), para la página de referencias. Los países que también salen en el mapa toman su nombre de data/mapa-paises.json (Natural Earth); el resto, los temas y las regiones los traduce Claude (28-11-2026), el catalán pendiente de revisión de Mireia. Nombres en gl, eu, oc y va (Claude, 02-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "pais": {
     "Afganistán": {
       "ca": "Afganistan",
+      "gl": "Afganistán",
+      "eu": "Afganistan",
+      "oc": "Afganistan",
       "en": "Afghanistan"
     },
     "Alemania": {
       "ca": "Alemanya",
+      "gl": "Alemaña",
+      "eu": "Alemania",
+      "oc": "Alemanha",
       "en": "Germany"
     },
     "Alemania (Prusia)": {
       "ca": "Alemanya (Prússia)",
+      "gl": "Alemaña (Prusia)",
+      "eu": "Alemania (Prusia)",
+      "oc": "Alemanha (Prussia)",
       "en": "Germany (Prussia)"
     },
     "Alemania y otros países europeos": {
       "ca": "Alemanya i altres països europeus",
+      "gl": "Alemaña e outros países europeos",
+      "eu": "Alemania eta Europako beste herrialde batzuk",
+      "oc": "Alemanha e d'auti païsi europèus",
       "en": "Germany and other European countries"
     },
     "Arabia Saudí": {
       "ca": "Aràbia Saudita",
+      "gl": "Arabia Saudita",
+      "eu": "Saudi Arabia",
+      "oc": "Arabia Saudita",
       "en": "Saudi Arabia"
     },
     "Argelia": {
       "ca": "Algèria",
+      "gl": "Alxeria",
+      "eu": "Aljeria",
+      "oc": "Algeria",
       "en": "Algeria"
     },
     "Argentina": {
       "ca": "Argentina",
+      "gl": "Arxentina",
+      "eu": "Argentina",
+      "oc": "Argentina",
       "en": "Argentina"
     },
     "Australia": {
       "ca": "Austràlia",
+      "gl": "Australia",
+      "eu": "Australia",
+      "oc": "Austràlia",
       "en": "Australia"
     },
     "Austria": {
       "ca": "Àustria",
+      "gl": "Austria",
+      "eu": "Austria",
+      "oc": "Àustria",
       "en": "Austria"
     },
     "Azerbaiyán": {
       "ca": "Azerbaidjan",
+      "gl": "Acerbaixán",
+      "eu": "Azerbaijan",
+      "oc": "Azerbaitjan",
       "en": "Azerbaijan"
     },
     "Bangladés": {
       "ca": "Bangladesh",
+      "gl": "Bangladesh",
+      "eu": "Bangladesh",
+      "oc": "Bangladesh",
       "en": "Bangladesh"
     },
     "Bangladés (India británica)": {
       "ca": "Bangladesh (Índia britànica)",
+      "gl": "Bangladesh (India británica)",
+      "eu": "Bangladesh (India britainiarra)",
+      "oc": "Bangladesh (India britanica)",
       "en": "Bangladesh (British India)"
     },
     "Bolivia": {
       "ca": "Bolívia",
+      "gl": "Bolivia",
+      "eu": "Bolivia",
+      "oc": "Bolívia",
       "en": "Bolivia"
     },
     "Brasil": {
       "ca": "Brasil",
+      "gl": "Brasil",
+      "eu": "Brasil",
+      "oc": "Brasil",
       "en": "Brazil"
     },
     "Burkina Faso": {
       "ca": "Burkina Faso",
+      "gl": "Burkina Faso",
+      "eu": "Burkina Faso",
+      "oc": "Burkina Faso",
       "en": "Burkina Faso"
     },
     "Burundi": {
       "ca": "Burundi",
+      "gl": "Burundi",
+      "eu": "Burundi",
+      "oc": "Burundi",
       "en": "Burundi"
     },
     "Canadá": {
       "ca": "Canadà",
+      "gl": "Canadá",
+      "eu": "Kanada",
+      "oc": "Canadà",
       "en": "Canada"
     },
     "Checoslovaquia": {
       "ca": "Txecoslovàquia",
+      "gl": "Checoslovaquia",
+      "eu": "Txekoslovakia",
+      "oc": "Checoslovaquia",
       "en": "Czechoslovakia"
     },
     "Chequia": {
       "ca": "Txèquia",
+      "gl": "Chequia",
+      "eu": "Txekia",
+      "oc": "Chequia",
       "en": "Czechia"
     },
     "Chile": {
       "ca": "Xile",
+      "gl": "Chile",
+      "eu": "Txile",
+      "oc": "Chile",
       "en": "Chile"
     },
     "China": {
       "ca": "Xina",
+      "gl": "China",
+      "eu": "Txina",
+      "oc": "China",
       "en": "People's Republic of China"
     },
     "China / EE. UU.": {
       "ca": "Xina / EUA",
+      "gl": "China / EUA",
+      "eu": "Txina / AEB",
+      "oc": "China / EE. UU.",
       "en": "China / USA"
     },
     "Colombia": {
       "ca": "Colòmbia",
+      "gl": "Colombia",
+      "eu": "Kolonbia",
+      "oc": "Colòmbia",
       "en": "Colombia"
     },
     "Consejo de Europa": {
       "ca": "Consell d'Europa",
+      "gl": "Consello de Europa",
+      "eu": "Europako Kontseilua",
+      "oc": "Conselh d'Euròpa",
       "en": "Council of Europe"
     },
     "Corea": {
       "ca": "Corea",
+      "gl": "Corea",
+      "eu": "Korea",
+      "oc": "Corèa",
       "en": "Korea"
     },
     "Corea del Sur": {
       "ca": "Corea del Sud",
+      "gl": "Corea do Sur",
+      "eu": "Hego Korea",
+      "oc": "Corea deth Sud",
       "en": "South Korea"
     },
     "Costa Rica": {
       "ca": "Costa Rica",
+      "gl": "Costa Rica",
+      "eu": "Costa Rica",
+      "oc": "Costa Rica",
       "en": "Costa Rica"
     },
     "Cuba": {
       "ca": "Cuba",
+      "gl": "Cuba",
+      "eu": "Kuba",
+      "oc": "Cuba",
       "en": "Cuba"
     },
     "Dinamarca": {
       "ca": "Dinamarca",
+      "gl": "Dinamarca",
+      "eu": "Danimarka",
+      "oc": "Danemarc",
       "en": "Denmark"
     },
     "EE. UU.": {
       "ca": "EUA",
+      "gl": "EUA",
+      "eu": "AEB",
+      "oc": "EE. UU.",
       "en": "USA"
     },
     "EE. UU. (Canal de la Mancha)": {
       "ca": "EUA (canal de la Mànega)",
+      "gl": "EUA (Canle da Mancha)",
+      "eu": "AEB (Mantxako kanala)",
+      "oc": "EE. UU. (Canau dera Mancha)",
       "en": "USA (English Channel)"
     },
     "EE. UU. (Estación Espacial Internacional)": {
       "ca": "EUA (Estació Espacial Internacional)",
+      "gl": "EUA (Estación Espacial Internacional)",
+      "eu": "AEB (Nazioarteko Espazio Estazioa)",
+      "oc": "EE. UU. (Estacion Espaciau Internacionau)",
       "en": "USA (International Space Station)"
     },
     "EE. UU. (Territorio de Wyoming)": {
       "ca": "EUA (Territori de Wyoming)",
+      "gl": "EUA (Territorio de Wyoming)",
+      "eu": "AEB (Wyomingeko Lurraldea)",
+      "oc": "EE. UU. (Territòri de Wyoming)",
       "en": "USA (Wyoming Territory)"
     },
     "EE. UU. (colonia de Massachusetts)": {
       "ca": "EUA (colònia de Massachusetts)",
+      "gl": "EUA (colonia de Massachusetts)",
+      "eu": "AEB (Massachusettseko kolonia)",
+      "oc": "EE. UU. (colonia de Massachusetts)",
       "en": "USA (Massachusetts colony)"
     },
     "EE. UU. (nacida en Alemania)": {
       "ca": "EUA (nascuda a Alemanya)",
+      "gl": "EUA (nacida en Alemaña)",
+      "eu": "AEB (Alemanian jaioa)",
+      "oc": "EE. UU. (neishuda en Alemanha)",
       "en": "USA (born in Germany)"
     },
     "EE. UU. (salida de Terranova)": {
       "ca": "EUA (sortida de Terranova)",
+      "gl": "EUA (saída de Terra Nova)",
+      "eu": "AEB (Ternuatik irtenda)",
+      "oc": "EE. UU. (gessuda de Tèrranòva)",
       "en": "USA (departure from Newfoundland)"
     },
     "EE. UU. / Israel": {
       "ca": "EUA / Israel",
+      "gl": "EUA / Israel",
+      "eu": "AEB / Israel",
+      "oc": "EE. UU. / Israel",
       "en": "USA / Israel"
     },
     "Ecuador": {
       "ca": "Equador",
+      "gl": "Ecuador",
+      "eu": "Ekuador",
+      "oc": "Eqüador",
       "en": "Ecuador"
     },
     "Egipto": {
       "ca": "Egipte",
+      "gl": "Exipto",
+      "eu": "Egipto",
+      "oc": "Egipte",
       "en": "Egypt"
     },
     "España": {
       "ca": "Espanya",
+      "gl": "España",
+      "eu": "Espainia",
+      "oc": "Espanha",
       "en": "Spain"
     },
     "Estados Unidos": {
       "ca": "Estats Units",
+      "gl": "Estados Unidos",
+      "eu": "Ameriketako Estatu Batuak",
+      "oc": "Estats Units",
       "en": "United States"
     },
     "Estonia": {
       "ca": "Estònia",
+      "gl": "Estonia",
+      "eu": "Estonia",
+      "oc": "Estònia",
       "en": "Estonia"
     },
     "Etiopía": {
       "ca": "Etiòpia",
+      "gl": "Etiopía",
+      "eu": "Etiopia",
+      "oc": "Etiopia",
       "en": "Ethiopia"
     },
     "Filipinas": {
       "ca": "Filipines",
+      "gl": "Filipinas",
+      "eu": "Filipinak",
+      "oc": "Filipines",
       "en": "Philippines"
     },
     "Finlandia": {
       "ca": "Finlàndia",
+      "gl": "Finlandia",
+      "eu": "Finlandia",
+      "oc": "Finlàndia",
       "en": "Finland"
     },
     "Francia": {
       "ca": "França",
+      "gl": "Francia",
+      "eu": "Frantzia",
+      "oc": "França",
       "en": "France"
     },
     "Francia (París)": {
       "ca": "França (París)",
+      "gl": "Francia (París)",
+      "eu": "Frantzia (Paris)",
+      "oc": "França (París)",
       "en": "France (Paris)"
     },
     "Ghana": {
       "ca": "Ghana",
+      "gl": "Ghana",
+      "eu": "Ghana",
+      "oc": "Ghana",
       "en": "Ghana"
     },
     "Grecia": {
       "ca": "Grècia",
+      "gl": "Grecia",
+      "eu": "Grezia",
+      "oc": "Grècia",
       "en": "Greece"
     },
     "Guatemala": {
       "ca": "Guatemala",
+      "gl": "Guatemala",
+      "eu": "Guatemala",
+      "oc": "Guatemala",
       "en": "Guatemala"
     },
     "Guinea": {
       "ca": "Guinea",
+      "gl": "Guinea",
+      "eu": "Ginea",
+      "oc": "Guinèa",
       "en": "Guinea"
     },
     "Honduras": {
       "ca": "Hondures",
+      "gl": "Honduras",
+      "eu": "Honduras",
+      "oc": "Honduras",
       "en": "Honduras"
     },
     "Imperio bizantino": {
       "ca": "Imperi bizantí",
+      "gl": "Imperio bizantino",
+      "eu": "Bizantziar Inperioa",
+      "oc": "Empèri bizantin",
       "en": "Byzantine Empire"
     },
     "India": {
       "ca": "Índia",
+      "gl": "India",
+      "eu": "India",
+      "oc": "Índia",
       "en": "India"
     },
     "India (acto en Stuttgart, Alemania)": {
       "ca": "Índia (acte a Stuttgart, Alemanya)",
+      "gl": "India (acto en Stuttgart, Alemaña)",
+      "eu": "India (ekitaldia Stuttgarten, Alemania)",
+      "oc": "India (acte en Stuttgart, Alemanha)",
       "en": "India (event in Stuttgart, Germany)"
     },
     "India (nacida en Gujranwala, hoy Pakistán)": {
       "ca": "Índia (nascuda a Gujranwala, avui Pakistan)",
+      "va": "Índia (nascuda a Gujranwala, hui Pakistan)",
+      "gl": "India (nacida en Gujranwala, hoxe Paquistán)",
+      "eu": "India (Gujranwalan jaioa, gaur egun Pakistan)",
+      "oc": "India (neishuda en Gujranwala, uei Pakistan)",
       "en": "India (born in Gujranwala, now Pakistan)"
     },
     "India (nacida en Irlanda)": {
       "ca": "Índia (nascuda a Irlanda)",
+      "gl": "India (nacida en Irlanda)",
+      "eu": "India (Irlandan jaioa)",
+      "oc": "India (neishuda en Irlanda)",
       "en": "India (born in Ireland)"
     },
     "Indonesia": {
       "ca": "Indonèsia",
+      "gl": "Indonesia",
+      "eu": "Indonesia",
+      "oc": "Indonesia",
       "en": "Indonesia"
     },
     "Inglaterra": {
       "ca": "Anglaterra",
+      "gl": "Inglaterra",
+      "eu": "Ingalaterra",
+      "oc": "Anglatèrra",
       "en": "England"
     },
     "Internacional (América Latina)": {
       "ca": "Internacional (Amèrica Llatina)",
+      "gl": "Internacional (América Latina)",
+      "eu": "Nazioartekoa (Latinoamerika)",
+      "oc": "Internacionau (America Latina)",
       "en": "International (Latin America)"
     },
     "Internacional (OIT)": {
       "ca": "Internacional (OIT)",
+      "gl": "Internacional (OIT)",
+      "eu": "Nazioartekoa (LANE)",
+      "oc": "Internacionau (OIT)",
       "en": "International (ILO)"
     },
     "Internacional (San Francisco)": {
       "ca": "Internacional (San Francisco)",
+      "gl": "Internacional (San Francisco)",
+      "eu": "Nazioartekoa (San Francisco)",
+      "oc": "Internacionau (San Francisco)",
       "en": "International (San Francisco)"
     },
     "Irak": {
       "ca": "Iraq",
+      "gl": "Iraq",
+      "eu": "Irak",
+      "oc": "Iraq",
       "en": "Iraq"
     },
     "Irlanda": {
       "ca": "Irlanda",
+      "gl": "Irlanda",
+      "eu": "Irlanda",
+      "oc": "Irlanda",
       "en": "Ireland"
     },
     "Irán": {
       "ca": "Iran",
+      "gl": "Irán",
+      "eu": "Iran",
+      "oc": "Iran",
       "en": "Iran"
     },
     "Irán / EE. UU. (lanzamiento en Kazajistán)": {
       "ca": "Iran / EUA (llançament al Kazakhstan)",
+      "gl": "Irán / EUA (lanzamento en Casaquistán)",
+      "eu": "Iran / AEB (jaurtiketa Kazakhstanen)",
+      "oc": "Iran / EE. UU. (lançament en Kazakhstan)",
       "en": "Iran / USA (launch in Kazakhstan)"
     },
     "Islandia": {
       "ca": "Islàndia",
+      "gl": "Islandia",
+      "eu": "Islandia",
+      "oc": "Islàndia",
       "en": "Iceland"
     },
     "Israel": {
       "ca": "Israel",
+      "gl": "Israel",
+      "eu": "Israel",
+      "oc": "Israèl",
       "en": "Israel"
     },
     "Italia": {
       "ca": "Itàlia",
+      "gl": "Italia",
+      "eu": "Italia",
+      "oc": "Itàlia",
       "en": "Italy"
     },
     "Japón": {
       "ca": "Japó",
+      "gl": "Xapón",
+      "eu": "Japonia",
+      "oc": "Japon",
       "en": "Japan"
     },
     "Japón / EE. UU.": {
       "ca": "Japó / EUA",
+      "gl": "Xapón / EUA",
+      "eu": "Japonia / AEB",
+      "oc": "Japon / EE. UU.",
       "en": "Japan / USA"
     },
     "Kenia": {
       "ca": "Kenya",
+      "gl": "Kenya",
+      "eu": "Kenya",
+      "oc": "Kenya",
       "en": "Kenya"
     },
     "Kuwait": {
       "ca": "Kuwait",
+      "gl": "Kuwait",
+      "eu": "Kuwait",
+      "oc": "Kuwait",
       "en": "Kuwait"
     },
     "Latinoamérica": {
       "ca": "Llatinoamèrica",
+      "gl": "Latinoamérica",
+      "eu": "Latinoamerika",
+      "oc": "Latinoamerica",
       "en": "Latin America"
     },
     "Liberia": {
       "ca": "Libèria",
+      "gl": "Liberia",
+      "eu": "Liberia",
+      "oc": "Libèria",
       "en": "Liberia"
     },
     "Liberia y Yemen": {
       "ca": "Libèria i Iemen",
+      "gl": "Liberia e Iemen",
+      "eu": "Liberia eta Yemen",
+      "oc": "Liberia e Iemen",
       "en": "Liberia and Yemen"
     },
     "Líbano": {
       "ca": "Líban",
+      "gl": "Líbano",
+      "eu": "Libano",
+      "oc": "Liban",
       "en": "Lebanon"
     },
     "México": {
       "ca": "Mèxic",
+      "gl": "México",
+      "eu": "Mexiko",
+      "oc": "Mexic",
       "en": "Mexico"
     },
     "Nigeria": {
       "ca": "Nigèria",
+      "gl": "Nixeria",
+      "eu": "Nigeria",
+      "oc": "Nigèria",
       "en": "Nigeria"
     },
     "Noruega": {
       "ca": "Noruega",
+      "gl": "Noruega",
+      "eu": "Norvegia",
+      "oc": "Norvègia",
       "en": "Norway"
     },
     "Noruega (nacida en Suecia)": {
       "ca": "Noruega (nascuda a Suècia)",
+      "gl": "Noruega (nacida en Suecia)",
+      "eu": "Norvegia (Suedian jaioa)",
+      "oc": "Noruega (neishuda en Suècia)",
       "en": "Norway (born in Sweden)"
     },
     "Nueva Zelanda": {
       "ca": "Nova Zelanda",
+      "gl": "Nova Zelandia",
+      "eu": "Zeelanda Berria",
+      "oc": "Naua Zelanda",
       "en": "New Zealand"
     },
     "ONU (internacional)": {
       "ca": "ONU (internacional)",
+      "gl": "ONU (internacional)",
+      "eu": "NBE (nazioartekoa)",
+      "oc": "ONU (internacionau)",
       "en": "UN (international)"
     },
     "Omán": {
       "ca": "Oman",
+      "gl": "Omán",
+      "eu": "Oman",
+      "oc": "Oman",
       "en": "Oman"
     },
     "Pakistán": {
       "ca": "Pakistan",
+      "gl": "Paquistán",
+      "eu": "Pakistan",
+      "oc": "Pakistan",
       "en": "Pakistan"
     },
     "Pakistán (acto en la ONU, Nueva York)": {
       "ca": "Pakistan (acte a l'ONU, Nova York)",
+      "gl": "Paquistán (acto na ONU, Nova York)",
+      "eu": "Pakistan (ekitaldia NBEn, New York)",
+      "oc": "Pakistan (acte ena ONU, Nòva York)",
       "en": "Pakistan (event at the UN, New York)"
     },
     "Pakistán e India": {
       "ca": "Pakistan i Índia",
+      "gl": "Paquistán e India",
+      "eu": "Pakistan eta India",
+      "oc": "Pakistan e India",
       "en": "Pakistan and India"
     },
     "Palaos": {
       "ca": "Palau",
+      "gl": "Palau",
+      "eu": "Palau",
+      "oc": "Palau",
       "en": "Palau"
     },
     "Países Bajos": {
       "ca": "Països Baixos",
+      "gl": "Países Baixos",
+      "eu": "Herbehereak",
+      "oc": "Païsi Baish",
       "en": "Netherlands"
     },
     "Perú": {
       "ca": "Perú",
+      "gl": "Perú",
+      "eu": "Peru",
+      "oc": "Peru",
       "en": "Peru"
     },
     "Polonia": {
       "ca": "Polònia",
+      "gl": "Polonia",
+      "eu": "Polonia",
+      "oc": "Polonha",
       "en": "Poland"
     },
     "Polonia / Pakistán": {
       "ca": "Polònia / Pakistan",
+      "gl": "Polonia / Paquistán",
+      "eu": "Polonia / Pakistan",
+      "oc": "Polonha / Pakistan",
       "en": "Poland / Pakistan"
     },
     "Portugal": {
       "ca": "Portugal",
+      "gl": "Portugal",
+      "eu": "Portugal",
+      "oc": "Portugau",
       "en": "Portugal"
     },
     "Puerto Rico": {
       "ca": "Puerto Rico",
+      "gl": "Porto Rico",
+      "eu": "Puerto Rico",
+      "oc": "Puerto Rico",
       "en": "Puerto Rico"
     },
     "Reino Unido": {
       "ca": "Regne Unit",
+      "gl": "Reino Unido",
+      "eu": "Erresuma Batua",
+      "oc": "Reiaume Unit",
       "en": "United Kingdom"
     },
     "Reino Unido (Escocia)": {
       "ca": "Regne Unit (Escòcia)",
+      "gl": "Reino Unido (Escocia)",
+      "eu": "Erresuma Batua (Eskozia)",
+      "oc": "Reiaume Unit (Escòcia)",
       "en": "United Kingdom (Scotland)"
     },
     "Reino Unido (Irlanda del Norte)": {
       "ca": "Regne Unit (Irlanda del Nord)",
+      "gl": "Reino Unido (Irlanda do Norte)",
+      "eu": "Erresuma Batua (Ipar Irlanda)",
+      "oc": "Reiaume Unit (Irlanda deth Nòrd)",
       "en": "United Kingdom (Northern Ireland)"
     },
     "Reino Unido (Londres)": {
       "ca": "Regne Unit (Londres)",
+      "gl": "Reino Unido (Londres)",
+      "eu": "Erresuma Batua (Londres)",
+      "oc": "Reiaume Unit (Londres)",
       "en": "United Kingdom (London)"
     },
     "Reino Unido (astrónoma nacida en Alemania)": {
       "ca": "Regne Unit (astrònoma nascuda a Alemanya)",
+      "gl": "Reino Unido (astrónoma nacida en Alemaña)",
+      "eu": "Erresuma Batua (Alemanian jaiotako astronomoa)",
+      "oc": "Reiaume Unit (astronòma neishuda en Alemanha)",
       "en": "United Kingdom (astronomer born in Germany)"
     },
     "Reino Unido / Canadá": {
       "ca": "Regne Unit / Canadà",
+      "gl": "Reino Unido / Canadá",
+      "eu": "Erresuma Batua / Kanada",
+      "oc": "Reiaume Unit / Canadà",
       "en": "United Kingdom / Canada"
     },
     "Reino Unido / EE. UU.": {
       "ca": "Regne Unit / EUA",
+      "gl": "Reino Unido / EUA",
+      "eu": "Erresuma Batua / AEB",
+      "oc": "Reiaume Unit / EE. UU.",
       "en": "United Kingdom / USA"
     },
     "Reino Unido / Francia": {
       "ca": "Regne Unit / França",
+      "gl": "Reino Unido / Francia",
+      "eu": "Erresuma Batua / Frantzia",
+      "oc": "Reiaume Unit / França",
       "en": "United Kingdom / France"
     },
     "Reino de Hawái (hoy EE. UU.)": {
       "ca": "Regne de Hawaii (avui EUA)",
+      "va": "Regne de Hawaii (hui EUA)",
+      "gl": "Reino de Hawai (hoxe EUA)",
+      "eu": "Hawaiiko Erresuma (gaur egun AEB)",
+      "oc": "Reiaume de Hawaii (uei EE. UU.)",
       "en": "Kingdom of Hawaii (now USA)"
     },
     "República Dominicana": {
       "ca": "República Dominicana",
+      "gl": "República Dominicana",
+      "eu": "Dominikar Errepublika",
+      "oc": "Republica Dominicana",
       "en": "Dominican Republic"
     },
     "Rumanía": {
       "ca": "Romania",
+      "gl": "Romanía",
+      "eu": "Errumania",
+      "oc": "Romania",
       "en": "Romania"
     },
     "Rus de Kiev (actual Ucrania)": {
       "ca": "Rus de Kíev (actual Ucraïna)",
+      "gl": "Rus de Kiev (actual Ucraína)",
+      "eu": "Kieveko Rus (gaur egungo Ukraina)",
+      "oc": "Rus de Kiev (actuau Ucraïna)",
       "en": "Kyivan Rus' (present-day Ukraine)"
     },
     "Rusia": {
       "ca": "Rússia",
+      "gl": "Rusia",
+      "eu": "Errusia",
+      "oc": "Russia",
       "en": "Russia"
     },
     "Rusia / Reino Unido": {
       "ca": "Rússia / Regne Unit",
+      "gl": "Rusia / Reino Unido",
+      "eu": "Errusia / Erresuma Batua",
+      "oc": "Russia / Reiaume Unit",
       "en": "Russia / United Kingdom"
     },
     "Santa Sede (Roma)": {
       "ca": "Santa Seu (Roma)",
+      "gl": "Santa Sé (Roma)",
+      "eu": "Egoitza Santua (Erroma)",
+      "oc": "Santa Sedença (Roma)",
       "en": "Holy See (Rome)"
     },
     "Sierra Leona": {
       "ca": "Sierra Leone",
+      "gl": "Serra Leoa",
+      "eu": "Sierra Leona",
+      "oc": "Sierra Leone",
       "en": "Sierra Leone"
     },
     "Sri Lanka (Ceilán)": {
       "ca": "Sri Lanka (Ceilan)",
+      "gl": "Sri Lanka (Ceilán)",
+      "eu": "Sri Lanka (Ceilan)",
+      "oc": "Sri Lanka (Ceilan)",
       "en": "Sri Lanka (Ceylon)"
     },
     "Sudáfrica": {
       "ca": "Sud-àfrica",
+      "gl": "Suráfrica",
+      "eu": "Hegoafrika",
+      "oc": "Sudafrica",
       "en": "South Africa"
     },
     "Sudáfrica (nacida en Uganda)": {
       "ca": "Sud-àfrica (nascuda a Uganda)",
+      "gl": "Suráfrica (nacida en Uganda)",
+      "eu": "Hegoafrika (Ugandan jaioa)",
+      "oc": "Sudafrica (neishuda en Uganda)",
       "en": "South Africa (born in Uganda)"
     },
     "Sudán": {
       "ca": "Sudan",
+      "gl": "Sudán",
+      "eu": "Sudan",
+      "oc": "Sudan",
       "en": "Sudan"
     },
     "Suecia": {
       "ca": "Suècia",
+      "gl": "Suecia",
+      "eu": "Suedia",
+      "oc": "Sueda",
       "en": "Sweden"
     },
     "Suiza": {
       "ca": "Suïssa",
+      "gl": "Suíza",
+      "eu": "Suitza",
+      "oc": "Soïssa",
       "en": "Switzerland"
     },
     "Tanzania": {
       "ca": "Tanzània",
+      "gl": "Tanzania",
+      "eu": "Tanzania",
+      "oc": "Tanzania",
       "en": "Tanzania"
     },
     "Tanzania (entonces Tanganica)": {
       "ca": "Tanzània (aleshores Tanganyika)",
+      "gl": "Tanzania (entón Tanganica)",
+      "eu": "Tanzania (orduan Tanganyika)",
+      "oc": "Tanzania (alavetz Tanganika)",
       "en": "Tanzania (then Tanganyika)"
     },
     "Turquía": {
       "ca": "Turquia",
+      "gl": "Turquía",
+      "eu": "Turkia",
+      "oc": "Turquia",
       "en": "Turkey"
     },
     "Túnez": {
       "ca": "Tunísia",
+      "gl": "Tunisia",
+      "eu": "Tunisia",
+      "oc": "Tunisia",
       "en": "Tunisia"
     },
     "URSS (Rusia)": {
       "ca": "URSS (Rússia)",
+      "gl": "URSS (Rusia)",
+      "eu": "SESB (Errusia)",
+      "oc": "URSS (Russia)",
       "en": "USSR (Russia)"
     },
     "URSS (hoy Rusia)": {
       "ca": "URSS (avui Rússia)",
+      "va": "URSS (hui Rússia)",
+      "gl": "URSS (hoxe Rusia)",
+      "eu": "SESB (gaur egun Errusia)",
+      "oc": "URSS (uei Russia)",
       "en": "USSR (now Russia)"
     },
     "Unión Soviética": {
       "ca": "Unió Soviètica",
+      "gl": "Unión Soviética",
+      "eu": "Sobietar Batasuna",
+      "oc": "Union Sovietica",
       "en": "Soviet Union"
     }
   },
   "tema": {
     "arte": {
       "ca": "art",
+      "gl": "arte",
+      "eu": "artea",
+      "oc": "art",
       "en": "art"
     },
     "arte y literatura": {
       "ca": "art i literatura",
+      "gl": "arte e literatura",
+      "eu": "artea eta literatura",
+      "oc": "art e literatura",
       "en": "art and literature"
     },
     "ciencia": {
       "ca": "ciència",
+      "gl": "ciencia",
+      "eu": "zientzia",
+      "oc": "sciéncia",
       "en": "science"
     },
     "ciencia y educación": {
       "ca": "ciència i educació",
+      "gl": "ciencia e educación",
+      "eu": "zientzia eta hezkuntza",
+      "oc": "sciéncia e educacion",
       "en": "science and education"
     },
     "ciencia y exploración": {
       "ca": "ciència i exploració",
+      "gl": "ciencia e exploración",
+      "eu": "zientzia eta esplorazioa",
+      "oc": "sciéncia e exploracion",
       "en": "science and exploration"
     },
     "ciencia y tecnología": {
       "ca": "ciència i tecnologia",
+      "gl": "ciencia e tecnoloxía",
+      "eu": "zientzia eta teknologia",
+      "oc": "sciéncia e tecnologia",
       "en": "science and technology"
     },
     "deporte": {
       "ca": "esport",
+      "gl": "deporte",
+      "eu": "kirola",
+      "oc": "espòrt",
       "en": "sport"
     },
     "deporte y exploración": {
       "ca": "esport i exploració",
+      "gl": "deporte e exploración",
+      "eu": "kirola eta esplorazioa",
+      "oc": "espòrt e exploracion",
       "en": "sport and exploration"
     },
     "derechos civiles": {
       "ca": "drets civils",
+      "gl": "dereitos civís",
+      "eu": "eskubide zibilak",
+      "oc": "drets civius",
       "en": "civil rights"
     },
     "derechos e igualdad": {
       "ca": "drets i igualtat",
+      "gl": "dereitos e igualdade",
+      "eu": "eskubideak eta berdintasuna",
+      "oc": "drets e egalitat",
       "en": "rights and equality"
     },
     "derechos y libertades": {
       "ca": "drets i llibertats",
+      "gl": "dereitos e liberdades",
+      "eu": "eskubideak eta askatasunak",
+      "oc": "drets e libertats",
       "en": "rights and freedoms"
     },
     "educación": {
       "ca": "educació",
+      "gl": "educación",
+      "eu": "hezkuntza",
+      "oc": "educacion",
       "en": "education"
     },
     "educación y ciencia": {
       "ca": "educació i ciència",
+      "gl": "educación e ciencia",
+      "eu": "hezkuntza eta zientzia",
+      "oc": "educacion e sciéncia",
       "en": "education and science"
     },
     "educación y política exterior": {
       "ca": "educació i política exterior",
+      "gl": "educación e política exterior",
+      "eu": "hezkuntza eta kanpo-politika",
+      "oc": "educacion e politica exteriora",
       "en": "education and foreign policy"
     },
     "educación y salud": {
       "ca": "educació i salut",
+      "gl": "educación e saúde",
+      "eu": "hezkuntza eta osasuna",
+      "oc": "educacion e santat",
       "en": "education and health"
     },
     "exploración y aventura": {
       "ca": "exploració i aventura",
+      "gl": "exploración e aventura",
+      "eu": "esplorazioa eta abentura",
+      "oc": "exploracion e aventura",
       "en": "exploration and adventure"
     },
     "ideas y pensamiento": {
       "ca": "idees i pensament",
+      "gl": "ideas e pensamento",
+      "eu": "ideiak eta pentsamendua",
+      "oc": "idies e pensament",
       "en": "ideas and thought"
     },
     "justicia y colonialismo": {
       "ca": "justícia i colonialisme",
+      "gl": "xustiza e colonialismo",
+      "eu": "justizia eta kolonialismoa",
+      "oc": "justícia e colonialisme",
       "en": "justice and colonialism"
     },
     "justicia y derechos": {
       "ca": "justícia i drets",
+      "gl": "xustiza e dereitos",
+      "eu": "justizia eta eskubideak",
+      "oc": "justícia e drets",
       "en": "justice and rights"
     },
     "justicia y derechos civiles": {
       "ca": "justícia i drets civils",
+      "gl": "xustiza e dereitos civís",
+      "eu": "justizia eta eskubide zibilak",
+      "oc": "justícia e drets civius",
       "en": "justice and civil rights"
     },
     "justicia y derechos humanos": {
       "ca": "justícia i drets humans",
+      "gl": "xustiza e dereitos humanos",
+      "eu": "justizia eta giza eskubideak",
+      "oc": "justícia e drets umans",
       "en": "justice and human rights"
     },
     "justicia y violencia": {
       "ca": "justícia i violència",
+      "gl": "xustiza e violencia",
+      "eu": "justizia eta indarkeria",
+      "oc": "justícia e violéncia",
       "en": "justice and violence"
     },
     "medio ambiente y derechos": {
       "ca": "medi ambient i drets",
+      "gl": "medio ambiente e dereitos",
+      "eu": "ingurumena eta eskubideak",
+      "oc": "miei ambient e drets",
       "en": "environment and rights"
     },
     "movimientos sociales": {
       "ca": "moviments socials",
+      "gl": "movementos sociais",
+      "eu": "gizarte-mugimenduak",
+      "oc": "movements sociaus",
       "en": "social movements"
     },
     "movimientos sociales y derechos": {
       "ca": "moviments socials i drets",
+      "gl": "movementos sociais e dereitos",
+      "eu": "gizarte-mugimenduak eta eskubideak",
+      "oc": "movements sociaus e drets",
       "en": "social movements and rights"
     },
     "movimientos sociales y resistencia": {
       "ca": "moviments socials i resistència",
+      "gl": "movementos sociais e resistencia",
+      "eu": "gizarte-mugimenduak eta erresistentzia",
+      "oc": "movements sociaus e resisténcia",
       "en": "social movements and resistance"
     },
     "paz y seguridad": {
       "ca": "pau i seguretat",
+      "gl": "paz e seguridade",
+      "eu": "bakea eta segurtasuna",
+      "oc": "patz e seguretat",
       "en": "peace and security"
     },
     "poder político": {
       "ca": "poder polític",
+      "gl": "poder político",
+      "eu": "botere politikoa",
+      "oc": "poder politic",
       "en": "political power"
     },
     "política": {
       "ca": "política",
+      "gl": "política",
+      "eu": "politika",
+      "oc": "politica",
       "en": "politics"
     },
     "religión y sociedad": {
       "ca": "religió i societat",
+      "gl": "relixión e sociedade",
+      "eu": "erlijioa eta gizartea",
+      "oc": "religion e societat",
       "en": "religion and society"
     },
     "salud": {
       "ca": "salut",
+      "gl": "saúde",
+      "eu": "osasuna",
+      "oc": "santat",
       "en": "health"
     },
     "salud y ayuda humanitaria": {
       "ca": "salut i ajuda humanitària",
+      "gl": "saúde e axuda humanitaria",
+      "eu": "osasuna eta laguntza humanitarioa",
+      "oc": "santat e ajuda umanitària",
       "en": "health and humanitarian aid"
     },
     "salud y derechos": {
       "ca": "salut i drets",
+      "gl": "saúde e dereitos",
+      "eu": "osasuna eta eskubideak",
+      "oc": "santat e drets",
       "en": "health and rights"
     },
     "salud y derechos reproductivos": {
       "ca": "salut i drets reproductius",
+      "gl": "saúde e dereitos reprodutivos",
+      "eu": "osasuna eta ugalketa-eskubideak",
+      "oc": "santat e drets reproductius",
       "en": "health and reproductive rights"
     },
     "salud y educación": {
       "ca": "salut i educació",
+      "gl": "saúde e educación",
+      "eu": "osasuna eta hezkuntza",
+      "oc": "santat e educacion",
       "en": "health and education"
     },
     "salud y medicina": {
       "ca": "salut i medicina",
+      "gl": "saúde e medicina",
+      "eu": "osasuna eta medikuntza",
+      "oc": "santat e medecina",
       "en": "health and medicine"
     },
     "trabajo y economía": {
       "ca": "treball i economia",
+      "gl": "traballo e economía",
+      "eu": "lana eta ekonomia",
+      "oc": "trabalh e economia",
       "en": "work and the economy"
     },
     "violencia y justicia": {
       "ca": "violència i justícia",
+      "gl": "violencia e xustiza",
+      "eu": "indarkeria eta justizia",
+      "oc": "violéncia e justícia",
       "en": "violence and justice"
     },
     "voto y derechos políticos": {
       "ca": "vot i drets polítics",
+      "gl": "voto e dereitos políticos",
+      "eu": "botoa eta eskubide politikoak",
+      "oc": "vòt e drets politics",
       "en": "the vote and political rights"
     }
   },
   "region": {
     "América Latina": {
       "ca": "Amèrica Llatina",
+      "gl": "América Latina",
+      "eu": "Latinoamerika",
+      "oc": "America Latina",
       "en": "Latin America"
     },
     "América del Norte": {
       "ca": "Amèrica del Nord",
+      "gl": "América do Norte",
+      "eu": "Ipar Amerika",
+      "oc": "America deth Nòrd",
       "en": "North America"
     },
     "Asia": {
       "ca": "Àsia",
+      "gl": "Asia",
+      "eu": "Asia",
+      "oc": "Asia",
       "en": "Asia"
     },
     "Europa": {
       "ca": "Europa",
+      "gl": "Europa",
+      "eu": "Europa",
+      "oc": "Euròpa",
       "en": "Europe"
     },
     "Mundial": {
       "ca": "Mundial",
+      "gl": "Mundial",
+      "eu": "Mundu osoa",
+      "oc": "Mondiau",
       "en": "Worldwide"
     },
     "Oceanía": {
       "ca": "Oceania",
+      "gl": "Oceanía",
+      "eu": "Ozeania",
+      "oc": "Oceania",
       "en": "Oceania"
     },
     "África": {
       "ca": "Àfrica",
+      "gl": "África",
+      "eu": "Afrika",
+      "oc": "Africa",
       "en": "Africa"
     }
   }
