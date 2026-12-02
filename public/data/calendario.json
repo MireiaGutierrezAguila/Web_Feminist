@@ -4576,7 +4576,7 @@
     "12-01": [
       {
         "principal": true, "tipo": "hito", "anio": 1955, "pais": "EE. UU.", "mujer": "rosa-parks", "tema": "derechos civiles", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "Rosa Parks es arrestada en Montgomery (Alabama) por negarse a ceder su asiento en un autobús a un pasajero blanco.", "ca": "Rosa Parks és arrestada a Montgomery (Alabama) per negar-se a cedir el seu seient en un autobús a un passatger blanc.", "en": "Rosa Parks is arrested in Montgomery, Alabama, for refusing to give up her bus seat to a white passenger." },
+        "texto": { "es": "Rosa Parks es arrestada en Montgomery (Alabama) por negarse a ceder su asiento en un autobús a un pasajero blanco.", "ca": "Rosa Parks és arrestada a Montgomery (Alabama) per negar-se a cedir el seu seient en un autobús a un passatger blanc.", "gl": "Rosa Parks é arrestada en Montgomery (Alabama) por negarse a ceder o seu asento nun autobús a un pasaxeiro branco.", "eu": "Rosa Parks atxilotu dute Montgomeryn (Alabama), autobuseko eserlekua bidaiari zuri bati uzteari uko egiteagatik.", "oc": "Rosa Parks ei arrestada en Montgomery (Alabama) per negar-se a cedir eth sòn sièti en un autobús a un passatgèr blanc.", "en": "Rosa Parks is arrested in Montgomery, Alabama, for refusing to give up her bus seat to a white passenger." },
         "fuentes": [
           { "nombre": "Stanford, King Institute: Rosa Parks arrestada y liberada bajo fianza", "url": "https://kinginstitute.stanford.edu/rosa-parks-arrested-montgomery-and-released-bail" },
           { "nombre": "The Henry Ford: aniversario del arresto de Rosa Parks", "url": "https://www.thehenryford.org/collections/explore/articles/anniversary-of-rosa-parks-arrest-december-1-1955" }
@@ -4588,7 +4588,7 @@
     "12-02": [
       {
         "principal": true, "tipo": "hito", "anio": 1988, "pais": "Pakistán", "mujer": null, "tema": "voto y derechos políticos", "region": "Asia",
-        "texto": { "es": "Benazir Bhutto jura como primera ministra de Pakistán, la primera mujer al frente del gobierno de un país de mayoría musulmana.", "ca": "Benazir Bhutto jura com a primera ministra del Pakistan, la primera dona al capdavant del govern d'un país de majoria musulmana.", "en": "Benazir Bhutto is sworn in as prime minister of Pakistan, the first woman to lead the government of a Muslim-majority country." },
+        "texto": { "es": "Benazir Bhutto jura como primera ministra de Pakistán, la primera mujer al frente del gobierno de un país de mayoría musulmana.", "ca": "Benazir Bhutto jura com a primera ministra del Pakistan, la primera dona al capdavant del govern d'un país de majoria musulmana.", "gl": "Benazir Bhutto xura como primeira ministra de Paquistán, a primeira muller á fronte do goberno dun país de maioría musulmá.", "eu": "Benazir Bhuttok Pakistango lehen ministro kargua zin egin du: gehiengo musulmana duen herrialde bateko gobernuburu den lehen emakumea da.", "oc": "Benazir Bhutto jure coma prumèra ministra de Pakistan, era prumèra hemna ath cap deth govèrn d'un país de majoria musulmana.", "en": "Benazir Bhutto is sworn in as prime minister of Pakistan, the first woman to lead the government of a Muslim-majority country." },
         "fuentes": [
           { "nombre": "Express Tribune: Benazir Bhutto jura como primera ministra", "url": "https://tribune.com.pk/story/1574158/today-history-benazir-bhutto-takes-oath-first-muslim-prime-minister?amp=1" },
           { "nombre": "New World Encyclopedia: Benazir Bhutto", "url": "https://www.newworldencyclopedia.org/entry/Benazir_Bhutto" }
@@ -4600,7 +4600,7 @@
     "12-03": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1967, "pais": "Burkina Faso", "mujer": null, "tema": "ciencia y tecnología", "region": "África", "viva": true,
-        "texto": { "es": "Nace Marie Françoise Ouedraogo, matemática de Burkina Faso, que fue la primera mujer de su país con un doctorado en matemáticas.", "ca": "Neix Marie Françoise Ouedraogo, matemàtica de Burkina Faso, que va ser la primera dona del seu país amb un doctorat en matemàtiques.", "en": "Marie Françoise Ouedraogo, mathematician from Burkina Faso, is born. She was the first woman in her country with a doctorate in mathematics." },
+        "texto": { "es": "Nace Marie Françoise Ouedraogo, matemática de Burkina Faso, que fue la primera mujer de su país con un doctorado en matemáticas.", "ca": "Neix Marie Françoise Ouedraogo, matemàtica de Burkina Faso, que va ser la primera dona del seu país amb un doctorat en matemàtiques.", "va": "Naix Marie Françoise Ouedraogo, matemàtica de Burkina Faso, que va ser la primera dona del seu país amb un doctorat en matemàtiques.", "gl": "Nace Marie Françoise Ouedraogo, matemática de Burkina Faso, que foi a primeira muller do seu país cun doutoramento en matemáticas.", "eu": "Marie Françoise Ouedraogo Burkina Fasoko matematikaria jaio da; bere herrialdean Matematikan doktoretza lortu zuen lehen emakumea izan zen.", "oc": "Nèish Marie Françoise Ouedraogo, matematica de Burkina Faso, que siguec era prumèra hemna deth sòn país damb un doctorat en matematiques.", "en": "Marie Françoise Ouedraogo, mathematician from Burkina Faso, is born. She was the first woman in her country with a doctorate in mathematics." },
         "fuentes": [
           { "nombre": "MacTutor (Universidad de St Andrews): Marie Françoise Ouedraogo", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ouedraogo/" },
           { "nombre": "African Women in Mathematics: Marie Françoise Ouedraogo", "url": "https://africanwomeninmath.org/node/614" }
@@ -4612,7 +4612,7 @@
     "12-04": [
       {
         "principal": true, "tipo": "muerte", "anio": 1975, "pais": "EE. UU. (nacida en Alemania)", "mujer": null, "tema": "ideas y pensamiento", "region": "América del Norte",
-        "texto": { "es": "Muere en Nueva York Hannah Arendt, filósofa y teórica política que estudió el totalitarismo.", "ca": "Mor a Nova York Hannah Arendt, filòsofa i teòrica política que va estudiar el totalitarisme.", "en": "Hannah Arendt, philosopher and political theorist who studied totalitarianism, dies in New York." },
+        "texto": { "es": "Muere en Nueva York Hannah Arendt, filósofa y teórica política que estudió el totalitarismo.", "ca": "Mor a Nova York Hannah Arendt, filòsofa i teòrica política que va estudiar el totalitarisme.", "gl": "Morre en Nova York Hannah Arendt, filósofa e teórica política que estudou o totalitarismo.", "eu": "Hannah Arendt filosofo eta teoriko politikoa New Yorken hil da; totalitarismoa ikertu zuen.", "oc": "Morís en Nòva York Hannah Arendt, filosòfa e teorica politica qu'estudièc eth totalitarisme.", "en": "Hannah Arendt, philosopher and political theorist who studied totalitarianism, dies in New York." },
         "fuentes": [
           { "nombre": "PBS American Masters: Hannah Arendt, biografía y cronología", "url": "https://www.pbs.org/wnet/americanmasters/hannah-arendt-biography-and-career-timeline" },
           { "nombre": "She Thought It: Hannah Arendt", "url": "https://shethoughtit.ilcml.com/biography/hannah-arendt/" }
@@ -4624,7 +4624,7 @@
     "12-05": [
       {
         "principal": true, "tipo": "hito", "anio": 1484, "pais": "Santa Sede (Roma)", "mujer": null, "tema": "justicia y violencia", "region": "Europa",
-        "texto": { "es": "El papa Inocencio VIII publica la bula «Summis desiderantes», que respalda a los inquisidores contra la brujería en Alemania.", "ca": "El papa Innocenci VIII publica la butlla «Summis desiderantes», que dona suport als inquisidors contra la bruixeria a Alemanya.", "en": "Pope Innocent VIII issues the bull \"Summis desiderantes\", which backs the inquisitors against witchcraft in Germany." },
+        "texto": { "es": "El papa Inocencio VIII publica la bula «Summis desiderantes», que respalda a los inquisidores contra la brujería en Alemania.", "ca": "El papa Innocenci VIII publica la butlla «Summis desiderantes», que dona suport als inquisidors contra la bruixeria a Alemanya.", "gl": "O papa Inocencio VIII publica a bula «Summis desiderantes», que apoia os inquisidores contra a bruxería en Alemaña.", "eu": "Inozentzio VIII.a aita santuak «Summis desiderantes» bulda argitaratu du, Alemanian sorginkeriaren aurka ari ziren inkisidoreak babestuz.", "oc": "Eth papa Innocenci VIII publique era bulla «Summis desiderantes», que balhe supòrt as inquisidors contra era bruisheria en Alemanha.", "en": "Pope Innocent VIII issues the bull \"Summis desiderantes\", which backs the inquisitors against witchcraft in Germany." },
         "fuentes": [
           { "nombre": "Fordham University: Summis desiderantes affectibus (Medieval Sourcebook)", "url": "https://sourcebooks.web.fordham.edu/source/witches1.asp" },
           { "nombre": "Wikipedia: Summis desiderantes affectibus", "url": "https://en.wikipedia.org/wiki/Summis_desiderantes_affectibus" }
@@ -4636,7 +4636,7 @@
     "12-06": [
       {
         "principal": true, "tipo": "derecho", "anio": 1978, "pais": "España", "mujer": null, "tema": "derechos e igualdad", "region": "Europa",
-        "texto": { "es": "España aprueba en referéndum su Constitución, que prohíbe en el artículo 14 la discriminación por razón de sexo.", "ca": "Espanya aprova en referèndum la seva Constitució, que prohibeix a l'article 14 la discriminació per raó de sexe.", "en": "Spain approves its Constitution in a referendum; Article 14 prohibits discrimination on grounds of sex." },
+        "texto": { "es": "España aprueba en referéndum su Constitución, que prohíbe en el artículo 14 la discriminación por razón de sexo.", "ca": "Espanya aprova en referèndum la seva Constitució, que prohibeix a l'article 14 la discriminació per raó de sexe.", "va": "Espanya aprova en referèndum la seua Constitució, que prohibeix a l'article 14 la discriminació per raó de sexe.", "gl": "España aproba en referendo a súa Constitución, que prohibe no artigo 14 a discriminación por razón de sexo.", "eu": "Espainiak erreferendumean onartu du Konstituzioa; 14. artikuluak sexu-arrazoiengatiko diskriminazioa debekatzen du.", "oc": "Espanha apròve en referendum era sua Constitucion, que prohibís en article 14 era discriminacion per rason de sèxe.", "en": "Spain approves its Constitution in a referendum; Article 14 prohibits discrimination on grounds of sex." },
         "fuentes": [
           { "nombre": "Congreso de los Diputados: la Constitución de 1978", "url": "https://www.congreso.es/cem/const1978" },
           { "nombre": "BOE: Constitución Española", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229" }
@@ -4648,7 +4648,7 @@
     "12-07": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1878, "pais": "Japón", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Yosano Akiko, poeta japonesa que renovó la poesía tanka con «Cabello revuelto» y defendió la educación de las mujeres.", "ca": "Neix Yosano Akiko, poeta japonesa que va renovar la poesia tanka amb «Cabells revoltats» i va defensar l'educació de les dones.", "en": "Yosano Akiko, Japanese poet, is born. She renewed tanka poetry with \"Tangled Hair\" and defended women's education." },
+        "texto": { "es": "Nace Yosano Akiko, poeta japonesa que renovó la poesía tanka con «Cabello revuelto» y defendió la educación de las mujeres.", "ca": "Neix Yosano Akiko, poeta japonesa que va renovar la poesia tanka amb «Cabells revoltats» i va defensar l'educació de les dones.", "va": "Naix Yosano Akiko, poeta japonesa que va renovar la poesia tanka amb «Cabells revoltats» i va defensar l'educació de les dones.", "gl": "Nace Yosano Akiko, poeta xaponesa que renovou a poesía tanka con «Cabelo revolto» e defendeu a educación das mulleres.", "eu": "Yosano Akiko poeta japoniarra jaio da; «Ile nahasiak» lanarekin tanka poesia berritu eta emakumeen hezkuntza defendatu zuen.", "oc": "Nèish Yosano Akiko, poètessa japonesa que renovèc era poesia tanka damb «Peu en desorde» e defenec era educacion des hemnes.", "en": "Yosano Akiko, Japanese poet, is born. She renewed tanka poetry with \"Tangled Hair\" and defended women's education." },
         "fuentes": [
           { "nombre": "Biblioteca Nacional de la Dieta (Japón): Yosano Akiko", "url": "https://www.ndl.go.jp/portrait/e/datas/347.html" },
           { "nombre": "Encyclopedia.com: Yosano Akiko (1878-1942)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yosano-akiko-1878-1942" }
@@ -4660,7 +4660,7 @@
     "12-08": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1919, "pais": "EE. UU.", "mujer": null, "tema": "ciencia y tecnología", "region": "América del Norte",
-        "texto": { "es": "Nace Julia Robinson, matemática estadounidense; su trabajo fue clave para resolver el décimo problema de Hilbert y presidió la Sociedad Matemática Americana.", "ca": "Neix Julia Robinson, matemàtica nord-americana; la seva feina va ser clau per resoldre el desè problema de Hilbert i va presidir la Societat Matemàtica Americana.", "en": "Julia Robinson, American mathematician, is born. Her work was key to solving Hilbert's tenth problem, and she served as president of the American Mathematical Society." },
+        "texto": { "es": "Nace Julia Robinson, matemática estadounidense; su trabajo fue clave para resolver el décimo problema de Hilbert y presidió la Sociedad Matemática Americana.", "ca": "Neix Julia Robinson, matemàtica nord-americana; la seva feina va ser clau per resoldre el desè problema de Hilbert i va presidir la Societat Matemàtica Americana.", "va": "Naix Julia Robinson, matemàtica nord-americana; la seua faena va ser clau per a resoldre el desè problema de Hilbert i va presidir la Societat Matemàtica Americana.", "gl": "Nace Julia Robinson, matemática estadounidense; o seu traballo foi clave para resolver o décimo problema de Hilbert e presidiu a Sociedade Matemática Americana.", "eu": "Julia Robinson matematikari estatubatuarra jaio da; haren lana funtsezkoa izan zen Hilberten hamargarren problema ebazteko, eta Amerikako Matematika Elkarteko presidente izan zen.", "oc": "Nèish Julia Robinson, matematica estatunidenca; eth sòn trabalh siguec clau entà resòlver eth desau problèma de Hilbert e presidic era Societat Matematica Americana.", "en": "Julia Robinson, American mathematician, is born. Her work was key to solving Hilbert's tenth problem, and she served as president of the American Mathematical Society." },
         "fuentes": [
           { "nombre": "MacTutor (Universidad de St Andrews): Julia Robinson", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Robinson_Julia/" },
           { "nombre": "National Women's History Alliance: diciembre", "url": "https://nationalwomenshistoryalliance.org/december/" }
@@ -4672,7 +4672,7 @@
     "12-09": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1880, "pais": "Bangladés (India británica)", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Rokeya Sakhawat Hossain, escritora y pedagoga bengalí que fundó una escuela para niñas en Calcuta.", "ca": "Neix Rokeya Sakhawat Hossain, escriptora i pedagoga bengalina que va fundar una escola per a nenes a Calcuta.", "en": "Rokeya Sakhawat Hossain, Bengali writer and educator, is born. She founded a school for girls in Calcutta." },
+        "texto": { "es": "Nace Rokeya Sakhawat Hossain, escritora y pedagoga bengalí que fundó una escuela para niñas en Calcuta.", "ca": "Neix Rokeya Sakhawat Hossain, escriptora i pedagoga bengalina que va fundar una escola per a nenes a Calcuta.", "va": "Naix Rokeya Sakhawat Hossain, escriptora i pedagoga bengalina que va fundar una escola per a nenes a Calcuta.", "gl": "Nace Rokeya Sakhawat Hossain, escritora e pedagoga bengalí que fundou unha escola para nenas en Calcuta.", "eu": "Rokeya Sakhawat Hossain idazle eta pedagogo bengalarra jaio da; neskentzako eskola bat sortu zuen Kalkutan.", "oc": "Nèish Rokeya Sakhawat Hossain, escrivana e pedagòga bengalina que fondèc ua escòla entà mainades en Calcuta.", "en": "Rokeya Sakhawat Hossain, Bengali writer and educator, is born. She founded a school for girls in Calcutta." },
         "fuentes": [
           { "nombre": "Banglapedia: Rokeya Sakhawat Hossain", "url": "https://en.banglapedia.org/index.php/Hossain,_Roquiah_Sakhawat" },
           { "nombre": "Prothom Alo: Día de Begum Rokeya", "url": "https://en.prothomalo.com/bangladesh/begum-rokeya-day-being-observed" }
@@ -4684,7 +4684,7 @@
     "12-10": [
       {
         "principal": true, "tipo": "derecho", "anio": 1948, "pais": "ONU (internacional)", "mujer": null, "tema": "derechos e igualdad", "region": "Mundial", "ancla": true, "precision": "dia",
-        "texto": { "es": "La Asamblea General de la ONU adopta en París la Declaración Universal de los Derechos Humanos, que prohíbe distinguir por sexo.", "ca": "L'Assemblea General de l'ONU adopta a París la Declaració Universal dels Drets Humans, que prohibeix fer distincions per raó de sexe.", "en": "The UN General Assembly adopts the Universal Declaration of Human Rights in Paris, which prohibits distinctions on the basis of sex." },
+        "texto": { "es": "La Asamblea General de la ONU adopta en París la Declaración Universal de los Derechos Humanos, que prohíbe distinguir por sexo.", "ca": "L'Assemblea General de l'ONU adopta a París la Declaració Universal dels Drets Humans, que prohibeix fer distincions per raó de sexe.", "gl": "A Asemblea Xeral da ONU adopta en París a Declaración Universal dos Dereitos Humanos, que prohibe distinguir por sexo.", "eu": "NBEren Batzar Nagusiak Giza Eskubideen Adierazpen Unibertsala onartu du Parisen; sexuaren araberako bereizketa debekatzen du.", "oc": "Era Assemblada Generau dera ONU adòpte en París era Declaracion Universau des Drets Umans, que prohibís distingir per sèxe.", "en": "The UN General Assembly adopts the Universal Declaration of Human Rights in Paris, which prohibits distinctions on the basis of sex." },
         "fuentes": [
           { "nombre": "ONU: Declaración Universal de los Derechos Humanos", "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights" },
           { "nombre": "ONU: historia de la Declaración", "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration" }
@@ -4694,7 +4694,7 @@
       },
       {
         "principal": false, "tipo": "derecho", "anio": 1869, "pais": "EE. UU. (Territorio de Wyoming)", "mujer": null, "tema": "voto y derechos políticos", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "El Territorio de Wyoming aprueba el voto femenino y el acceso de las mujeres a cargos públicos.", "ca": "El Territori de Wyoming aprova el vot femení i l'accés de les dones a càrrecs públics.", "en": "The Wyoming Territory approves women's suffrage and women's access to public office." },
+        "texto": { "es": "El Territorio de Wyoming aprueba el voto femenino y el acceso de las mujeres a cargos públicos.", "ca": "El Territori de Wyoming aprova el vot femení i l'accés de les dones a càrrecs públics.", "gl": "O Territorio de Wyoming aproba o voto feminino e o acceso das mulleres a cargos públicos.", "eu": "Wyomingeko Lurraldeak emakumeen botoa eta emakumeek kargu publikoak betetzea onartu du.", "oc": "Eth Territòri de Wyoming apròve eth vòt femenin e er accès des hemnes a cargues publics.", "en": "The Wyoming Territory approves women's suffrage and women's access to public office." },
         "fuentes": [
           { "nombre": "Biblioteca de Wyoming: legislación del sufragio femenino en Wyoming", "url": "https://gowyld.libguides.com/wyomingwomenssuffrage/legislation" },
           { "nombre": "WyoHistory.org: sufragio y derechos de las mujeres", "url": "https://www.wyohistory.org/encyclopedia/topics/womens-suffrage-and-womens-rights" }
@@ -4706,7 +4706,7 @@
     "12-11": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1863, "pais": "EE. UU.", "mujer": null, "tema": "ciencia y tecnología", "region": "América del Norte",
-        "texto": { "es": "Nace Annie Jump Cannon, astrónoma estadounidense que perfeccionó el sistema de clasificación de las estrellas que aún hoy se usa.", "ca": "Neix Annie Jump Cannon, astrònoma nord-americana que va perfeccionar el sistema de classificació de les estrelles que encara avui s'utilitza.", "en": "Annie Jump Cannon, American astronomer, is born. She refined the star classification system that is still used today." },
+        "texto": { "es": "Nace Annie Jump Cannon, astrónoma estadounidense que perfeccionó el sistema de clasificación de las estrellas que aún hoy se usa.", "ca": "Neix Annie Jump Cannon, astrònoma nord-americana que va perfeccionar el sistema de classificació de les estrelles que encara avui s'utilitza.", "va": "Naix Annie Jump Cannon, astrònoma nord-americana que va perfeccionar el sistema de classificació de les estrelles que encara hui s'utilitza.", "gl": "Nace Annie Jump Cannon, astrónoma estadounidense que perfeccionou o sistema de clasificación das estrelas que aínda hoxe se usa.", "eu": "Annie Jump Cannon astronomo estatubatuarra jaio da; gaur egun oraindik erabiltzen den izarren sailkapen-sistema hobetu zuen.", "oc": "Nèish Annie Jump Cannon, astronòma estatunidenca que perfeccionèc eth sistèma de classificacion des esteles qu'encara uei s'utilize.", "en": "Annie Jump Cannon, American astronomer, is born. She refined the star classification system that is still used today." },
         "fuentes": [
           { "nombre": "MacTutor (Universidad de St Andrews): Annie Jump Cannon", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cannon/" },
           { "nombre": "Women of the Hall (Salón de la Fama de las Inventoras): Annie Jump Cannon", "url": "https://www.womenofthehall.org/inductee/annie-jump-cannon/" }
@@ -4718,7 +4718,7 @@
     "12-12": [
       {
         "principal": true, "tipo": "derecho", "anio": 2015, "pais": "Arabia Saudí", "mujer": null, "tema": "voto y derechos políticos", "region": "Asia", "ancla": true, "precision": "dia",
-        "texto": { "es": "Por primera vez las mujeres votan y se presentan a las elecciones municipales de Arabia Saudí; resultan elegidas 20.", "ca": "Per primera vegada les dones voten i es presenten a les eleccions municipals de l'Aràbia Saudita; en resulten elegides 20.", "en": "For the first time, women vote and stand as candidates in Saudi Arabia's municipal elections; 20 are elected." },
+        "texto": { "es": "Por primera vez las mujeres votan y se presentan a las elecciones municipales de Arabia Saudí; resultan elegidas 20.", "ca": "Per primera vegada les dones voten i es presenten a les eleccions municipals de l'Aràbia Saudita; en resulten elegides 20.", "gl": "Por primeira vez as mulleres votan e preséntanse ás eleccións municipais de Arabia Saudita; resultan elixidas 20.", "eu": "Saudi Arabiako emakumeek lehen aldiz bozkatu dute eta udal-hauteskundeetara aurkeztu dira; 20 hautatu dituzte.", "oc": "Per prumèr viatge es hemnes vòten e se presenten as eleccions municipaus d'Arabia Saudita; ressulten elegides 20.", "en": "For the first time, women vote and stand as candidates in Saudi Arabia's municipal elections; 20 are elected." },
         "fuentes": [
           { "nombre": "Biblioteca del Congreso de EE. UU.: elecciones municipales en Arabia Saudí", "url": "https://blogs.loc.gov/law/2015/12/falqs-saudi-arabia-municipal-elections-women-participate-for-the-first-time/" },
           { "nombre": "ONU Mujeres: declaración sobre las elecciones municipales de Arabia Saudí", "url": "https://www.unwomen.org/en/news/stories/2015/12/un-women-statement-on-the-municipal-elections-in-saudi-arabia" }
@@ -4730,7 +4730,7 @@
     "12-13": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1814, "pais": "Brasil", "mujer": null, "tema": "salud", "region": "América Latina",
-        "texto": { "es": "Nace Ana Néri, enfermera brasileña que se ofreció como voluntaria para cuidar a soldados heridos en la guerra de Paraguay.", "ca": "Neix Ana Néri, infermera brasilera que es va oferir com a voluntària per cuidar soldats ferits a la guerra del Paraguai.", "en": "Ana Néri, Brazilian nurse, is born. She volunteered to care for wounded soldiers in the Paraguayan War." },
+        "texto": { "es": "Nace Ana Néri, enfermera brasileña que se ofreció como voluntaria para cuidar a soldados heridos en la guerra de Paraguay.", "ca": "Neix Ana Néri, infermera brasilera que es va oferir com a voluntària per cuidar soldats ferits a la guerra del Paraguai.", "va": "Naix Ana Néri, infermera brasilera que es va oferir com a voluntària per a cuidar soldats ferits a la guerra del Paraguai.", "gl": "Nace Ana Néri, enfermeira brasileira que se ofreceu como voluntaria para coidar soldados feridos na guerra do Paraguai.", "eu": "Ana Néri erizain brasildarra jaio da; boluntario aurkeztu zen Paraguaiko gerran zauritutako soldaduak zaintzeko.", "oc": "Nèish Ana Néri, enfermèra brasilèra que s'aufric coma volontària entà suenhar soldats herits ena guèrra de Paraguai.", "en": "Ana Néri, Brazilian nurse, is born. She volunteered to care for wounded soldiers in the Paraguayan War." },
         "fuentes": [
           { "nombre": "SciELO (Escola Anna Nery Revista de Enfermagem): Anna Nery", "url": "https://www.scielo.br/j/ean/a/5c7SS7cH8zW4LzX4Cwqz5Jq/?lang=en" },
           { "nombre": "Consejo Federal de Enfermería de Brasil (COFEN): Anna Nery cumple 210 años", "url": "https://www.cofen.gov.br/imortal-hoje-anna-nery-completa-210-anos/" }
@@ -4742,7 +4742,7 @@
     "12-14": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1908, "pais": "Egipto", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Nace Doria Shafik, feminista y editora egipcia que fundó la revista Bint al-Nil y encabezó en 1951 una marcha de mujeres al Parlamento.", "ca": "Neix Doria Shafik, feminista i editora egípcia que va fundar la revista Bint al-Nil i va encapçalar el 1951 una marxa de dones cap al Parlament.", "en": "Doria Shafik, Egyptian feminist and editor, is born. She founded the magazine Bint al-Nil and in 1951 led a women's march on Parliament." },
+        "texto": { "es": "Nace Doria Shafik, feminista y editora egipcia que fundó la revista Bint al-Nil y encabezó en 1951 una marcha de mujeres al Parlamento.", "ca": "Neix Doria Shafik, feminista i editora egípcia que va fundar la revista Bint al-Nil i va encapçalar el 1951 una marxa de dones cap al Parlament.", "va": "Naix Doria Shafik, feminista i editora egípcia que va fundar la revista Bint al-Nil i va encapçalar el 1951 una marxa de dones cap al Parlament.", "gl": "Nace Doria Shafik, feminista e editora exipcia que fundou a revista Bint al-Nil e encabezou en 1951 unha marcha de mulleres ao Parlamento.", "eu": "Doria Shafik feminista eta editore egiptoarra jaio da; Bint al-Nil aldizkaria sortu zuen eta 1951n emakumeen martxa baten buru izan zen Parlamenturantz.", "oc": "Nèish Doria Shafik, feminista e editora egipcia que fondèc era revista Bint al-Nil e siguec ath cap en 1951 d'ua marcha de hemnes entath Parlament.", "en": "Doria Shafik, Egyptian feminist and editor, is born. She founded the magazine Bint al-Nil and in 1951 led a women's march on Parliament." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Doria Shafik (1908-1975)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/shafik-doria-1908-1975" },
           { "nombre": "Rowayat: Doria Shafik, los primeros años", "url": "https://rowayat.org/excelling-as-defiance-the-early-life-of-doria-shafik/" }
@@ -4754,7 +4754,7 @@
     "12-15": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1877, "pais": "Portugal", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace en Lamego (Portugal) Emília de Sousa Costa, maestra, escritora y feminista, pionera de la literatura infantil portuguesa.", "ca": "Neix a Lamego (Portugal) Emília de Sousa Costa, mestra, escriptora i feminista, pionera de la literatura infantil portuguesa.", "en": "Emília de Sousa Costa is born in Lamego (Portugal), a teacher, writer and feminist, a pioneer of Portuguese children's literature." },
+        "texto": { "es": "Nace en Lamego (Portugal) Emília de Sousa Costa, maestra, escritora y feminista, pionera de la literatura infantil portuguesa.", "ca": "Neix a Lamego (Portugal) Emília de Sousa Costa, mestra, escriptora i feminista, pionera de la literatura infantil portuguesa.", "va": "Naix a Lamego (Portugal) Emília de Sousa Costa, mestra, escriptora i feminista, pionera de la literatura infantil portuguesa.", "gl": "Nace en Lamego (Portugal) Emília de Sousa Costa, mestra, escritora e feminista, pioneira da literatura infantil portuguesa.", "eu": "Emília de Sousa Costa Lamegon (Portugal) jaio da; maistra, idazle eta feminista, Portugalgo haur-literaturaren aitzindaria.", "oc": "Nèish en Lamego (Portugal) Emília de Sousa Costa, mèstra, escrivana e feminista, pionèra dera literatura infantila portuguesa.", "en": "Emília de Sousa Costa is born in Lamego (Portugal), a teacher, writer and feminist, a pioneer of Portuguese children's literature." },
         "fuentes": [
           { "nombre": "Wikipedia: Emília de Sousa Costa", "url": "https://en.wikipedia.org/wiki/Em%C3%ADlia_de_Sousa_Costa" },
           { "nombre": "Revistas de Ideias e Cultura: Emília de Sousa Costa", "url": "https://pt.revistasdeideias.net/en-gb/a-aguia/index/aut_0000015768" }
@@ -4766,7 +4766,7 @@
     "12-16": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1932, "pais": "Nigeria", "mujer": null, "tema": "educación y ciencia", "region": "África",
-        "texto": { "es": "Nace Grace Alele-Williams, matemática nigeriana, la primera nigeriana con un doctorado, que más tarde dirigió la Universidad de Benín.", "ca": "Neix Grace Alele-Williams, matemàtica nigeriana, la primera nigeriana amb un doctorat, que més endavant va dirigir la Universitat de Benín.", "en": "Grace Alele-Williams, Nigerian mathematician, is born. She was the first Nigerian woman with a doctorate and later headed the University of Benin." },
+        "texto": { "es": "Nace Grace Alele-Williams, matemática nigeriana, la primera nigeriana con un doctorado, que más tarde dirigió la Universidad de Benín.", "ca": "Neix Grace Alele-Williams, matemàtica nigeriana, la primera nigeriana amb un doctorat, que més endavant va dirigir la Universitat de Benín.", "va": "Naix Grace Alele-Williams, matemàtica nigeriana, la primera nigeriana amb un doctorat, que més endavant va dirigir la Universitat de Benín.", "gl": "Nace Grace Alele-Williams, matemática nixeriana, a primeira nixeriana cun doutoramento, que máis tarde dirixiu a Universidade de Benín.", "eu": "Grace Alele-Williams matematikari nigeriarra jaio da, doktoretza lortu zuen lehen emakume nigeriarra; geroago Benineko Unibertsitatea zuzendu zuen.", "oc": "Nèish Grace Alele-Williams, matematica nigeriana, era prumèra nigeriana damb un doctorat, que mès tard dirigic era Universitat de Benin.", "en": "Grace Alele-Williams, Nigerian mathematician, is born. She was the first Nigerian woman with a doctorate and later headed the University of Benin." },
         "fuentes": [
           { "nombre": "MacTutor (Universidad de St Andrews): Grace Alele-Williams", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Alele-Williams/" },
           { "nombre": "Agnes Scott College: Grace Alele-Williams", "url": "https://mathwomen.agnesscott.org/women/williams.htm" }
@@ -4778,7 +4778,7 @@
     "12-17": [
       {
         "principal": true, "tipo": "derecho", "anio": 1945, "pais": "Japón", "mujer": null, "tema": "voto y derechos políticos", "region": "Asia", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se promulga en Japón la reforma de la ley electoral que reconoce el voto a las mujeres; en abril de 1946 votan y son elegidas 39.", "ca": "Es promulga al Japó la reforma de la llei electoral que reconeix el vot a les dones; l'abril de 1946 voten i en són elegides 39.", "en": "Japan enacts the electoral law reform that grants women the vote; in April 1946 they vote and 39 are elected." },
+        "texto": { "es": "Se promulga en Japón la reforma de la ley electoral que reconoce el voto a las mujeres; en abril de 1946 votan y son elegidas 39.", "ca": "Es promulga al Japó la reforma de la llei electoral que reconeix el vot a les dones; l'abril de 1946 voten i en són elegides 39.", "gl": "Promúlgase no Xapón a reforma da lei electoral que recoñece o voto ás mulleres; en abril de 1946 votan e son elixidas 39.", "eu": "Japonian emakumeei botoa aitortzen dien hauteskunde-legearen erreforma aldarrikatu da; 1946ko apirilean bozkatu zuten eta 39 hautatu zituzten.", "oc": "Se promulgue en Japon era reforma dera lei electorau qu'arreconeish eth vòt as hemnes; en abriu de 1946 vòten e son elegides 39.", "en": "Japan enacts the electoral law reform that grants women the vote; in April 1946 they vote and 39 are elected." },
         "fuentes": [
           { "nombre": "Biblioteca Nacional de la Dieta (Japón): la reforma electoral de 1945", "url": "https://ndl.go.jp/modern/e/cha5/description05.html" },
           { "nombre": "Oficina de Igualdad de Género del Gobierno de Japón: ley electoral y sufragio", "url": "https://www.gender.go.jp/about_danjo/law/kihon/situmu1-1.html" }
@@ -4790,7 +4790,7 @@
     "12-18": [
       {
         "principal": true, "tipo": "derecho", "anio": 1979, "pais": "ONU (internacional)", "mujer": null, "tema": "derechos e igualdad", "region": "Mundial", "ancla": true, "precision": "dia",
-        "texto": { "es": "La Asamblea General de la ONU adopta la Convención sobre la eliminación de todas las formas de discriminación contra la mujer (CEDAW).", "ca": "L'Assemblea General de l'ONU adopta la Convenció sobre l'eliminació de totes les formes de discriminació contra la dona (CEDAW).", "en": "The UN General Assembly adopts the Convention on the Elimination of All Forms of Discrimination against Women (CEDAW)." },
+        "texto": { "es": "La Asamblea General de la ONU adopta la Convención sobre la eliminación de todas las formas de discriminación contra la mujer (CEDAW).", "ca": "L'Assemblea General de l'ONU adopta la Convenció sobre l'eliminació de totes les formes de discriminació contra la dona (CEDAW).", "gl": "A Asemblea Xeral da ONU adopta a Convención sobre a eliminación de todas as formas de discriminación contra a muller (CEDAW).", "eu": "NBEren Batzar Nagusiak Emakumearen aurkako diskriminazio mota guztiak ezabatzeko Hitzarmena (CEDAW) onartu du.", "oc": "Era Assemblada Generau dera ONU adòpte era Convencion sus era eliminacion de totes es formes de discriminacion contra era hemna (CEDAW).", "en": "The UN General Assembly adopts the Convention on the Elimination of All Forms of Discrimination against Women (CEDAW)." },
         "fuentes": [
           { "nombre": "ONU, Audiovisual Library of International Law: CEDAW", "url": "https://legal.un.org/avl/ha/cedaw/cedaw.html" },
           { "nombre": "ONU Women Watch: texto de la Convención", "url": "https://www.un.org/womenwatch/daw/cedaw/text/econvention.htm" }
@@ -4802,7 +4802,7 @@
     "12-19": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1831, "pais": "Reino de Hawái (hoy EE. UU.)", "mujer": null, "tema": "educación", "region": "Oceanía",
-        "texto": { "es": "Nace Bernice Pauahi Bishop, princesa hawaiana cuyo testamento creó las escuelas Kamehameha.", "ca": "Neix Bernice Pauahi Bishop, princesa hawaiana el testament de la qual va crear les escoles Kamehameha.", "en": "Bernice Pauahi Bishop, Hawaiian princess whose will created the Kamehameha Schools, is born." },
+        "texto": { "es": "Nace Bernice Pauahi Bishop, princesa hawaiana cuyo testamento creó las escuelas Kamehameha.", "ca": "Neix Bernice Pauahi Bishop, princesa hawaiana el testament de la qual va crear les escoles Kamehameha.", "va": "Naix Bernice Pauahi Bishop, princesa hawaiana el testament de la qual va crear les escoles Kamehameha.", "gl": "Nace Bernice Pauahi Bishop, princesa hawaiana cuxo testamento creou as escolas Kamehameha.", "eu": "Bernice Pauahi Bishop Hawaiiko printzesa jaio da; haren testamentuari esker sortu ziren Kamehameha eskolak.", "oc": "Nèish Bernice Pauahi Bishop, princessa hawaiana qu'eth sòn testament creèc es escòles Kamehameha.", "en": "Bernice Pauahi Bishop, Hawaiian princess whose will created the Kamehameha Schools, is born." },
         "fuentes": [
           { "nombre": "Kamehameha Schools: el Día de los Fundadores", "url": "https://www.ksbe.edu/article/founders-day-celebrates-the-vision-kindness-and-generosity-of-princess-paua" },
           { "nombre": "Encyclopedia.com: Bernice Pauahi Bishop (1831-1884)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/bishop-bernice-pauahi-1831-1884" }
@@ -4814,7 +4814,7 @@
     "12-20": [
       {
         "principal": true, "tipo": "derecho", "anio": 1993, "pais": "ONU (internacional)", "mujer": null, "tema": "violencia y justicia", "region": "Mundial", "ancla": true, "precision": "dia",
-        "texto": { "es": "La Asamblea General de la ONU adopta la Declaración sobre la eliminación de la violencia contra la mujer.", "ca": "L'Assemblea General de l'ONU adopta la Declaració sobre l'eliminació de la violència contra la dona.", "en": "The UN General Assembly adopts the Declaration on the Elimination of Violence against Women." },
+        "texto": { "es": "La Asamblea General de la ONU adopta la Declaración sobre la eliminación de la violencia contra la mujer.", "ca": "L'Assemblea General de l'ONU adopta la Declaració sobre l'eliminació de la violència contra la dona.", "gl": "A Asemblea Xeral da ONU adopta a Declaración sobre a eliminación da violencia contra a muller.", "eu": "NBEren Batzar Nagusiak Emakumearen aurkako indarkeria ezabatzeko Adierazpena onartu du.", "oc": "Era Assemblada Generau dera ONU adòpte era Declaracion sus era eliminacion dera violéncia contra era hemna.", "en": "The UN General Assembly adopts the Declaration on the Elimination of Violence against Women." },
         "fuentes": [
           { "nombre": "Biblioteca de Derechos Humanos de la Univ. de Minnesota: resolución 48/104", "url": "https://hrlibrary.umn.edu/resolutions/48/104GA1993.html" },
           { "nombre": "Banco Asiático de Desarrollo: resolución A/RES/48/104", "url": "https://lpr.adb.org/resource/general-assembly-resolution-48104-declaration-elimination-violence-against-women-ares48104" }
@@ -4826,7 +4826,7 @@
     "12-21": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1920, "pais": "Cuba", "mujer": null, "tema": "arte", "region": "América Latina",
-        "texto": { "es": "Nace Alicia Alonso, bailarina cubana que fundó la compañía que pasó a ser el Ballet Nacional de Cuba.", "ca": "Neix Alicia Alonso, ballarina cubana que va fundar la companyia que va passar a ser el Ballet Nacional de Cuba.", "en": "Alicia Alonso, Cuban dancer, is born. She founded the company that became the National Ballet of Cuba." },
+        "texto": { "es": "Nace Alicia Alonso, bailarina cubana que fundó la compañía que pasó a ser el Ballet Nacional de Cuba.", "ca": "Neix Alicia Alonso, ballarina cubana que va fundar la companyia que va passar a ser el Ballet Nacional de Cuba.", "va": "Naix Alicia Alonso, ballarina cubana que va fundar la companyia que va passar a ser el Ballet Nacional de Cuba.", "gl": "Nace Alicia Alonso, bailarina cubana que fundou a compañía que pasou a ser o Ballet Nacional de Cuba.", "eu": "Alicia Alonso dantzari kubatarra jaio da; gerora Kubako Ballet Nazionala izango zen konpainia sortu zuen.", "oc": "Nèish Alicia Alonso, balarina cubana que fondèc era companhia que passèc a èster eth Ballet Nacionau de Cuba.", "en": "Alicia Alonso, Cuban dancer, is born. She founded the company that became the National Ballet of Cuba." },
         "fuentes": [
           { "nombre": "Gran Enciclopèdia Catalana: Alicia Alonso", "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/alicia-alonso" },
           { "nombre": "PBS NewsHour: muere Alicia Alonso, gran dama del ballet cubano", "url": "https://www.pbs.org/newshour/arts/alicia-alonso-grande-dame-of-cuban-ballet-dies-at-98" }
@@ -4838,7 +4838,7 @@
     "12-22": [
       {
         "principal": true, "tipo": "curiosidad", "anio": 1938, "pais": "Sudáfrica", "mujer": null, "tema": "ciencia", "region": "África",
-        "texto": { "es": "Marjorie Courtenay-Latimer, conservadora de un museo sudafricano, descubre un celacanto vivo, un pez que se creía extinguido.", "ca": "Marjorie Courtenay-Latimer, conservadora d'un museu sud-africà, descobreix un celacant viu, un peix que es creia extingit.", "en": "Marjorie Courtenay-Latimer, curator of a South African museum, discovers a living coelacanth, a fish thought to be extinct." },
+        "texto": { "es": "Marjorie Courtenay-Latimer, conservadora de un museo sudafricano, descubre un celacanto vivo, un pez que se creía extinguido.", "ca": "Marjorie Courtenay-Latimer, conservadora d'un museu sud-africà, descobreix un celacant viu, un peix que es creia extingit.", "gl": "Marjorie Courtenay-Latimer, conservadora dun museo surafricano, descobre un celacanto vivo, un peixe que se cría extinguido.", "eu": "Hegoafrikako museo bateko kontserbatzaile Marjorie Courtenay-Latimerrek zelakanto bizi bat aurkitu du, desagertutzat jotzen zen arraina.", "oc": "Marjorie Courtenay-Latimer, conservadora d'un musèu sudafrican, descurbís un celacant viu, un peish que se credie extingit.", "en": "Marjorie Courtenay-Latimer, curator of a South African museum, discovers a living coelacanth, a fish thought to be extinct." },
         "fuentes": [
           { "nombre": "Museo de Historia Natural de Londres: los celacantos", "url": "https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html" },
           { "nombre": "Linda Hall Library: Marjorie Courtenay-Latimer", "url": "https://www.lindahall.org/about/news/scientist-of-the-day/marjorie-courtenay-latimer/" }
@@ -4850,7 +4850,7 @@
     "12-23": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1867, "pais": "EE. UU.", "mujer": null, "tema": "trabajo y economía", "region": "América del Norte",
-        "texto": { "es": "Nace Madam C. J. Walker, empresaria estadounidense que creó una empresa de cosmética con una red de vendedoras.", "ca": "Neix Madam C. J. Walker, empresària nord-americana que va crear una empresa de cosmètica amb una xarxa de venedores.", "en": "Madam C. J. Walker, American businesswoman, is born. She built a cosmetics company with a network of saleswomen." },
+        "texto": { "es": "Nace Madam C. J. Walker, empresaria estadounidense que creó una empresa de cosmética con una red de vendedoras.", "ca": "Neix Madam C. J. Walker, empresària nord-americana que va crear una empresa de cosmètica amb una xarxa de venedores.", "va": "Naix Madam C. J. Walker, empresària nord-americana que va crear una empresa de cosmètica amb una xarxa de venedores.", "gl": "Nace Madam C. J. Walker, empresaria estadounidense que creou unha empresa de cosmética cunha rede de vendedoras.", "eu": "Madam C. J. Walker enpresaburu estatubatuarra jaio da; saltzaile-sare bat zuen kosmetika-enpresa bat sortu zuen.", "oc": "Nèish Madam C. J. Walker, empresària estatunidenca que creèc ua enterpresa de cosmetica damb un hilat de venedores.", "en": "Madam C. J. Walker, American businesswoman, is born. She built a cosmetics company with a network of saleswomen." },
         "fuentes": [
           { "nombre": "Museo Nacional de Historia de las Mujeres: Madam C. J. Walker", "url": "https://www.womenshistory.org/node/160" }
         ],
@@ -4861,7 +4861,7 @@
     "12-24": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1843, "pais": "Estonia", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Lydia Koidula, poeta estonia; su comedia de 1870 se considera el inicio del teatro en lengua estonia.", "ca": "Neix Lydia Koidula, poeta estonia; la seva comèdia de 1870 es considera l'inici del teatre en llengua estonia.", "en": "Lydia Koidula, Estonian poet, is born. Her 1870 comedy is considered the beginning of theatre in the Estonian language." },
+        "texto": { "es": "Nace Lydia Koidula, poeta estonia; su comedia de 1870 se considera el inicio del teatro en lengua estonia.", "ca": "Neix Lydia Koidula, poeta estonia; la seva comèdia de 1870 es considera l'inici del teatre en llengua estonia.", "va": "Naix Lydia Koidula, poeta estonia; la seua comèdia de 1870 es considera l'inici del teatre en llengua estonia.", "gl": "Nace Lydia Koidula, poeta estoniana; a súa comedia de 1870 considérase o inicio do teatro en lingua estoniana.", "eu": "Lydia Koidula poeta estoniarra jaio da; haren 1870eko komedia estonierazko antzerkiaren hasieratzat jotzen da.", "oc": "Nèish Lydia Koidula, poètessa estoniana; era sua comèdia de 1870 se considère er inici deth teatre en lengua estoniana.", "en": "Lydia Koidula, Estonian poet, is born. Her 1870 comedy is considered the beginning of theatre in the Estonian language." },
         "fuentes": [
           { "nombre": "Universidad de Tartu (EWOD): Lydia Koidula", "url": "https://ewod.ut.ee/?p=1540" },
           { "nombre": "Encyclopedia.com: Lydia Koidula (1843-1886)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/koidula-lydia-1843-1886" }
@@ -4873,7 +4873,7 @@
     "12-25": [
       {
         "principal": true, "tipo": "muerte", "anio": 1796, "pais": "India", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Asia",
-        "texto": { "es": "Muere Velu Nachiyar, reina de Sivagangai, que combatió el dominio británico y recuperó su reino en 1780.", "ca": "Mor Velu Nachiyar, reina de Sivagangai, que va combatre el domini britànic i va recuperar el seu regne el 1780.", "en": "Velu Nachiyar, queen of Sivagangai, who fought British rule and recovered her kingdom in 1780, dies." },
+        "texto": { "es": "Muere Velu Nachiyar, reina de Sivagangai, que combatió el dominio británico y recuperó su reino en 1780.", "ca": "Mor Velu Nachiyar, reina de Sivagangai, que va combatre el domini britànic i va recuperar el seu regne el 1780.", "gl": "Morre Velu Nachiyar, raíña de Sivagangai, que combateu o dominio británico e recuperou o seu reino en 1780.", "eu": "Velu Nachiyar Sivagangaiko erregina hil da; britainiarren nagusitasunaren aurka borrokatu eta 1780an bere erresuma berreskuratu zuen.", "oc": "Morís Velu Nachiyar, reina de Sivagangai, que combatec eth domèni britanic e recuperèc eth sòn reiaume en 1780.", "en": "Velu Nachiyar, queen of Sivagangai, who fought British rule and recovered her kingdom in 1780, dies." },
         "fuentes": [
           { "nombre": "Distrito de Sivaganga (gobierno de la India): personalidades", "url": "https://sivaganga.nic.in/tourism/eminent-personalities/" },
           { "nombre": "Live History India: Velu Nachiyar", "url": "https://livehistoryindia.com/story/people/velu-nachiyar" }
@@ -4883,7 +4883,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1821, "pais": "EE. UU.", "mujer": null, "tema": "salud y ayuda humanitaria", "region": "América del Norte",
-        "texto": { "es": "Nace Clara Barton, enfermera que fundó la Cruz Roja Americana.", "ca": "Neix Clara Barton, infermera que va fundar la Creu Roja Americana.", "en": "Clara Barton, nurse who founded the American Red Cross, is born." },
+        "texto": { "es": "Nace Clara Barton, enfermera que fundó la Cruz Roja Americana.", "ca": "Neix Clara Barton, infermera que va fundar la Creu Roja Americana.", "va": "Naix Clara Barton, infermera que va fundar la Creu Roja Americana.", "gl": "Nace Clara Barton, enfermeira que fundou a Cruz Vermella Americana.", "eu": "Clara Barton erizaina jaio da; Amerikako Gurutze Gorria sortu zuen.", "oc": "Nèish Clara Barton, enfermèra que fondèc era Crotz Ròja Americana.", "en": "Clara Barton, nurse who founded the American Red Cross, is born." },
         "fuentes": [
           { "nombre": "Servicio de Parques Nacionales de EE. UU.: Clara Barton", "url": "https://www.nps.gov/people/clara-barton.htm" },
           { "nombre": "Museo Nacional de Historia de las Mujeres: Clara Barton", "url": "https://www.womenshistory.org/node/130" }
@@ -4895,7 +4895,7 @@
     "12-26": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1780, "pais": "Reino Unido (Escocia)", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Mary Somerville, matemática escocesa cuya versión comentada de la obra de Laplace tuvo un éxito inmediato.", "ca": "Neix Mary Somerville, matemàtica escocesa la versió comentada de l'obra de Laplace de la qual va tenir un èxit immediat.", "en": "Mary Somerville, Scottish mathematician, is born. Her annotated version of Laplace's work was an immediate success." },
+        "texto": { "es": "Nace Mary Somerville, matemática escocesa cuya versión comentada de la obra de Laplace tuvo un éxito inmediato.", "ca": "Neix Mary Somerville, matemàtica escocesa la versió comentada de l'obra de Laplace de la qual va tenir un èxit immediat.", "va": "Naix Mary Somerville, matemàtica escocesa la versió comentada de l'obra de Laplace de la qual va tenir un èxit immediat.", "gl": "Nace Mary Somerville, matemática escocesa cuxa versión comentada da obra de Laplace tivo un éxito inmediato.", "eu": "Mary Somerville matematikari eskoziarra jaio da; Laplaceren lanaren haren bertsio komentatuak berehalako arrakasta izan zuen.", "oc": "Nèish Mary Somerville, matematica escocesa qu'era sua version comentada dera òbra de Laplace auec un succès immediat.", "en": "Mary Somerville, Scottish mathematician, is born. Her annotated version of Laplace's work was an immediate success." },
         "fuentes": [
           { "nombre": "MacTutor (Universidad de St Andrews): Mary Somerville", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Somerville/" },
           { "nombre": "Encyclopedia.com: Mary Fairfax Somerville (1780-1872)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/somerville-mary-fairfax-1780-1872" }
@@ -4907,7 +4907,7 @@
     "12-27": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1924, "pais": "EE. UU.", "mujer": null, "tema": "ciencia y tecnología", "region": "América del Norte",
-        "texto": { "es": "Nace Jean Bartik, una de las programadoras originales del ordenador ENIAC.", "ca": "Neix Jean Bartik, una de les programadores originals de l'ordinador ENIAC.", "en": "Jean Bartik, one of the original programmers of the ENIAC computer, is born." },
+        "texto": { "es": "Nace Jean Bartik, una de las programadoras originales del ordenador ENIAC.", "ca": "Neix Jean Bartik, una de les programadores originals de l'ordinador ENIAC.", "va": "Naix Jean Bartik, una de les programadores originals de l'ordinador ENIAC.", "gl": "Nace Jean Bartik, unha das programadoras orixinais do ordenador ENIAC.", "eu": "Jean Bartik jaio da, ENIAC ordenagailuaren jatorrizko programatzaileetako bat.", "oc": "Nèish Jean Bartik, ua des programadores originaus der ordinador ENIAC.", "en": "Jean Bartik, one of the original programmers of the ENIAC computer, is born." },
         "fuentes": [
           { "nombre": "MacTutor (Universidad de St Andrews): Jean Bartik", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bartik" },
           { "nombre": "ETHW (IEEE): Jean Bartik", "url": "https://www.ethw.org/Jean_Bartik" }
@@ -4919,7 +4919,7 @@
     "12-28": [
       {
         "principal": true, "tipo": "derecho", "anio": 2004, "pais": "España", "mujer": null, "tema": "violencia y justicia", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se aprueba en España la ley de medidas de protección integral contra la violencia de género; el BOE la publica el 29 de diciembre.", "ca": "S'aprova a Espanya la llei de mesures de protecció integral contra la violència de gènere; el BOE la publica el 29 de desembre.", "en": "Spain passes the law on comprehensive protection measures against gender violence; the BOE (Official State Gazette) publishes it on 29 December." },
+        "texto": { "es": "Se aprueba en España la ley de medidas de protección integral contra la violencia de género; el BOE la publica el 29 de diciembre.", "ca": "S'aprova a Espanya la llei de mesures de protecció integral contra la violència de gènere; el BOE la publica el 29 de desembre.", "gl": "Apróbase en España a lei de medidas de protección integral contra a violencia de xénero; o BOE publícaa o 29 de decembro.", "eu": "Espainian genero-indarkeriaren aurkako babes integraleko neurrien legea onartu da; BOEk abenduaren 29an argitaratu du.", "oc": "S'apròve en Espanha era lei de mesures de proteccion integrau contra era violéncia de genre; eth BOE la publique eth 29 de deseme.", "en": "Spain passes the law on comprehensive protection measures against gender violence; the BOE (Official State Gazette) publishes it on 29 December." },
         "fuentes": [
           { "nombre": "BOE: Ley Orgánica 1/2004 (BOE-A-2004-21760)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760" },
           { "nombre": "Ministerio de Igualdad: marco normativo de violencia de género", "url": "https://violenciagenero.igualdad.gob.es/marconormativo/" }
@@ -4931,7 +4931,7 @@
     "12-29": [
       {
         "principal": true, "tipo": "muerte", "anio": 1720, "pais": "Alemania (Prusia)", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Muere en Berlín Maria Margaretha Kirch, astrónoma alemana que descubrió un cometa y publicó sus propias observaciones.", "ca": "Mor a Berlín Maria Margaretha Kirch, astrònoma alemanya que va descobrir un cometa i va publicar les seves pròpies observacions.", "en": "Maria Margaretha Kirch, German astronomer who discovered a comet and published her own observations, dies in Berlin." },
+        "texto": { "es": "Muere en Berlín Maria Margaretha Kirch, astrónoma alemana que descubrió un cometa y publicó sus propias observaciones.", "ca": "Mor a Berlín Maria Margaretha Kirch, astrònoma alemanya que va descobrir un cometa i va publicar les seves pròpies observacions.", "va": "Mor a Berlín Maria Margaretha Kirch, astrònoma alemanya que va descobrir un cometa i va publicar les seues pròpies observacions.", "gl": "Morre en Berlín Maria Margaretha Kirch, astrónoma alemá que descubriu un cometa e publicou as súas propias observacións.", "eu": "Maria Margaretha Kirch astronomo alemaniarra Berlinen hil da; kometa bat aurkitu eta bere behaketak argitaratu zituen.", "oc": "Morís en Berlin Maria Margaretha Kirch, astronòma alemanda que descurbic un comèta e publiquèc es sues pròpries observacions.", "en": "Maria Margaretha Kirch, German astronomer who discovered a comet and published her own observations, dies in Berlin." },
         "fuentes": [
           { "nombre": "MacTutor (Universidad de St Andrews): Maria Margaretha Kirch", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kirch/" },
           { "nombre": "Encyclopedia.com: Maria Winckelmann Kirch", "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/maria-winckelmann-kirch" }
@@ -4943,7 +4943,7 @@
     "12-30": [
       {
         "principal": true, "tipo": "derecho", "anio": 2020, "pais": "Argentina", "mujer": null, "tema": "salud y derechos reproductivos", "region": "América Latina", "ancla": true, "precision": "dia",
-        "texto": { "es": "El Senado argentino aprueba la ley que regula el acceso a la interrupción voluntaria del embarazo (Ley 27.610).", "ca": "El Senat argentí aprova la llei que regula l'accés a la interrupció voluntària de l'embaràs (Llei 27.610).", "en": "The Argentine Senate approves the law regulating access to voluntary termination of pregnancy (Law 27,610)." },
+        "texto": { "es": "El Senado argentino aprueba la ley que regula el acceso a la interrupción voluntaria del embarazo (Ley 27.610).", "ca": "El Senat argentí aprova la llei que regula l'accés a la interrupció voluntària de l'embaràs (Llei 27.610).", "gl": "O Senado arxentino aproba a lei que regula o acceso á interrupción voluntaria do embarazo (Lei 27.610).", "eu": "Argentinako Senatuak haurdunaldia borondatez eteteko aukera arautzen duen legea onartu du (27.610 Legea).", "oc": "Eth Senat argentin apròve era lei que regule er accès ara interrupcion voluntària der embaràs (Lei 27.610).", "en": "The Argentine Senate approves the law regulating access to voluntary termination of pregnancy (Law 27,610)." },
         "fuentes": [
           { "nombre": "Senado de la Nación Argentina: ley de interrupción voluntaria del embarazo", "url": "https://www.senado.gob.ar/prensa/19109/noticias" },
           { "nombre": "Argentina.gob.ar: Decreto 14/2021 (promulgación de la Ley 27.610)", "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-14-2021-346232/texto" }
@@ -4955,7 +4955,7 @@
     "12-31": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1834, "pais": "Reino de Hawái (hoy EE. UU.)", "mujer": null, "tema": "salud y derechos reproductivos", "region": "Oceanía",
-        "texto": { "es": "Nace Kapiʻolani, reina de Hawái, que impulsó una casa de maternidad para mujeres hawaianas, abierta en 1890.", "ca": "Neix Kapiʻolani, reina de Hawaii, que va impulsar una casa de maternitat per a dones hawaianes, oberta el 1890.", "en": "Kapiʻolani, queen of Hawaii, who promoted a maternity home for Hawaiian women, opened in 1890, is born." },
+        "texto": { "es": "Nace Kapiʻolani, reina de Hawái, que impulsó una casa de maternidad para mujeres hawaianas, abierta en 1890.", "ca": "Neix Kapiʻolani, reina de Hawaii, que va impulsar una casa de maternitat per a dones hawaianes, oberta el 1890.", "va": "Naix Kapiʻolani, reina de Hawaii, que va impulsar una casa de maternitat per a dones hawaianes, oberta el 1890.", "gl": "Nace Kapiʻolani, raíña de Hawai, que impulsou unha casa de maternidade para mulleres hawaianas, aberta en 1890.", "eu": "Kapiʻolani Hawaiiko erregina jaio da; Hawaiiko emakumeentzako amatasun-etxe bat bultzatu zuen, 1890ean irekia.", "oc": "Nèish Kapiʻolani, reina de Hawaii, qu'impulsèc ua casa de mairetat entà hemnes hawaianes, dubèrta en 1890.", "en": "Kapiʻolani, queen of Hawaii, who promoted a maternity home for Hawaiian women, opened in 1890, is born." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Kapiʻolani (1834-1899)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/kapiolani-1834-1899" },
           { "nombre": "Hawaii Pacific Health: legado de Kapiʻolani", "url": "https://www.hawaiipacifichealth.org/kapiolani/about-us/legacy/" }
