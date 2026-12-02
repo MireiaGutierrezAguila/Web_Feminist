@@ -2868,7 +2868,7 @@
     "08-01": [
       {
         "principal": true, "tipo": "curiosidad", "anio": 1786, "pais": "Reino Unido (astrónoma nacida en Alemania)", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Caroline Herschel descubre su primer cometa desde su observatorio de Slough, en Inglaterra.", "ca": "Caroline Herschel descobreix el seu primer cometa des del seu observatori de Slough, a Anglaterra.", "en": "Caroline Herschel discovers her first comet from her observatory in Slough, in England." },
+        "texto": { "es": "Caroline Herschel descubre su primer cometa desde su observatorio de Slough, en Inglaterra.", "ca": "Caroline Herschel descobreix el seu primer cometa des del seu observatori de Slough, a Anglaterra.", "gl": "Caroline Herschel descobre o seu primeiro cometa desde o seu observatorio de Slough, en Inglaterra.", "eu": "Caroline Herschelek bere lehen kometa aurkitu du Sloughko (Ingalaterra) behatokitik.", "oc": "Caroline Herschel descurbís eth sòn prumèr comèta dempús eth sòn observatòri de Slough, en Anglatèrra.", "en": "Caroline Herschel discovers her first comet from her observatory in Slough, in England." },
         "fuentes": [
           { "nombre": "MacTutor (Universidad de St Andrews): Caroline Herschel", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Herschel_Caroline/" }
         ],
@@ -2879,7 +2879,7 @@
     "08-02": [
       {
         "principal": true, "tipo": "derecho", "anio": 2006, "pais": "México", "mujer": null, "tema": "derechos e igualdad", "region": "América Latina",
-        "texto": { "es": "Se publica en el Diario Oficial la Ley General para la Igualdad entre Mujeres y Hombres de México.", "ca": "Es publica al Diario Oficial la Ley General para la Igualdad entre Mujeres y Hombres de Mèxic (Llei general per a la igualtat entre dones i homes).", "en": "Mexico's Ley General para la Igualdad entre Mujeres y Hombres (General Law for Equality between Women and Men) is published in the Diario Oficial." },
+        "texto": { "es": "Se publica en el Diario Oficial la Ley General para la Igualdad entre Mujeres y Hombres de México.", "ca": "Es publica al Diario Oficial la Ley General para la Igualdad entre Mujeres y Hombres de Mèxic (Llei general per a la igualtat entre dones i homes).", "gl": "Publícase no Diario Oficial a Lei Xeral para a Igualdade entre Mulleres e Homes de México.", "eu": "Mexikoko Emakumeen eta Gizonen arteko Berdintasunerako Lege Orokorra argitaratu da Aldizkari Ofizialean.", "oc": "Se publique en Diari Oficiau era Lei Generau entara Egalitat entre Hemnes e Òmes de Mexic.", "en": "Mexico's Ley General para la Igualdad entre Mujeres y Hombres (General Law for Equality between Women and Men) is published in the Diario Oficial." },
         "fuentes": [
           { "nombre": "Cámara de Diputados de México: Ley General para la Igualdad entre Mujeres y Hombres (DOF 02-08-2006)", "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh/LGIMH_orig_02ago06.pdf" },
           { "nombre": "Orden Jurídico Nacional (Gobierno de México): Ley General para la Igualdad entre Mujeres y Hombres", "url": "http://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo17106.html" }
@@ -2891,7 +2891,7 @@
     "08-03": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1918, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Maria Aurèlia Capmany, escritora. Su ensayo «La dona a Catalunya» (1966) es una obra pionera del feminismo catalán.", "ca": "Neix Maria Aurèlia Capmany, escriptora. El seu assaig «La dona a Catalunya» (1966) és una obra pionera del feminisme català.", "en": "Birth of Maria Aurèlia Capmany, writer. Her essay «La dona a Catalunya» (1966) is a pioneering work of Catalan feminism." },
+        "texto": { "es": "Nace Maria Aurèlia Capmany, escritora. Su ensayo «La dona a Catalunya» (1966) es una obra pionera del feminismo catalán.", "ca": "Neix Maria Aurèlia Capmany, escriptora. El seu assaig «La dona a Catalunya» (1966) és una obra pionera del feminisme català.", "va": "Naix Maria Aurèlia Capmany, escriptora. El seu assaig «La dona a Catalunya» (1966) és una obra pionera del feminisme català.", "gl": "Nace Maria Aurèlia Capmany, escritora. O seu ensaio «La dona a Catalunya» (1966) é unha obra pioneira do feminismo catalán.", "eu": "Maria Aurèlia Capmany idazlea jaio da. Haren «La dona a Catalunya» saiakera (1966) Kataluniako feminismoaren lan aitzindaria da.", "oc": "Nèish Maria Aurèlia Capmany, escrivana. Eth sòn ensag «La dona a Catalunya» (1966) ei ua òbra pionèra deth feminisme catalan.", "en": "Birth of Maria Aurèlia Capmany, writer. Her essay «La dona a Catalunya» (1966) is a pioneering work of Catalan feminism." },
         "fuentes": [
           { "nombre": "Associació d'Escriptors en Llengua Catalana: Maria Aurèlia Capmany", "url": "https://www.escriptors.cat/autors/capmanyma/english" },
           { "nombre": "Wikipedia: Maria Aurèlia Capmany", "url": "https://en.wikipedia.org/wiki/Maria_Aur%C3%A8lia_Capmany" }
@@ -2903,7 +2903,7 @@
     "08-04": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1897, "pais": "Líbano", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Asia",
-        "texto": { "es": "Nace Anbara Salam Khalidi, feminista y traductora libanesa. Tradujo al árabe la Odisea y la Eneida.", "ca": "Neix Anbara Salam Khalidi, feminista i traductora libanesa. Va traduir a l'àrab l'Odissea i l'Eneida.", "en": "Anbara Salam Khalidi is born, a Lebanese feminist and translator. She translated the Odyssey and the Aeneid into Arabic." },
+        "texto": { "es": "Nace Anbara Salam Khalidi, feminista y traductora libanesa. Tradujo al árabe la Odisea y la Eneida.", "ca": "Neix Anbara Salam Khalidi, feminista i traductora libanesa. Va traduir a l'àrab l'Odissea i l'Eneida.", "va": "Naix Anbara Salam Khalidi, feminista i traductora libanesa. Va traduir a l'àrab l'Odissea i l'Eneida.", "gl": "Nace Anbara Salam Khalidi, feminista e tradutora libanesa. Traduciu ao árabe a Odisea e a Eneida.", "eu": "Anbara Salam Khalidi feminista eta itzultzaile libanoarra jaio da. Odisea eta Eneida arabierara itzuli zituen.", "oc": "Nèish Anbara Salam Khalidi, feminista e traductora libanesa. Revirèc ar arabe era Odissèa e era Eneïda.", "en": "Anbara Salam Khalidi is born, a Lebanese feminist and translator. She translated the Odyssey and the Aeneid into Arabic." },
         "fuentes": [
           { "nombre": "Wikipedia: Anbara Salam Khalidi", "url": "https://en.wikipedia.org/wiki/Anbara_Salam_Khalidi" },
           { "nombre": "Google Doodles: 121.º cumpleaños de Anbara Salam Khalidi", "url": "https://doodles.google/doodle/anbara-salam-khalidis-121st-birthday/" }
@@ -2915,7 +2915,7 @@
     "08-05": [
       {
         "principal": true, "tipo": "hito", "anio": 1939, "pais": "España", "mujer": null, "tema": "justicia y violencia", "region": "Europa",
-        "texto": { "es": "Son fusiladas en Madrid, junto a la tapia del cementerio del Este, las Trece Rosas: trece jóvenes condenadas por la dictadura franquista tras la Guerra Civil.", "ca": "Són afusellades a Madrid, al costat de la tàpia del cementiri de l'Est, les Tretze Roses: tretze joves condemnades per la dictadura franquista després de la Guerra Civil.", "en": "The Thirteen Roses, thirteen young women sentenced by the Franco dictatorship after the Civil War, are executed by firing squad by the wall of the Eastern Cemetery in Madrid." },
+        "texto": { "es": "Son fusiladas en Madrid, junto a la tapia del cementerio del Este, las Trece Rosas: trece jóvenes condenadas por la dictadura franquista tras la Guerra Civil.", "ca": "Són afusellades a Madrid, al costat de la tàpia del cementiri de l'Est, les Tretze Roses: tretze joves condemnades per la dictadura franquista després de la Guerra Civil.", "gl": "Son fusiladas en Madrid, xunto ao muro do cemiterio do Leste, as Trece Rosas: trece mozas condenadas pola ditadura franquista tras a Guerra Civil.", "eu": "Hamahiru Arrosak fusilatu dituzte Madrilen, Ekialdeko hilerriko hormaren ondoan: Gerra Zibilaren ondoren diktadura frankistak kondenatutako hamahiru emakume gazte.", "oc": "Son afusellades en Madrid, ath costat dera paret deth cementèri der Èst, es Tretze Ròses: tretze joenes condemnades pera dictadura franquista dempús dera Guèrra Civiu.", "en": "The Thirteen Roses, thirteen young women sentenced by the Franco dictatorship after the Civil War, are executed by firing squad by the wall of the Eastern Cemetery in Madrid." },
         "fuentes": [
           { "nombre": "Amnistía Internacional España: las 13 Rosas", "url": "https://www.es.amnesty.org/en-que-estamos/blog/historia/articulo/las-13-rosas-quienes-fueron-que-significan-hoy-y-por-que-su-memoria-esta-amenazada/" },
           { "nombre": "eldiario.es: la última noche de las Trece Rosas", "url": "https://www.eldiario.es/sociedad/ultima-noche-trece-rosas-fusiladas-vistieron-ayudadas-manos-temblaban_1_13427164.html" },
@@ -2928,7 +2928,7 @@
     "08-06": [
       {
         "principal": true, "tipo": "hito", "anio": 1926, "pais": "EE. UU. (Canal de la Mancha)", "mujer": null, "tema": "deporte", "region": "América del Norte",
-        "texto": { "es": "Gertrude Ederle cruza a nado el Canal de la Mancha en su segundo intento: es la primera mujer en lograrlo.", "ca": "Gertrude Ederle creua a nedar el Canal de la Mànega en el seu segon intent: és la primera dona a aconseguir-ho.", "en": "Gertrude Ederle swims the English Channel on her second attempt: she is the first woman to do so." },
+        "texto": { "es": "Gertrude Ederle cruza a nado el Canal de la Mancha en su segundo intento: es la primera mujer en lograrlo.", "ca": "Gertrude Ederle creua nedant el Canal de la Mànega en el seu segon intent: és la primera dona a aconseguir-ho.", "gl": "Gertrude Ederle cruza a nado a Canle da Mancha no seu segundo intento: é a primeira muller en logralo.", "eu": "Gertrude Ederlek Mantxako kanala igerian zeharkatu du bigarren saiakeran: hori lortu duen lehen emakumea da.", "oc": "Gertrude Ederle trauèsse nadant eth Canau dera Mancha en sòn dusau intent: ei era prumèra hemna a artenher-ac.", "en": "Gertrude Ederle swims the English Channel on her second attempt: she is the first woman to do so." },
         "fuentes": [
           { "nombre": "History.com: Gertrude Ederle, primera mujer en cruzar el Canal a nado", "url": "https://www.history.com/this-day-in-history/august-6/gertrude-ederle-becomes-first-woman-to-swim-english-channel" }
         ],
@@ -2939,7 +2939,7 @@
     "08-07": [
       {
         "principal": true, "tipo": "derecho", "anio": 2006, "pais": "Brasil", "mujer": null, "tema": "justicia y violencia", "region": "América Latina",
-        "texto": { "es": "Se sanciona en Brasil la Ley Maria da Penha, que crea mecanismos contra la violencia doméstica y familiar hacia las mujeres.", "ca": "Se sanciona al Brasil la Llei Maria da Penha, que crea mecanismes contra la violència domèstica i familiar envers les dones.", "en": "Brazil enacts the Maria da Penha Law, which creates mechanisms against domestic and family violence towards women." },
+        "texto": { "es": "Se sanciona en Brasil la Ley Maria da Penha, que crea mecanismos contra la violencia doméstica y familiar hacia las mujeres.", "ca": "Se sanciona al Brasil la Llei Maria da Penha, que crea mecanismes contra la violència domèstica i familiar envers les dones.", "gl": "Sanciónase en Brasil a Lei Maria da Penha, que crea mecanismos contra a violencia doméstica e familiar cara ás mulleres.", "eu": "Brasilen Maria da Penha Legea onetsi da: emakumeen aurkako etxeko eta familiako indarkeriaren kontrako tresnak sortzen ditu.", "oc": "Se sancione en Brasil era Lei Maria da Penha, que cree mecanismes contra era violéncia domestica e familiau entàs hemnes.", "en": "Brazil enacts the Maria da Penha Law, which creates mechanisms against domestic and family violence towards women." },
         "fuentes": [
           { "nombre": "Cámara de Diputados de Brasil: Ley 11.340, de 7 de agosto de 2006", "url": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-norma-pl.html" },
           { "nombre": "Tribunal de Justicia de Ceará: la Ley Maria da Penha", "url": "https://www.tjce.jus.br/?p=1220" }
@@ -2949,7 +2949,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1972, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Nace en Segovia Eva Hache, humorista y presentadora, una de las primeras mujeres al frente de un late night en España.", "ca": "Neix a Segòvia Eva Hache, humorista i presentadora, una de les primeres dones al capdavant d'un late night a Espanya.", "en": "Eva Hache is born in Segovia, a comedian and presenter, one of the first women to host a late-night show in Spain." },
+        "texto": { "es": "Nace en Segovia Eva Hache, humorista y presentadora, una de las primeras mujeres al frente de un late night en España.", "ca": "Neix a Segòvia Eva Hache, humorista i presentadora, una de les primeres dones al capdavant d'un late night a Espanya.", "va": "Naix a Segòvia Eva Hache, humorista i presentadora, una de les primeres dones al capdavant d'un late night a Espanya.", "gl": "Nace en Segovia Eva Hache, humorista e presentadora, unha das primeiras mulleres á fronte dun late night en España.", "eu": "Eva Hache umorista eta aurkezlea Segovian jaio da; Espainian late night saio bat gidatu duen lehen emakumeetako bat da.", "oc": "Nèish en Segovia Eva Hache, umorista e presentadora, ua des prumères hemnes ath cap d'un late night en Espanha.", "en": "Eva Hache is born in Segovia, a comedian and presenter, one of the first women to host a late-night show in Spain." },
         "fuentes": [
           { "nombre": "FormulaTV: Eva Hache", "url": "https://www.formulatv.com/personas/eva-hache/" },
           { "nombre": "FormulaTV: especial sobre Eva Hache (2017)", "url": "https://www.formulatv.com/noticias/70469/especial-facetas-eva-hache-television-rostro-imprescindible/" }
@@ -2961,7 +2961,7 @@
     "08-08": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1915, "pais": "Perú", "mujer": null, "tema": "educación", "region": "América Latina",
-        "texto": { "es": "Nace María Rostworowski, historiadora peruana. Estudió las sociedades prehispánicas y el papel de las mujeres en el Perú antiguo.", "ca": "Neix María Rostworowski, historiadora peruana. Va estudiar les societats prehispàniques i el paper de les dones al Perú antic.", "en": "Birth of María Rostworowski, Peruvian historian. She studied pre-Hispanic societies and the role of women in ancient Peru." },
+        "texto": { "es": "Nace María Rostworowski, historiadora peruana. Estudió las sociedades prehispánicas y el papel de las mujeres en el Perú antiguo.", "ca": "Neix María Rostworowski, historiadora peruana. Va estudiar les societats prehispàniques i el paper de les dones al Perú antic.", "va": "Naix María Rostworowski, historiadora peruana. Va estudiar les societats prehispàniques i el paper de les dones al Perú antic.", "gl": "Nace María Rostworowski, historiadora peruana. Estudou as sociedades prehispánicas e o papel das mulleres no Perú antigo.", "eu": "María Rostworowski historialari perutarra jaio da. Hispaniarren aurreko gizarteak eta emakumeek antzinako Perun izan zuten eginkizuna ikertu zituen.", "oc": "Nèish María Rostworowski, istoriadora peruana. Estudièc es societats preïspaniques e eth papèr des hemnes en Perú antic.", "en": "Birth of María Rostworowski, Peruvian historian. She studied pre-Hispanic societies and the role of women in ancient Peru." },
         "fuentes": [
           { "nombre": "Wikipedia: María Rostworowski", "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Rostworowski" },
           { "nombre": "Exitosa Noticias: Rostworowski y las culturas prehispánicas", "url": "https://www.exitosanoticias.pe/cultural/rostworowski-sus-estudios-culturas-prehispanicas-n81595" }
@@ -2973,7 +2973,7 @@
     "08-09": [
       {
         "principal": true, "tipo": "hito", "anio": 1956, "pais": "Sudáfrica", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África", "ancla": true, "precision": "dia",
-        "texto": { "es": "Unas 20.000 mujeres, con Lilian Ngoyi y Helen Joseph entre sus dirigentes, marchan a los Union Buildings de Pretoria contra los pases impuestos a las mujeres.", "ca": "Unes 20.000 dones, amb Lilian Ngoyi i Helen Joseph entre les seves dirigents, marxen als Union Buildings de Pretòria contra els passis imposats a les dones.", "en": "Some 20,000 women, with Lilian Ngoyi and Helen Joseph among their leaders, march to the Union Buildings in Pretoria against the passes imposed on women." },
+        "texto": { "es": "Unas 20.000 mujeres, con Lilian Ngoyi y Helen Joseph entre sus dirigentes, marchan a los Union Buildings de Pretoria contra los pases impuestos a las mujeres.", "ca": "Unes 20.000 dones, amb Lilian Ngoyi i Helen Joseph entre les seves dirigents, marxen als Union Buildings de Pretòria contra els passis imposats a les dones.", "va": "Unes 20.000 dones, amb Lilian Ngoyi i Helen Joseph entre les seues dirigents, marxen als Union Buildings de Pretòria contra els passis imposats a les dones.", "gl": "Unhas 20.000 mulleres, con Lilian Ngoyi e Helen Joseph entre as súas dirixentes, marchan aos Union Buildings de Pretoria contra os pases impostos ás mulleres.", "eu": "20.000 emakume inguruk, Lilian Ngoyi eta Helen Joseph buruzagien artean zirela, Pretoriako Union Buildings eraikinetara martxa egin dute emakumeei ezarritako pasabaimenen aurka.", "oc": "Ues 20.000 hemnes, damb Lilian Ngoyi e Helen Joseph entre es sues dirigentes, marchen enquias Union Buildings de Pretòria contra es passis impausadi as hemnes.", "en": "Some 20,000 women, with Lilian Ngoyi and Helen Joseph among their leaders, march to the Union Buildings in Pretoria against the passes imposed on women." },
         "fuentes": [
           { "nombre": "Centro de Estudios Africanos de Leiden: la marcha de mujeres de 1956", "url": "https://www.ascleiden.nl/content/library-weekly/1956-womens-march" },
           { "nombre": "Gobierno de Sudáfrica: Día de la Mujer", "url": "https://www.gov.za/womens-day" }
@@ -2985,7 +2985,7 @@
     "08-10": [
       {
         "principal": true, "tipo": "hito", "anio": 1809, "pais": "Ecuador", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "América Latina",
-        "texto": { "es": "Quito crea una Junta Soberana en el Primer Grito de Independencia de Ecuador; la reunión de la noche anterior se celebró en la casa de Manuela Cañizares.", "ca": "Quito crea una Junta Sobirana en el Primer Crit d'Independència de l'Equador; la reunió de la nit anterior es va celebrar a casa de Manuela Cañizares.", "en": "Quito creates a Sovereign Junta in Ecuador's First Cry of Independence; the meeting the night before was held at the house of Manuela Cañizares." },
+        "texto": { "es": "Quito crea una Junta Soberana en el Primer Grito de Independencia de Ecuador; la reunión de la noche anterior se celebró en la casa de Manuela Cañizares.", "ca": "Quito crea una Junta Sobirana en el Primer Crit d'Independència de l'Equador; la reunió de la nit anterior es va celebrar a casa de Manuela Cañizares.", "gl": "Quito crea unha Xunta Soberana no Primeiro Grito de Independencia de Ecuador; a reunión da noite anterior celebrouse na casa de Manuela Cañizares.", "eu": "Quitok Batzar Burujabe bat sortu du Ekuadorreko Independentziaren Lehen Oihuan; aurreko gaueko bilera Manuela Cañizaresen etxean egin zen.", "oc": "Quito cree ua Junta Sobirana en Prumèr Crit d'Independéncia d'Eqüador; era amassada dera net anteriora se celebrèc ena casa de Manuela Cañizares.", "en": "Quito creates a Sovereign Junta in Ecuador's First Cry of Independence; the meeting the night before was held at the house of Manuela Cañizares." },
         "fuentes": [
           { "nombre": "El Comercio: el 10 de agosto de 1809", "url": "https://www.elcomercio.com/actualidad/10-de-agosto-de-1809-el-rugido-que-desperto-la-identidad-ecuatoriana/" },
           { "nombre": "El Comercio: biografía de Manuela Cañizares", "url": "https://www.elcomercio.com/tendencias/biografia-manuelacanizareslavarez-historia-ecuador-quito" }
@@ -2995,7 +2995,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1914, "pais": "Reino Unido", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa",
-        "texto": { "es": "Al empezar la Primera Guerra Mundial, el Gobierno británico anuncia que dejará en libertad sin condiciones a las sufragistas presas.", "ca": "En començar la Primera Guerra Mundial, el Govern britànic anuncia que deixarà en llibertat sense condicions les sufragistes preses.", "en": "As the First World War begins, the British government announces that imprisoned suffragettes will be released unconditionally." },
+        "texto": { "es": "Al empezar la Primera Guerra Mundial, el Gobierno británico anuncia que dejará en libertad sin condiciones a las sufragistas presas.", "ca": "En començar la Primera Guerra Mundial, el Govern britànic anuncia que deixarà en llibertat sense condicions les sufragistes preses.", "gl": "Ao empezar a Primeira Guerra Mundial, o Goberno británico anuncia que deixará en liberdade sen condicións as sufraxistas presas.", "eu": "Lehen Mundu Gerra hastean, Britainia Handiko Gobernuak iragarri du preso dauden sufragistak baldintzarik gabe askatuko dituela.", "oc": "En començar era Prumèra Guèrra Mondiau, eth Govèrn britanic anóncie que deisharà en libertat sense condicions es sufragistes empresoades.", "en": "As the First World War begins, the British government announces that imprisoned suffragettes will be released unconditionally." },
         "fuentes": [
           { "nombre": "Hansard (Parlamento del Reino Unido): liberación de presas, 10-08-1914", "url": "https://api.parliament.uk/historic-hansard/commons/1914/aug/10/release-of-prisoners" },
           { "nombre": "London Town Walks: el final de las sufragistas, agosto de 1914", "url": "https://londontownwalks.com/2014/07/26/the-end-of-the-suffragettes-august-1914/" }
@@ -3007,7 +3007,7 @@
     "08-11": [
       {
         "principal": true, "tipo": "hito", "anio": 1979, "pais": "Corea del Sur", "mujer": null, "tema": "trabajo y economía", "region": "Asia", "sensible": true,
-        "texto": { "es": "La policía desaloja a las obreras de la fábrica YH que ocupaban la sede de un partido en Seúl, en protesta por el cierre de la empresa.", "ca": "La policia desallotja les obreres de la fàbrica YH que ocupaven la seu d'un partit a Seül, en protesta pel tancament de l'empresa.", "en": "Police evict the women workers of the YH factory who were occupying a party headquarters in Seoul, in protest at the closure of the company." },
+        "texto": { "es": "La policía desaloja a las obreras de la fábrica YH que ocupaban la sede de un partido en Seúl, en protesta por el cierre de la empresa.", "ca": "La policia desallotja les obreres de la fàbrica YH que ocupaven la seu d'un partit a Seül, en protesta pel tancament de l'empresa.", "gl": "A policía desaloxa as obreiras da fábrica YH que ocupaban a sede dun partido en Seúl, en protesta polo peche da empresa.", "eu": "Poliziak YH lantegiko emakume langileak kanporatu ditu: enpresa ixtearen aurkako protestan, alderdi baten egoitza okupatuta zeukaten Seulen.", "oc": "Era policia desalòtge es obrères dera fabrica YH qu'ocupauen era sedença d'un partit en Seül, en protèsta peth barrament dera enterpresa.", "en": "Police evict the women workers of the YH factory who were occupying a party headquarters in Seoul, in protest at the closure of the company." },
         "fuentes": [
           { "nombre": "Base de datos de acción no violenta (Swarthmore): las obreras de YH protestan por el cierre de la fábrica", "url": "https://nvdatabase.swarthmore.edu/content/south-korean-women-labourers-protest-closing-yh-wig-manufacturing-company-1979" }
         ],
@@ -3018,7 +3018,7 @@
     "08-12": [
       {
         "principal": true, "tipo": "muerte", "anio": 2017, "pais": "Sudán", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Muere Fátima Ahmed Ibrahim, activista sudanesa. Fue la primera mujer elegida diputada en Sudán, en 1965.", "ca": "Mor Fátima Ahmed Ibrahim, activista sudanesa. Va ser la primera dona escollida diputada al Sudan, el 1965.", "en": "Fátima Ahmed Ibrahim dies, a Sudanese activist. She was the first woman elected to parliament in Sudan, in 1965." },
+        "texto": { "es": "Muere Fátima Ahmed Ibrahim, activista sudanesa. Fue la primera mujer elegida diputada en Sudán, en 1965.", "ca": "Mor Fátima Ahmed Ibrahim, activista sudanesa. Va ser la primera dona escollida diputada al Sudan, el 1965.", "va": "Mor Fátima Ahmed Ibrahim, activista sudanesa. Va ser la primera dona triada diputada al Sudan, el 1965.", "gl": "Morre Fátima Ahmed Ibrahim, activista sudanesa. Foi a primeira muller elixida deputada en Sudán, en 1965.", "eu": "Fatima Ahmed Ibrahim ekintzaile sudandarra hil da. Sudanen diputatu hautatu zuten lehen emakumea izan zen, 1965ean.", "oc": "Morís Fátima Ahmed Ibrahim, activista sudanesa. Siguec era prumèra hemna elegida deputada en Sudan, en 1965.", "en": "Fátima Ahmed Ibrahim dies, a Sudanese activist. She was the first woman elected to parliament in Sudan, in 1965." },
         "fuentes": [
           { "nombre": "Anadolu: fallece la destacada feminista sudanesa", "url": "https://aa.com.tr/en/africa/prominent-sudanese-feminist-passes-away/883084" },
           { "nombre": "Dabanga: Fátima Ahmed Ibrahim", "url": "https://www.dabangasudan.org/en?p=177788" }
@@ -3030,7 +3030,7 @@
     "08-13": [
       {
         "principal": true, "tipo": "derecho", "anio": 1956, "pais": "Túnez", "mujer": null, "tema": "derechos e igualdad", "region": "África",
-        "texto": { "es": "Se promulga en Túnez el Código del Estatuto Personal, que prohíbe la poligamia.", "ca": "Es promulga a Tunísia el Codi de l'Estatut Personal, que prohibeix la poligàmia.", "en": "Tunisia enacts the Code of Personal Status, which bans polygamy." },
+        "texto": { "es": "Se promulga en Túnez el Código del Estatuto Personal, que prohíbe la poligamia.", "ca": "Es promulga a Tunísia el Codi de l'Estatut Personal, que prohibeix la poligàmia.", "gl": "Promúlgase en Tunisia o Código do Estatuto Persoal, que prohibe a poligamia.", "eu": "Tunisian Estatutu Pertsonalaren Kodea aldarrikatu da; poligamia debekatzen du.", "oc": "Se promulgue en Tunísia eth Còdi der Estatut Personau, que prohibís era poligamia.", "en": "Tunisia enacts the Code of Personal Status, which bans polygamy." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: el Código del Estatuto Personal de Túnez", "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tunisia-personal-status-code" },
           { "nombre": "JusticeInfo: Túnez, pionera para las mujeres en el mundo árabe", "url": "https://www.justiceinfo.net/fr/38403-la-tunisie-pionniere-pour-les-femmes-dans-le-monde-arabe.html" }
@@ -3042,7 +3042,7 @@
     "08-14": [
       {
         "principal": true, "tipo": "hito", "anio": 1980, "pais": "Polonia", "mujer": null, "tema": "trabajo y economía", "region": "Europa",
-        "texto": { "es": "Comienza la huelga del astillero Lenin de Gdansk, que reclama readmitir a la operaria Anna Walentynowicz.", "ca": "Comença la vaga de les drassanes Lenin de Gdansk, que reclama readmetre l'operària Anna Walentynowicz.", "en": "The strike at the Lenin Shipyard in Gdansk begins, demanding the reinstatement of the worker Anna Walentynowicz." },
+        "texto": { "es": "Comienza la huelga del astillero Lenin de Gdansk, que reclama readmitir a la operaria Anna Walentynowicz.", "ca": "Comença la vaga de les drassanes Lenin de Gdansk, que reclama readmetre l'operària Anna Walentynowicz.", "gl": "Comeza a folga do estaleiro Lenin de Gdansk, que reclama readmitir a operaria Anna Walentynowicz.", "eu": "Gdanskeko Lenin ontziolako greba hasi da: Anna Walentynowicz langilea berriz onartzeko eskatzen dute.", "oc": "Comence era grèva des drassanes Lenin de Gdansk, que reclame readméter era obrèra Anna Walentynowicz.", "en": "The strike at the Lenin Shipyard in Gdansk begins, demanding the reinstatement of the worker Anna Walentynowicz." },
         "fuentes": [
           { "nombre": "Europeana: Solidarność, una revolución pacífica", "url": "https://europeana.eu/exhibitions/solidarity-a-peaceful-revolution" },
           { "nombre": "Wikipedia: Anna Walentynowicz", "url": "https://en.wikipedia.org/wiki/Anna_Walentynowicz" }
@@ -3054,7 +3054,7 @@
     "08-15": [
       {
         "principal": true, "tipo": "hito", "anio": 2021, "pais": "Afganistán", "mujer": null, "tema": "justicia y violencia", "region": "Asia",
-        "texto": { "es": "Los talibanes toman Kabul y apartan de la redacción a Khadija Amin, presentadora de la televisión pública afgana, que acabará refugiada en España.", "ca": "Els talibans prenen Kabul i aparten de la redacció Khadija Amin, presentadora de la televisió pública afganesa, que acabarà refugiada a Espanya.", "en": "The Taliban take Kabul and bar Khadija Amin, a presenter on Afghan public television, from the newsroom; she will later become a refugee in Spain." },
+        "texto": { "es": "Los talibanes toman Kabul y apartan de la redacción a Khadija Amin, presentadora de la televisión pública afgana, que acabará refugiada en España.", "ca": "Els talibans prenen Kabul i aparten de la redacció Khadija Amin, presentadora de la televisió pública afganesa, que acabarà refugiada a Espanya.", "gl": "Os talibáns toman Kabul e apartan da redacción a Khadija Amin, presentadora da televisión pública afgá, que acabará refuxiada en España.", "eu": "Talibanek Kabul hartu eta Khadija Amin erredakziotik baztertu dute; Afganistango telebista publikoko aurkezlea Espainian errefuxiatuko da.", "oc": "Es talibans prenen Kabul e apartan dera redaccion a Khadija Amin, presentadora dera television publica afgana, qu'acabarà refugiada en Espanha.", "en": "The Taliban take Kabul and bar Khadija Amin, a presenter on Afghan public television, from the newsroom; she will later become a refugee in Spain." },
         "fuentes": [
           { "nombre": "Hyphen: Khadija Amin", "url": "https://hyphenonline.com/2023/10/24/im-going-to-be-the-first-female-president-of-afghanistan-spain-khadija-amin/" },
           { "nombre": "RTVC (Radiotelevisión Canaria): Khadiya Amin, la voz de las mujeres afganas", "url": "https://rtvc.es/khadiya-amin-la-voz-de-las-mujeres-afganas/" }
@@ -3064,7 +3064,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1947, "pais": "India", "mujer": null, "tema": "poder político", "region": "Asia",
-        "texto": { "es": "Sarojini Naidu asume la gobernación de las Provincias Unidas, hoy Uttar Pradesh, en la India.", "ca": "Sarojini Naidu assumeix el govern de les Províncies Unides, avui Uttar Pradesh, a l'Índia.", "en": "Sarojini Naidu becomes governor of the United Provinces, today Uttar Pradesh, in India." },
+        "texto": { "es": "Sarojini Naidu asume la gobernación de las Provincias Unidas, hoy Uttar Pradesh, en la India.", "ca": "Sarojini Naidu assumeix el govern de les Províncies Unides, avui Uttar Pradesh, a l'Índia.", "va": "Sarojini Naidu assumeix el govern de les Províncies Unides, hui Uttar Pradesh, a l'Índia.", "gl": "Sarojini Naidu asume o goberno das Provincias Unidas, hoxe Uttar Pradesh, na India.", "eu": "Sarojini Naiduk Probintzia Batuetako (gaur egun Uttar Pradesh, Indian) gobernadore kargua hartu du.", "oc": "Sarojini Naidu assumís eth govèrn des Províncies Unides, uei Uttar Pradesh, ena India.", "en": "Sarojini Naidu becomes governor of the United Provinces, today Uttar Pradesh, in India." },
         "fuentes": [
           { "nombre": "Vidhan Parishad de Uttar Pradesh: gobernadores", "url": "https://www.vidhanparishadproceedings.up.gov.in/government/page/governor_tenure" },
           { "nombre": "Wikipedia: Sarojini Naidu", "url": "https://en.wikipedia.org/wiki/Sarojini_Naidu" }
@@ -3076,7 +3076,7 @@
     "08-16": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1865, "pais": "Australia", "mujer": null, "tema": "arte y literatura", "region": "Oceanía",
-        "texto": { "es": "Nace Mary Gilmore, poeta y periodista australiana. Dirigió la página femenina de «The Worker» y defendió los derechos de las mujeres.", "ca": "Neix Mary Gilmore, poeta i periodista australiana. Va dirigir la pàgina femenina de «The Worker» i va defensar els drets de les dones.", "en": "Birth of Mary Gilmore, Australian poet and journalist. She edited the women's page of «The Worker» and defended women's rights." },
+        "texto": { "es": "Nace Mary Gilmore, poeta y periodista australiana. Dirigió la página femenina de «The Worker» y defendió los derechos de las mujeres.", "ca": "Neix Mary Gilmore, poeta i periodista australiana. Va dirigir la pàgina femenina de «The Worker» i va defensar els drets de les dones.", "va": "Naix Mary Gilmore, poeta i periodista australiana. Va dirigir la pàgina femenina de «The Worker» i va defensar els drets de les dones.", "gl": "Nace Mary Gilmore, poeta e xornalista australiana. Dirixiu a páxina feminina de «The Worker» e defendeu os dereitos das mulleres.", "eu": "Mary Gilmore poeta eta kazetari australiarra jaio da. «The Worker» egunkariko emakumeen orria zuzendu eta emakumeen eskubideak defendatu zituen.", "oc": "Nèish Mary Gilmore, poètessa e jornalista australiana. Dirigic era pagina femenina de «The Worker» e defenec es drets des hemnes.", "en": "Birth of Mary Gilmore, Australian poet and journalist. She edited the women's page of «The Worker» and defended women's rights." },
         "fuentes": [
           { "nombre": "Banco de la Reserva de Australia: Mary Gilmore", "url": "http://banknotes.rba.gov.au/australias-banknotes/people-on-the-banknotes/dame-mary-gilmore/" },
           { "nombre": "Australian Women's Register: Mary Gilmore", "url": "https://www.womenaustralia.info/biogs/IMP0032b.htm" }
@@ -3088,7 +3088,7 @@
     "08-17": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1801, "pais": "Suecia", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace cerca de Turku (Finlandia, entonces sueca) Fredrika Bremer, escritora y pionera de los derechos de las mujeres en Suecia.", "ca": "Neix a prop de Turku (Finlàndia, aleshores sueca) Fredrika Bremer, escriptora i pionera dels drets de les dones a Suècia.", "en": "Fredrika Bremer, writer and pioneer of women's rights in Sweden, is born near Turku (Finland, then Swedish)." },
+        "texto": { "es": "Nace cerca de Turku (Finlandia, entonces sueca) Fredrika Bremer, escritora y pionera de los derechos de las mujeres en Suecia.", "ca": "Neix a prop de Turku (Finlàndia, aleshores sueca) Fredrika Bremer, escriptora i pionera dels drets de les dones a Suècia.", "va": "Naix a prop de Turku (Finlàndia, aleshores sueca) Fredrika Bremer, escriptora i pionera dels drets de les dones a Suècia.", "gl": "Nace preto de Turku (Finlandia, entón sueca) Fredrika Bremer, escritora e pioneira dos dereitos das mulleres en Suecia.", "eu": "Fredrika Bremer Turku inguruan (Finlandia, orduan Suediarena) jaio da; idazlea eta emakumeen eskubideen aitzindaria Suedian.", "oc": "Nèish apròp de Turku (Finlàndia, alavetz suèca) Fredrika Bremer, escrivana e pionèra des drets des hemnes en Suècia.", "en": "Fredrika Bremer, writer and pioneer of women's rights in Sweden, is born near Turku (Finland, then Swedish)." },
         "fuentes": [
           { "nombre": "Svenskt kvinnobiografiskt lexikon: Fredrika Bremer", "url": "https://skbl.se/en/article/FredrikaBremer" },
           { "nombre": "Store norske leksikon: Fredrika Bremer", "url": "https://snl.no/Fredrika_Bremer" }
@@ -3100,7 +3100,7 @@
     "08-18": [
       {
         "principal": true, "tipo": "derecho", "anio": 1920, "pais": "EE. UU.", "mujer": null, "tema": "voto y derechos políticos", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "Tennessee ratifica la 19.ª Enmienda de EE. UU., sobre el voto de las mujeres, y completa los estados necesarios; se certifica el 26 de agosto.", "ca": "Tennessee ratifica la 19a Esmena dels EUA, sobre el vot de les dones, i completa els estats necessaris; es certifica el 26 d'agost.", "en": "Tennessee ratifies the 19th Amendment to the US Constitution, on women's suffrage, completing the required number of states; it is certified on 26 August." },
+        "texto": { "es": "Tennessee ratifica la 19.ª Enmienda de EE. UU., sobre el voto de las mujeres, y completa los estados necesarios; se certifica el 26 de agosto.", "ca": "Tennessee ratifica la 19a Esmena dels EUA, sobre el vot de les dones, i completa els estats necessaris; es certifica el 26 d'agost.", "gl": "Tennessee ratifica a 19.ª Emenda dos EUA, sobre o voto das mulleres, e completa os estados necesarios; certifícase o 26 de agosto.", "eu": "Tennesseek AEBko 19. Zuzenketa berretsi du, emakumeen botoari buruzkoa, eta behar ziren estatuak osatu dira; abuztuaren 26an ziurtatu da.", "oc": "Tennessee ratifique era 19au Esmenda des EE. UU., sus eth vòt des hemnes, e complète es estats de besonh; se certifique eth 26 d'agost.", "en": "Tennessee ratifies the 19th Amendment to the US Constitution, on women's suffrage, completing the required number of states; it is certified on 26 August." },
         "fuentes": [
           { "nombre": "Archivos Nacionales de EE. UU.: 19.ª Enmienda", "url": "https://www.archives.gov/milestone-documents/19th-amendment" },
           { "nombre": "National Constitution Center: la 19.ª Enmienda entra en la Constitución", "url": "https://constitutioncenter.org/amp/blog/on-this-day-the-19th-amendment-joins-the-constitution" }
@@ -3112,7 +3112,7 @@
     "08-19": [
       {
         "principal": true, "tipo": "hito", "anio": 1982, "pais": "URSS (hoy Rusia)", "mujer": null, "tema": "exploración y aventura", "region": "Europa", "viva": true,
-        "texto": { "es": "Svetlana Savitskaya despega en la Soyuz T-7 y se convierte en la segunda mujer en viajar al espacio.", "ca": "Svetlana Savitskaia s'enlaira a la Soiuz T-7 i es converteix en la segona dona a viatjar a l'espai.", "en": "Svetlana Savitskaya lifts off aboard Soyuz T-7 and becomes the second woman to travel into space." },
+        "texto": { "es": "Svetlana Savitskaya despega en la Soyuz T-7 y se convierte en la segunda mujer en viajar al espacio.", "ca": "Svetlana Savitskaia s'enlaira a la Soiuz T-7 i es converteix en la segona dona a viatjar a l'espai.", "gl": "Svetlana Savitskaia despega na Soiuz T-7 e convértese na segunda muller en viaxar ao espazo.", "eu": "Svetlana Savitskaia Soiuz T-7 ontzian aireratu da eta espaziora bidaiatu duen bigarren emakumea bihurtu da.", "oc": "Svetlana Savitskaia s'enlaire ena Soiuz T-7 e se convertís ena dusau hemna a viatjar en espaci.", "en": "Svetlana Savitskaya lifts off aboard Soyuz T-7 and becomes the second woman to travel into space." },
         "fuentes": [
           { "nombre": "UPI: los soviéticos envían a la segunda mujer al espacio", "url": "https://www.upi.com/Archives/1982/08/19/Soviets-send-second-woman-into-space/4675037139908/" },
           { "nombre": "Space.com: Svetlana Savitskaya", "url": "https://www.space.com/svetlana-savitskaya-biography" }
@@ -3124,7 +3124,7 @@
     "08-20": [
       {
         "principal": true, "tipo": "hito", "anio": 1922, "pais": "Francia", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Alice Milliat organiza en París los primeros Juegos Mundiales Femeninos, con atletas de cinco países.", "ca": "Alice Milliat organitza a París els primers Jocs Mundials Femenins, amb atletes de cinc països.", "en": "Alice Milliat organises the first Women's World Games in Paris, with athletes from five countries." },
+        "texto": { "es": "Alice Milliat organiza en París los primeros Juegos Mundiales Femeninos, con atletas de cinco países.", "ca": "Alice Milliat organitza a París els primers Jocs Mundials Femenins, amb atletes de cinc països.", "gl": "Alice Milliat organiza en París os primeiros Xogos Mundiais Femininos, con atletas de cinco países.", "eu": "Alice Milliatek emakumeen lehen Mundu Jokoak antolatu ditu Parisen, bost herrialdetako atletekin.", "oc": "Alice Milliat organize en París es prumèri Jòcs Mondiaus Femenins, damb atlètes de cinc païsi.", "en": "Alice Milliat organises the first Women's World Games in Paris, with athletes from five countries." },
         "fuentes": [
           { "nombre": "Wikipedia: Juegos Mundiales Femeninos de 1922", "url": "https://en.wikipedia.org/wiki/1922_Women%27s_World_Games" },
           { "nombre": "Olympedia: Juegos Mundiales Femeninos", "url": "https://www.olympedia.org/definitions/67" }
@@ -3136,7 +3136,7 @@
     "08-21": [
       {
         "principal": true, "tipo": "hito", "anio": 1943, "pais": "Australia", "mujer": null, "tema": "voto y derechos políticos", "region": "Oceanía",
-        "texto": { "es": "Dorothy Tangney y Enid Lyons son elegidas: las primeras mujeres en el Parlamento federal de Australia.", "ca": "Dorothy Tangney i Enid Lyons són elegides: les primeres dones al Parlament federal d'Austràlia.", "en": "Dorothy Tangney and Enid Lyons are elected: the first women in Australia's federal Parliament." },
+        "texto": { "es": "Dorothy Tangney y Enid Lyons son elegidas: las primeras mujeres en el Parlamento federal de Australia.", "ca": "Dorothy Tangney i Enid Lyons són elegides: les primeres dones al Parlament federal d'Austràlia.", "gl": "Dorothy Tangney e Enid Lyons son elixidas: as primeiras mulleres no Parlamento federal de Australia.", "eu": "Dorothy Tangney eta Enid Lyons hautatu dituzte: Australiako Parlamentu federaleko lehen emakumeak dira.", "oc": "Dorothy Tangney e Enid Lyons son elegides: es prumères hemnes en Parlament federau d'Austràlia.", "en": "Dorothy Tangney and Enid Lyons are elected: the first women in Australia's federal Parliament." },
         "fuentes": [
           { "nombre": "Educación Parlamentaria de Australia (PEO): las primeras mujeres en el Parlamento australiano", "url": "https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/events/first-women-in-the-australian-parliament/" },
           { "nombre": "Museo de la Democracia Australiana: Dorothy Tangney", "url": "https://explore.moadoph.gov.au/people/dame-dorothy-margaret-tangney.html" }
@@ -3148,7 +3148,7 @@
     "08-22": [
       {
         "principal": true, "tipo": "hito", "anio": 1907, "pais": "India (acto en Stuttgart, Alemania)", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Asia",
-        "texto": { "es": "Bhikaiji Cama despliega una de las primeras banderas de la India en el Congreso Socialista Internacional de Stuttgart.", "ca": "Bhikaiji Cama desplega una de les primeres banderes de l'Índia al Congrés Socialista Internacional de Stuttgart.", "en": "Bhikaiji Cama unfurls one of the first flags of India at the International Socialist Congress in Stuttgart." },
+        "texto": { "es": "Bhikaiji Cama despliega una de las primeras banderas de la India en el Congreso Socialista Internacional de Stuttgart.", "ca": "Bhikaiji Cama desplega una de les primeres banderes de l'Índia al Congrés Socialista Internacional de Stuttgart.", "gl": "Bhikaiji Cama desprega unha das primeiras bandeiras da India no Congreso Socialista Internacional de Stuttgart.", "eu": "Bhikaiji Camak Indiako lehen banderetako bat zabaldu du Stuttgarteko Nazioarteko Biltzar Sozialistan.", "oc": "Bhikaiji Cama desplegue ua des prumères banderes dera India en Congrés Socialista Internacionau de Stuttgart.", "en": "Bhikaiji Cama unfurls one of the first flags of India at the International Socialist Congress in Stuttgart." },
         "fuentes": [
           { "nombre": "Live History India: la ardiente Madame Cama", "url": "https://livehistoryindia.com/story/herstory/the-fiery-madam-cama" },
           { "nombre": "Wikipedia: Bhikaiji Cama", "url": "https://en.wikipedia.org/wiki/Bhikaiji_Cama" }
@@ -3160,7 +3160,7 @@
     "08-23": [
       {
         "principal": true, "tipo": "hito", "anio": 1920, "pais": "Nueva Zelanda", "mujer": null, "tema": "deporte", "region": "Oceanía",
-        "texto": { "es": "Violet Walrond nada en los Juegos de Amberes y se convierte en la primera mujer olímpica de Nueva Zelanda.", "ca": "Violet Walrond neda als Jocs d'Anvers i es converteix en la primera dona olímpica de Nova Zelanda.", "en": "Violet Walrond swims at the Antwerp Games and becomes New Zealand's first woman Olympian." },
+        "texto": { "es": "Violet Walrond nada en los Juegos de Amberes y se convierte en la primera mujer olímpica de Nueva Zelanda.", "ca": "Violet Walrond neda als Jocs d'Anvers i es converteix en la primera dona olímpica de Nova Zelanda.", "gl": "Violet Walrond nada nos Xogos de Anveres e convértese na primeira muller olímpica de Nova Zelandia.", "eu": "Violet Walrondek igeri egin du Anberesko Jokoetan eta Zeelanda Berriko lehen emakume olinpikoa bihurtu da.", "oc": "Violet Walrond nade enes Jòcs d'Anvers e se convertís ena prumèra hemna olimpica de Naua Zelanda.", "en": "Violet Walrond swims at the Antwerp Games and becomes New Zealand's first woman Olympian." },
         "fuentes": [
           { "nombre": "Wikipedia: 100 m libres femeninos, Juegos de 1920", "url": "https://en.wikipedia.org/wiki/Swimming_at_the_1920_Summer_Olympics_%E2%80%93_Women%27s_100_metre_freestyle" },
           { "nombre": "Comité Olímpico de Nueva Zelanda: Violet Walrond", "url": "https://olympic.org.nz/news/violet-walrond-nzs-first-female-olympian" }
@@ -3172,7 +3172,7 @@
     "08-25": [
       {
         "principal": true, "tipo": "derecho", "anio": 1954, "pais": "Colombia", "mujer": null, "tema": "voto y derechos políticos", "region": "América Latina",
-        "texto": { "es": "La Asamblea Nacional Constituyente de Colombia aprueba el Acto Legislativo 3, que da a las mujeres el derecho a votar y a ser elegidas.", "ca": "L'Assemblea Nacional Constituent de Colòmbia aprova l'Acte Legislatiu 3, que dona a les dones el dret a votar i a ser elegides.", "en": "Colombia's National Constituent Assembly approves Legislative Act 3, which gives women the right to vote and to be elected." },
+        "texto": { "es": "La Asamblea Nacional Constituyente de Colombia aprueba el Acto Legislativo 3, que da a las mujeres el derecho a votar y a ser elegidas.", "ca": "L'Assemblea Nacional Constituent de Colòmbia aprova l'Acte Legislatiu 3, que dona a les dones el dret a votar i a ser elegides.", "gl": "A Asemblea Nacional Constituínte de Colombia aproba o Acto Lexislativo 3, que dá ás mulleres o dereito a votar e a ser elixidas.", "eu": "Kolonbiako Batzar Nazional Eratzaileak 3. Legegintza Egintza onartu du: emakumeei botoa emateko eta hautatuak izateko eskubidea ematen die.", "oc": "Era Assemblada Nacionau Constituenta de Colómbia apròve er Acte Legislatiu 3, que balhe as hemnes eth dret a votar e a èster elegides.", "en": "Colombia's National Constituent Assembly approves Legislative Act 3, which gives women the right to vote and to be elected." },
         "fuentes": [
           { "nombre": "Senado de Colombia: el legado del movimiento sufragista en Colombia", "url": "https://www.senado.gov.co/index.php/component/content/article/13-senadores/5621-aprobacion-del-proyecto-de-ley-que-reconoce-el-legado-del-movimiento-sufragista-en-colombia" },
           { "nombre": "Wikipedia: aniversarios de feminismo, agosto", "url": "https://en.wikipedia.org/wiki/Portal:Feminism/Selected_anniversaries/August" }
@@ -3184,7 +3184,7 @@
     "08-26": [
       {
         "principal": true, "tipo": "hito", "anio": 1970, "pais": "EE. UU.", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "Miles de mujeres participan en la «Huelga de Mujeres por la Igualdad», convocada por la organización NOW en el 50.º aniversario de la 19.ª Enmienda.", "ca": "Milers de dones participen en la «Vaga de Dones per la Igualtat», convocada per l'organització NOW en el 50è aniversari de la 19a Esmena.", "en": "Thousands of women take part in the «Women's Strike for Equality», called by the organisation NOW on the 50th anniversary of the 19th Amendment." },
+        "texto": { "es": "Miles de mujeres participan en la «Huelga de Mujeres por la Igualdad», convocada por la organización NOW en el 50.º aniversario de la 19.ª Enmienda.", "ca": "Milers de dones participen en la «Vaga de Dones per la Igualtat», convocada per l'organització NOW en el 50è aniversari de la 19a Esmena.", "gl": "Miles de mulleres participan na «Folga de Mulleres pola Igualdade», convocada pola organización NOW no 50.º aniversario da 19.ª Emenda.", "eu": "Milaka emakumek «Emakumeen Berdintasunaren aldeko Greban» parte hartu dute; NOW erakundeak deitu du 19. Zuzenketaren 50. urteurrenean.", "oc": "Milèrs de hemnes participen ena «Grèva de Hemnes pera Egalitat», convocada pera organizacion NOW en 50au anniversari dera 19au Esmenda.", "en": "Thousands of women take part in the «Women's Strike for Equality», called by the organisation NOW on the 50th anniversary of the 19th Amendment." },
         "fuentes": [
           { "nombre": "Biblioteca del Congreso de EE. UU.: del día del sufragio al Día de la Igualdad de las Mujeres", "url": "https://blogs.loc.gov/manuscripts/2022/08/from-suffrage-day-to-womens-equality-day/" },
           { "nombre": "Encyclopaedia Britannica: Women's Strike for Equality", "url": "https://www.britannica.com/topic/Womens-Strike-for-Equality" }
@@ -3196,7 +3196,7 @@
     "08-27": [
       {
         "principal": true, "tipo": "hito", "anio": 1910, "pais": "Dinamarca", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Europa",
-        "texto": { "es": "En Copenhague, la conferencia de mujeres socialistas (26 y 27 de agosto) acuerda celebrar cada año un Día de la Mujer.", "ca": "A Copenhaguen, la conferència de dones socialistes (26 i 27 d'agost) acorda celebrar cada any un Dia de la Dona.", "en": "In Copenhagen, the conference of socialist women (26 and 27 August) agrees to hold a Women's Day every year." },
+        "texto": { "es": "En Copenhague, la conferencia de mujeres socialistas (26 y 27 de agosto) acuerda celebrar cada año un Día de la Mujer.", "ca": "A Copenhaguen, la conferència de dones socialistes (26 i 27 d'agost) acorda celebrar cada any un Dia de la Dona.", "gl": "En Copenhague, a conferencia de mulleres socialistas (26 e 27 de agosto) acorda celebrar cada ano un Día da Muller.", "eu": "Kopenhagen emakume sozialisten konferentziak (abuztuaren 26 eta 27an) urtero Emakumearen Egun bat ospatzea erabaki du.", "oc": "En Copenhague, era conferéncia de hemnes socialistes (26 e 27 d'agost) acòrde celebrar cada an un Dia dera Hemna.", "en": "In Copenhagen, the conference of socialist women (26 and 27 August) agrees to hold a Women's Day every year." },
         "fuentes": [
           { "nombre": "Marxists Internet Archive: Día Internacional de la Mujer", "url": "https://www.marxists.org/glossary/events/i/n.htm" },
           { "nombre": "Wikipedia: Clara Zetkin", "url": "https://en.wikipedia.org/wiki/Clara_Zetkin" }
@@ -3208,7 +3208,7 @@
     "08-28": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1924, "pais": "Nueva Zelanda", "mujer": null, "tema": "arte y literatura", "region": "Oceanía",
-        "texto": { "es": "Nace Janet Frame, novelista neozelandesa, autora de «Owls Do Cry» (1957) y de una trilogía autobiográfica.", "ca": "Neix Janet Frame, novel·lista neozelandesa, autora d'«Owls Do Cry» (1957) i d'una trilogia autobiogràfica.", "en": "Birth of Janet Frame, New Zealand novelist, author of «Owls Do Cry» (1957) and of an autobiographical trilogy." },
+        "texto": { "es": "Nace Janet Frame, novelista neozelandesa, autora de «Owls Do Cry» (1957) y de una trilogía autobiográfica.", "ca": "Neix Janet Frame, novel·lista neozelandesa, autora d'«Owls Do Cry» (1957) i d'una trilogia autobiogràfica.", "va": "Naix Janet Frame, novel·lista neozelandesa, autora d'«Owls Do Cry» (1957) i d'una trilogia autobiogràfica.", "gl": "Nace Janet Frame, novelista neozelandesa, autora de «Owls Do Cry» (1957) e dunha triloxía autobiográfica.", "eu": "Janet Frame nobelagile zeelandaberritarra jaio da, «Owls Do Cry» (1957) lanaren eta trilogia autobiografiko baten egilea.", "oc": "Nèish Janet Frame, novelista neozelandesa, autora de «Owls Do Cry» (1957) e d'ua trilogia autobiografica.", "en": "Birth of Janet Frame, New Zealand novelist, author of «Owls Do Cry» (1957) and of an autobiographical trilogy." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Janet Frame", "url": "https://www.encyclopedia.com/people/literature-and-arts/australian-and-new-zealand-literature-biographies/janet-frame" },
           { "nombre": "Janet Frame Literary Trust: biografía", "url": "https://janetframe.co.nz/index.php/biography" }
@@ -3220,7 +3220,7 @@
     "08-29": [
       {
         "principal": true, "tipo": "hito", "anio": 1911, "pais": "Reino Unido", "mujer": null, "tema": "exploración y aventura", "region": "Europa",
-        "texto": { "es": "Hilda Hewlett recibe el certificado nº 122 del Royal Aero Club, la primera británica con licencia de piloto.", "ca": "Hilda Hewlett rep el certificat núm. 122 del Royal Aero Club, la primera britànica amb llicència de pilot.", "en": "Hilda Hewlett receives certificate no. 122 from the Royal Aero Club, the first British woman to hold a pilot's licence." },
+        "texto": { "es": "Hilda Hewlett recibe el certificado nº 122 del Royal Aero Club, la primera británica con licencia de piloto.", "ca": "Hilda Hewlett rep el certificat núm. 122 del Royal Aero Club, la primera britànica amb llicència de pilot.", "gl": "Hilda Hewlett recibe o certificado nº 122 do Royal Aero Club, a primeira británica con licenza de piloto.", "eu": "Hilda Hewlettek Royal Aero Club erakundearen 122. ziurtagiria jaso du: pilotu-lizentzia duen lehen emakume britainiarra da.", "oc": "Hilda Hewlett receb eth certificat nº 122 deth Royal Aero Club, era prumèra britanica damb licéncia de pilòt.", "en": "Hilda Hewlett receives certificate no. 122 from the Royal Aero Club, the first British woman to hold a pilot's licence." },
         "fuentes": [
           { "nombre": "Wikipedia: Hilda Hewlett", "url": "https://en.wikipedia.org/wiki/Hilda_Hewlett" },
           { "nombre": "A Fleeting Peace: Hilda Hewlett", "url": "https://afleetingpeace.org/index.php/pioneering-women/hewlett-hilda-beatrice" }
@@ -3232,7 +3232,7 @@
     "08-31": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1919, "pais": "India (nacida en Gujranwala, hoy Pakistán)", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Amrita Pritam, poeta y novelista en lengua punyabí.", "ca": "Neix Amrita Pritam, poeta i novel·lista en llengua panjabi.", "en": "Birth of Amrita Pritam, poet and novelist in the Punjabi language." },
+        "texto": { "es": "Nace Amrita Pritam, poeta y novelista en lengua punyabí.", "ca": "Neix Amrita Pritam, poeta i novel·lista en llengua panjabi.", "va": "Naix Amrita Pritam, poeta i novel·lista en llengua panjabi.", "gl": "Nace Amrita Pritam, poeta e novelista en lingua punjabi.", "eu": "Amrita Pritam poeta eta nobelagilea jaio da, punjabera hizkuntzan idatzi zuena.", "oc": "Nèish Amrita Pritam, poètessa e novelista en lengua punjabi.", "en": "Birth of Amrita Pritam, poet and novelist in the Punjabi language." },
         "fuentes": [
           { "nombre": "Rekhta: Amrita Pritam", "url": "https://www.rekhta.org/poets/amrita-pritam/profile" },
           { "nombre": "The Tribune: recordando a Amrita y su legado", "url": "https://tribuneindia.com/news/remembering-amrita-and-her-legacy" }
