@@ -4071,7 +4071,7 @@
     "11-01": [
       {
         "principal": true, "tipo": "hito", "anio": 1848, "pais": "EE. UU.", "mujer": null, "tema": "educación y salud", "region": "América del Norte",
-        "texto": { "es": "Comienzan en Boston las clases del New England Female Medical College, un centro pionero de medicina solo para mujeres.", "ca": "Comencen a Boston les classes del New England Female Medical College, un centre pioner de medicina només per a dones.", "en": "Classes begin in Boston at the New England Female Medical College, a pioneering medical school for women only." },
+        "texto": { "es": "Comienzan en Boston las clases del New England Female Medical College, un centro pionero de medicina solo para mujeres.", "ca": "Comencen a Boston les classes del New England Female Medical College, un centre pioner de medicina només per a dones.", "gl": "Comezan en Boston as clases do New England Female Medical College, un centro pioneiro de medicina só para mulleres.", "eu": "New England Female Medical College-ko eskolak hasi dira Bostonen: emakumeentzat soilik den medikuntzako zentro aitzindaria.", "oc": "Comencen en Boston es classes deth New England Female Medical College, un centre pionèr de medecina sonque entà hemnes.", "en": "Classes begin in Boston at the New England Female Medical College, a pioneering medical school for women only." },
         "fuentes": [
           { "nombre": "Wikipedia: New England Female Medical College", "url": "https://en.wikipedia.org/wiki/New_England_Female_Medical_College" },
           { "nombre": "When and Where in Boston", "url": "https://whenandwhereinboston.org/entry/new-england-female-medical-college-first-is-established" }
@@ -4083,7 +4083,7 @@
     "11-02": [
       {
         "principal": true, "tipo": "derecho", "anio": 1920, "pais": "EE. UU.", "mujer": null, "tema": "voto y derechos políticos", "region": "América del Norte",
-        "texto": { "es": "Millones de mujeres votan por primera vez en unas elecciones presidenciales de EE. UU., tras la 19.ª Enmienda.", "ca": "Milions de dones voten per primera vegada en unes eleccions presidencials dels EUA, després de la 19a Esmena.", "en": "Millions of women vote for the first time in a US presidential election, following the 19th Amendment." },
+        "texto": { "es": "Millones de mujeres votan por primera vez en unas elecciones presidenciales de EE. UU., tras la 19.ª Enmienda.", "ca": "Milions de dones voten per primera vegada en unes eleccions presidencials dels EUA, després de la 19a Esmena.", "gl": "Millóns de mulleres votan por primeira vez nunhas eleccións presidenciais dos EUA, tras a 19.ª Emenda.", "eu": "Milioika emakumek lehen aldiz bozkatu dute AEBko presidentetzarako hauteskundeetan, 19. Zuzenketaren ondoren.", "oc": "Milions de hemnes vòten per prumèr viatge en eleccions presidenciaus des EE. UU., dempús dera 19au Esmenda.", "en": "Millions of women vote for the first time in a US presidential election, following the 19th Amendment." },
         "fuentes": [
           { "nombre": "Library of Congress: Women have the vote", "url": "https://blogs.loc.gov/headlinesandheroes/2020/11/women-have-the-vote/" },
           { "nombre": "National Park Service: The Nineteenth Amendment", "url": "https://www.nps.gov/articles/the-nineteenth-amendment.htm" }
@@ -4095,7 +4095,7 @@
     "11-03": [
       {
         "principal": true, "tipo": "muerte", "anio": 1793, "pais": "Francia", "mujer": "olimpia-de-gouges", "tema": "movimientos sociales", "region": "Europa",
-        "texto": { "es": "Muere guillotinada en París Olympe de Gouges, escritora. Autora de la Declaración de los derechos de la mujer y la ciudadana.", "ca": "Mor guillotinada a París Olympe de Gouges, escriptora. Autora de la Declaració dels drets de la dona i la ciutadana.", "en": "Olympe de Gouges, writer, is guillotined in Paris. Author of the Declaration of the Rights of Woman and of the Female Citizen." },
+        "texto": { "es": "Muere guillotinada en París Olympe de Gouges, escritora. Autora de la Declaración de los derechos de la mujer y la ciudadana.", "ca": "Mor guillotinada a París Olympe de Gouges, escriptora. Autora de la Declaració dels drets de la dona i la ciutadana.", "gl": "Morre guillotinada en París Olympe de Gouges, escritora. Autora da Declaración dos dereitos da muller e a cidadá.", "eu": "Olympe de Gouges idazlea gillotinan hil dute Parisen. «Emakumearen eta emakume herritarraren eskubideen adierazpena» idatzi zuen.", "oc": "Morís guilhotinada en París Olympe de Gouges, escrivana. Autora dera Declaracion des drets dera hemna e dera ciutadana.", "en": "Olympe de Gouges, writer, is guillotined in Paris. Author of the Declaration of the Rights of Woman and of the Female Citizen." },
         "fuentes": [
           { "nombre": "Fordham University (Internet History Sourcebooks): Declaration of the Rights of Woman", "url": "https://sourcebooks.fordham.edu/mod/1791degouge1.asp" },
           { "nombre": "Encyclopaedia Universalis: Olympe de Gouges", "url": "https://www.universalis.fr/encyclopedie/gouges-marie-gouze-dite-olympe-de/" }
@@ -4107,7 +4107,7 @@
     "11-04": [
       {
         "principal": true, "tipo": "hito", "anio": 1936, "pais": "España", "mujer": null, "tema": "política", "region": "Europa",
-        "texto": { "es": "Federica Montseny es nombrada ministra de Sanidad, la primera mujer con cargo ministerial en España.", "ca": "Federica Montseny és nomenada ministra de Sanitat, la primera dona amb càrrec ministerial a Espanya.", "en": "Federica Montseny is appointed Minister of Health, the first woman to hold a ministerial post in Spain." },
+        "texto": { "es": "Federica Montseny es nombrada ministra de Sanidad, la primera mujer con cargo ministerial en España.", "ca": "Federica Montseny és nomenada ministra de Sanitat, la primera dona amb càrrec ministerial a Espanya.", "gl": "Federica Montseny é nomeada ministra de Sanidade, a primeira muller con cargo ministerial en España.", "eu": "Federica Montseny Osasun ministro izendatu dute: Espainian ministro kargua izan duen lehen emakumea da.", "oc": "Federica Montseny ei nomentada ministra de Santat, era prumèra hemna damb cargue ministeriau en Espanha.", "en": "Federica Montseny is appointed Minister of Health, the first woman to hold a ministerial post in Spain." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Federica Montseny", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/montseny-federica-1905-1994" },
           { "nombre": "Wikipedia: List of female ministers of Spain", "url": "https://en.wikipedia.org/wiki/List_of_female_ministers_of_Spain" }
@@ -4119,7 +4119,7 @@
     "11-05": [
       {
         "principal": true, "tipo": "hito", "anio": 1872, "pais": "EE. UU.", "mujer": null, "tema": "voto y derechos políticos", "region": "América del Norte",
-        "texto": { "es": "Susan B. Anthony vota en Rochester, Nueva York, cuando a las mujeres no se les permitía, y semanas después es arrestada.", "ca": "Susan B. Anthony vota a Rochester, Nova York, quan a les dones no els ho permetien, i setmanes després és arrestada.", "en": "Susan B. Anthony votes in Rochester, New York, when women were not allowed to, and is arrested weeks later." },
+        "texto": { "es": "Susan B. Anthony vota en Rochester, Nueva York, cuando a las mujeres no se les permitía, y semanas después es arrestada.", "ca": "Susan B. Anthony vota a Rochester, Nova York, quan a les dones no els ho permetien, i setmanes després és arrestada.", "gl": "Susan B. Anthony vota en Rochester, Nova York, cando ás mulleres non se lles permitía, e semanas despois é arrestada.", "eu": "Susan B. Anthonyk botoa eman du Rochesterren (New York), emakumeei debekatuta zutenean, eta aste batzuk geroago atxilotu egin dute.", "oc": "Susan B. Anthony vòte en Rochester, Nòva York, quan as hemnes non se les permetie, e setmanes dempús ei arrestada.", "en": "Susan B. Anthony votes in Rochester, New York, when women were not allowed to, and is arrested weeks later." },
         "fuentes": [
           { "nombre": "National Women's History Museum: Susan B. Anthony", "url": "https://www.womenshistory.org/education-resources/biographies/susan-b-anthony" },
           { "nombre": "EBSCO Research Starters: Anthony tried voting", "url": "https://ebsco.com/research-starters/history/anthony-tried-voting" }
@@ -4131,7 +4131,7 @@
     "11-06": [
       {
         "principal": true, "tipo": "hito", "anio": 1990, "pais": "Arabia Saudí", "mujer": null, "tema": "derechos y libertades", "region": "Asia",
-        "texto": { "es": "Cuarenta y siete mujeres conducen sus coches por Riad desafiando la prohibición de conducir a las mujeres.", "ca": "Quaranta-set dones condueixen els seus cotxes per Riad desafiant la prohibició de conduir a les dones.", "en": "Forty-seven women drive their cars through Riyadh defying the ban on women driving." },
+        "texto": { "es": "Cuarenta y siete mujeres conducen sus coches por Riad desafiando la prohibición de conducir a las mujeres.", "ca": "Quaranta-set dones condueixen els seus cotxes per Riad desafiant la prohibició de conduir a les dones.", "gl": "Corenta e sete mulleres conducen os seus coches por Riad desafiando a prohibición de conducir ás mulleres.", "eu": "Berrogeita zazpi emakumek beren autoak gidatu dituzte Riaden, emakumeek gidatzeko debekuari aurre eginez.", "oc": "Quaranta sèt hemnes condusissen es sòns veïculs per Riad desfisant era prohibicion de condusir as hemnes.", "en": "Forty-seven women drive their cars through Riyadh defying the ban on women driving." },
         "fuentes": [
           { "nombre": "NBC News", "url": "https://www.nbcnews.com/id/wbna27713062" },
           { "nombre": "Wikipedia: Women to drive movement", "url": "https://en.wikipedia.org/wiki/Women_to_drive_movement" }
@@ -4143,7 +4143,7 @@
     "11-07": [
       {
         "principal": false, "tipo": "hito", "anio": 1916, "pais": "EE. UU.", "mujer": null, "tema": "política", "region": "América del Norte",
-        "texto": { "es": "Jeannette Rankin, de Montana, es elegida y se convierte en la primera mujer en el Congreso de Estados Unidos.", "ca": "Jeannette Rankin, de Montana, és elegida i esdevé la primera dona al Congrés dels Estats Units.", "en": "Jeannette Rankin, of Montana, is elected and becomes the first woman in the United States Congress." },
+        "texto": { "es": "Jeannette Rankin, de Montana, es elegida y se convierte en la primera mujer en el Congreso de Estados Unidos.", "ca": "Jeannette Rankin, de Montana, és elegida i esdevé la primera dona al Congrés dels Estats Units.", "gl": "Jeannette Rankin, de Montana, é elixida e convértese na primeira muller no Congreso dos Estados Unidos.", "eu": "Montanako Jeannette Rankin hautatu dute: Estatu Batuetako Kongresuko lehen emakumea bihurtu da.", "oc": "Jeannette Rankin, de Montana, ei elegida e se convertís ena prumèra hemna en Congrés des Estats Units.", "en": "Jeannette Rankin, of Montana, is elected and becomes the first woman in the United States Congress." },
         "fuentes": [
           { "nombre": "National Archives (EE. UU.): First Congresswoman Jeannette Rankin", "url": "https://visit.archives.gov/whats-on/explore-exhibits/first-congresswoman-jeannette-rankin" },
           { "nombre": "History.com", "url": "https://www.history.com/this-day-in-history/november-7/jeannette-rankin-becomes-first-u-s-congresswoman" }
@@ -4153,7 +4153,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1867, "pais": "Polonia", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Marie Curie, científica. Es la única persona con premios Nobel en dos ciencias distintas.", "ca": "Neix Marie Curie, científica. És l'única persona amb premis Nobel en dues ciències diferents.", "en": "Marie Curie, scientist, is born. She is the only person to have won Nobel Prizes in two different sciences." },
+        "texto": { "es": "Nace Marie Curie, científica. Es la única persona con premios Nobel en dos ciencias distintas.", "ca": "Neix Marie Curie, científica. És l'única persona amb premis Nobel en dues ciències diferents.", "va": "Naix Marie Curie, científica. És l'única persona amb premis Nobel en dos ciències diferents.", "gl": "Nace Marie Curie, científica. É a única persoa con premios Nobel en dúas ciencias distintas.", "eu": "Marie Curie zientzialaria jaio da. Bi zientzia desberdinetan Nobel sariak dituen pertsona bakarra da.", "oc": "Nèish Marie Curie, scientifica. Ei era soleta persona damb prèmis Nobel en dues sciéncies diferentes.", "en": "Marie Curie, scientist, is born. She is the only person to have won Nobel Prizes in two different sciences." },
         "fuentes": [
           { "nombre": "Biography.com: Marie Curie", "url": "https://www.biography.com/scientist/marie-curie" },
           { "nombre": "Physics Today (American Institute of Physics): Marie Skłodowska-Curie", "url": "https://physicstoday.aip.org/news/marie-skłodowska-curie" }
@@ -4163,7 +4163,7 @@
       },
       {
         "principal": true, "tipo": "hito", "anio": 1610, "pais": "España", "mujer": null, "tema": "justicia y violencia", "region": "Europa",
-        "texto": { "es": "Se celebra en Logroño un auto de fe de la Inquisición contra 53 personas, muchas acusadas de brujería en Zugarramurdi y Urdax; hay 11 condenas a muerte.", "ca": "Se celebra a Logronyo un auto de fe de la Inquisició contra 53 persones, moltes acusades de bruixeria a Zugarramurdi i Urdax; hi ha 11 condemnes a mort.", "en": "An auto-da-fé of the Inquisition is held in Logroño against 53 people, many accused of witchcraft in Zugarramurdi and Urdax; there are 11 death sentences." },
+        "texto": { "es": "Se celebra en Logroño un auto de fe de la Inquisición contra 53 personas, muchas acusadas de brujería en Zugarramurdi y Urdax; hay 11 condenas a muerte.", "ca": "Se celebra a Logronyo un auto de fe de la Inquisició contra 53 persones, moltes acusades de bruixeria a Zugarramurdi i Urdax; hi ha 11 condemnes a mort.", "gl": "Celébrase en Logroño un auto de fe da Inquisición contra 53 persoas, moitas acusadas de bruxería en Zugarramurdi e Urdax; hai 11 condenas a morte.", "eu": "Inkisizioaren fede-auto bat egin da Logroñon 53 lagunen aurka, askok Zugarramurdin eta Urdazubin sorginkeria egitea leporatuta; 11 heriotza-zigor daude.", "oc": "Se celèbre en Logroño un auto de fe dera Inquisicion contra 53 persones, fòrça acusades de bruisheria en Zugarramurdi e Urdax; i a 11 condemnes a mòrt.", "en": "An auto-da-fé of the Inquisition is held in Logroño against 53 people, many accused of witchcraft in Zugarramurdi and Urdax; there are 11 death sentences." },
         "fuentes": [
           { "nombre": "Asturias Laica: Zugarramurdi y el auto de fe de Logroño", "url": "https://asturiaslaica.com/2021/11/09/zugarramurdi-y-el-auto-de-fe-de-logrono/" },
           { "nombre": "Gil del Río (Biblioteca Gonzalo de Berceo): Zugarramurdi", "url": "https://www.vallenajerilla.com/berceo/gildelrio/zugarramurdi.htm" }
@@ -4175,7 +4175,7 @@
     "11-08": [
       {
         "principal": true, "tipo": "derecho", "anio": 1910, "pais": "EE. UU.", "mujer": null, "tema": "voto y derechos políticos", "region": "América del Norte",
-        "texto": { "es": "Los votantes del estado de Washington aprueban el voto femenino en su estado.", "ca": "Els votants de l'estat de Washington aproven el vot femení al seu estat.", "en": "Voters in the state of Washington approve women's suffrage in their state." },
+        "texto": { "es": "Los votantes del estado de Washington aprueban el voto femenino en su estado.", "ca": "Els votants de l'estat de Washington aproven el vot femení al seu estat.", "gl": "Os votantes do estado de Washington aproban o voto feminino no seu estado.", "eu": "Washington estatuko hautesleek emakumeen botoa onartu dute beren estatuan.", "oc": "Es votants der estat de Washington apròven eth vòt femenin en sòn estat.", "en": "Voters in the state of Washington approve women's suffrage in their state." },
         "fuentes": [
           { "nombre": "Cámara de Representantes de Washington: Resolución 2020-4656", "url": "https://lawfilesext.leg.wa.gov/Biennium/2019-20/Htm/Bills/House%20Resolutions/4656-Womens'%20right%20to%20vote.htm" },
           { "nombre": "HistoryLink: Washington Amendment 6 (1910)", "url": "https://www.historylink.org/file/5213" }
@@ -4187,7 +4187,7 @@
     "11-09": [
       {
         "principal": true, "tipo": "hito", "anio": 1909, "pais": "Reino Unido", "mujer": null, "tema": "movimientos sociales", "region": "Europa",
-        "texto": { "es": "Alice Paul y Amelia Brown interrumpen un banquete oficial en el Guildhall de Londres para reclamar el voto femenino.", "ca": "Alice Paul i Amelia Brown interrompen un banquet oficial al Guildhall de Londres per reclamar el vot femení.", "en": "Alice Paul and Amelia Brown interrupt an official banquet at the Guildhall in London to demand votes for women." },
+        "texto": { "es": "Alice Paul y Amelia Brown interrumpen un banquete oficial en el Guildhall de Londres para reclamar el voto femenino.", "ca": "Alice Paul i Amelia Brown interrompen un banquet oficial al Guildhall de Londres per reclamar el vot femení.", "va": "Alice Paul i Amelia Brown interrompen un banquet oficial al Guildhall de Londres per a reclamar el vot femení.", "gl": "Alice Paul e Amelia Brown interrompen un banquete oficial no Guildhall de Londres para reclamar o voto feminino.", "eu": "Alice Paulek eta Amelia Brownek Londresko Guildhalleko oturuntza ofizial bat eten dute, emakumeen botoa aldarrikatzeko.", "oc": "Alice Paul e Amelia Brown interrompen un banquet oficiau en Guildhall de Londres entà reclamar eth vòt femenin.", "en": "Alice Paul and Amelia Brown interrupt an official banquet at the Guildhall in London to demand votes for women." },
         "fuentes": [
           { "nombre": "LSE History: LSE and the suffragettes, Alice Paul", "url": "https://blogs.lse.ac.uk/lsehistory/2018/07/18/lse-suffragettes-alice-paul" },
           { "nombre": "Universidad de Johannesburgo, Cultural Studies Review", "url": "https://journals.uj.ac.za/index.php/csr/article/view/2542" }
@@ -4199,7 +4199,7 @@
     "11-10": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1887, "pais": "Rumanía", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Elisa Leonida Zamfirescu, ingeniera. Fue una de las primeras mujeres ingenieras de Europa y se formó en Berlín.", "ca": "Neix Elisa Leonida Zamfirescu, enginyera. Va ser una de les primeres dones enginyeres d'Europa i es va formar a Berlín.", "en": "Elisa Leonida Zamfirescu, engineer, is born. She was one of the first women engineers in Europe and trained in Berlin." },
+        "texto": { "es": "Nace Elisa Leonida Zamfirescu, ingeniera. Fue una de las primeras mujeres ingenieras de Europa y se formó en Berlín.", "ca": "Neix Elisa Leonida Zamfirescu, enginyera. Va ser una de les primeres dones enginyeres d'Europa i es va formar a Berlín.", "va": "Naix Elisa Leonida Zamfirescu, enginyera. Va ser una de les primeres dones enginyeres d'Europa i es va formar a Berlín.", "gl": "Nace Elisa Leonida Zamfirescu, enxeñeira. Foi unha das primeiras mulleres enxeñeiras de Europa e formouse en Berlín.", "eu": "Elisa Leonida Zamfirescu ingeniaria jaio da. Europako lehen emakume ingeniarietako bat izan zen, eta Berlinen ikasi zuen.", "oc": "Nèish Elisa Leonida Zamfirescu, engenhaira. Siguec ua des prumères hemnes engenhaires d'Euròpa e se formèc en Berlin.", "en": "Elisa Leonida Zamfirescu, engineer, is born. She was one of the first women engineers in Europe and trained in Berlin." },
         "fuentes": [
           { "nombre": "Wikipedia: Elisa Leonida Zamfirescu", "url": "https://en.wikipedia.org/wiki/Elisa_Leonida_Zamfirescu" },
           { "nombre": "The News Minute: Google Doodle recuerda a Elisa Leonida Zamfirescu", "url": "https://www.thenewsminute.com/news/google-doodle-remembers-engineer-elisa-leonida-zamfirescu-91321" }
@@ -4211,7 +4211,7 @@
     "11-11": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1926, "pais": "Italia", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Nace María Teresa de Filippis, piloto. Fue la primera mujer en tomar la salida de un Gran Premio del Mundial de F1, en 1958.", "ca": "Neix Maria Teresa de Filippis, pilot. Va ser la primera dona a prendre la sortida d'un Gran Premi del Mundial de F1, el 1958.", "en": "Maria Teresa de Filippis, racing driver, is born. She was the first woman to start a Grand Prix of the F1 World Championship, in 1958." },
+        "texto": { "es": "Nace María Teresa de Filippis, piloto. Fue la primera mujer en tomar la salida de un Gran Premio del Mundial de F1, en 1958.", "ca": "Neix Maria Teresa de Filippis, pilot. Va ser la primera dona a prendre la sortida d'un Gran Premi del Mundial de F1, el 1958.", "va": "Naix Maria Teresa de Filippis, pilot. Va ser la primera dona a prendre la sortida d'un Gran Premi del Mundial de F1, el 1958.", "gl": "Nace María Teresa de Filippis, piloto. Foi a primeira muller en tomar a saída dun Gran Premio do Mundial de F1, en 1958.", "eu": "Maria Teresa de Filippis pilotua jaio da. F1eko Munduko Txapelketako Sari Nagusi batean irteera hartu zuen lehen emakumea izan zen, 1958an.", "oc": "Nèish María Teresa de Filippis, pilòta. Siguec era prumèra hemna a préner era gessuda d'un Gran Prèmi deth Mondiau de F1, en 1958.", "en": "Maria Teresa de Filippis, racing driver, is born. She was the first woman to start a Grand Prix of the F1 World Championship, in 1958." },
         "fuentes": [
           { "nombre": "Autosport: Maria Teresa de Filippis, obituary", "url": "https://www.autosport.com/f1/news/maria-teresa-de-filippis-obituary-and-f1-career-appreciation-4995060/4995060/" },
           { "nombre": "F1 Forgotten Drivers: Maria Teresa de Filippis", "url": "https://f1forgottendrivers.com/drivers/maria-teresa-de-filippis/" }
@@ -4221,7 +4221,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1873, "pais": "México", "mujer": null, "tema": "movimientos sociales", "region": "América Latina",
-        "texto": { "es": "Nace Carmen Serdán, revolucionaria. Ayudó a llevar armas para el levantamiento maderista de Puebla en 1910.", "ca": "Neix Carmen Serdán, revolucionària. Va ajudar a portar armes per a l'aixecament maderista de Puebla el 1910.", "en": "Carmen Serdán, revolutionary, is born. She helped bring weapons for the Maderista uprising in Puebla in 1910." },
+        "texto": { "es": "Nace Carmen Serdán, revolucionaria. Ayudó a llevar armas para el levantamiento maderista de Puebla en 1910.", "ca": "Neix Carmen Serdán, revolucionària. Va ajudar a portar armes per a l'aixecament maderista de Puebla el 1910.", "va": "Naix Carmen Serdán, revolucionària. Va ajudar a portar armes per a l'aixecament maderista de Puebla el 1910.", "gl": "Nace Carmen Serdán, revolucionaria. Axudou a levar armas para o levantamento maderista de Puebla en 1910.", "eu": "Carmen Serdán iraultzailea jaio da. 1910ean Pueblako matxinada maderistarako armak eramaten lagundu zuen.", "oc": "Nèish Carmen Serdán, revolucionària. Ajudèc a portar armes entar alçament maderista de Puebla en 1910.", "en": "Carmen Serdán, revolutionary, is born. She helped bring weapons for the Maderista uprising in Puebla in 1910." },
         "fuentes": [
           { "nombre": "Banco de México: Carmen Serdán, biografía", "url": "https://www.banxico.org.mx/banknotes-and-coins/carmen-serdan--biografia--b.html" },
           { "nombre": "Infobae México: Quiénes fueron las hermanas Serdán", "url": "https://www.infobae.com/mexico/2024/11/14/quienes-fueron-las-hermanas-serdan-mujeres-homenajeadas-en-la-mananera-de-hoy-14-de-noviembre/" }
@@ -4233,7 +4233,7 @@
     "11-12": [
       {
         "principal": true, "tipo": "derecho", "anio": 1918, "pais": "Alemania", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa",
-        "texto": { "es": "El gobierno provisional alemán proclama el sufragio universal, con voto igual para mujeres y hombres desde los 20 años.", "ca": "El govern provisional alemany proclama el sufragi universal, amb vot igual per a dones i homes a partir dels 20 anys.", "en": "The German provisional government proclaims universal suffrage, with equal votes for women and men from the age of 20." },
+        "texto": { "es": "El gobierno provisional alemán proclama el sufragio universal, con voto igual para mujeres y hombres desde los 20 años.", "ca": "El govern provisional alemany proclama el sufragi universal, amb vot igual per a dones i homes a partir dels 20 anys.", "gl": "O goberno provisional alemán proclama o sufraxio universal, con voto igual para mulleres e homes desde os 20 anos.", "eu": "Alemaniako behin-behineko gobernuak sufragio unibertsala aldarrikatu du, emakumeentzat eta gizonentzat boto berdinarekin 20 urtetik aurrera.", "oc": "Eth govèrn provisionau alemand proclame eth sufragi universau, damb vòt egau entà hemnes e òmes a compdar des 20 ans.", "en": "The German provisional government proclaims universal suffrage, with equal votes for women and men from the age of 20." },
         "fuentes": [
           { "nombre": "Deutsches Historisches Museum: Equal rights, equal duties", "url": "https://www.dhm.de/journal/en/post/equal-rights-equal-duties-womens-suffrage-in-germany" },
           { "nombre": "US Holocaust Memorial Museum: Women's suffrage is declared in Germany", "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/before-1933/womens-suffrage-is-declared-in-germany" }
@@ -4243,7 +4243,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1815, "pais": "EE. UU.", "mujer": null, "tema": "movimientos sociales", "region": "América del Norte",
-        "texto": { "es": "Nace Elizabeth Cady Stanton, activista. Cofundó la primera convención por los derechos de las mujeres, en Seneca Falls.", "ca": "Neix Elizabeth Cady Stanton, activista. Va cofundar la primera convenció pels drets de les dones, a Seneca Falls.", "en": "Elizabeth Cady Stanton, activist, is born. She co-founded the first women's rights convention, in Seneca Falls." },
+        "texto": { "es": "Nace Elizabeth Cady Stanton, activista. Cofundó la primera convención por los derechos de las mujeres, en Seneca Falls.", "ca": "Neix Elizabeth Cady Stanton, activista. Va cofundar la primera convenció pels drets de les dones, a Seneca Falls.", "va": "Naix Elizabeth Cady Stanton, activista. Va cofundar la primera convenció pels drets de les dones, a Seneca Falls.", "gl": "Nace Elizabeth Cady Stanton, activista. Cofundou a primeira convención polos dereitos das mulleres, en Seneca Falls.", "eu": "Elizabeth Cady Stanton ekintzailea jaio da. Emakumeen eskubideen aldeko lehen konbentzioa sortu zuenetako bat izan zen, Seneca Fallsen.", "oc": "Nèish Elizabeth Cady Stanton, activista. Cofondèc era prumèra convencion pes drets des hemnes, en Seneca Falls.", "en": "Elizabeth Cady Stanton, activist, is born. She co-founded the first women's rights convention, in Seneca Falls." },
         "fuentes": [
           { "nombre": "National Women's History Museum: Elizabeth Cady Stanton", "url": "https://www.womenshistory.org/education-resources/biographies/elizabeth-cady-stanton" },
           { "nombre": "Biography.com: Elizabeth Cady Stanton", "url": "https://www.biography.com/activist/elizabeth-cady-stanton" }
@@ -4255,7 +4255,7 @@
     "11-13": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1920, "pais": "México", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Nace Guillermina Bravo, coreógrafa. En 1948 fundó el Ballet Nacional de México.", "ca": "Neix Guillermina Bravo, coreògrafa. El 1948 va fundar el Ballet Nacional de Mèxic.", "en": "Guillermina Bravo, choreographer, is born. In 1948 she founded the Ballet Nacional de México." },
+        "texto": { "es": "Nace Guillermina Bravo, coreógrafa. En 1948 fundó el Ballet Nacional de México.", "ca": "Neix Guillermina Bravo, coreògrafa. El 1948 va fundar el Ballet Nacional de Mèxic.", "va": "Naix Guillermina Bravo, coreògrafa. El 1948 va fundar el Ballet Nacional de Mèxic.", "gl": "Nace Guillermina Bravo, coreógrafa. En 1948 fundou o Ballet Nacional de México.", "eu": "Guillermina Bravo koreografoa jaio da. 1948an Mexikoko Ballet Nazionala sortu zuen.", "oc": "Nèish Guillermina Bravo, coreografa. En 1948 fondèc eth Ballet Nacionau de Mexic.", "en": "Guillermina Bravo, choreographer, is born. In 1948 she founded the Ballet Nacional de México." },
         "fuentes": [
           { "nombre": "Universidad de São Paulo (Portal Latinoamericano): Guillermina Bravo", "url": "https://sites.usp.br/portalatinoamericano/es/espanol-bravo-guillermina" },
           { "nombre": "Diario La Región: falleció la coreógrafa Guillermina Bravo", "url": "https://diariolaregion.net/2013/11/07/fallecio-la-coreografa-mexicana-guillermina-bravo-los-92-anos" }
@@ -4265,7 +4265,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1715, "pais": "Alemania", "mujer": null, "tema": "salud y medicina", "region": "Europa",
-        "texto": { "es": "Nace Dorothea Erxleben, médica. En 1754 fue la primera mujer de Alemania en doctorarse en medicina, en Halle.", "ca": "Neix Dorothea Erxleben, metgessa. El 1754 va ser la primera dona d'Alemanya que es va doctorar en medicina, a Halle.", "en": "Dorothea Erxleben, physician, is born. In 1754 she became the first woman in Germany to earn a doctorate in medicine, at Halle." },
+        "texto": { "es": "Nace Dorothea Erxleben, médica. En 1754 fue la primera mujer de Alemania en doctorarse en medicina, en Halle.", "ca": "Neix Dorothea Erxleben, metgessa. El 1754 va ser la primera dona d'Alemanya que es va doctorar en medicina, a Halle.", "va": "Naix Dorothea Erxleben, metgessa. El 1754 va ser la primera dona d'Alemanya que es va doctorar en medicina, a Halle.", "gl": "Nace Dorothea Erxleben, médica. En 1754 foi a primeira muller de Alemaña en doutorarse en medicina, en Halle.", "eu": "Dorothea Erxleben medikua jaio da. 1754an Medikuntzan doktoretza lortu zuen Alemaniako lehen emakumea izan zen, Hallen.", "oc": "Nèish Dorothea Erxleben, mètgessa. En 1754 siguec era prumèra hemna d'Alemanha a doctorar-se en medecina, en Halle.", "en": "Dorothea Erxleben, physician, is born. In 1754 she became the first woman in Germany to earn a doctorate in medicine, at Halle." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Erxleben, Dorothea (1715-1762)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/erxleben-dorothea-1715-1762" },
           { "nombre": "Wikipedia: Dorothea Erxleben", "url": "https://en.wikipedia.org/wiki/Dorothea_Erxleben" }
@@ -4277,7 +4277,7 @@
     "11-14": [
       {
         "principal": true, "tipo": "hito", "anio": 1917, "pais": "EE. UU.", "mujer": null, "tema": "justicia y violencia", "region": "América del Norte",
-        "texto": { "es": "Sufragistas presas en el penal de Occoquan son maltratadas por los guardias en la llamada «Noche del terror».", "ca": "Sufragistes empresonades al penal d'Occoquan són maltractades pels guàrdies en l'anomenada «Nit del terror».", "en": "Suffragists imprisoned at the Occoquan workhouse are mistreated by the guards in the so-called \"Night of Terror\"." },
+        "texto": { "es": "Sufragistas presas en el penal de Occoquan son maltratadas por los guardias en la llamada «Noche del terror».", "ca": "Sufragistes empresonades al penal d'Occoquan són maltractades pels guàrdies en l'anomenada «Nit del terror».", "gl": "Sufraxistas presas no penal de Occoquan son maltratadas polos gardas na chamada «Noite do terror».", "eu": "Occoquango espetxean preso dauden sufragistak zaindariek tratu txarrez hartu dituzte, «Izuaren gaua» deitutakoan.", "oc": "Sufragistes empresoades en penau d'Occoquan son mautractades pes guardians ena nomentada «Net deth terror».", "en": "Suffragists imprisoned at the Occoquan workhouse are mistreated by the guards in the so-called \"Night of Terror\"." },
         "fuentes": [
           { "nombre": "Ms. Magazine: Today in feminist history", "url": "https://msmagazine.com/2020/11/14/today-in-feminist-history-a-night-of-terror-in-the-infamous-occoquan-workhouse-november-14-1917/" },
           { "nombre": "National Park Service: Night of Terror", "url": "https://home.nps.gov/articles/000/suffrage60seconds-night-of-terror.htm" }
@@ -4289,7 +4289,7 @@
     "11-15": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1887, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte",
-        "texto": { "es": "Nace Georgia O'Keeffe, pintora. Pionera del modernismo estadounidense.", "ca": "Neix Georgia O'Keeffe, pintora. Pionera del modernisme nord-americà.", "en": "Georgia O'Keeffe, painter, is born. A pioneer of American modernism." },
+        "texto": { "es": "Nace Georgia O'Keeffe, pintora. Pionera del modernismo estadounidense.", "ca": "Neix Georgia O'Keeffe, pintora. Pionera del modernisme nord-americà.", "va": "Naix Georgia O'Keeffe, pintora. Pionera del modernisme nord-americà.", "gl": "Nace Georgia O'Keeffe, pintora. Pioneira do modernismo estadounidense.", "eu": "Georgia O'Keeffe margolaria jaio da. Estatu Batuetako modernismoaren aitzindaria.", "oc": "Nèish Georgia O'Keeffe, pintora. Pionèra deth modernisme estatunidenc.", "en": "Georgia O'Keeffe, painter, is born. A pioneer of American modernism." },
         "fuentes": [
           { "nombre": "Biography.com: Georgia O'Keeffe", "url": "https://www.biography.com/artist/georgia-okeeffe" },
           { "nombre": "Georgia O'Keeffe Museum: Biography", "url": "https://access-ok.okeeffemuseum.org/biography/" }
@@ -4301,7 +4301,7 @@
     "11-16": [
       {
         "principal": true, "tipo": "hito", "anio": 1988, "pais": "Pakistán", "mujer": null, "tema": "política", "region": "Asia",
-        "texto": { "es": "Elecciones en Pakistán: el partido de Benazir Bhutto logra más escaños y ella será primera ministra.", "ca": "Eleccions al Pakistan: el partit de Benazir Bhutto aconsegueix més escons i ella serà primera ministra.", "en": "Elections in Pakistan: Benazir Bhutto's party wins the most seats and she will become prime minister." },
+        "texto": { "es": "Elecciones en Pakistán: el partido de Benazir Bhutto logra más escaños y ella será primera ministra.", "ca": "Eleccions al Pakistan: el partit de Benazir Bhutto aconsegueix més escons i ella serà primera ministra.", "gl": "Eleccións en Paquistán: o partido de Benazir Bhutto logra máis escanos e ela será primeira ministra.", "eu": "Hauteskundeak Pakistanen: Benazir Bhuttoren alderdiak eserleku gehien lortu du, eta hura lehen ministro izango da.", "oc": "Eleccions en Pakistan: eth partit de Benazir Bhutto artenh mès escanhs e era serà prumèra ministra.", "en": "Elections in Pakistan: Benazir Bhutto's party wins the most seats and she will become prime minister." },
         "fuentes": [
           { "nombre": "Immigration and Refugee Board de Canadá (ecoi.net): Pakistán, elecciones de 1988", "url": "https://www.ecoi.net/en/document/190842" },
           { "nombre": "Women's Parliamentary Caucus de Pakistán", "url": "https://wpc.org.pk/?p=795" }
@@ -4313,7 +4313,7 @@
     "11-17": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1866, "pais": "Argentina", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Nace Lola Mora, escultora argentina. Hizo la Fuente de las Nereidas, inaugurada en Buenos Aires en 1903.", "ca": "Neix Lola Mora, escultora argentina. Va fer la Font de les Nereides, inaugurada a Buenos Aires el 1903.", "en": "Lola Mora, Argentine sculptor, is born. She created the Fountain of the Nereids, inaugurated in Buenos Aires in 1903." },
+        "texto": { "es": "Nace Lola Mora, escultora argentina. Hizo la Fuente de las Nereidas, inaugurada en Buenos Aires en 1903.", "ca": "Neix Lola Mora, escultora argentina. Va fer la Font de les Nereides, inaugurada a Buenos Aires el 1903.", "va": "Naix Lola Mora, escultora argentina. Va fer la Font de les Nereides, inaugurada a Buenos Aires el 1903.", "gl": "Nace Lola Mora, escultora arxentina. Fixo a Fonte das Nereidas, inaugurada en Buenos Aires en 1903.", "eu": "Lola Mora eskultore argentinarra jaio da. Nereiden iturria egin zuen; 1903an inauguratu zuten Buenos Airesen.", "oc": "Nèish Lola Mora, escultora argentina. Hec era Hònt des Nerèides, inaugurada en Buenos Aires en 1903.", "en": "Lola Mora, Argentine sculptor, is born. She created the Fountain of the Nereids, inaugurated in Buenos Aires in 1903." },
         "fuentes": [
           { "nombre": "Infobae: La fascinante vida de Lola Mora", "url": "https://www.infobae.com/2015/11/21/1771241-la-fascinante-vida-lola-mora-la-primera-escultura-latinoamericana/" },
           { "nombre": "Wikipedia: Lola Mora", "url": "https://en.wikipedia.org/wiki/Lola_Mora" }
@@ -4323,7 +4323,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1889, "pais": "Argentina", "mujer": null, "tema": "trabajo y economía", "region": "América Latina",
-        "texto": { "es": "Nace Carolina Muzzilli, obrera y periodista. Investigó y denunció las condiciones laborales de mujeres y niños en Argentina.", "ca": "Neix Carolina Muzzilli, obrera i periodista. Va investigar i denunciar les condicions laborals de dones i infants a l'Argentina.", "en": "Carolina Muzzilli, worker and journalist, is born. She investigated and exposed the working conditions of women and children in Argentina." },
+        "texto": { "es": "Nace Carolina Muzzilli, obrera y periodista. Investigó y denunció las condiciones laborales de mujeres y niños en Argentina.", "ca": "Neix Carolina Muzzilli, obrera i periodista. Va investigar i denunciar les condicions laborals de dones i infants a l'Argentina.", "va": "Naix Carolina Muzzilli, obrera i periodista. Va investigar i denunciar les condicions laborals de dones i infants a l'Argentina.", "gl": "Nace Carolina Muzzilli, obreira e xornalista. Investigou e denunciou as condicións laborais de mulleres e nenos en Arxentina.", "eu": "Carolina Muzzilli langile eta kazetaria jaio da. Argentinako emakumeen eta haurren lan-baldintzak ikertu eta salatu zituen.", "oc": "Nèish Carolina Muzzilli, obrèra e jornalista. Investiguèc e denoncièc es condicions laboraus de hemnes e mainatges en Argentina.", "en": "Carolina Muzzilli, worker and journalist, is born. She investigated and exposed the working conditions of women and children in Argentina." },
         "fuentes": [
           { "nombre": "Billiken: Carolina Muzzilli, pionera de los derechos laborales", "url": "https://billiken.lat/interesante/carolina-muzilli-pionera-argentina-en-la-lucha-por-los-derechos-laborales-de-mujeres-y-ninos/" },
           { "nombre": "Wikipedia: Carolina Muzzilli", "url": "https://en.wikipedia.org/wiki/Carolina_Muzzilli" }
@@ -4333,7 +4333,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2017, "pais": "España", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa",
-        "texto": { "es": "Empieza en Madrid el I Congreso de Feminismo Romaní, organizado por la asociación Gitanas Feministas por la Diversidad.", "ca": "Comença a Madrid el I Congrés de Feminisme Romaní, organitzat per l'associació Gitanas Feministas por la Diversidad.", "en": "The 1st Congress of Romani Feminism begins in Madrid, organised by the association Gitanas Feministas por la Diversidad." },
+        "texto": { "es": "Empieza en Madrid el I Congreso de Feminismo Romaní, organizado por la asociación Gitanas Feministas por la Diversidad.", "ca": "Comença a Madrid el I Congrés de Feminisme Romaní, organitzat per l'associació Gitanas Feministas por la Diversidad.", "gl": "Empeza en Madrid o I Congreso de Feminismo Romaní, organizado pola asociación Gitanas Feministas por la Diversidad.", "eu": "Feminismo Erromaniaren I. Kongresua hasi da Madrilen, Gitanas Feministas por la Diversidad elkarteak antolatuta.", "oc": "Comence en Madrid eth I Congrés de Feminisme Romaní, organizat per era associacion Gitanas Feministas por la Diversidad.", "en": "The 1st Congress of Romani Feminism begins in Madrid, organised by the association Gitanas Feministas por la Diversidad." },
         "fuentes": [
           { "nombre": "El Salto: Madrid acoge el primer congreso de feminismo romaní", "url": "https://www.elsaltodiario.com/feminismos/madrid-acoge-el-primer-congreso-de-feminismo-romani-" },
           { "nombre": "Ayuntamiento de Madrid: inauguración del congreso (no abierta)", "url": "https://diario.madrid.es/blog/notas-de-prensa/mayer-en-la-inauguracion-del-primer-congreso-de-feminismo-romani/" }
@@ -4345,7 +4345,7 @@
     "11-18": [
       {
         "principal": true, "tipo": "hito", "anio": 1910, "pais": "Reino Unido", "mujer": null, "tema": "movimientos sociales", "region": "Europa",
-        "texto": { "es": "Unas 300 sufragistas marchan al Parlamento británico y chocan con la policía en el «Viernes Negro».", "ca": "Unes 300 sufragistes marxen cap al Parlament britànic i s'enfronten amb la policia el «Divendres Negre».", "en": "About 300 suffragists march on the British Parliament and clash with the police on \"Black Friday\"." },
+        "texto": { "es": "Unas 300 sufragistas marchan al Parlamento británico y chocan con la policía en el «Viernes Negro».", "ca": "Unes 300 sufragistes marxen cap al Parlament britànic i s'enfronten amb la policia el «Divendres Negre».", "gl": "Unhas 300 sufraxistas marchan ao Parlamento británico e chocan coa policía no «Venres Negro».", "eu": "300 sufragista inguruk Britainiar Parlamentura martxa egin eta poliziarekin liskarra izan dute «Ostiral Beltzean».", "oc": "Ues 300 sufragistes marchen entath Parlament britanic e s'encontren damb era policia en «Diuendres Nere».", "en": "About 300 suffragists march on the British Parliament and clash with the police on \"Black Friday\"." },
         "fuentes": [
           { "nombre": "London Museum: How Black Friday changed the suffragette struggle", "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-black-friday-changed-suffragette-struggle/" },
           { "nombre": "Bodleian Libraries (Universidad de Oxford): 100 years ago today", "url": "https://blogs.bodleian.ox.ac.uk/archivesandmanuscripts/2010/11/18/100-years-ago-today-300-suffragettes-clash-with-police-over-conciliation-bill/" }
@@ -4357,7 +4357,7 @@
     "11-19": [
       {
         "principal": true, "tipo": "derecho", "anio": 1933, "pais": "España", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa",
-        "texto": { "es": "Las mujeres españolas votan por primera vez en unas elecciones generales.", "ca": "Les dones espanyoles voten per primera vegada en unes eleccions generals.", "en": "Spanish women vote for the first time in a general election." },
+        "texto": { "es": "Las mujeres españolas votan por primera vez en unas elecciones generales.", "ca": "Les dones espanyoles voten per primera vegada en unes eleccions generals.", "gl": "As mulleres españolas votan por primeira vez nunhas eleccións xerais.", "eu": "Espainiako emakumeek lehen aldiz bozkatu dute hauteskunde orokorretan.", "oc": "Es hemnes espanhòles vòten per prumèr viatge en eleccions generaus.", "en": "Spanish women vote for the first time in a general election." },
         "fuentes": [
           { "nombre": "Wikipedia: 1933 Spanish general election", "url": "https://en.wikipedia.org/wiki/1933_Spanish_general_election" },
           { "nombre": "Euro Weekly News", "url": "https://euroweeklynews.com/2018/11/19/female-suffrage-spain-marks-85-years-since-women-first-voted-in-elections-today/" }
@@ -4367,7 +4367,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1957, "pais": "Israel", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Ofra Haza, cantante israelí. Sus canciones yemeníes y su éxito de 1988 la hicieron conocida en todo el mundo.", "ca": "Neix Ofra Haza, cantant israeliana. Les seves cançons iemenites i el seu èxit del 1988 la van fer coneguda arreu del món.", "en": "Ofra Haza, Israeli singer, is born. Her Yemenite songs and her 1988 hit made her known around the world." },
+        "texto": { "es": "Nace Ofra Haza, cantante israelí. Sus canciones yemeníes y su éxito de 1988 la hicieron conocida en todo el mundo.", "ca": "Neix Ofra Haza, cantant israeliana. Les seves cançons iemenites i el seu èxit del 1988 la van fer coneguda arreu del món.", "va": "Naix Ofra Haza, cantant israeliana. Les seues cançons iemenites i el seu èxit del 1988 la van fer coneguda arreu del món.", "gl": "Nace Ofra Haza, cantante israelí. As súas cancións iemenitas e o seu éxito de 1988 fixérona coñecida en todo o mundo.", "eu": "Ofra Haza abeslari israeldarra jaio da. Yemengo abestiek eta 1988ko arrakastak mundu osoan ezagun egin zuten.", "oc": "Nèish Ofra Haza, cantaira israeliana. Es sues cançons iemenites e eth sòn succès de 1988 la heren coneishuda en tot eth mon.", "en": "Ofra Haza, Israeli singer, is born. Her Yemenite songs and her 1988 hit made her known around the world." },
         "fuentes": [
           { "nombre": "Jewish Virtual Library: Ofra Haza", "url": "https://www.jewishvirtuallibrary.org/ofra-haza" },
           { "nombre": "Encyclopedia.com: Haza, Ofra (1957-2001)", "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/haza-ofra-1957-2001" }
@@ -4377,7 +4377,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2026, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Henar Álvarez anuncia el final de «Al cielo con ella», su programa de humor en RTVE centrado en las mujeres.", "ca": "Henar Álvarez anuncia el final d'«Al cielo con ella», el seu programa d'humor a RTVE centrat en les dones.", "en": "Henar Álvarez announces the end of “Al cielo con ella”, her comedy show on RTVE focused on women." },
+        "texto": { "es": "Henar Álvarez anuncia el final de «Al cielo con ella», su programa de humor en RTVE centrado en las mujeres.", "ca": "Henar Álvarez anuncia el final d'«Al cielo con ella», el seu programa d'humor a RTVE centrat en les dones.", "gl": "Henar Álvarez anuncia o final de «Al cielo con ella», o seu programa de humor en RTVE centrado nas mulleres.", "eu": "Henar Álvarezek «Al cielo con ella» saioaren amaiera iragarri du: RTVEko umore-saioa zen, emakumeak ardatz zituena.", "oc": "Henar Álvarez anóncie eth finau de «Al cielo con ella», eth sòn programa d'umor en RTVE centrat enes hemnes.", "en": "Henar Álvarez announces the end of “Al cielo con ella”, her comedy show on RTVE focused on women." },
         "fuentes": [
           { "nombre": "elDiario.es / Vertele: Henar Álvarez anuncia el final", "url": "https://www.eldiario.es/vertele/noticias/henar-alvarez-anuncia-cancelacion-sorpresa-al-cielo-con-ella-rtve-no-ver-elecciones-derecha_1_13679064.html" },
           { "nombre": "FormulaTV: RTVE cancela «Al cielo con ella»", "url": "https://www.formulatv.com/noticias/rtve-cancela-cielo-ella-henar-alvarez-138807/" }
@@ -4389,7 +4389,7 @@
     "11-20": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1910, "pais": "EE. UU.", "mujer": null, "tema": "justicia y derechos civiles", "region": "América del Norte",
-        "texto": { "es": "Nace Pauli Murray, jurista. Su trabajo legal influyó en los derechos civiles y en la igualdad de género.", "ca": "Neix Pauli Murray, jurista. La seva feina legal va influir en els drets civils i en la igualtat de gènere.", "en": "Pauli Murray, jurist, is born. Her legal work influenced civil rights and gender equality." },
+        "texto": { "es": "Nace Pauli Murray, jurista. Su trabajo legal influyó en los derechos civiles y en la igualdad de género.", "ca": "Neix Pauli Murray, jurista. La seva feina legal va influir en els drets civils i en la igualtat de gènere.", "va": "Naix Pauli Murray, jurista. La seua faena legal va influir en els drets civils i en la igualtat de gènere.", "gl": "Nace Pauli Murray, xurista. O seu traballo legal influíu nos dereitos civís e na igualdade de xénero.", "eu": "Pauli Murray jurista jaio da. Haren lan juridikoak eragina izan zuen eskubide zibiletan eta genero-berdintasunean.", "oc": "Nèish Pauli Murray, jurista. Eth sòn trabalh legau influic enes drets civius e ena egalitat de genre.", "en": "Pauli Murray, jurist, is born. Her legal work influenced civil rights and gender equality." },
         "fuentes": [
           { "nombre": "National Women's History Museum: Pauli Murray", "url": "https://www.womenshistory.org/node/1375" },
           { "nombre": "Maryland State Archives: Pauli Murray", "url": "https://www.msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/013500/013577/html/13577bio.html" }
@@ -4401,7 +4401,7 @@
     "11-21": [
       {
         "principal": true, "tipo": "derecho", "anio": 1918, "pais": "Reino Unido", "mujer": null, "tema": "política", "region": "Europa",
-        "texto": { "es": "Una ley permite que las mujeres sean elegidas diputadas en la Cámara de los Comunes del Reino Unido.", "ca": "Una llei permet que les dones siguin elegides diputades a la Cambra dels Comuns del Regne Unit.", "en": "A law allows women to be elected as Members of Parliament in the House of Commons of the United Kingdom." },
+        "texto": { "es": "Una ley permite que las mujeres sean elegidas diputadas en la Cámara de los Comunes del Reino Unido.", "ca": "Una llei permet que les dones siguin elegides diputades a la Cambra dels Comuns del Regne Unit.", "va": "Una llei permet que les dones siguen elegides diputades a la Cambra dels Comuns del Regne Unit.", "gl": "Unha lei permite que as mulleres sexan elixidas deputadas na Cámara dos Comúns do Reino Unido.", "eu": "Lege batek aukera eman du emakumeak Erresuma Batuko Komunen Ganberako diputatu hautatzeko.", "oc": "Ua lei permet qu'es hemnes siguen elegides deputades ena Crampa des Comuns deth Reiaume Unit.", "en": "A law allows women to be elected as Members of Parliament in the House of Commons of the United Kingdom." },
         "fuentes": [
           { "nombre": "legislation.gov.uk: Parliament (Qualification of Women) Act 1918", "url": "https://www.legislation.gov.uk/ukpga/Geo5/8-9/47/data.xht" },
           { "nombre": "Wikipedia: Parliament (Qualification of Women) Act 1918", "url": "https://en.wikipedia.org/wiki/Parliament_(Qualification_of_Women)_Act_1918" }
@@ -4413,7 +4413,7 @@
     "11-22": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1819, "pais": "Reino Unido", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Mary Ann Evans, escritora que publicó sus novelas con el seudónimo George Eliot.", "ca": "Neix Mary Ann Evans, escriptora que va publicar les seves novel·les amb el pseudònim George Eliot.", "en": "Mary Ann Evans, writer who published her novels under the pseudonym George Eliot, is born." },
+        "texto": { "es": "Nace Mary Ann Evans, escritora que publicó sus novelas con el seudónimo George Eliot.", "ca": "Neix Mary Ann Evans, escriptora que va publicar les seves novel·les amb el pseudònim George Eliot.", "va": "Naix Mary Ann Evans, escriptora que va publicar les seues novel·les amb el pseudònim George Eliot.", "gl": "Nace Mary Ann Evans, escritora que publicou as súas novelas co pseudónimo George Eliot.", "eu": "Mary Ann Evans idazlea jaio da; George Eliot ezizenez argitaratu zituen bere eleberriak.", "oc": "Nèish Mary Ann Evans, escrivana que publiquèc es sues noveles damb eth pseudonim George Eliot.", "en": "Mary Ann Evans, writer who published her novels under the pseudonym George Eliot, is born." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Evans, Mary Anne", "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/evans-mary-anne-1819-1880" },
           { "nombre": "Poets.org: George Eliot", "url": "https://poets.org/poet/george-eliot" }
@@ -4425,7 +4425,7 @@
     "11-23": [
       {
         "principal": true, "tipo": "muerte", "anio": 2023, "pais": "India", "mujer": null, "tema": "justicia y violencia", "region": "Asia",
-        "texto": { "es": "Muere Fathima Beevi, jueza. Fue la primera mujer magistrada del Tribunal Supremo de la India.", "ca": "Mor Fathima Beevi, jutgessa. Va ser la primera dona magistrada del Tribunal Suprem de l'Índia.", "en": "Fathima Beevi, judge, dies. She was the first woman justice of the Supreme Court of India." },
+        "texto": { "es": "Muere Fathima Beevi, jueza. Fue la primera mujer magistrada del Tribunal Supremo de la India.", "ca": "Mor Fathima Beevi, jutgessa. Va ser la primera dona magistrada del Tribunal Suprem de l'Índia.", "gl": "Morre Fathima Beevi, xuíza. Foi a primeira muller maxistrada do Tribunal Supremo da India.", "eu": "Fathima Beevi epailea hil da. Indiako Auzitegi Goreneko lehen emakume magistratua izan zen.", "oc": "Morís Fathima Beevi, jutgessa. Siguec era prumèra hemna magistrada deth Tribunau Suprèm dera India.", "en": "Fathima Beevi, judge, dies. She was the first woman justice of the Supreme Court of India." },
         "fuentes": [
           { "nombre": "Wikipedia: Fathima Beevi", "url": "https://en.wikipedia.org/wiki/Fathima_Beevi" },
           { "nombre": "South First: Obituary, Justice (retd) Fathima Beevi", "url": "https://thesouthfirst.com/news/obituary-justice-retd-fathima-beevi-the-woman-who-opened-the-door-to-the-supreme-court" }
@@ -4435,7 +4435,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 1896, "pais": "Japón", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Muere Ichiyō Higuchi, escritora, a los 24 años. Está considerada pionera de la narrativa japonesa moderna.", "ca": "Mor Ichiyō Higuchi, escriptora, als 24 anys. Està considerada pionera de la narrativa japonesa moderna.", "en": "Ichiyō Higuchi, writer, dies at the age of 24. She is considered a pioneer of modern Japanese fiction." },
+        "texto": { "es": "Muere Ichiyō Higuchi, escritora, a los 24 años. Está considerada pionera de la narrativa japonesa moderna.", "ca": "Mor Ichiyō Higuchi, escriptora, als 24 anys. Està considerada pionera de la narrativa japonesa moderna.", "gl": "Morre Ichiyō Higuchi, escritora, aos 24 anos. Está considerada pioneira da narrativa xaponesa moderna.", "eu": "Ichiyō Higuchi idazlea hil da, 24 urte zituela. Japoniako narratiba modernoaren aitzindaritzat jotzen dute.", "oc": "Morís Ichiyō Higuchi, escrivana, as 24 ans. Ei considerada pionèra dera narrativa japonesa modèrna.", "en": "Ichiyō Higuchi, writer, dies at the age of 24. She is considered a pioneer of modern Japanese fiction." },
         "fuentes": [
           { "nombre": "Nippon.com: Higuchi Ichiyō, pionera de la literatura japonesa moderna", "url": "https://www.nippon.com/en/japan-topics/b07226/higuchi-ichiyo-a-pioneer-of-modern-japanese-literature.html" },
           { "nombre": "Wikipedia: Ichiyō Higuchi", "url": "https://en.wikipedia.org/wiki/Ichiy%C5%8D_Higuchi" }
@@ -4447,7 +4447,7 @@
     "11-24": [
       {
         "principal": true, "tipo": "hito", "anio": 1810, "pais": "Reino Unido", "mujer": null, "tema": "justicia y colonialismo", "region": "África",
-        "texto": { "es": "Llega a los tribunales de Londres el caso de Sarah Baartman, mujer khoikhoi exhibida como atracción. Un caso de gran simbolismo en la historia del racismo colonial.", "ca": "Arriba als tribunals de Londres el cas de Sarah Baartman, dona khoikhoi exhibida com a atracció. Un cas de gran simbolisme en la història del racisme colonial.", "en": "The case of Sarah Baartman, a Khoikhoi woman exhibited as an attraction, reaches the courts of London. A case of great symbolism in the history of colonial racism." },
+        "texto": { "es": "Llega a los tribunales de Londres el caso de Sarah Baartman, mujer khoikhoi exhibida como atracción. Un caso de gran simbolismo en la historia del racismo colonial.", "ca": "Arriba als tribunals de Londres el cas de Sarah Baartman, dona khoikhoi exhibida com a atracció. Un cas de gran simbolisme en la història del racisme colonial.", "gl": "Chega aos tribunais de Londres o caso de Sarah Baartman, muller khoikhoi exhibida como atracción. Un caso de gran simbolismo na historia do racismo colonial.", "eu": "Sarah Baartmanen kasua Londresko auzitegietara iritsi da: ikuskizun gisa erakutsitako khoikhoi emakumea zen. Sinbolismo handiko kasua arrazakeria kolonialaren historian.", "oc": "Arribe as tribunaus de Londres eth cas de Sarah Baartman, hemna khoikhoi exibida coma atraccion. Un cas de gran simbolisme ena istòria deth racisme coloniau.", "en": "The case of Sarah Baartman, a Khoikhoi woman exhibited as an attraction, reaches the courts of London. A case of great symbolism in the history of colonial racism." },
         "descripcion": { "es": "Sarah Baartman, mujer khoikhoi de Sudáfrica, fue exhibida como atracción en Londres. En noviembre de 1810, activistas contra la esclavitud llevaron el caso a un tribunal. Ella dijo estar allí por voluntad propia y el caso se cerró, aunque hoy se duda de que pudiera hablar con libertad. Sus restos volvieron a Sudáfrica y fueron enterrados el 9 de agosto de 2002.", "ca": "Sarah Baartman, dona khoikhoi de Sud-àfrica, va ser exhibida com a atracció a Londres. El novembre del 1810, activistes contra l'esclavitud van portar el cas a un tribunal. Ella va dir que hi era per voluntat pròpia i el cas es va tancar, tot i que avui es dubta que pogués parlar amb llibertat. Les seves restes van tornar a Sud-àfrica i van ser enterrades el 9 d'agost del 2002.", "en": "Sarah Baartman, a Khoikhoi woman from South Africa, was exhibited as an attraction in London. In November 1810, anti-slavery activists took the case to court. She said she was there of her own free will and the case was closed, although today it is doubted that she could speak freely. Her remains were returned to South Africa and buried on 9 August 2002." },
         "fuentes": [
           { "nombre": "Royal Collection Trust: Sarah Baartman (1789-1815)", "url": "https://col.rct.uk/collection/661166/sarah-baartman-1789-1815" },
@@ -4462,7 +4462,7 @@
     "11-25": [
       {
         "principal": true, "tipo": "hito", "anio": 1960, "pais": "República Dominicana", "mujer": null, "tema": "justicia y violencia", "region": "América Latina",
-        "texto": { "es": "Mueren asesinadas las hermanas Mirabal, activistas dominicanas (1960). La ONU fija este día contra la violencia hacia las mujeres.", "ca": "Moren assassinades les germanes Mirabal, activistes dominicanes (1960). L'ONU fixa aquest dia contra la violència envers les dones.", "en": "The Mirabal sisters, Dominican activists, are murdered (1960). The UN designates this day against violence towards women." },
+        "texto": { "es": "Mueren asesinadas las hermanas Mirabal, activistas dominicanas (1960). La ONU fija este día contra la violencia hacia las mujeres.", "ca": "Moren assassinades les germanes Mirabal, activistes dominicanes (1960). L'ONU fixa aquest dia contra la violència envers les dones.", "va": "Moren assassinades les germanes Mirabal, activistes dominicanes (1960). L'ONU fixa este dia contra la violència envers les dones.", "gl": "Morren asasinadas as irmás Mirabal, activistas dominicanas (1960). A ONU fixa este día contra a violencia cara ás mulleres.", "eu": "Mirabal ahizpak, ekintzaile dominikarrak, erail dituzte (1960). NBEk egun hau emakumeen aurkako indarkeriaren kontra finkatu du.", "oc": "Morissen assassinades es sòrs Mirabal, activistes dominicanes (1960). Era ONU fixe aguest dia contra era violéncia entàs hemnes.", "en": "The Mirabal sisters, Dominican activists, are murdered (1960). The UN designates this day against violence towards women." },
         "fuentes": [
           { "nombre": "ONU Mujeres (DAW): Día Internacional de la Eliminación de la Violencia contra la Mujer", "url": "https://www.un.org/womenwatch/daw/vaw/v-inter-day.htm" },
           { "nombre": "UNESCO: Día Internacional de la Eliminación de la Violencia contra la Mujer", "url": "https://www.unesco.org/en/days/elimination-violence-against-women" }
@@ -4474,7 +4474,7 @@
     "11-26": [
       {
         "principal": true, "tipo": "muerte", "anio": 1883, "pais": "EE. UU.", "mujer": null, "tema": "movimientos sociales", "region": "América del Norte",
-        "texto": { "es": "Muere Sojourner Truth, abolicionista y defensora de los derechos de las mujeres.", "ca": "Mor Sojourner Truth, abolicionista i defensora dels drets de les dones.", "en": "Sojourner Truth, abolitionist and advocate for women's rights, dies." },
+        "texto": { "es": "Muere Sojourner Truth, abolicionista y defensora de los derechos de las mujeres.", "ca": "Mor Sojourner Truth, abolicionista i defensora dels drets de les dones.", "gl": "Morre Sojourner Truth, abolicionista e defensora dos dereitos das mulleres.", "eu": "Sojourner Truth hil da, abolizionista eta emakumeen eskubideen defendatzailea.", "oc": "Morís Sojourner Truth, abolicionista e defensora des drets des hemnes.", "en": "Sojourner Truth, abolitionist and advocate for women's rights, dies." },
         "fuentes": [
           { "nombre": "National Park Service: Sojourner Truth", "url": "https://home.nps.gov/people/sojourner-truth.htm" },
           { "nombre": "Encyclopedia.com: Sojourner Truth", "url": "https://www.encyclopedia.com/people/social-sciences-and-law/social-reformers/sojourner-truth" }
@@ -4486,7 +4486,7 @@
     "11-27": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1911, "pais": "Filipinas", "mujer": null, "tema": "salud y medicina", "region": "Asia",
-        "texto": { "es": "Nace Fe del Mundo, pediatra filipina. Fundó el primer hospital pediátrico de Filipinas, en 1957.", "ca": "Neix Fe del Mundo, pediatra filipina. Va fundar el primer hospital pediàtric de les Filipines, el 1957.", "en": "Fe del Mundo, Filipina paediatrician, is born. She founded the first paediatric hospital in the Philippines, in 1957." },
+        "texto": { "es": "Nace Fe del Mundo, pediatra filipina. Fundó el primer hospital pediátrico de Filipinas, en 1957.", "ca": "Neix Fe del Mundo, pediatra filipina. Va fundar el primer hospital pediàtric de les Filipines, el 1957.", "va": "Naix Fe del Mundo, pediatra filipina. Va fundar el primer hospital pediàtric de les Filipines, el 1957.", "gl": "Nace Fe del Mundo, pediatra filipina. Fundou o primeiro hospital pediátrico de Filipinas, en 1957.", "eu": "Fe del Mundo pediatra filipinarra jaio da. Filipinetako lehen pediatria-ospitalea sortu zuen, 1957an.", "oc": "Nèish Fe del Mundo, pediatra filipina. Fondèc eth prumèr espitau pediatric de Filipines, en 1957.", "en": "Fe del Mundo, Filipina paediatrician, is born. She founded the first paediatric hospital in the Philippines, in 1957." },
         "fuentes": [
           { "nombre": "Wikipedia: Fe del Mundo", "url": "https://en.wikipedia.org/wiki/Fe_del_Mundo" },
           { "nombre": "Google Doodles: Fe del Mundo's 107th birthday", "url": "https://doodles.google/doodle/fe-del-mundos-107th-birthday/" }
@@ -4496,7 +4496,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1970, "pais": "Corea del Sur", "mujer": null, "tema": "arte y literatura", "region": "Asia", "viva": true,
-        "texto": { "es": "Nace Han Kang, escritora surcoreana. En 2024 recibió el Nobel de Literatura.", "ca": "Neix Han Kang, escriptora sud-coreana. El 2024 va rebre el Nobel de Literatura.", "en": "Han Kang is born, a South Korean writer. In 2024 she received the Nobel Prize in Literature." },
+        "texto": { "es": "Nace Han Kang, escritora surcoreana. En 2024 recibió el Nobel de Literatura.", "ca": "Neix Han Kang, escriptora sud-coreana. El 2024 va rebre el Nobel de Literatura.", "va": "Naix Han Kang, escriptora sud-coreana. El 2024 va rebre el Nobel de Literatura.", "gl": "Nace Han Kang, escritora surcoreana. En 2024 recibiu o Nobel de Literatura.", "eu": "Han Kang idazle hegokorearra jaio da. 2024an Literaturako Nobel saria jaso zuen.", "oc": "Nèish Han Kang, escrivana sudcoreana. En 2024 recebec eth Nobel de Literatura.", "en": "Han Kang is born, a South Korean writer. In 2024 she received the Nobel Prize in Literature." },
         "fuentes": [
           { "nombre": "Lex (Den Store Danske): Han Kang", "url": "https://lex.dk/Han_Kang" },
           { "nombre": "Encyclopaedia Universalis: Han Kang", "url": "https://www.universalis.fr/encyclopedie/han-kang-1970/" }
@@ -4508,7 +4508,7 @@
     "11-28": [
       {
         "principal": true, "tipo": "derecho", "anio": 1893, "pais": "Nueva Zelanda", "mujer": null, "tema": "voto y derechos políticos", "region": "Oceanía",
-        "texto": { "es": "Las mujeres de Nueva Zelanda votan por primera vez en unas elecciones generales.", "ca": "Les dones de Nova Zelanda voten per primera vegada en unes eleccions generals.", "en": "New Zealand women vote for the first time in a general election." },
+        "texto": { "es": "Las mujeres de Nueva Zelanda votan por primera vez en unas elecciones generales.", "ca": "Les dones de Nova Zelanda voten per primera vegada en unes eleccions generals.", "gl": "As mulleres de Nova Zelandia votan por primeira vez nunhas eleccións xerais.", "eu": "Zeelanda Berriko emakumeek lehen aldiz bozkatu dute hauteskunde orokorretan.", "oc": "Es hemnes de Naua Zelanda vòten per prumèr viatge en eleccions generaus.", "en": "New Zealand women vote for the first time in a general election." },
         "fuentes": [
           { "nombre": "Universidad de Auckland: Women in NZ, country firsts", "url": "https://auckland.ac.nz/en/news/2018/11/28/women-in-nz-country-firsts.html" },
           { "nombre": "DigitalNZ: story", "url": "https://digitalnz.org/stories/619d9b57f7cc42002b0b5c1f" }
@@ -4518,7 +4518,7 @@
       },
       {
         "principal": false, "tipo": "derecho", "anio": 1918, "pais": "Polonia", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa",
-        "texto": { "es": "Polonia firma el decreto electoral que reconoce a las mujeres el derecho a votar y a presentarse a las elecciones.", "ca": "Polònia signa el decret electoral que reconeix a les dones el dret a votar i a presentar-se a les eleccions.", "en": "Poland signs the electoral decree that grants women the right to vote and to stand for election." },
+        "texto": { "es": "Polonia firma el decreto electoral que reconoce a las mujeres el derecho a votar y a presentarse a las elecciones.", "ca": "Polònia signa el decret electoral que reconeix a les dones el dret a votar i a presentar-se a les eleccions.", "gl": "Polonia asina o decreto electoral que recoñece ás mulleres o dereito a votar e a presentarse ás eleccións.", "eu": "Poloniak hauteskunde-dekretua sinatu du: emakumeei botoa emateko eta hauteskundeetara aurkezteko eskubidea aitortzen die.", "oc": "Polonha signe eth decrèt electorau qu'arreconeish as hemnes eth dret a votar e a presentar-se as eleccions.", "en": "Poland signs the electoral decree that grants women the right to vote and to stand for election." },
         "fuentes": [
           { "nombre": "Polish Freedom: Decree on the electoral system", "url": "https://polishfreedom.pl/en/decree-on-the-electoral-system-for-the-constitutional-sejm-excerpt/" },
           { "nombre": "Instytut Pileckiego: Doubly free", "url": "https://instytutpileckiego.pl/en/instytut/kalendarz/podwojnie-wolne-prawa-polityczne-kobiet-1918-wystawa-online" }
@@ -4530,7 +4530,7 @@
     "11-29": [
       {
         "principal": true, "tipo": "derecho", "anio": 2019, "pais": "Sudán", "mujer": null, "tema": "derechos y libertades", "region": "África",
-        "texto": { "es": "Sudán anuncia la derogación de la ley de orden público que controlaba cómo se vestían y se movían las mujeres.", "ca": "El Sudan anuncia la derogació de la llei d'ordre públic que controlava com es vestien i es movien les dones.", "en": "Sudan announces the repeal of the public order law that controlled how women dressed and moved about." },
+        "texto": { "es": "Sudán anuncia la derogación de la ley de orden público que controlaba cómo se vestían y se movían las mujeres.", "ca": "El Sudan anuncia la derogació de la llei d'ordre públic que controlava com es vestien i es movien les dones.", "gl": "Sudán anuncia a derrogación da lei de orde pública que controlaba como se vestían e se movían as mulleres.", "eu": "Sudanek ordena publikoko legea indargabetzea iragarri du; lege horrek emakumeak nola janzten eta mugitzen ziren kontrolatzen zuen.", "oc": "Sudan anóncie era derogacion dera lei d'orde public que controtlaue com se vestien e se movien es hemnes.", "en": "Sudan announces the repeal of the public order law that controlled how women dressed and moved about." },
         "fuentes": [
           { "nombre": "Africanews", "url": "https://www.africanews.com/2019/11/29/sudan-disbands-ex-ruling-party-abolishes-public-order-act/" },
           { "nombre": "The Irish Times", "url": "https://www.irishtimes.com/news/world/africa/sudan-repeals-public-order-law-restricting-women-s-behaviour-1.4099134" },
@@ -4542,7 +4542,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1832, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte",
-        "texto": { "es": "Nace Louisa May Alcott, escritora. Es la autora de «Mujercitas».", "ca": "Neix Louisa May Alcott, escriptora. És l'autora de «Donetes».", "en": "Louisa May Alcott, writer, is born. She is the author of \"Little Women\"." },
+        "texto": { "es": "Nace Louisa May Alcott, escritora. Es la autora de «Mujercitas».", "ca": "Neix Louisa May Alcott, escriptora. És l'autora de «Donetes».", "va": "Naix Louisa May Alcott, escriptora. És l'autora de «Donetes».", "gl": "Nace Louisa May Alcott, escritora. É a autora de «Mulleriñas».", "eu": "Louisa May Alcott idazlea jaio da. «Emakume txikiak» lanaren egilea da.", "oc": "Nèish Louisa May Alcott, escrivana. Ei era autora de «Hemnetes».", "en": "Louisa May Alcott, writer, is born. She is the author of \"Little Women\"." },
         "fuentes": [
           { "nombre": "National Women's History Museum: Louisa May Alcott", "url": "https://www.womenshistory.org/education-resources/biographies/louisa-may-alcott" },
           { "nombre": "American Battlefield Trust: Louisa May Alcott", "url": "https://www.battlefields.org/learn/biographies/louisa-may-alcott" }
@@ -4554,7 +4554,7 @@
     "11-30": [
       {
         "principal": true, "tipo": "derecho", "anio": 1918, "pais": "Alemania", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa",
-        "texto": { "es": "La ley electoral alemana reconoce a las mujeres el derecho a votar y a ser elegidas.", "ca": "La llei electoral alemanya reconeix a les dones el dret a votar i a ser elegides.", "en": "The German electoral law grants women the right to vote and to be elected." },
+        "texto": { "es": "La ley electoral alemana reconoce a las mujeres el derecho a votar y a ser elegidas.", "ca": "La llei electoral alemanya reconeix a les dones el dret a votar i a ser elegides.", "gl": "A lei electoral alemá recoñece ás mulleres o dereito a votar e a ser elixidas.", "eu": "Alemaniako hauteskunde-legeak botoa emateko eta hautatuak izateko eskubidea aitortzen die emakumeei.", "oc": "Era lei electorau alemanda arreconeish as hemnes eth dret a votar e a èster elegides.", "en": "The German electoral law grants women the right to vote and to be elected." },
         "fuentes": [
           { "nombre": "Deutscher Bundestag: Frauenwahlrecht 1918", "url": "https://www.bundestag.de/dokumente/textarchiv/1918-11-30-frauenwahlrecht-580156" },
           { "nombre": "Library of Congress: 100 years of women's suffrage in Germany", "url": "https://blogs.loc.gov/law/2018/11/100-years-of-womens-suffrage-in-germany/" }
@@ -4564,7 +4564,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 1980, "pais": "Noruega", "mujer": null, "tema": "religión y sociedad", "region": "Europa",
-        "texto": { "es": "Muere Ingrid Bjerkås, teóloga. En 1961 fue la primera mujer ordenada sacerdote en la Iglesia de Noruega.", "ca": "Mor Ingrid Bjerkås, teòloga. El 1961 va ser la primera dona ordenada sacerdot a l'Església de Noruega.", "en": "Ingrid Bjerkås, theologian, dies. In 1961 she was the first woman ordained as a priest in the Church of Norway." },
+        "texto": { "es": "Muere Ingrid Bjerkås, teóloga. En 1961 fue la primera mujer ordenada sacerdote en la Iglesia de Noruega.", "ca": "Mor Ingrid Bjerkås, teòloga. El 1961 va ser la primera dona ordenada sacerdot a l'Església de Noruega.", "gl": "Morre Ingrid Bjerkås, teóloga. En 1961 foi a primeira muller ordenada sacerdote na Igrexa de Noruega.", "eu": "Ingrid Bjerkås teologoa hil da. 1961ean Norvegiako Elizan apaiz ordenatu zuten lehen emakumea izan zen.", "oc": "Morís Ingrid Bjerkås, teològa. En 1961 siguec era prumèra hemna ordenada prèire ena Glèisa de Noruega.", "en": "Ingrid Bjerkås, theologian, dies. In 1961 she was the first woman ordained as a priest in the Church of Norway." },
         "fuentes": [
           { "nombre": "Wikipedia: Ingrid Bjerkås", "url": "https://en.wikipedia.org/wiki/Ingrid_Bjerk%C3%A5s" },
           { "nombre": "Store norske leksikon: Ingrid Bjerkås", "url": "https://snl.no/Ingrid_Bjerk%C3%A5s" }
