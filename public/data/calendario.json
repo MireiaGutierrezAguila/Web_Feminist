@@ -1314,7 +1314,7 @@
     "04-01": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1940, "pais": "Kenia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Nace Wangari Maathai, ecologista keniana que fundó el Movimiento Cinturón Verde y recibió el Nobel de la Paz en 2004.", "ca": "Neix Wangari Maathai, ecologista kenyana que va fundar el Moviment del Cinturó Verd i va rebre el Nobel de la Pau el 2004.", "en": "Wangari Maathai is born, a Kenyan environmentalist who founded the Green Belt Movement and received the Nobel Peace Prize in 2004." },
+        "texto": { "es": "Nace Wangari Maathai, ecologista keniana que fundó el Movimiento Cinturón Verde y recibió el Nobel de la Paz en 2004.", "ca": "Neix Wangari Maathai, ecologista kenyana que va fundar el Moviment del Cinturó Verd i va rebre el Nobel de la Pau el 2004.", "va": "Naix Wangari Maathai, ecologista kenyana que va fundar el Moviment del Cinturó Verd i va rebre el Nobel de la Pau el 2004.", "gl": "Nace Wangari Maathai, ecoloxista kenyana que fundou o Movemento Cinto Verde e recibiu o Nobel da Paz en 2004.", "eu": "Wangari Maathai ekologista kenyarra jaio da; Gerriko Berdea mugimendua sortu zuen eta 2004an Bakearen Nobel saria jaso zuen.", "oc": "Nèish Wangari Maathai, ecologista keniana que fondèc eth Movement Cintura Verda e recebec eth Nobel dera Patz en 2004.", "en": "Wangari Maathai is born, a Kenyan environmentalist who founded the Green Belt Movement and received the Nobel Peace Prize in 2004." },
         "fuentes": [
           { "nombre": "South African History Online: Wangari Maathai", "url": "https://sahistory.org.za/people/wangari-maathai" },
           { "nombre": "Fundación Wangari Maathai: su historia", "url": "https://wangarimaathai.org/wangaris-story" }
@@ -1324,7 +1324,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1776, "pais": "Francia", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Sophie Germain, matemática francesa que ganó en 1816 el gran premio de la Academia de Ciencias de París.", "ca": "Neix Sophie Germain, matemàtica francesa que va guanyar el 1816 el gran premi de l'Acadèmia de Ciències de París.", "en": "Sophie Germain is born, a French mathematician who won the grand prize of the Paris Academy of Sciences in 1816." },
+        "texto": { "es": "Nace Sophie Germain, matemática francesa que ganó en 1816 el gran premio de la Academia de Ciencias de París.", "ca": "Neix Sophie Germain, matemàtica francesa que va guanyar el 1816 el gran premi de l'Acadèmia de Ciències de París.", "va": "Naix Sophie Germain, matemàtica francesa que va guanyar el 1816 el gran premi de l'Acadèmia de Ciències de París.", "gl": "Nace Sophie Germain, matemática francesa que gañou en 1816 o gran premio da Academia de Ciencias de París.", "eu": "Sophie Germain matematikari frantsesa jaio da; 1816an Parisko Zientzia Akademiaren sari nagusia irabazi zuen.", "oc": "Nèish Sophie Germain, matematica francesa que ganhèc en 1816 eth gran prèmi dera Acadèmia de Sciéncies de París.", "en": "Sophie Germain is born, a French mathematician who won the grand prize of the Paris Academy of Sciences in 1816." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Sophie Germain", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Germain/" },
           { "nombre": "Encyclopedia.com: Sophie Germain", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/germain-sophie-1776-1831" }
@@ -1336,7 +1336,7 @@
     "04-02": [
       {
         "principal": true, "tipo": "muerte", "anio": 1930, "pais": "Etiopía", "mujer": null, "tema": "poder político", "region": "África",
-        "texto": { "es": "Muere Zewditu, emperatriz de Etiopía, que reinó de 1916 a 1930.", "ca": "Mor Zewditu, emperadriu d'Etiòpia, que va regnar del 1916 al 1930.", "en": "Zewditu dies, Empress of Ethiopia, who reigned from 1916 to 1930." },
+        "texto": { "es": "Muere Zewditu, emperatriz de Etiopía, que reinó de 1916 a 1930.", "ca": "Mor Zewditu, emperadriu d'Etiòpia, que va regnar del 1916 al 1930.", "gl": "Morre Zewditu, emperatriz de Etiopía, que reinou de 1916 a 1930.", "eu": "Zewditu Etiopiako enperatriza hil da; 1916tik 1930era erreinatu zuen.", "oc": "Morís Zewditu, emperairitz d'Etiopia, que regnèc de 1916 a 1930.", "en": "Zewditu dies, Empress of Ethiopia, who reigned from 1916 to 1930." },
         "fuentes": [
           { "nombre": "HistoryAtlas: Zewditu", "url": "https://www.historyatlas.com/people/zewditu/" },
           { "nombre": "Wikipedia: Zewditu", "url": "https://en.wikipedia.org/wiki/Zewditu" }
@@ -1348,7 +1348,7 @@
     "04-03": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1903, "pais": "India", "mujer": null, "tema": "trabajo y economía", "region": "Asia",
-        "texto": { "es": "Nace Kamaladevi Chattopadhyay, reformadora social india, primera presidenta de la Junta de Artesanías de la India.", "ca": "Neix Kamaladevi Chattopadhyay, reformadora social índia, primera presidenta de la Junta d'Artesania de l'Índia.", "en": "Kamaladevi Chattopadhyay is born, an Indian social reformer and the first chair of the All India Handicrafts Board." },
+        "texto": { "es": "Nace Kamaladevi Chattopadhyay, reformadora social india, primera presidenta de la Junta de Artesanías de la India.", "ca": "Neix Kamaladevi Chattopadhyay, reformadora social índia, primera presidenta de la Junta d'Artesania de l'Índia.", "va": "Naix Kamaladevi Chattopadhyay, reformadora social índia, primera presidenta de la Junta d'Artesania de l'Índia.", "gl": "Nace Kamaladevi Chattopadhyay, reformadora social india, primeira presidenta da Xunta de Artesanías da India.", "eu": "Kamaladevi Chattopadhyay gizarte-erreformatzaile indiarra jaio da, Indiako Artisautza Batzordeko lehen presidentea.", "oc": "Nèish Kamaladevi Chattopadhyay, reformadora sociau india, prumèra presidenta dera Junta d'Artesanies dera India.", "en": "Kamaladevi Chattopadhyay is born, an Indian social reformer and the first chair of the All India Handicrafts Board." },
         "fuentes": [
           { "nombre": "Centro Nacional Indira Gandhi para las Artes (IGNCA): Kamaladevi Chattopadhyay", "url": "https://ignca.gov.in/?p=12991" },
           { "nombre": "The Better India: Kamaladevi Chattopadhyay", "url": "https://www.thebetterindia.com/94158/kamaladevi-chattopadhyay-feminist-freedom-fighter-cooperatives-" }
@@ -1360,7 +1360,7 @@
     "04-04": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1868, "pais": "Reino Unido", "mujer": null, "tema": "educación", "region": "Europa",
-        "texto": { "es": "Nace Philippa Fawcett, matemática británica que en 1890 obtuvo en Cambridge una nota superior a la del primer clasificado masculino.", "ca": "Neix Philippa Fawcett, matemàtica britànica que el 1890 va obtenir a Cambridge una nota superior a la del primer classificat masculí.", "en": "Philippa Fawcett is born, a British mathematician who in 1890 obtained at Cambridge a mark higher than that of the top-ranked man." },
+        "texto": { "es": "Nace Philippa Fawcett, matemática británica que en 1890 obtuvo en Cambridge una nota superior a la del primer clasificado masculino.", "ca": "Neix Philippa Fawcett, matemàtica britànica que el 1890 va obtenir a Cambridge una nota superior a la del primer classificat masculí.", "va": "Naix Philippa Fawcett, matemàtica britànica que el 1890 va obtenir a Cambridge una nota superior a la del primer classificat masculí.", "gl": "Nace Philippa Fawcett, matemática británica que en 1890 obtivo en Cambridge unha nota superior á do primeiro clasificado masculino.", "eu": "Philippa Fawcett matematikari britainiarra jaio da; 1890ean Cambridgen gizonezkoen lehen sailkatuak baino nota hobea lortu zuen.", "oc": "Nèish Philippa Fawcett, matematica britanica qu'en 1890 obtenguec en Cambridge ua nòta superiora ara deth prumèr classificat masculin.", "en": "Philippa Fawcett is born, a British mathematician who in 1890 obtained at Cambridge a mark higher than that of the top-ranked man." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Philippa Fawcett", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fawcett/" }
         ],
@@ -1371,7 +1371,7 @@
     "04-06": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1787, "pais": "Puerto Rico", "mujer": null, "tema": "educación", "region": "América Latina",
-        "texto": { "es": "Nace Celestina Cordero, maestra puertorriqueña que fundó en San Juan una escuela para niñas de todas las condiciones sociales.", "ca": "Neix Celestina Cordero, mestra porto-riquenya que va fundar a San Juan una escola per a nenes de totes les condicions socials.", "en": "Celestina Cordero is born, a Puerto Rican teacher who founded a school for girls of all social conditions in San Juan." },
+        "texto": { "es": "Nace Celestina Cordero, maestra puertorriqueña que fundó en San Juan una escuela para niñas de todas las condiciones sociales.", "ca": "Neix Celestina Cordero, mestra porto-riquenya que va fundar a San Juan una escola per a nenes de totes les condicions socials.", "va": "Naix Celestina Cordero, mestra porto-riquenya que va fundar a San Juan una escola per a nenes de totes les condicions socials.", "gl": "Nace Celestina Cordero, mestra porto-riquena que fundou en San Juan unha escola para nenas de todas as condicións sociais.", "eu": "Celestina Cordero maistra puertoricoarra jaio da; gizarte-maila guztietako neskentzako eskola bat sortu zuen San Juanen.", "oc": "Nèish Celestina Cordero, mèstra portorriquenha que fondèc en San Juan ua escòla entà mainades de totes es condicions sociaus.", "en": "Celestina Cordero is born, a Puerto Rican teacher who founded a school for girls of all social conditions in San Juan." },
         "fuentes": [
           { "nombre": "Enciclopedia de Puerto Rico: Celestina Cordero Molina", "url": "https://enciclopediapr.org/content/celestina-cordero-molina/" }
         ],
@@ -1382,7 +1382,7 @@
     "04-07": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1889, "pais": "Chile", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Nace Gabriela Mistral, poeta y maestra chilena que recibió el Premio Nobel de Literatura en 1945.", "ca": "Neix Gabriela Mistral, poeta i mestra xilena que va rebre el Premi Nobel de Literatura el 1945.", "en": "Gabriela Mistral is born, a Chilean poet and teacher who received the Nobel Prize in Literature in 1945." },
+        "texto": { "es": "Nace Gabriela Mistral, poeta y maestra chilena que recibió el Premio Nobel de Literatura en 1945.", "ca": "Neix Gabriela Mistral, poeta i mestra xilena que va rebre el Premi Nobel de Literatura el 1945.", "va": "Naix Gabriela Mistral, poeta i mestra xilena que va rebre el Premi Nobel de Literatura el 1945.", "gl": "Nace Gabriela Mistral, poeta e mestra chilena que recibiu o Premio Nobel de Literatura en 1945.", "eu": "Gabriela Mistral poeta eta maistra txiletarra jaio da; 1945ean Literaturako Nobel saria jaso zuen.", "oc": "Nèish Gabriela Mistral, poètessa e mèstra chilena que recebec eth Prèmi Nobel de Literatura en 1945.", "en": "Gabriela Mistral is born, a Chilean poet and teacher who received the Nobel Prize in Literature in 1945." },
         "fuentes": [
           { "nombre": "Universidad de Chile: Gabriela Mistral", "url": "https://uchile.cl/presentacion/historia/grandes-figuras/premios-nacionales/literatura/gabriela-mistral" },
           { "nombre": "Encyclopedia.com: Gabriela Mistral", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/mistral-gabriela-1889-1957" }
@@ -1394,7 +1394,7 @@
     "04-08": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1905, "pais": "Sudáfrica", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Nace Helen Joseph, activista antiapartheid, una de las organizadoras de la Marcha de las Mujeres de 1956 en Pretoria.", "ca": "Neix Helen Joseph, activista antiapartheid, una de les organitzadores de la Marxa de les Dones de 1956 a Pretòria.", "en": "Helen Joseph is born, an anti-apartheid activist, one of the organisers of the 1956 Women's March in Pretoria." },
+        "texto": { "es": "Nace Helen Joseph, activista antiapartheid, una de las organizadoras de la Marcha de las Mujeres de 1956 en Pretoria.", "ca": "Neix Helen Joseph, activista antiapartheid, una de les organitzadores de la Marxa de les Dones de 1956 a Pretòria.", "va": "Naix Helen Joseph, activista antiapartheid, una de les organitzadores de la Marxa de les Dones de 1956 a Pretòria.", "gl": "Nace Helen Joseph, activista antiapartheid, unha das organizadoras da Marcha das Mulleres de 1956 en Pretoria.", "eu": "Helen Joseph apartheidaren aurkako ekintzailea jaio da, 1956ko Pretoriako Emakumeen Martxaren antolatzaileetako bat.", "oc": "Nèish Helen Joseph, activista antiapartheid, ua des organizadores dera Marcha des Hemnes de 1956 en Pretòria.", "en": "Helen Joseph is born, an anti-apartheid activist, one of the organisers of the 1956 Women's March in Pretoria." },
         "fuentes": [
           { "nombre": "South African History Online: Helen Joseph", "url": "https://sahistory.org.za/people/helen-joseph" }
         ],
@@ -1405,7 +1405,7 @@
     "04-09": [
       {
         "principal": true, "tipo": "hito", "anio": 1939, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte", "sensible": true,
-        "texto": { "es": "Marian Anderson canta ante unas 75.000 personas en el Lincoln Memorial, tras negársele una sala por ser afroamericana.", "ca": "Marian Anderson canta davant d'unes 75.000 persones al Lincoln Memorial, després que se li negués una sala per ser afroamericana.", "en": "Marian Anderson sings before about 75,000 people at the Lincoln Memorial, after being refused a hall because she was African American." },
+        "texto": { "es": "Marian Anderson canta ante unas 75.000 personas en el Lincoln Memorial, tras negársele una sala por ser afroamericana.", "ca": "Marian Anderson canta davant d'unes 75.000 persones al Lincoln Memorial, després que se li negués una sala per ser afroamericana.", "gl": "Marian Anderson canta ante unhas 75.000 persoas no Lincoln Memorial, despois de que se lle negase unha sala por ser afroamericana.", "eu": "Marian Andersonek 75.000 lagun inguruk entzunda abestu du Lincoln Memorialean, afroamerikarra izateagatik areto bat ukatu ondoren.", "oc": "Marian Anderson cante dauant d'ues 75.000 persones en Lincoln Memorial, dempús que se li neguèsse ua sala per èster afroamericana.", "en": "Marian Anderson sings before about 75,000 people at the Lincoln Memorial, after being refused a hall because she was African American." },
         "fuentes": [
           { "nombre": "Mall History (Univ. George Mason): concierto de Marian Anderson", "url": "https://mallhistory.org/items/show/101" },
           { "nombre": "New England Historical Society: Marian Anderson en el Lincoln Memorial", "url": "https://newenglandhistoricalsociety.com/marian-anderson-sings-lincoln-memorial-april-9-1939/" }
@@ -1417,7 +1417,7 @@
     "04-10": [
       {
         "principal": true, "tipo": "derecho", "anio": 1946, "pais": "Japón", "mujer": null, "tema": "voto y derechos políticos", "region": "Asia",
-        "texto": { "es": "Las mujeres japonesas votan por primera vez en unas elecciones generales y resultan elegidas 39 diputadas.", "ca": "Les dones japoneses voten per primera vegada en unes eleccions generals i resulten elegides 39 diputades.", "en": "Japanese women vote for the first time in a general election and 39 women are elected as members of the Diet." },
+        "texto": { "es": "Las mujeres japonesas votan por primera vez en unas elecciones generales y resultan elegidas 39 diputadas.", "ca": "Les dones japoneses voten per primera vegada en unes eleccions generals i resulten elegides 39 diputades.", "gl": "As mulleres xaponesas votan por primeira vez nunhas eleccións xerais e resultan elixidas 39 deputadas.", "eu": "Japoniako emakumeek lehen aldiz bozkatu dute hauteskunde orokorretan, eta 39 emakume hautatu dituzte diputatu.", "oc": "Es hemnes japoneses vòten per prumèr viatge en eleccions generaus e ressulten elegides 39 deputades.", "en": "Japanese women vote for the first time in a general election and 39 women are elected as members of the Diet." },
         "fuentes": [
           { "nombre": "Oficina de Igualdad de Género del Gobierno de Japón: 70 años del sufragio femenino", "url": "https://www.gender.go.jp/policy/sanseiken70/" },
           { "nombre": "Biblioteca de la Dieta de Japón: las elecciones de 1946", "url": "https://www.ndl.go.jp/modern/cha5/description05.html" },
@@ -1430,7 +1430,7 @@
     "04-11": [
       {
         "principal": true, "tipo": "curiosidad", "anio": 1896, "pais": "Grecia", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Stamata Revithi recorre el trayecto del maratón de Atenas un día después de la prueba masculina, porque no se le permitió competir.", "ca": "Stamata Revithi fa el recorregut de la marató d'Atenes un dia després de la prova masculina, perquè no la van deixar competir.", "en": "Stamata Revithi runs the Athens marathon route one day after the men's race, because she was not allowed to compete." },
+        "texto": { "es": "Stamata Revithi recorre el trayecto del maratón de Atenas un día después de la prueba masculina, porque no se le permitió competir.", "ca": "Stamata Revithi fa el recorregut de la marató d'Atenes un dia després de la prova masculina, perquè no la van deixar competir.", "gl": "Stamata Revithi percorre o traxecto do maratón de Atenas un día despois da proba masculina, porque non se lle permitiu competir.", "eu": "Stamata Revithik Atenasko maratoiaren ibilbidea egin du gizonen probaren biharamunean, lehiatzen utzi ez ziotelako.", "oc": "Stamata Revithi hè eth recorrut deth maraton d'Atenes un dia dempús dera pròva masculina, perque non la deishèren competir.", "en": "Stamata Revithi runs the Athens marathon route one day after the men's race, because she was not allowed to compete." },
         "fuentes": [
           { "nombre": "Marathons.com: Stamata Revithi", "url": "https://www.marathons.com/en/inspiring-runners/stamata-revithi-the-unsung-pioneer_kp5y" },
           { "nombre": "Olympedia: Stamata Revithi", "url": "https://www.olympedia.org/athletes/1202145" }
@@ -1442,7 +1442,7 @@
     "04-12": [
       {
         "principal": true, "tipo": "hito", "anio": 1898, "pais": "Francia", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Se presenta en la Academia de Ciencias de París la primera nota de Marie Curie sobre la radiactividad del uranio y el torio.", "ca": "Es presenta a l'Acadèmia de Ciències de París la primera nota de Marie Curie sobre la radioactivitat de l'urani i el tori.", "en": "Marie Curie's first note on the radioactivity of uranium and thorium is presented to the Paris Academy of Sciences." },
+        "texto": { "es": "Se presenta en la Academia de Ciencias de París la primera nota de Marie Curie sobre la radiactividad del uranio y el torio.", "ca": "Es presenta a l'Acadèmia de Ciències de París la primera nota de Marie Curie sobre la radioactivitat de l'urani i el tori.", "gl": "Preséntase na Academia de Ciencias de París a primeira nota de Marie Curie sobre a radioactividade do uranio e o torio.", "eu": "Marie Curieren uranioaren eta torioaren erradioaktibitateari buruzko lehen oharra aurkeztu dute Parisko Zientzia Akademian.", "oc": "Se presente ena Acadèmia de Sciéncies de París era prumèra nòta de Marie Curie sus era radioactivitat der urani e eth tòri.", "en": "Marie Curie's first note on the radioactivity of uranium and thorium is presented to the Paris Academy of Sciences." },
         "fuentes": [
           { "nombre": "Le Moyne College (Giunta): Elements and Atoms, cap. 18 (Curie)", "url": "https://web.lemoyne.edu/GIUNTA/ea/CURIEann.HTML" }
         ],
@@ -1453,7 +1453,7 @@
     "04-13": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1909, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte",
-        "texto": { "es": "Nace Eudora Welty, escritora estadounidense que recibió el Pulitzer de Ficción por «The Optimist's Daughter».", "ca": "Neix Eudora Welty, escriptora estatunidenca que va rebre el Pulitzer de Ficció per «The Optimist's Daughter».", "en": "Eudora Welty is born, an American writer who received the Pulitzer Prize for Fiction for «The Optimist's Daughter»." },
+        "texto": { "es": "Nace Eudora Welty, escritora estadounidense que recibió el Pulitzer de Ficción por «The Optimist's Daughter».", "ca": "Neix Eudora Welty, escriptora estatunidenca que va rebre el Pulitzer de Ficció per «The Optimist's Daughter».", "va": "Naix Eudora Welty, escriptora estatunidenca que va rebre el Pulitzer de Ficció per «The Optimist's Daughter».", "gl": "Nace Eudora Welty, escritora estadounidense que recibiu o Pulitzer de Ficción por «The Optimist's Daughter».", "eu": "Eudora Welty idazle estatubatuarra jaio da; «The Optimist's Daughter» lanagatik fikziozko Pulitzer saria jaso zuen.", "oc": "Nèish Eudora Welty, escrivana estatunidenca que recebec eth Pulitzer de Ficcion per «The Optimist's Daughter».", "en": "Eudora Welty is born, an American writer who received the Pulitzer Prize for Fiction for «The Optimist's Daughter»." },
         "fuentes": [
           { "nombre": "Archivos de Misisipi: Eudora Welty", "url": "https://welty.mdah.ms.gov/about-welty" },
           { "nombre": "Encyclopedia.com: Eudora Welty", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/welty-eudora-1909-2001" }
@@ -1465,7 +1465,7 @@
     "04-14": [
       {
         "principal": true, "tipo": "hito", "anio": 1869, "pais": "Cuba", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América Latina",
-        "texto": { "es": "Ana Betancourt reclama derechos para las mujeres ante la Asamblea Constituyente de Guáimaro, en Cuba.", "ca": "Ana Betancourt reclama drets per a les dones davant l'Assemblea Constituent de Guáimaro, a Cuba.", "en": "Ana Betancourt demands rights for women before the Constituent Assembly of Guáimaro, in Cuba." },
+        "texto": { "es": "Ana Betancourt reclama derechos para las mujeres ante la Asamblea Constituyente de Guáimaro, en Cuba.", "ca": "Ana Betancourt reclama drets per a les dones davant l'Assemblea Constituent de Guáimaro, a Cuba.", "gl": "Ana Betancourt reclama dereitos para as mulleres ante a Asemblea Constituínte de Guáimaro, en Cuba.", "eu": "Ana Betancourtek emakumeentzako eskubideak aldarrikatu ditu Guáimaroko (Kuba) Batzar Eratzailearen aurrean.", "oc": "Ana Betancourt reclame drets entàs hemnes dauant dera Assemblada Constituenta de Guáimaro, en Cuba.", "en": "Ana Betancourt demands rights for women before the Constituent Assembly of Guáimaro, in Cuba." },
         "fuentes": [
           { "nombre": "Workers World: Ana Betancourt", "url": "https://www.workers.org/?p=24162" },
           { "nombre": "Diario Las Américas: Ana Betancourt", "url": "https://www.diariolasamericas.com/cultura/ana-betancourt-la-feminista-cubana-que-se-adelanto-un-siglo-su-epoca-n4175514" }
@@ -1477,7 +1477,7 @@
     "04-15": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1895, "pais": "República Dominicana", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América Latina",
-        "texto": { "es": "Nace Abigaíl Mejía, educadora y escritora dominicana. Presidió Acción Feminista Dominicana, la primera organización feminista formal del país.", "ca": "Neix Abigaíl Mejía, educadora i escriptora dominicana. Va presidir Acción Feminista Dominicana, la primera organització feminista formal del país.", "en": "Abigaíl Mejía is born, a Dominican educator and writer. She chaired Acción Feminista Dominicana, the country's first formal feminist organisation." },
+        "texto": { "es": "Nace Abigaíl Mejía, educadora y escritora dominicana. Presidió Acción Feminista Dominicana, la primera organización feminista formal del país.", "ca": "Neix Abigaíl Mejía, educadora i escriptora dominicana. Va presidir Acción Feminista Dominicana, la primera organització feminista formal del país.", "va": "Naix Abigaíl Mejía, educadora i escriptora dominicana. Va presidir Acción Feminista Dominicana, la primera organització feminista formal del país.", "gl": "Nace Abigaíl Mejía, educadora e escritora dominicana. Presidiu Acción Feminista Dominicana, a primeira organización feminista formal do país.", "eu": "Abigaíl Mejía hezitzaile eta idazle dominikarra jaio da. Acción Feminista Dominicana erakundeko presidente izan zen: herrialdeko lehen erakunde feminista formala.", "oc": "Nèish Abigaíl Mejía, educadora e escrivana dominicana. Presidic Acción Feminista Dominicana, era prumèra organizacion feminista formau deth país.", "en": "Abigaíl Mejía is born, a Dominican educator and writer. She chaired Acción Feminista Dominicana, the country's first formal feminist organisation." },
         "fuentes": [
           { "nombre": "Acento: Abigaíl Mejía, 131 años", "url": "https://acento.com.do/especiales/abigail-mejia-131-anos-de-la-mujer-que-le-puso-nombre-al-feminismo-dominicano-9660450.html" },
           { "nombre": "CDN: natalicio de Abigaíl Mejía", "url": "https://cdn.com.do/nacionales/conmemoran-natalicio-de-abigail-mejia/" }
@@ -1489,7 +1489,7 @@
     "04-16": [
       {
         "principal": true, "tipo": "hito", "anio": 1912, "pais": "Reino Unido / Francia", "mujer": null, "tema": "exploración y aventura", "region": "Europa",
-        "texto": { "es": "Harriet Quimby, piloto estadounidense, cruza en avión el Canal de la Mancha y es la primera mujer en lograrlo.", "ca": "Harriet Quimby, pilot estatunidenca, creua en avió el Canal de la Mànega i és la primera dona a aconseguir-ho.", "en": "Harriet Quimby, an American pilot, flies across the English Channel and is the first woman to do so." },
+        "texto": { "es": "Harriet Quimby, piloto estadounidense, cruza en avión el Canal de la Mancha y es la primera mujer en lograrlo.", "ca": "Harriet Quimby, pilot estatunidenca, creua en avió el Canal de la Mànega i és la primera dona a aconseguir-ho.", "gl": "Harriet Quimby, piloto estadounidense, cruza en avión a Canle da Mancha e é a primeira muller en logralo.", "eu": "Harriet Quimby pilotu estatubatuarrak Mantxako kanala hegazkinez zeharkatu du: hori lortu duen lehen emakumea da.", "oc": "Harriet Quimby, pilòta estatunidenca, trauèsse en avion eth Canau dera Mancha e ei era prumèra hemna a artenher-ac.", "en": "Harriet Quimby, an American pilot, flies across the English Channel and is the first woman to do so." },
         "fuentes": [
           { "nombre": "Air Force Historical Foundation: 16 de abril de 1912", "url": "https://afhistory.org/16-april-1912/" },
           { "nombre": "EBSCO Research Starters: Harriet Quimby", "url": "https://ebsco.com/research-starters/history/harriet-quimby-becomes-first-woman-fly-across-english-channel" }
@@ -1501,7 +1501,7 @@
     "04-17": [
       {
         "principal": true, "tipo": "hito", "anio": 1964, "pais": "EE. UU.", "mujer": null, "tema": "exploración y aventura", "region": "América del Norte",
-        "texto": { "es": "Jerrie Mock termina en Columbus (Ohio) la primera vuelta al mundo en solitario hecha por una mujer.", "ca": "Jerrie Mock acaba a Columbus (Ohio) la primera volta al món en solitari feta per una dona.", "en": "Jerrie Mock completes in Columbus (Ohio) the first solo round-the-world flight made by a woman." },
+        "texto": { "es": "Jerrie Mock termina en Columbus (Ohio) la primera vuelta al mundo en solitario hecha por una mujer.", "ca": "Jerrie Mock acaba a Columbus (Ohio) la primera volta al món en solitari feta per una dona.", "gl": "Jerrie Mock remata en Columbus (Ohio) a primeira volta ao mundo en solitario feita por unha muller.", "eu": "Jerrie Mockek emakume batek bakarka egindako munduari lehen itzulia amaitu du Columbusen (Ohio).", "oc": "Jerrie Mock acabe en Columbus (Ohio) era prumèra torn ath mon en solitari hèta per ua hemna.", "en": "Jerrie Mock completes in Columbus (Ohio) the first solo round-the-world flight made by a woman." },
         "fuentes": [
           { "nombre": "National Women's History Museum: Jerrie Mock", "url": "https://www.womenshistory.org/node/764" },
           { "nombre": "Smithsonian NASM: Jerrie Mock", "url": "https://airandspace.si.edu/stories/editorial/celebrating-jerrie-mock-first-woman-fly-around-world" }
@@ -1513,7 +1513,7 @@
     "04-18": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1889, "pais": "Australia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Oceanía",
-        "texto": { "es": "Nace Jessie Street, activista australiana, la única mujer de la delegación de Australia en la fundación de la ONU (1945).", "ca": "Neix Jessie Street, activista australiana, l'única dona de la delegació d'Austràlia en la fundació de l'ONU (1945).", "en": "Jessie Street, an Australian activist, is born; she was the only woman in Australia's delegation at the founding of the UN (1945)." },
+        "texto": { "es": "Nace Jessie Street, activista australiana, la única mujer de la delegación de Australia en la fundación de la ONU (1945).", "ca": "Neix Jessie Street, activista australiana, l'única dona de la delegació d'Austràlia en la fundació de l'ONU (1945).", "va": "Naix Jessie Street, activista australiana, l'única dona de la delegació d'Austràlia en la fundació de l'ONU (1945).", "gl": "Nace Jessie Street, activista australiana, a única muller da delegación de Australia na fundación da ONU (1945).", "eu": "Jessie Street ekintzaile australiarra jaio da, NBEren sorreran (1945) Australiako ordezkaritzako emakume bakarra.", "oc": "Nèish Jessie Street, activista australiana, era soleta hemna dera delegacion d'Australia ena fondacion dera ONU (1945).", "en": "Jessie Street, an Australian activist, is born; she was the only woman in Australia's delegation at the founding of the UN (1945)." },
         "fuentes": [
           { "nombre": "Australian Women's Register: Jessie Street", "url": "https://www.womenaustralia.info/biogs/AWE0013b.htm" },
           { "nombre": "Woollahra Council: placa de Jessie Street", "url": "https://www.woollahra.nsw.gov.au/Library/Woollahra-Plaque-Scheme/Jessie-lady-street" }
@@ -1525,7 +1525,7 @@
     "04-19": [
       {
         "principal": true, "tipo": "hito", "anio": 1966, "pais": "EE. UU.", "mujer": null, "tema": "deporte", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Bobbi Gibb completa el maratón de Boston sin dorsal, porque las normas excluían a las mujeres; se la considera la primera mujer en terminarlo.", "ca": "Bobbi Gibb completa la marató de Boston sense dorsal, perquè les normes excloïen les dones; se la considera la primera dona a acabar-la.", "en": "Bobbi Gibb completes the Boston Marathon without a race number, because the rules excluded women; she is considered the first woman to finish it." },
+        "texto": { "es": "Bobbi Gibb completa el maratón de Boston sin dorsal, porque las normas excluían a las mujeres; se la considera la primera mujer en terminarlo.", "ca": "Bobbi Gibb completa la marató de Boston sense dorsal, perquè les normes excloïen les dones; se la considera la primera dona a acabar-la.", "gl": "Bobbi Gibb completa o maratón de Boston sen dorsal, porque as normas excluían as mulleres; considérana a primeira muller en rematalo.", "eu": "Bobbi Gibbek Bostongo maratoia dortsalik gabe amaitu du, arauek emakumeak baztertzen zituztelako; amaitzen lehen emakumetzat jotzen dute.", "oc": "Bobbi Gibb complète eth maraton de Boston sense dorsau, perque es normes excludien as hemnes; se la considère era prumèra hemna a acabar-lo.", "en": "Bobbi Gibb completes the Boston Marathon without a race number, because the rules excluded women; she is considered the first woman to finish it." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Bobbi Gibb", "url": "https://www.encyclopedia.com/sports/encyclopedias-almanacs-transcripts-and-maps/gibb-bobbi" },
           { "nombre": "AIMS: Roberta Gibb", "url": "https://aims-worldrunning.org/articles/652-roberta-gibb.html" }
@@ -1537,7 +1537,7 @@
     "04-20": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1938, "pais": "Australia", "mujer": null, "tema": "deporte", "region": "Oceanía",
-        "texto": { "es": "Nace Betty Cuthbert, velocista australiana. Ganó cuatro oros olímpicos: tres en Melbourne 1956 y uno en Tokio 1964.", "ca": "Neix Betty Cuthbert, velocista australiana. Va guanyar quatre ors olímpics: tres a Melbourne 1956 i un a Tòquio 1964.", "en": "Betty Cuthbert, an Australian sprinter, is born. She won four Olympic golds: three in Melbourne 1956 and one in Tokyo 1964." },
+        "texto": { "es": "Nace Betty Cuthbert, velocista australiana. Ganó cuatro oros olímpicos: tres en Melbourne 1956 y uno en Tokio 1964.", "ca": "Neix Betty Cuthbert, velocista australiana. Va guanyar quatre ors olímpics: tres a Melbourne 1956 i un a Tòquio 1964.", "va": "Naix Betty Cuthbert, velocista australiana. Va guanyar quatre ors olímpics: tres a Melbourne 1956 i un a Tòquio 1964.", "gl": "Nace Betty Cuthbert, velocista australiana. Gañou catro ouros olímpicos: tres en Melbourne 1956 e un en Toquio 1964.", "eu": "Betty Cuthbert abiadura-korrikalari australiarra jaio da. Lau urrezko domina olinpiko irabazi zituen: hiru Melbourne 1956n eta bat Tokio 1964an.", "oc": "Nèish Betty Cuthbert, velocista australiana. Ganhèc quate òrs olimpics: tres en Melbourne 1956 e un en Tòquio 1964.", "en": "Betty Cuthbert, an Australian sprinter, is born. She won four Olympic golds: three in Melbourne 1956 and one in Tokyo 1964." },
         "fuentes": [
           { "nombre": "Olympedia: Betty Cuthbert", "url": "https://www.olympedia.org/athletes/64506" },
           { "nombre": "Wikipedia: Betty Cuthbert", "url": "https://en.wikipedia.org/wiki/Betty_Cuthbert" }
@@ -1549,7 +1549,7 @@
     "04-21": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1879, "pais": "Indonesia", "mujer": null, "tema": "educación", "region": "Asia", "ancla": true, "precision": "dia",
-        "texto": { "es": "Nace Raden Adjeng Kartini; su cumpleaños se celebra en Indonesia como el Día de Kartini desde 1964.", "ca": "Neix Raden Adjeng Kartini; el seu aniversari se celebra a Indonèsia com el Dia de Kartini des del 1964.", "en": "Raden Adjeng Kartini is born; her birthday has been celebrated in Indonesia as Kartini Day since 1964." },
+        "texto": { "es": "Nace Raden Adjeng Kartini; su cumpleaños se celebra en Indonesia como el Día de Kartini desde 1964.", "ca": "Neix Raden Adjeng Kartini; el seu aniversari se celebra a Indonèsia com el Dia de Kartini des del 1964.", "va": "Naix Raden Adjeng Kartini; el seu aniversari se celebra a Indonèsia com el Dia de Kartini des del 1964.", "gl": "Nace Raden Adjeng Kartini; o seu aniversario celébrase en Indonesia como o Día de Kartini desde 1964.", "eu": "Raden Adjeng Kartini jaio da; haren urtebetetzea Kartiniren Egun gisa ospatzen da Indonesian 1964tik.", "oc": "Nèish Raden Adjeng Kartini; eth sòn anniversari se celèbre en Indonesia coma eth Dia de Kartini des de 1964.", "en": "Raden Adjeng Kartini is born; her birthday has been celebrated in Indonesia as Kartini Day since 1964." },
         "fuentes": [
           { "nombre": "Universitas Islam Citra Indonesia: historia del Día de Kartini", "url": "https://uici.ac.id/hari-kartini-diperingati-setiap-21-april-berikut-sejarahnya/" },
           { "nombre": "Comisión Electoral de Jayawijaya (KPU): R. A. Kartini", "url": "https://kab-jayawijaya.kpu.go.id/blog/read/8020_r-a-kartini-perempuan-hebat-pembawa-perubahan" }
@@ -1561,7 +1561,7 @@
     "04-22": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1904, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace María Zambrano, filósofa española, la primera mujer en recibir el Premio Cervantes (1988).", "ca": "Neix María Zambrano, filòsofa espanyola, la primera dona a rebre el Premi Cervantes (1988).", "en": "María Zambrano, a Spanish philosopher, is born; she was the first woman to receive the Cervantes Prize (1988)." },
+        "texto": { "es": "Nace María Zambrano, filósofa española, la primera mujer en recibir el Premio Cervantes (1988).", "ca": "Neix María Zambrano, filòsofa espanyola, la primera dona a rebre el Premi Cervantes (1988).", "va": "Naix María Zambrano, filòsofa espanyola, la primera dona a rebre el Premi Cervantes (1988).", "gl": "Nace María Zambrano, filósofa española, a primeira muller en recibir o Premio Cervantes (1988).", "eu": "María Zambrano filosofo espainiarra jaio da, Cervantes saria jaso zuen lehen emakumea (1988).", "oc": "Nèish María Zambrano, filosòfa espanhòla, era prumèra hemna a recéber eth Prèmi Cervantes (1988).", "en": "María Zambrano, a Spanish philosopher, is born; she was the first woman to receive the Cervantes Prize (1988)." },
         "fuentes": [
           { "nombre": "Fundación María Zambrano: biografía", "url": "https://fundacionmariazambrano.org/maria-zambrano/" }
         ],
@@ -1572,7 +1572,7 @@
     "04-23": [
       {
         "principal": true, "tipo": "hito", "anio": 1933, "pais": "España", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa",
-        "texto": { "es": "Las españolas votan en las elecciones municipales parciales, meses antes de las generales de noviembre de 1933.", "ca": "Les espanyoles voten en les eleccions municipals parcials, mesos abans de les generals de novembre de 1933.", "en": "Spanish women vote in the partial municipal elections, months before the general elections of November 1933." },
+        "texto": { "es": "Las españolas votan en las elecciones municipales parciales, meses antes de las generales de noviembre de 1933.", "ca": "Les espanyoles voten en les eleccions municipals parcials, mesos abans de les generals de novembre de 1933.", "gl": "As españolas votan nas eleccións municipais parciais, meses antes das xerais de novembro de 1933.", "eu": "Espainiako emakumeek udal-hauteskunde partzialetan bozkatu dute, 1933ko azaroko hauteskunde orokorrak baino hilabete batzuk lehenago.", "oc": "Es espanhòles vòten enes eleccions municipaus parciaus, mesi abans des generaus de noveme de 1933.", "en": "Spanish women vote in the partial municipal elections, months before the general elections of November 1933." },
         "fuentes": [
           { "nombre": "El Salto: Los nombres de la memoria", "url": "https://www.elsaltodiario.com/los-nombres-de-la-memoria/f" },
           { "nombre": "Eumed (Contribuciones a las Ciencias Sociales): voto de la mujer en España", "url": "https://www.eumed.net/rev/cccss/17/pvg.html" }
@@ -1584,7 +1584,7 @@
     "04-24": [
       {
         "principal": true, "tipo": "hito", "anio": 2013, "pais": "Bangladés", "mujer": null, "tema": "trabajo y economía", "region": "Asia", "sensible": true,
-        "texto": { "es": "Se derrumba el edificio Rana Plaza, en Savar (Bangladés): mueren más de 1.100 personas, la mayoría trabajadoras textiles.", "ca": "S'ensorra l'edifici Rana Plaza, a Savar (Bangladesh): moren més de 1.100 persones, la majoria treballadores tèxtils.", "en": "The Rana Plaza building collapses in Savar (Bangladesh): more than 1,100 people die, most of them garment workers." },
+        "texto": { "es": "Se derrumba el edificio Rana Plaza, en Savar (Bangladés): mueren más de 1.100 personas, la mayoría trabajadoras textiles.", "ca": "S'ensorra l'edifici Rana Plaza, a Savar (Bangladesh): moren més de 1.100 persones, la majoria treballadores tèxtils.", "gl": "Derrúbase o edificio Rana Plaza, en Savar (Bangladesh): morren máis de 1.100 persoas, a maioría traballadoras téxtiles.", "eu": "Rana Plaza eraikina erori da Savarren (Bangladesh): 1.100 pertsona baino gehiago hil dira, gehienak ehungintzako langile emakumeak.", "oc": "S'espatrique er edifici Rana Plaza, en Savar (Bangladesh): morissen mès de 1.100 persones, era màger part trabalhadores textils.", "en": "The Rana Plaza building collapses in Savar (Bangladesh): more than 1,100 people die, most of them garment workers." },
         "fuentes": [
           { "nombre": "Naciones Unidas: Rana Plaza", "url": "https://news.un.org/en/audio/2014/04/588102" },
           { "nombre": "OIT: Rana Plaza", "url": "https://webapps.ilo.org/infostories/en-GB/Stories/Country-Focus/rana-plaza.html" }
@@ -1596,7 +1596,7 @@
     "04-25": [
       {
         "principal": true, "tipo": "hito", "anio": 1953, "pais": "Reino Unido", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nature publica el artículo de Rosalind Franklin y Raymond Gosling con las imágenes de rayos X del ADN (Fotografía 51).", "ca": "Nature publica l'article de Rosalind Franklin i Raymond Gosling amb les imatges de raigs X de l'ADN (Fotografia 51).", "en": "Nature publishes the paper by Rosalind Franklin and Raymond Gosling with the X-ray images of DNA (Photograph 51)." },
+        "texto": { "es": "Nature publica el artículo de Rosalind Franklin y Raymond Gosling con las imágenes de rayos X del ADN (Fotografía 51).", "ca": "Nature publica l'article de Rosalind Franklin i Raymond Gosling amb les imatges de raigs X de l'ADN (Fotografia 51).", "gl": "Nature publica o artigo de Rosalind Franklin e Raymond Gosling coas imaxes de raios X do ADN (Fotografía 51).", "eu": "Nature aldizkariak Rosalind Franklinen eta Raymond Goslingen artikulua argitaratu du, DNAren X izpien irudiekin (51 Argazkia).", "oc": "Nature publique er article de Rosalind Franklin e Raymond Gosling damb es imatges de rais X der ADN (Fotografia 51).", "en": "Nature publishes the paper by Rosalind Franklin and Raymond Gosling with the X-ray images of DNA (Photograph 51)." },
         "fuentes": [
           { "nombre": "King's College de Londres: la historia de la Fotografía 51", "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51" }
         ],
@@ -1607,7 +1607,7 @@
     "04-26": [
       {
         "principal": true, "tipo": "hito", "anio": 2008, "pais": "España", "mujer": null, "tema": "derechos e igualdad", "region": "Europa",
-        "texto": { "es": "Se celebra por primera vez en España el Día de la Visibilidad Lésbica, que después se ha extendido a otros países.", "ca": "Se celebra per primera vegada a Espanya el Dia de la Visibilitat Lèsbica, que després s'ha estès a altres països.", "en": "Lesbian Visibility Day is celebrated in Spain for the first time; it has since spread to other countries." },
+        "texto": { "es": "Se celebra por primera vez en España el Día de la Visibilidad Lésbica, que después se ha extendido a otros países.", "ca": "Se celebra per primera vegada a Espanya el Dia de la Visibilitat Lèsbica, que després s'ha estès a altres països.", "gl": "Celébrase por primeira vez en España o Día da Visibilidade Lésbica, que despois se estendeu a outros países.", "eu": "Lesbianen Ikusgarritasunaren Eguna lehen aldiz ospatu da Espainian; gero beste herrialde batzuetara zabaldu da.", "oc": "Se celèbre per prumèr viatge en Espanha eth Dia dera Visibilitat Lesbica, que dempús s'a estenut a d'auti païsi.", "en": "Lesbian Visibility Day is celebrated in Spain for the first time; it has since spread to other countries." },
         "fuentes": [
           { "nombre": "Amnistía Internacional España: Día de la Visibilidad Lésbica", "url": "https://www.es.amnesty.org/en-que-estamos/blog/historia/articulo/dia-de-la-visibilidad-lesbica/" },
           { "nombre": "Expansión Política: Día de la Visibilidad Lésbica", "url": "https://politica.expansion.mx/sociedad/2022/04/26/dia-de-la-visibilidad-lesbica" }
@@ -1619,7 +1619,7 @@
     "04-27": [
       {
         "principal": true, "tipo": "premio", "anio": 2011, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Ana María Matute recibe en Alcalá de Henares el Premio Cervantes (edición 2010), el máximo galardón de las letras en español.", "ca": "Ana María Matute rep a Alcalá de Henares el Premi Cervantes (edició 2010), el màxim guardó de les lletres en castellà.", "en": "Ana María Matute receives the Cervantes Prize (2010 edition) in Alcalá de Henares, the highest honour in Spanish-language literature." },
+        "texto": { "es": "Ana María Matute recibe en Alcalá de Henares el Premio Cervantes (edición 2010), el máximo galardón de las letras en español.", "ca": "Ana María Matute rep a Alcalá de Henares el Premi Cervantes (edició 2010), el màxim guardó de les lletres en castellà.", "gl": "Ana María Matute recibe en Alcalá de Henares o Premio Cervantes (edición 2010), o máximo galardón das letras en español.", "eu": "Ana María Matutek Cervantes saria jaso du Alcalá de Henaresen (2010eko edizioa), gaztelaniazko letren sari gorena.", "oc": "Ana María Matute receb en Alcalá de Henares eth Prèmi Cervantes (edicion 2010), eth maximon guerdon des letres en castelhan.", "en": "Ana María Matute receives the Cervantes Prize (2010 edition) in Alcalá de Henares, the highest honour in Spanish-language literature." },
         "fuentes": [
           { "nombre": "El Universo: Matute recibe el Premio Cervantes", "url": "https://www.eluniverso.com/2011/04/27/1/1380/ana-maria-matute-recibe-premio-cervantes.html" },
           { "nombre": "Wikipedia en español: Ana María Matute", "url": "https://es.wikipedia.org/wiki/Ana_Mar%C3%ADa_Matute" },
@@ -1632,7 +1632,7 @@
     "04-28": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1854, "pais": "Reino Unido", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Hertha Ayrton, ingeniera y física británica, la primera mujer admitida en la Institution of Electrical Engineers.", "ca": "Neix Hertha Ayrton, enginyera i física britànica, la primera dona admesa a la Institution of Electrical Engineers.", "en": "Hertha Ayrton, a British engineer and physicist, is born; she was the first woman admitted to the Institution of Electrical Engineers." },
+        "texto": { "es": "Nace Hertha Ayrton, ingeniera y física británica, la primera mujer admitida en la Institution of Electrical Engineers.", "ca": "Neix Hertha Ayrton, enginyera i física britànica, la primera dona admesa a la Institution of Electrical Engineers.", "va": "Naix Hertha Ayrton, enginyera i física britànica, la primera dona admesa a la Institution of Electrical Engineers.", "gl": "Nace Hertha Ayrton, enxeñeira e física británica, a primeira muller admitida na Institution of Electrical Engineers.", "eu": "Hertha Ayrton ingeniari eta fisikari britainiarra jaio da, Institution of Electrical Engineers erakundean onartu zuten lehen emakumea.", "oc": "Nèish Hertha Ayrton, engenhaira e fisica britanica, era prumèra hemna admesa ena Institution of Electrical Engineers.", "en": "Hertha Ayrton, a British engineer and physicist, is born; she was the first woman admitted to the Institution of Electrical Engineers." },
         "fuentes": [
           { "nombre": "Engineering and Technology History Wiki: Hertha Ayrton", "url": "https://www.ethw.org/Hertha_Ayrton" },
           { "nombre": "MacTutor (Univ. de St Andrews): Hertha Ayrton", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ayrton/" }
@@ -1644,7 +1644,7 @@
     "04-29": [
       {
         "principal": true, "tipo": "derecho", "anio": 1945, "pais": "Francia", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa",
-        "texto": { "es": "Las francesas votan por primera vez, en las elecciones municipales.", "ca": "Les franceses voten per primera vegada, en les eleccions municipals.", "en": "French women vote for the first time, in the municipal elections." },
+        "texto": { "es": "Las francesas votan por primera vez, en las elecciones municipales.", "ca": "Les franceses voten per primera vegada, en les eleccions municipals.", "gl": "As francesas votan por primeira vez, nas eleccións municipais.", "eu": "Frantziako emakumeek lehen aldiz bozkatu dute, udal-hauteskundeetan.", "oc": "Es franceses vòten per prumèr viatge, enes eleccions municipaus.", "en": "French women vote for the first time, in the municipal elections." },
         "fuentes": [
           { "nombre": "Ayuntamiento de Burdeos: la conquista de los derechos de las mujeres", "url": "https://www.bordeaux.fr/le-mag/conquete-des-droits-des-femmes" },
           { "nombre": "Maire-info: 60 aniversario del voto de las mujeres", "url": "https://www.maire-info.com/60e-anniversaire-du-vote-des-femmes-mais-on-ne-compte-encore-que-67-de-femmes-maires--article2-5625" }
@@ -1656,7 +1656,7 @@
     "04-30": [
       {
         "principal": true, "tipo": "hito", "anio": 1977, "pais": "Argentina", "mujer": null, "tema": "justicia y derechos humanos", "region": "América Latina", "ancla": true, "precision": "dia",
-        "texto": { "es": "Catorce mujeres se reúnen en la Plaza de Mayo, en Buenos Aires, y comienzan las rondas de las Madres de Plaza de Mayo.", "ca": "Catorze dones es reuneixen a la Plaza de Mayo, a Buenos Aires, i comencen les rondes de les Mares de la Plaza de Mayo.", "en": "Fourteen women gather in the Plaza de Mayo in Buenos Aires, and the marches of the Mothers of the Plaza de Mayo begin." },
+        "texto": { "es": "Catorce mujeres se reúnen en la Plaza de Mayo, en Buenos Aires, y comienzan las rondas de las Madres de Plaza de Mayo.", "ca": "Catorze dones es reuneixen a la Plaza de Mayo, a Buenos Aires, i comencen les rondes de les Mares de la Plaza de Mayo.", "gl": "Catorce mulleres reúnense na Praza de Maio, en Buenos Aires, e comezan as roldas das Nais da Praza de Maio.", "eu": "Hamalau emakume Maiatzeko Plazan bildu dira, Buenos Airesen, eta Maiatzeko Plazako Amen itzuliak hasi dira.", "oc": "Catorze hemnes s'amassen ena Plaça de Mai, en Buenos Aires, e comencen es rondes des Mairs dera Plaça de Mai.", "en": "Fourteen women gather in the Plaza de Mayo in Buenos Aires, and the marches of the Mothers of the Plaza de Mayo begin." },
         "fuentes": [
           { "nombre": "Presidencia de la Nación Argentina: primera ronda de las Madres", "url": "https://www.argentina.gob.ar/node/195442" },
           { "nombre": "Asociación Madres de Plaza de Mayo: 30 de abril", "url": "https://madres.org/30-de-abril-44-anos-de-lucha-madres-de-plaza-de-mayo/" }
