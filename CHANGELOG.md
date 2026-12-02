@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Datos (bloque 2): calendario, entradas sin día.** `public/data/calendario.json`: las 12 entradas de `sinDia` ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. La web solo muestra las 3 con estado «verificada» (las otras 9 son «parcial»). Comprobada la página de referencias en las 4 lenguas a 390 y 1280 px: ninguna efeméride sale en castellano, sin errores ni scroll lateral. Faltan los nombres de país, tema y región (`calendario-etiquetas.json`).
 - **Datos (bloque 2): calendario, diciembre.** `public/data/calendario.json`: las 33 efemérides de diciembre ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 31 días en las 4 lenguas a 390 y 1280 px. Con esto están traducidas todas las entradas con día; faltan las entradas sin día y `calendario-etiquetas.json`.
 - **Datos (bloque 2): calendario, noviembre.** `public/data/calendario.json`: las 44 efemérides de noviembre ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 30 días en las 4 lenguas a 390 y 1280 px.
 - **Datos (bloque 2): calendario, octubre.** `public/data/calendario.json`: las 38 efemérides de octubre ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 31 días en las 4 lenguas a 390 y 1280 px.
