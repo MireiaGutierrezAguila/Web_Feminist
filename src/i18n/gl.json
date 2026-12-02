@@ -130,6 +130,7 @@
     "salirWeb": "Ligazóns aos seus perfís oficiais: ábrense fóra desta web."
   },
   "glosarioPagina": {
+    "avisoPermiso": "As definicións aparecen en castelán: a súa tradución está pendente do permiso do Ajuntament de Barcelona, autor do glosario.",
     "tituloPagina": "Glosario feminista · Feminist",
     "titulo": "Glosario feminista",
     "subtitulo": "Palabras que convén coñecer, explicadas por profesionais.",
@@ -224,6 +225,7 @@
       "dec"
     ],
     "actividades": {
+      "anuncios": "Que anuncios che saen?",
       "vinilos": "O Vinilo Crítico",
       "timeline": "A liña do tempo",
       "porcentajes": "Adiviña a porcentaxe",
@@ -604,6 +606,13 @@
     "p3": "Pero non só imos poñer anuncios e xa está: a idea é convertelos nunha ferramenta para desenvolver unha mirada crítica. Imos analizalos e preguntarnos por que nos aparecen e que mensaxe nos lanzan, tanto a simple vista como o que se agocha detrás. A publicidade forma parte da nosa sociedade e ignorala non serve de nada; ao contrario, hai que evitar o consumo por inercia, entender que implica cada anuncio e ver por que o que che sae a ti non é o mesmo que lle sae a outra persoa."
   },
   "actividadAnuncios": {
+    "historiaAria": "A historia dun anuncio",
+    "historiaIntro": "Moitas das cousas que facemos e pensamos hoxe parécennos que foron así desde sempre. Pero… e se che dixese que moitas delas alguén as inventou da nada só para vender? Preme o play e prepárate para alucinar con esta historia.",
+    "videoAria": "Vídeo: a historia dun anuncio",
+    "historiaDespues1": "Agora que sabes un pouco máis sobre como funcionaba antes o mundo do márketing, voute facer outra pregunta: sóache a frase? \"O algoritmo coñécenos\". Seguro que a escoitaches máis dunha vez, e é que na actualidade xa non hai unha soa persoa detrás dese anuncio nin se amosan os mesmos anuncios a todo o mundo: hai un conxunto de regras e modelos que filtran, ordenan e recomendan información ou produtos.",
+    "historiaDespues2": "Para que vexas como funciona, convídote a facer a seguinte actividade:",
+    "continuar": "Continuar",
+    "empezarActividad": "Comezar a actividade",
     "tituloPagina": "Que anuncios che saen? · Feminist",
     "titulo": "Que anuncios che saen?",
     "subtitulo": "Compara os anuncios que lle saen a outra persoa cos que che saen a ti.",

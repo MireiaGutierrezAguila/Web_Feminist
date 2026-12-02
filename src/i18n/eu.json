@@ -130,6 +130,7 @@
     "salirWeb": "Bere profil ofizialetarako estekak: webgune honetatik kanpo irekitzen dira."
   },
   "glosarioPagina": {
+    "avisoPermiso": "Definizioak gaztelaniaz ageri dira: itzulpena egiteko Ajuntament de Barcelonaren (glosarioaren egilea) baimenaren zain gaude.",
     "tituloPagina": "Glosario feminista · Feminist",
     "titulo": "Glosario feminista",
     "subtitulo": "Ezagutzea komeni diren hitzak, profesionalek azalduak.",
@@ -224,6 +225,7 @@
       "abe"
     ],
     "actividades": {
+      "anuncios": "Zer iragarki agertzen zaizkizu?",
       "vinilos": "Binilo Kritikoa",
       "timeline": "Denbora-lerroa",
       "porcentajes": "Asmatu ehunekoa",
@@ -604,6 +606,13 @@
     "p3": "Baina ez dugu iragarkiak jarri eta kitto egingo: ideia da begirada kritikoa garatzeko tresna bihurtzea. Aztertu egingo ditugu, eta galdetuko diogu geure buruari zergatik agertzen zaizkigun eta zer mezu bidaltzen diguten, bai lehen begiratuan, bai atzean ezkutatzen dena. Publizitatea gure gizartearen parte da, eta ez ikusiarena egiteak ez du ezertarako balio; aitzitik, inertziaz kontsumitzea saihestu behar da, iragarki bakoitzak zer dakarren ulertu, eta ikusi zergatik zuri agertzen zaizuna ez den beste pertsona bati agertzen zaiona."
   },
   "actividadAnuncios": {
+    "historiaAria": "Iragarki baten istorioa",
+    "historiaIntro": "Gaur egiten eta pentsatzen ditugun gauza asko betidanik horrela izan direla iruditzen zaigu. Baina… eta esango banizu horietako asko norbaitek hutsetik asmatu zituela saltzeko soilik? Sakatu play eta prestatu istorio honekin txundituta geratzeko.",
+    "videoAria": "Bideoa: iragarki baten istorioa",
+    "historiaDespues1": "Orain marketinaren mundua lehen nola zebilen apur bat gehiago dakizunez, beste galdera bat egingo dizut: ezaguna egiten zaizu esaldi hau? \"Algoritmoak ezagutzen gaitu\". Seguru behin baino gehiagotan entzun duzula; izan ere, gaur egun jada ez dago pertsona bakar bat iragarki horren atzean, eta ez zaizkie iragarki berak denei erakusten: informazioa edo produktuak iragazi, ordenatu eta gomendatzen dituzten arau eta eredu multzo bat dago.",
+    "historiaDespues2": "Nola funtzionatzen duen ikus dezazun, jarduera hau egitera gonbidatzen zaitut:",
+    "continuar": "Jarraitu",
+    "empezarActividad": "Hasi jarduera",
     "tituloPagina": "Zer iragarki agertzen zaizkizu? · Feminist",
     "titulo": "Zer iragarki agertzen zaizkizu?",
     "subtitulo": "Konparatu beste pertsona bati agertzen zaizkion iragarkiak zuri agertzen zaizkizunekin.",

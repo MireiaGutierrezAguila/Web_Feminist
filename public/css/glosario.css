@@ -60,3 +60,6 @@ footer .envoltorio { padding: 20px 0 26px; }
 .fuente-pie { margin: 10px 0 0; font-size: .85rem; color: var(--suave); }
 .fuente-pie a { color: var(--oro-claro); }
 @media (prefers-reduced-motion: reduce) { .abc button, .abc button img, .termino { transition: none; } .termino.destacado { animation: none; } .abc button:hover { transform: none; } }
+
+/* Aviso de traducción pendiente de permiso (gallego, euskera y aranés) */
+.aviso-permiso { max-width: 62ch; margin: 0 0 18px; padding: 12px 16px; border-left: 4px solid var(--oro); background: rgba(201, 162, 75, .08); border-radius: 0 12px 12px 0; }

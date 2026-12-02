@@ -130,6 +130,7 @@
     "salirWeb": "Ligams as sòns perfils oficiaus: se daurissen dehòra d'aguest web."
   },
   "glosarioPagina": {
+    "avisoPermiso": "Es definicions apareishen en castelhan: era traduccion ei pendenta deth permís der Ajuntament de Barcelona, autor deth glossari.",
     "tituloPagina": "Glossari feminista · Feminist",
     "titulo": "Glossari feminista",
     "subtitulo": "Paraules que convien conéisher, explicades per professionaus.",
@@ -224,6 +225,7 @@
       "des"
     ],
     "actividades": {
+      "anuncios": "Quini anoncis te gessen?",
       "vinilos": "Eth Vinil Critic",
       "timeline": "Era linha deth temps",
       "porcentajes": "Devina eth percentatge",
@@ -604,6 +606,13 @@
     "p3": "Mès non mos limitaram a botar anoncis e pro: era idèa ei convertir-les en ua aisina entà desvolopar ua mirada critica. Les analizaram e mos demanaram per qué mos gessen e quin messatge mos transmeten, tant a prumèra vista coma çò que s'amague darrèr. Era publicitat hè part dera nòsta societat e ignorar-la non servís de arren; ath contrari, cau evitar eth consum per inèrcia, compréner çò qu'implique cada anonci e veir per qué çò que te gesse a tu non ei çò madeish que li gesse a ua auta persona."
   },
   "actividadAnuncios": {
+    "historiaAria": "Era istòria d'un anonci",
+    "historiaIntro": "Fòrça des causes que hèm e pensam aué mos semble qu'an estat atau des de tostemp. Mès… e se te digessa que fòrça d'eres quauqu'un se les inventèc deth non arren sonque entà véner? Prem eth play e prepara-te entà allucinar damb aguesta istòria.",
+    "videoAria": "Vidèo: era istòria d'un anonci",
+    "historiaDespues1": "Ara que sabes un shinhau mès sus com foncionaue abans eth mon deth marketing, te vau a hèr ua auta pregunta: te sone era frasa? \"Er algoritme mos coneish\". Segur que l'as entenuda mès d'un viatge, e ei qu'ena actualitat ja non i a ua soleta persona darrèr d'aqueth anonci ne se mòstren es madeishi anoncis a tot eth mon: i a un ensem de règles e modèls que filtren, ordenen e recomanen informacion o productes.",
+    "historiaDespues2": "Entà que veigues com foncione, te convidi a hèr era activitat següenta:",
+    "continuar": "Contunhar",
+    "empezarActividad": "Començar era activitat",
     "tituloPagina": "Quini anoncis te gessen? · Feminist",
     "titulo": "Quini anoncis te gessen?",
     "subtitulo": "Compare es anoncis que li gessen a ua auta persona damb es que te gessen a tu.",

@@ -5,6 +5,12 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Actividad de anuncios, paso 4:** la pantalla del vídeo y los nueve subtítulos, en las 7 lenguas (traducciones pendientes de revisión). El filtro de referencias en valenciano usa el título valenciano.
+- **Texto del vídeo de anuncios (aprobado por Mireia):** cinco subtítulos reescritos para no afirmar más de lo que dicen las fuentes (`public/data/anuncios-video.json`).
+- **Actividad de anuncios, paso 3:** las dos fuentes del vídeo salen en la página de referencias (marcadas como provisionales), con filtro propio, y el pie de la actividad enlaza a ellas.
+- **Actividad de anuncios, paso 2:** nueva pantalla con la introducción de Mireia, su vídeo (copia ligera de 4,4 MB en `public/video/`) y los subtítulos sincronizados desde `public/data/anuncios-video.json`. En castellano; faltan las traducciones y las fuentes en la página de referencias.
+- **Actividad de anuncios, paso 1:** «¿Por qué hay anuncios?» pasa a ser la primera pantalla de «¿Qué anuncios te salen?», con el botón «Empezar actividad». El enlace del pie lleva a la actividad y `/anuncios/` redirige a ella.
+- **Glosario: aviso en gallego, euskera y aranés.** Las definiciones siguen en castellano y una nota explica que la traducción está pendiente del permiso del Ajuntament de Barcelona (`glosario.astro`, `glosario.css`, `gl/eu/oc.json`).
 - **Datos (bloque 4): referencias del mapa.** `public/data/fuentes-actividades.json`: las 97 filas del mapa ganan `gl`, `eu`, `oc` y `va` (donde difiere), montadas con los países, cargos y notas ya traducidos en los datos del mapa; pendientes de revisión. Comprobada la página de referencias en las 4 lenguas a 390 y 1280 px. Con esto termina el bloque 4.
 - **Datos (bloque 4): referencias de «¿Quién dijo qué?» y del glosario.** `public/data/fuentes-actividades.json`: 15 filas (dato y subtítulo) ganan `gl`, `eu`, `oc` y `va` (donde difiere), pendientes de revisión. Las citas son las de `frases.json`. Los nombres de las fuentes no se traducen. Comprobada la página de referencias en las 4 lenguas a 390 y 1280 px. Faltan las 97 filas del mapa.
 - **Datos (bloque 4): fotos de las mujeres.** `public/data/fotos.json`: texto alternativo, crédito corto y crédito completo de las 21 imágenes ganan `gl`, `eu`, `oc` (y `va` donde difiere del catalán), pendientes de revisión. Autoras, licencias, títulos de obras y datos no cambian. Comprobadas las páginas de cada mujer, el dorso de las tarjetas y la página de referencias en las 4 lenguas a 390 y 1280 px.

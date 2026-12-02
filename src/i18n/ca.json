@@ -202,6 +202,7 @@
       "des"
     ],
     "actividades": {
+      "anuncios": "Quins anuncis et surten?",
       "vinilos": "El Vinil Crític",
       "timeline": "La línia del temps",
       "porcentajes": "Endevina el percentatge",
@@ -582,6 +583,13 @@
     "p3": "Però no ens limitarem a posar anuncis i prou: la idea és convertir-los en una eina per desenvolupar una mirada crítica. Els analitzarem i ens preguntarem per què ens apareixen i quin missatge ens transmeten, tant a primera vista com allò que s'amaga al darrere. La publicitat forma part de la nostra societat i ignorar-la no serveix de res; al contrari, cal evitar el consum per inèrcia, entendre què implica cada anunci i veure per què el que et surt a tu no és el mateix que li surt a una altra persona."
   },
   "actividadAnuncios": {
+    "historiaAria": "La història d'un anunci",
+    "historiaIntro": "Moltes de les coses que fem i pensem avui ens sembla que han estat així des de sempre. Però… i si et digués que moltes algú se les va inventar del no-res només per vendre? Prem el play i prepara't per al·lucinar amb aquesta història.",
+    "videoAria": "Vídeo: la història d'un anunci",
+    "historiaDespues1": "Ara que saps una mica més sobre com funcionava abans el món del màrqueting, et faré una altra pregunta: et sona la frase? \"L'algorisme ens coneix\". Segur que l'has sentida més d'una vegada, i és que actualment ja no hi ha una sola persona darrere d'aquell anunci ni es mostren els mateixos anuncis a tothom: hi ha un conjunt de regles i models que filtren, ordenen i recomanen informació o productes.",
+    "historiaDespues2": "Perquè vegis com funciona, et convido a fer l'activitat següent:",
+    "continuar": "Continuar",
+    "empezarActividad": "Començar l’activitat",
     "tituloPagina": "Quins anuncis et surten? · Feminist",
     "titulo": "Quins anuncis et surten?",
     "subtitulo": "Compara els anuncis que li surten a una altra persona amb els que et surten a tu.",

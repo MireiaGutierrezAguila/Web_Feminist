@@ -37,6 +37,7 @@
     "subtitulo": "Paraules que convé conéixer, explicades per professionals."
   },
   "fuentesPagina": {
+    "actividades": {"anuncios": "Quins anuncis et ixen?", "vinilos": "El Vinil Crític", "timeline": "La línia del temps", "porcentajes": "Endevina el percentatge", "mapa": "La dona al món", "frases": "Qui va dir què?", "glosario": "Glossari feminista"},
     "intro": "Aquí pots veure d'on ix cada dada de la web: el calendari, les fitxes de les dones, les imatges i les activitats. Cada dada porta la seua font.",
     "avisoInterno": "Vista de treball: també es mostren les entrades parcials, sensibles i alternatives, amb el seu estat i les seues notes. Treu «?interno=1» de l'adreça per veure la vista pública.",
     "actividadSinFuentes": "Les fonts d'esta activitat encara no estan en esta pàgina.",
@@ -117,6 +118,9 @@
     "p3": "Però no ens limitarem a posar anuncis i prou: la idea és convertir-los en una eina per desenvolupar una mirada crítica. Els analitzarem i ens preguntarem per què ens apareixen i quin missatge ens transmeten, tant a primera vista com allò que s'amaga al darrere. La publicitat forma part de la nostra societat i ignorar-la no servix de res; al contrari, cal evitar el consum per inèrcia, entendre què implica cada anunci i veure per què el que et ix a tu no és el mateix que li ix a una altra persona."
   },
   "actividadAnuncios": {
+    "historiaIntro": "Moltes de les coses que fem i pensem hui ens pareix que han sigut així des de sempre. Però… i si et diguera que moltes algú se les va inventar del no-res només per a vendre? Prem el play i prepara't per a al·lucinar amb esta història.",
+    "historiaDespues1": "Ara que saps un poc més sobre com funcionava abans el món del màrqueting, et faré una altra pregunta: et sona la frase? \"L'algoritme ens coneix\". Segur que l'has sentida més d'una vegada, i és que actualment ja no hi ha una sola persona darrere d'eixe anunci ni es mostren els mateixos anuncis a tot el món: hi ha un conjunt de regles i models que filtren, ordenen i recomanen informació o productes.",
+    "historiaDespues2": "Perquè veges com funciona, et convide a fer l'activitat següent:",
     "tituloPagina": "Quins anuncis et ixen? · Feminist",
     "titulo": "Quins anuncis et ixen?",
     "subtitulo": "Compara els anuncis que li ixen a una altra persona amb els que et ixen a tu.",
