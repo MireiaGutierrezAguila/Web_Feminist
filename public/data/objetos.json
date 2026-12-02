@@ -1,11 +1,14 @@
 {
-  "aviso": "Objeto relacionado con cada mujer (idea de Mireia, 2026-11-11). Las descripciones (alt) son de redacción propia y están pendientes de revisión de Mireia.",
+  "aviso": "Objeto relacionado con cada mujer (idea de Mireia, 2026-11-11). Las descripciones (alt) son de redacción propia y están pendientes de revisión de Mireia. Traducciones gl, eu, oc y va (Claude, 02-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "objetos": {
     "ada-lovelace": {
       "imagen": "objeto.png",
       "alt": {
         "es": "Esfera cubierta de ceros y unos verdes, el código binario",
         "ca": "Esfera coberta de zeros i uns verds, el codi binari",
+        "gl": "Esfera cuberta de ceros e uns verdes, o código binario",
+        "eu": "Zero eta bat berdez estalitako esfera, kode bitarra",
+        "oc": "Esfèra cubèrta de zèros e uns verds, eth còdi binari",
         "en": "A sphere covered in green zeros and ones, binary code"
       }
     },
@@ -14,6 +17,9 @@
       "alt": {
         "es": "La Luna, gris y con cráteres",
         "ca": "La Lluna, grisa i amb cràters",
+        "gl": "A Lúa, gris e con cráteres",
+        "eu": "Ilargia, grisa eta kraterrekin",
+        "oc": "Era Lua, grisa e damb cratères",
         "en": "The Moon, grey and full of craters"
       }
     },
@@ -22,6 +28,9 @@
       "alt": {
         "es": "Símbolo de la anarquía: una A dentro de un círculo, en tres dimensiones",
         "ca": "Símbol de l'anarquia: una A dins d'un cercle, en tres dimensions",
+        "gl": "Símbolo da anarquía: un A dentro dun círculo, en tres dimensións",
+        "eu": "Anarkiaren ikurra: A bat zirkulu baten barruan, hiru dimentsiotan",
+        "oc": "Simbòl dera anarquia: ua A laguens d'un cercle, en tres dimensions",
         "en": "The symbol of anarchy: an A inside a circle, in three dimensions"
       }
     },
@@ -30,6 +39,9 @@
       "alt": {
         "es": "Pincel de pintar con el mango granate",
         "ca": "Pinzell de pintar amb el mànec granat",
+        "gl": "Pincel de pintar co mango granate",
+        "eu": "Margotzeko pintzela, granate koloreko kirtenarekin",
+        "oc": "Pincèl de pintar damb eth mange granat",
         "en": "A paintbrush with a maroon handle"
       }
     },
@@ -38,6 +50,9 @@
       "alt": {
         "es": "Símbolo del Wi-Fi en tres dimensiones, en tonos azules y verdes",
         "ca": "Símbol del Wi-Fi en tres dimensions, en tons blaus i verds",
+        "gl": "Símbolo do Wi-Fi en tres dimensións, en tons azuis e verdes",
+        "eu": "Wi-Fi ikurra hiru dimentsiotan, tonu urdin eta berdeetan",
+        "oc": "Simbòl deth Wi-Fi en tres dimensions, en tons blus e verds",
         "en": "The Wi-Fi symbol in three dimensions, in shades of blue and green"
       }
     },
@@ -46,6 +61,9 @@
       "alt": {
         "es": "Astrolabio antiguo, un instrumento para observar los astros",
         "ca": "Astrolabi antic, un instrument per observar els astres",
+        "gl": "Astrolabio antigo, un instrumento para observar os astros",
+        "eu": "Antzinako astrolabioa, astroak behatzeko tresna",
+        "oc": "Astrolabi ancian, un instrument entà observar es astres",
         "en": "An ancient astrolabe, an instrument for observing the stars"
       }
     },
@@ -54,6 +72,9 @@
       "alt": {
         "es": "Gorra militar verde con una estrella roja y una borla granate",
         "ca": "Gorra militar verda amb una estrella vermella i una borla granat",
+        "gl": "Gorra militar verde cunha estrela vermella e unha borla granate",
+        "eu": "Txano militar berdea, izar gorri batekin eta borla granate batekin",
+        "oc": "Casqueta militara verda damb ua estela roja e ua borla granat",
         "en": "A green military cap with a red star and a maroon tassel"
       }
     },
@@ -62,6 +83,9 @@
       "alt": {
         "es": "Corte de una célula con su núcleo morado y sus orgánulos",
         "ca": "Tall d'una cèl·lula amb el nucli morat i els seus orgànuls",
+        "gl": "Corte dunha célula co seu núcleo morado e os seus orgánulos",
+        "eu": "Zelula baten ebakia, nukleo morea eta organuluak ikusten direla",
+        "oc": "Talh d'ua cellula damb eth nuclèu liri e es sòns organuls",
         "en": "A cross-section of a cell with its purple nucleus and organelles"
       }
     },
@@ -70,6 +94,9 @@
       "alt": {
         "es": "Pergamino con una pluma y un tintero",
         "ca": "Pergamí amb una ploma i un tinter",
+        "gl": "Pergamiño cunha pluma e un tinteiro",
+        "eu": "Pergaminoa, luma batekin eta tintontzi batekin",
+        "oc": "Pargam damb ua pluma e un tintèr",
         "en": "A parchment with a quill and an inkwell"
       }
     },
@@ -78,6 +105,9 @@
       "alt": {
         "es": "Autobús urbano verde y crema de los años cincuenta",
         "ca": "Autobús urbà verd i crema dels anys cinquanta",
+        "gl": "Autobús urbano verde e crema dos anos cincuenta",
+        "eu": "Berrogeita hamarreko hamarkadako hiri-autobus berde eta krema kolorekoa",
+        "oc": "Autobús urban verd e crèma des ans cinquanta",
         "en": "A green and cream city bus from the 1950s"
       }
     },
@@ -86,6 +116,9 @@
       "alt": {
         "es": "Catalejo de latón con el cuerpo de madera tallada",
         "ca": "Catalejo de llautó amb el cos de fusta tallada",
+        "gl": "Catalexo de latón co corpo de madeira tallada",
+        "eu": "Letoizko kataloxa, egur landuzko gorputzarekin",
+        "oc": "Longavista de laton damb eth còs de husta talhada",
         "en": "A brass spyglass with a carved wooden body"
       }
     },
@@ -94,6 +127,9 @@
       "alt": {
         "es": "Sillón rojo de terciopelo con el marco dorado, como el del programa «Al cielo con ella»",
         "ca": "Butaca vermella de vellut amb el marc daurat, com la del programa «Al cielo con ella»",
+        "gl": "Cadeira de brazos vermella de veludo co marco dourado, como a do programa «Al cielo con ella»",
+        "eu": "Belusezko besaulki gorria, urrezko markoarekin, «Al cielo con ella» saiokoaren antzekoa",
+        "oc": "Fautulh ròi de velós damb eth marc daurat, coma eth deth programa «Al cielo con ella»",
         "en": "A red velvet armchair with a gilded frame, like the one on the show “Al cielo con ella”"
       }
     },
@@ -102,6 +138,9 @@
       "alt": {
         "es": "Casco de astronauta dibujado, con la Tierra reflejada en el visor",
         "ca": "Casc d'astronauta dibuixat, amb la Terra reflectida a la visera",
+        "gl": "Casco de astronauta debuxado, coa Terra reflectida no visor",
+        "eu": "Marraztutako astronauta-kaskoa, Lurra bisorean islatuta duela",
+        "oc": "Casco d'astronauta dessenhat, damb era Tèrra rebatuda ena visèra",
         "en": "A drawn astronaut helmet with the Earth reflected in its visor"
       }
     },
@@ -110,6 +149,9 @@
       "alt": {
         "es": "Micrófono de mano gris y negro",
         "ca": "Micròfon de mà gris i negre",
+        "gl": "Micrófono de man gris e negro",
+        "eu": "Eskuko mikrofono gris eta beltza",
+        "oc": "Microfòn de man gris e nere",
         "en": "A grey and black handheld microphone"
       }
     },
@@ -118,6 +160,9 @@
       "alt": {
         "es": "Libro rojo cerrado con un punto de libro amarillo",
         "ca": "Llibre vermell tancat amb un punt de llibre groc",
+        "gl": "Libro vermello pechado cun marcapáxinas amarelo",
+        "eu": "Liburu gorri itxia, orri-markatzaile hori batekin",
+        "oc": "Libe ròi barrat damb un punt de libe auriò",
         "en": "A closed red book with a yellow bookmark"
       }
     },
@@ -126,6 +171,9 @@
       "alt": {
         "es": "Gráficos de barras, líneas y quesitos de cristal sobre una bandeja",
         "ca": "Gràfics de barres, línies i formatgets de vidre sobre una safata",
+        "gl": "Gráficos de barras, liñas e sectores de cristal sobre unha bandexa",
+        "eu": "Kristalezko barra-, lerro- eta sektore-grafikoak erretilu baten gainean",
+        "oc": "Grafics de barres, linhes e sectors de veire sus ua safata",
         "en": "Glass bar, line and pie charts on a tray"
       }
     },
@@ -134,6 +182,9 @@
       "alt": {
         "es": "Libro morado cerrado con un punto de libro amarillo",
         "ca": "Llibre lila tancat amb un punt de llibre groc",
+        "gl": "Libro morado pechado cun marcapáxinas amarelo",
+        "eu": "Liburu more itxia, orri-markatzaile hori batekin",
+        "oc": "Libe liri barrat damb un punt de libe auriò",
         "en": "A closed purple book with a yellow bookmark"
       }
     },
@@ -142,6 +193,9 @@
       "alt": {
         "es": "Libro naranja cerrado con un punto de libro amarillo",
         "ca": "Llibre taronja tancat amb un punt de llibre groc",
+        "gl": "Libro laranxa pechado cun marcapáxinas amarelo",
+        "eu": "Liburu laranja itxia, orri-markatzaile hori batekin",
+        "oc": "Libe irange barrat damb un punt de libe auriò",
         "en": "A closed orange book with a yellow bookmark"
       }
     },
@@ -150,6 +204,9 @@
       "alt": {
         "es": "Libro azul cerrado con un punto de libro amarillo",
         "ca": "Llibre blau tancat amb un punt de llibre groc",
+        "gl": "Libro azul pechado cun marcapáxinas amarelo",
+        "eu": "Liburu urdin itxia, orri-markatzaile hori batekin",
+        "oc": "Libe blu barrat damb un punt de libe auriò",
         "en": "A closed blue book with a yellow bookmark"
       }
     },
@@ -158,6 +215,9 @@
       "alt": {
         "es": "Megáfono gris",
         "ca": "Megàfon gris",
+        "gl": "Megáfono gris",
+        "eu": "Megafono grisa",
+        "oc": "Megafòn gris",
         "en": "A grey megaphone"
       }
     },
@@ -166,6 +226,9 @@
       "alt": {
         "es": "Claqueta de cine negra con rayas blancas",
         "ca": "Claqueta de cinema negra amb ratlles blanques",
+        "gl": "Claqueta de cine negra con raias brancas",
+        "eu": "Zinemako klaketa beltza, marra zuriekin",
+        "oc": "Claqueta de cinèma nera damb arralhes blanques",
         "en": "A black film clapperboard with white stripes"
       }
     },
@@ -174,6 +237,9 @@
       "alt": {
         "es": "Micrófono de mano gris y negro",
         "ca": "Micròfon de mà gris i negre",
+        "gl": "Micrófono de man gris e negro",
+        "eu": "Eskuko mikrofono gris eta beltza",
+        "oc": "Microfòn de man gris e nere",
         "en": "A grey and black handheld microphone"
       }
     },
@@ -182,6 +248,9 @@
       "alt": {
         "es": "Micrófono de mano gris y negro",
         "ca": "Micròfon de mà gris i negre",
+        "gl": "Micrófono de man gris e negro",
+        "eu": "Eskuko mikrofono gris eta beltza",
+        "oc": "Microfòn de man gris e nere",
         "en": "A grey and black handheld microphone"
       }
     },
@@ -191,6 +260,9 @@
       "alt": {
         "es": "Doble hélice de ADN de colores",
         "ca": "Doble hèlix d'ADN de colors",
+        "gl": "Dobre hélice de ADN de cores",
+        "eu": "Koloretako DNA helize bikoitza",
+        "oc": "Doble èlice d'ADN de colors",
         "en": "A colourful DNA double helix"
       }
     }

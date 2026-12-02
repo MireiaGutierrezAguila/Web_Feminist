@@ -1,5 +1,5 @@
 {
-  "_nota": "Contenido de la portada. Los textos llevan un campo por idioma; si falta uno se muestra el castellano. Catalán e inglés de los títulos de actividades: traducción de Claude (28-11-2026) pendiente de revisión de Mireia. Palabras del glosario: catalán del Ayuntamiento de Barcelona; inglés de Claude, como en glosario.json.",
+  "_nota": "Contenido de la portada. Los textos llevan un campo por idioma; si falta uno se muestra el castellano. Catalán e inglés de los títulos de actividades: traducción de Claude (28-11-2026) pendiente de revisión de Mireia. Palabras del glosario: catalán del Ayuntamiento de Barcelona; inglés de Claude, como en glosario.json. Traducciones gl, eu, oc y va (Claude, 02-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "actividades": [
     {
       "ruta": "pancarta",
@@ -8,6 +8,10 @@
       "titulo": {
         "es": "Crea tu pancarta",
         "ca": "Crea la teva pancarta",
+        "va": "Crea la teua pancarta",
+        "gl": "Crea a túa pancarta",
+        "eu": "Sortu zure pankarta",
+        "oc": "Crea era tua pancarta",
         "en": "Make your banner"
       }
     },
@@ -18,6 +22,9 @@
       "titulo": {
         "es": "¿Quién dijo qué?",
         "ca": "Qui va dir què?",
+        "gl": "Quen dixo que?",
+        "eu": "Nork esan zuen zer?",
+        "oc": "Qui diguec qué?",
         "en": "Who said what?"
       }
     },
@@ -28,6 +35,9 @@
       "titulo": {
         "es": "La línea del tiempo",
         "ca": "La línia del temps",
+        "gl": "A liña do tempo",
+        "eu": "Denbora-lerroa",
+        "oc": "Era linha deth temps",
         "en": "The timeline"
       }
     },
@@ -38,6 +48,9 @@
       "titulo": {
         "es": "La mujer en el mundo",
         "ca": "La dona al món",
+        "gl": "A muller no mundo",
+        "eu": "Emakumea munduan",
+        "oc": "Era hemna en mon",
         "en": "Women around the world"
       }
     },
@@ -48,6 +61,9 @@
       "titulo": {
         "es": "Adivina el porcentaje",
         "ca": "Endevina el percentatge",
+        "gl": "Adiviña a porcentaxe",
+        "eu": "Asmatu ehunekoa",
+        "oc": "Devina eth percentatge",
         "en": "Guess the percentage"
       }
     },
@@ -58,6 +74,9 @@
       "titulo": {
         "es": "El Vinilo Crítico",
         "ca": "El Vinil Crític",
+        "gl": "O Vinilo Crítico",
+        "eu": "Binilo Kritikoa",
+        "oc": "Eth Vinil Critic",
         "en": "The Critical Vinyl"
       }
     },
@@ -68,6 +87,10 @@
       "titulo": {
         "es": "¿Qué anuncios te salen?",
         "ca": "Quins anuncis et surten?",
+        "va": "Quins anuncis et ixen?",
+        "gl": "Que anuncios che saen?",
+        "eu": "Zer iragarki agertzen zaizkizu?",
+        "oc": "Quini anoncis te gessen?",
         "en": "What ads do you get?"
       }
     }
@@ -81,6 +104,9 @@
       "palabra": {
         "es": "sororidad",
         "ca": "sororitat",
+        "gl": "sororidade",
+        "eu": "ahizpatasuna",
+        "oc": "sororitat",
         "en": "sorority"
       }
     },
@@ -92,6 +118,9 @@
       "palabra": {
         "es": "techo de cristal",
         "ca": "sostre de vidre",
+        "gl": "teito de cristal",
+        "eu": "kristalezko sabaia",
+        "oc": "tet de veire",
         "en": "glass ceiling"
       }
     },
@@ -103,6 +132,9 @@
       "palabra": {
         "es": "brecha salarial",
         "ca": "bretxa salarial",
+        "gl": "fenda salarial",
+        "eu": "soldata-arrakala",
+        "oc": "brèca salariau",
         "en": "pay gap"
       }
     },
@@ -114,6 +146,9 @@
       "palabra": {
         "es": "microviolencias machistas",
         "ca": "microviolències masclistes",
+        "gl": "microviolencias machistas",
+        "eu": "mikroindarkeria matxistak",
+        "oc": "microviolències masclistes",
         "en": "sexist microviolence"
       }
     },
@@ -125,6 +160,9 @@
       "palabra": {
         "es": "empoderamiento",
         "ca": "apoderament",
+        "gl": "empoderamento",
+        "eu": "ahalduntzea",
+        "oc": "empoderament",
         "en": "empowerment"
       }
     },
@@ -136,6 +174,9 @@
       "palabra": {
         "es": "interseccionalidad",
         "ca": "interseccionalitat",
+        "gl": "interseccionalidade",
+        "eu": "intersekzionalitatea",
+        "oc": "interseccionalitat",
         "en": "intersectionality"
       }
     }
