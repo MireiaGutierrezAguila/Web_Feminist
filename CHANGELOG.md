@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Datos (bloque 3): fichas de las mujeres de la historia, 2.ª tanda.** `public/data/mujeres.json`: Ada Lovelace, Lynn Margulis, Julia Hermosilla, Emma Goldman y Hedy Lamarr ganan `gl`, `eu`, `oc` y `va` (solo lo que difiere del catalán), con `revisada: false`. Con esto las 11 fichas están en las 7 lenguas. Comprobadas las páginas y el carrusel en las 4 lenguas a 390 y 1280 px.
 - **Errata en catalán (con el visto bueno de Mireia):** ficha de Aglaonice, «maues» → «magues» (`public/data/mujeres.json`).
 - **Datos (bloque 3): fichas de las mujeres de la historia, 1.ª tanda.** `public/data/mujeres.json`: Frida Kahlo, Zheng Shi, Hipatia, Olimpia de Gouges, Rosa Parks y Aglaonice ganan los bloques `gl`, `eu`, `oc` y `va` (solo lo que difiere del catalán), con `revisada: false`. El texto en castellano, catalán e inglés no cambia. Comprobadas las páginas de cada mujer y el carrusel de portada en las 4 lenguas a 390 y 1280 px.
 - **Arreglo: valenciano en la página de cada mujer.** `src/pages/[lang]/mujeres/[slug].astro`: si falta el texto en valenciano, ahora sale en catalán (antes, en castellano), igual que en el carrusel de la portada.
