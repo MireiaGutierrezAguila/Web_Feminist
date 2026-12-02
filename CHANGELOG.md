@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Datos (bloque 2): calendario, octubre.** `public/data/calendario.json`: las 38 efemérides de octubre ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 31 días en las 4 lenguas a 390 y 1280 px.
 - **Datos (bloque 2): calendario, septiembre.** `public/data/calendario.json`: las 35 efemérides de septiembre ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 30 días en las 4 lenguas a 390 y 1280 px.
 - **Datos (bloque 2): calendario, agosto.** `public/data/calendario.json`: las 32 efemérides de agosto ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 31 días en las 4 lenguas a 390 y 1280 px. Con el visto bueno de Mireia, se corrige la frase catalana del 6 de agosto («creua nedant», antes «creua a nedar»).
 - **Datos (bloque 2): calendario, julio.** `public/data/calendario.json`: las 34 efemérides de julio ganan `gl`, `eu`, `oc` y `va` (donde difiere del catalán), pendientes de revisión. Datos, fechas y fuentes no cambian. Comprobado los 31 días en las 4 lenguas a 390 y 1280 px.

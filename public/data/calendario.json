@@ -3645,7 +3645,7 @@
     "10-01": [
       {
         "principal": true, "tipo": "derecho", "anio": 1931, "pais": "España", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Las Cortes españolas aprueban que los ciudadanos de ambos sexos mayores de 23 años tengan los mismos derechos electorales.", "ca": "Les Corts espanyoles aproven que els ciutadans d'ambdós sexes majors de 23 anys tinguin els mateixos drets electorals.", "en": "The Spanish Cortes approve that citizens of both sexes over the age of 23 have the same electoral rights." },
+        "texto": { "es": "Las Cortes españolas aprueban que los ciudadanos de ambos sexos mayores de 23 años tengan los mismos derechos electorales.", "ca": "Les Corts espanyoles aproven que els ciutadans d'ambdós sexes majors de 23 anys tinguin els mateixos drets electorals.", "va": "Les Corts espanyoles aproven que els ciutadans d'ambdós sexes majors de 23 anys tinguen els mateixos drets electorals.", "gl": "As Cortes españolas aproban que os cidadáns de ambos sexos maiores de 23 anos teñan os mesmos dereitos electorais.", "eu": "Espainiako Gorteek onartu dute 23 urtetik gorako herritarrek, bi sexuetakoek, hauteskunde-eskubide berberak izatea.", "oc": "Es Corts espanhòles apròven qu'es ciutadans des dus sèxes majors de 23 ans agen es madeishi drets electoraus.", "en": "The Spanish Cortes approve that citizens of both sexes over the age of 23 have the same electoral rights." },
         "fuentes": [
           { "nombre": "Congreso de los Diputados (blog): la sesión del 1 de octubre de 1931", "url": "https://blog.congreso.es/1-de-octubre-de-1931-la-sesion-en-la-que-las-mujeres-dan-el-gran-paso-hacia-la-plena-ciudadania-politica/" },
           { "nombre": "Universidad de Barcelona: Constitución de 1931 (art. 36)", "url": "https://www.ub.edu/ciudadania/textos/constituciones/ce1931.htm" }
@@ -3657,7 +3657,7 @@
     "10-02": [
       {
         "principal": true, "tipo": "premio", "anio": 2018, "pais": "Canadá", "mujer": null, "tema": "ciencia y tecnología", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Donna Strickland gana el Nobel de Física por su investigación en física láser.", "ca": "Donna Strickland guanya el Nobel de Física per la seva recerca en física làser.", "en": "Donna Strickland wins the Nobel Prize in Physics for her research in laser physics." },
+        "texto": { "es": "Donna Strickland gana el Nobel de Física por su investigación en física láser.", "ca": "Donna Strickland guanya el Nobel de Física per la seva recerca en física làser.", "va": "Donna Strickland guanya el Nobel de Física per la seua recerca en física làser.", "gl": "Donna Strickland gaña o Nobel de Física pola súa investigación en física láser.", "eu": "Donna Stricklandek Fisikako Nobel saria irabazi du, laser fisikan egindako ikerketagatik.", "oc": "Donna Strickland ganhe eth Nobel de Fisica pera sua investigacion en fisica laser.", "en": "Donna Strickland wins the Nobel Prize in Physics for her research in laser physics." },
         "fuentes": [
           { "nombre": "Universidad de Waterloo: una profesora de Waterloo gana el Nobel de Física de 2018", "url": "https://uwaterloo.ca/institute-for-quantum-computing/news/waterloo-professor-awarded-2018-nobel-prize-physics" }
         ],
@@ -3668,7 +3668,7 @@
     "10-03": [
       {
         "principal": true, "tipo": "premio", "anio": 1991, "pais": "Sudáfrica", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Nadine Gordimer gana el Nobel de Literatura; la Academia Sueca destaca las consecuencias del apartheid como tema central de su obra.", "ca": "Nadine Gordimer guanya el Nobel de Literatura; l'Acadèmia Sueca destaca les conseqüències de l'apartheid com a tema central de la seva obra.", "en": "Nadine Gordimer wins the Nobel Prize in Literature; the Swedish Academy highlights the consequences of apartheid as a central theme of her work." },
+        "texto": { "es": "Nadine Gordimer gana el Nobel de Literatura; la Academia Sueca destaca las consecuencias del apartheid como tema central de su obra.", "ca": "Nadine Gordimer guanya el Nobel de Literatura; l'Acadèmia Sueca destaca les conseqüències de l'apartheid com a tema central de la seva obra.", "va": "Nadine Gordimer guanya el Nobel de Literatura; l'Acadèmia Sueca destaca les conseqüències de l'apartheid com a tema central de la seua obra.", "gl": "Nadine Gordimer gaña o Nobel de Literatura; a Academia Sueca destaca as consecuencias do apartheid como tema central da súa obra.", "eu": "Nadine Gordimerrek Literaturako Nobel saria irabazi du; Suediako Akademiak apartheidaren ondorioak nabarmendu ditu haren lanaren gai nagusi gisa.", "oc": "Nadine Gordimer ganhe eth Nobel de Literatura; era Acadèmia Suèca destaque es conseqüéncies der apartheid coma tèma centrau dera sua òbra.", "en": "Nadine Gordimer wins the Nobel Prize in Literature; the Swedish Academy highlights the consequences of apartheid as a central theme of her work." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: comunicado del Nobel de Literatura de 1991", "url": "https://encyclopedia.com/arts/culture-magazines/press-release-nobel-prize-literature-1991" }
         ],
@@ -3679,7 +3679,7 @@
     "10-05": [
       {
         "principal": true, "tipo": "hito", "anio": 1936, "pais": "Nueva Zelanda", "mujer": null, "tema": "exploración y aventura", "region": "Oceanía",
-        "texto": { "es": "Jean Batten despega de Inglaterra en solitario rumbo a Nueva Zelanda, adonde llegará el 16 de octubre.", "ca": "Jean Batten s'enlaira d'Anglaterra en solitari rumb a Nova Zelanda, on arribarà el 16 d'octubre.", "en": "Jean Batten takes off alone from England bound for New Zealand, where she will arrive on 16 October." },
+        "texto": { "es": "Jean Batten despega de Inglaterra en solitario rumbo a Nueva Zelanda, adonde llegará el 16 de octubre.", "ca": "Jean Batten s'enlaira d'Anglaterra en solitari rumb a Nova Zelanda, on arribarà el 16 d'octubre.", "gl": "Jean Batten despega de Inglaterra en solitario rumbo a Nova Zelandia, onde chegará o 16 de outubro.", "eu": "Jean Batten bakarrik aireratu da Ingalaterratik Zeelanda Berrirantz; urriaren 16an iritsiko da.", "oc": "Jean Batten s'enlaire d'Anglatèrra en solitari de cap a Naua Zelanda, a on arribarà eth 16 d'octobre.", "en": "Jean Batten takes off alone from England bound for New Zealand, where she will arrive on 16 October." },
         "fuentes": [
           { "nombre": "DigitalNZ: Jean Batten", "url": "https://digitalnz.org/stories/632e76dd764f44001a30b3bf" },
           { "nombre": "Encyclopedia.com: Jean Batten", "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/batten-jean" }
@@ -3689,7 +3689,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1789, "pais": "Francia", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Europa",
-        "texto": { "es": "Miles de mujeres de los mercados de París marchan sobre Versalles por la escasez de pan.", "ca": "Milers de dones dels mercats de París marxen sobre Versalles per l'escassetat de pa.", "en": "Thousands of women from the markets of Paris march on Versailles over the shortage of bread." },
+        "texto": { "es": "Miles de mujeres de los mercados de París marchan sobre Versalles por la escasez de pan.", "ca": "Milers de dones dels mercats de París marxen sobre Versalles per l'escassetat de pa.", "gl": "Miles de mulleres dos mercados de París marchan sobre Versalles pola escaseza de pan.", "eu": "Parisko merkatuetako milaka emakumek Versaillesera martxa egin dute, ogi-eskasiagatik.", "oc": "Milèrs de hemnes des mercats de París marchen sus Versalles pera manca de pan.", "en": "Thousands of women from the markets of Paris march on Versailles over the shortage of bread." },
         "fuentes": [
           { "nombre": "World History Encyclopedia: la marcha de las mujeres sobre Versalles", "url": "https://www.worldhistory.org/Women's_March_on_Versailles/" },
           { "nombre": "Universidad de Tréveris (EGO): la marcha de las mujeres sobre Versalles", "url": "https://ego-ploneui.uni-trier.de/en/mediainfo/women2019s-march-on-versailles" }
@@ -3701,7 +3701,7 @@
     "10-07": [
       {
         "principal": true, "tipo": "premio", "anio": 2011, "pais": "Liberia y Yemen", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "África", "viva": true,
-        "texto": { "es": "Ellen Johnson Sirleaf, Leymah Gbowee y Tawakkol Karman ganan el Nobel de la Paz por su lucha no violenta a favor de la seguridad de las mujeres.", "ca": "Ellen Johnson Sirleaf, Leymah Gbowee i Tawakkol Karman guanyen el Nobel de la Pau per la seva lluita no violenta a favor de la seguretat de les dones.", "en": "Ellen Johnson Sirleaf, Leymah Gbowee and Tawakkol Karman win the Nobel Peace Prize for their non-violent struggle for the safety of women." },
+        "texto": { "es": "Ellen Johnson Sirleaf, Leymah Gbowee y Tawakkol Karman ganan el Nobel de la Paz por su lucha no violenta a favor de la seguridad de las mujeres.", "ca": "Ellen Johnson Sirleaf, Leymah Gbowee i Tawakkol Karman guanyen el Nobel de la Pau per la seva lluita no violenta a favor de la seguretat de les dones.", "va": "Ellen Johnson Sirleaf, Leymah Gbowee i Tawakkol Karman guanyen el Nobel de la Pau per la seua lluita no violenta a favor de la seguretat de les dones.", "gl": "Ellen Johnson Sirleaf, Leymah Gbowee e Tawakkol Karman gañan o Nobel da Paz pola súa loita non violenta a favor da seguridade das mulleres.", "eu": "Ellen Johnson Sirleafek, Leymah Gboweek eta Tawakkol Karmanek Bakearen Nobel saria irabazi dute, emakumeen segurtasunaren aldeko borroka ez-bortitzagatik.", "oc": "Ellen Johnson Sirleaf, Leymah Gbowee e Tawakkol Karman ganhen eth Nobel dera Patz pera sua lucha non violenta en favor dera seguretat des hemnes.", "en": "Ellen Johnson Sirleaf, Leymah Gbowee and Tawakkol Karman win the Nobel Peace Prize for their non-violent struggle for the safety of women." },
         "fuentes": [
           { "nombre": "WBUR: el Nobel de la Paz de 2011", "url": "https://www.wbur.org/news/2011/10/07/nobel-peace-prize-2" }
         ],
@@ -3712,7 +3712,7 @@
     "10-08": [
       {
         "principal": true, "tipo": "hito", "anio": 2004, "pais": "Kenia", "mujer": null, "tema": "medio ambiente y derechos", "region": "África", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se anuncia que Wangari Maathai, ambientalista keniana, recibe el Premio Nobel de la Paz por su labor en desarrollo sostenible, democracia y paz.", "ca": "S'anuncia que Wangari Maathai, ambientalista kenyana, rep el Premi Nobel de la Pau per la seva tasca en desenvolupament sostenible, democràcia i pau.", "en": "It is announced that Wangari Maathai, a Kenyan environmentalist, receives the Nobel Peace Prize for her work in sustainable development, democracy and peace." },
+        "texto": { "es": "Se anuncia que Wangari Maathai, ambientalista keniana, recibe el Premio Nobel de la Paz por su labor en desarrollo sostenible, democracia y paz.", "ca": "S'anuncia que Wangari Maathai, ambientalista kenyana, rep el Premi Nobel de la Pau per la seva tasca en desenvolupament sostenible, democràcia i pau.", "va": "S'anuncia que Wangari Maathai, ambientalista kenyana, rep el Premi Nobel de la Pau per la seua tasca en desenvolupament sostenible, democràcia i pau.", "gl": "Anúnciase que Wangari Maathai, ambientalista kenyana, recibe o Premio Nobel da Paz polo seu labor en desenvolvemento sostible, democracia e paz.", "eu": "Iragarri dute Wangari Maathai ingurumenzale kenyarrak Bakearen Nobel saria jasoko duela, garapen jasangarriaren, demokraziaren eta bakearen alde egindako lanagatik.", "oc": "S'anóncie que Wangari Maathai, ambientalista keniana, receb eth Prèmi Nobel dera Patz peth sòn trabalh en desvolopament sostenible, democracia e patz.", "en": "It is announced that Wangari Maathai, a Kenyan environmentalist, receives the Nobel Peace Prize for her work in sustainable development, democracy and peace." },
         "fuentes": [
           { "nombre": "Instituto Nobel noruego: premiados de 2004", "url": "https://www.nobelpeaceprize.org/laureates/2004" },
           { "nombre": "Al Jazeera: una keniana gana el Nobel de la Paz", "url": "https://www.aljazeera.com/amp/news/2004/10/8/kenyan-wins-nobel-peace-prize" }
@@ -3724,7 +3724,7 @@
     "10-09": [
       {
         "principal": true, "tipo": "premio", "anio": 2023, "pais": "EE. UU.", "mujer": null, "tema": "trabajo y economía", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Claudia Goldin gana el Nobel de Economía por avanzar en la comprensión de los resultados de las mujeres en el mercado laboral.", "ca": "Claudia Goldin guanya el Nobel d'Economia per haver fet avançar la comprensió dels resultats de les dones en el mercat laboral.", "en": "Claudia Goldin wins the Nobel Prize in Economics for advancing our understanding of women's outcomes in the labour market." },
+        "texto": { "es": "Claudia Goldin gana el Nobel de Economía por avanzar en la comprensión de los resultados de las mujeres en el mercado laboral.", "ca": "Claudia Goldin guanya el Nobel d'Economia per haver fet avançar la comprensió dels resultats de les dones en el mercat laboral.", "gl": "Claudia Goldin gaña o Nobel de Economía por avanzar na comprensión dos resultados das mulleres no mercado laboral.", "eu": "Claudia Goldinek Ekonomiako Nobel saria irabazi du, emakumeek lan-merkatuan dituzten emaitzak hobeto ulertzen laguntzeagatik.", "oc": "Claudia Goldin ganhe eth Nobel d'Economia per auer hèt auançar era compreneson des resultats des hemnes en mercat laborau.", "en": "Claudia Goldin wins the Nobel Prize in Economics for advancing our understanding of women's outcomes in the labour market." },
         "fuentes": [
           { "nombre": "The Harvard Crimson: Claudia Goldin gana el Nobel", "url": "https://thecrimson.com/article/2023/10/9/claudia-goldin-nobel" }
         ],
@@ -3735,7 +3735,7 @@
     "10-10": [
       {
         "principal": true, "tipo": "hito", "anio": 1903, "pais": "Reino Unido", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se celebra en Manchester la primera reunión de la WSPU, organización de Emmeline Pankhurst que reclama el voto para las mujeres.", "ca": "Se celebra a Manchester la primera reunió de la WSPU, organització d'Emmeline Pankhurst que reclama el vot per a les dones.", "en": "The first meeting of the WSPU, Emmeline Pankhurst's organisation demanding votes for women, is held in Manchester." },
+        "texto": { "es": "Se celebra en Manchester la primera reunión de la WSPU, organización de Emmeline Pankhurst que reclama el voto para las mujeres.", "ca": "Se celebra a Manchester la primera reunió de la WSPU, organització d'Emmeline Pankhurst que reclama el vot per a les dones.", "gl": "Celébrase en Manchester a primeira reunión da WSPU, organización de Emmeline Pankhurst que reclama o voto para as mulleres.", "eu": "WSPUren lehen bilera egin da Manchesterren; Emmeline Pankhursten erakunde horrek emakumeentzako botoa aldarrikatzen du.", "oc": "Se celèbre en Manchester era prumèra amassada dera WSPU, organizacion d'Emmeline Pankhurst que reclame eth vòt entàs hemnes.", "en": "The first meeting of the WSPU, Emmeline Pankhurst's organisation demanding votes for women, is held in Manchester." },
         "fuentes": [
           { "nombre": "Pankhurst Centre (museo): la familia Pankhurst", "url": "https://www.pankhurstmuseum.com/the-pankhurst-family" },
           { "nombre": "Universidad de Manchester: el hogar de los Pankhurst", "url": "https://research.manchester.ac.uk/en/publications/viewpoint-engaging-the-public-with-the-pankhurst-home/" }
@@ -3745,7 +3745,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2014, "pais": "Pakistán e India", "mujer": null, "tema": "educación", "region": "Asia", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se anuncia el Nobel de la Paz para Malala Yousafzai y Kailash Satyarthi por su lucha por el derecho de todos los niños y niñas a la educación.", "ca": "S'anuncia el Nobel de la Pau per a Malala Yousafzai i Kailash Satyarthi per la seva lluita pel dret de tots els nens i nenes a l'educació.", "en": "The Nobel Peace Prize is announced for Malala Yousafzai and Kailash Satyarthi for their struggle for the right of all children to education." },
+        "texto": { "es": "Se anuncia el Nobel de la Paz para Malala Yousafzai y Kailash Satyarthi por su lucha por el derecho de todos los niños y niñas a la educación.", "ca": "S'anuncia el Nobel de la Pau per a Malala Yousafzai i Kailash Satyarthi per la seva lluita pel dret de tots els nens i nenes a l'educació.", "va": "S'anuncia el Nobel de la Pau per a Malala Yousafzai i Kailash Satyarthi per la seua lluita pel dret de tots els nens i nenes a l'educació.", "gl": "Anúnciase o Nobel da Paz para Malala Yousafzai e Kailash Satyarthi pola súa loita polo dereito de todos os nenos e nenas á educación.", "eu": "Bakearen Nobel saria Malala Yousafzairentzat eta Kailash Satyarthirentzat iragarri dute, neska-mutil guztien hezkuntza-eskubidearen alde borrokatzeagatik.", "oc": "S'anóncie eth Nobel dera Patz entà Malala Yousafzai e Kailash Satyarthi pera sua lucha peth dret de toti es mainatges e mainades ara educacion.", "en": "The Nobel Peace Prize is announced for Malala Yousafzai and Kailash Satyarthi for their struggle for the right of all children to education." },
         "fuentes": [
           { "nombre": "ONU Noticias: Nobel de la Paz 2014", "url": "https://news.un.org/en/story/2014/10/480782" },
           { "nombre": "Embajada de Noruega en Irlanda: Nobel de la Paz 2014", "url": "https://www.norway.ie/News_and_events/Nobel-Peace-Prize-2014-to-Kailash-Satyarthi-and-Malala-Yousafzai/" }
@@ -3757,7 +3757,7 @@
     "10-11": [
       {
         "principal": true, "tipo": "hito", "anio": 1945, "pais": "Japón", "mujer": null, "tema": "voto y derechos políticos", "region": "Asia",
-        "texto": { "es": "El general MacArthur pide al primer ministro Shidehara reformas que incluyen, en primer lugar, la emancipación de las mujeres.", "ca": "El general MacArthur demana al primer ministre Shidehara reformes que inclouen, en primer lloc, l'emancipació de les dones.", "en": "General MacArthur asks Prime Minister Shidehara for reforms that include, first of all, the emancipation of women." },
+        "texto": { "es": "El general MacArthur pide al primer ministro Shidehara reformas que incluyen, en primer lugar, la emancipación de las mujeres.", "ca": "El general MacArthur demana al primer ministre Shidehara reformes que inclouen, en primer lloc, l'emancipació de les dones.", "gl": "O xeneral MacArthur pide ao primeiro ministro Shidehara reformas que inclúen, en primeiro lugar, a emancipación das mulleres.", "eu": "MacArthur jeneralak erreformak eskatu dizkio Shidehara lehen ministroari; lehenengoa, emakumeen emantzipazioa.", "oc": "Eth generau MacArthur demane ath prumèr ministre Shidehara reformes qu'includissen, en prumèr lòc, era emancipacion des hemnes.", "en": "General MacArthur asks Prime Minister Shidehara for reforms that include, first of all, the emancipation of women." },
         "fuentes": [
           { "nombre": "EBSCO Research Starters: la Constitución japonesa concede nuevos derechos a las mujeres", "url": "https://www.ebsco.com/research-starters/history/japanese-constitution-grants-new-rights-women" }
         ],
@@ -3766,7 +3766,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1984, "pais": "EE. UU.", "mujer": null, "tema": "exploración y aventura", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Kathryn Sullivan realiza desde el transbordador Challenger (misión STS-41G) el primer paseo espacial de una estadounidense.", "ca": "Kathryn Sullivan realitza des del transbordador Challenger (missió STS-41G) el primer passeig espacial d'una nord-americana.", "en": "Kathryn Sullivan carries out, from the space shuttle Challenger (mission STS-41G), the first spacewalk by an American woman." },
+        "texto": { "es": "Kathryn Sullivan realiza desde el transbordador Challenger (misión STS-41G) el primer paseo espacial de una estadounidense.", "ca": "Kathryn Sullivan realitza des del transbordador Challenger (missió STS-41G) el primer passeig espacial d'una nord-americana.", "gl": "Kathryn Sullivan realiza desde o transbordador Challenger (misión STS-41G) o primeiro paseo espacial dunha estadounidense.", "eu": "Kathryn Sullivanek Challenger transbordadoretik (STS-41G misioa) emakume estatubatuar baten lehen espazio-ibilaldia egin du.", "oc": "Kathryn Sullivan realize dempús deth transbordador Challenger (mission STS-41G) eth prumèr passeg espaciau d'ua estatunidenca.", "en": "Kathryn Sullivan carries out, from the space shuttle Challenger (mission STS-41G), the first spacewalk by an American woman." },
         "fuentes": [
           { "nombre": "NASA: Kathryn Sullivan, la primera estadounidense en caminar por el espacio", "url": "https://www.nasa.gov/history/kathryn-sullivan-the-first-american-woman-to-walk-in-space" }
         ],
@@ -3777,7 +3777,7 @@
     "10-12": [
       {
         "principal": true, "tipo": "hito", "anio": 1968, "pais": "México", "mujer": null, "tema": "deporte", "region": "América Latina",
-        "texto": { "es": "Enriqueta Basilio enciende el pebetero en la inauguración de los Juegos Olímpicos de México, la primera mujer en hacerlo.", "ca": "Enriqueta Basilio encén el peveter a la inauguració dels Jocs Olímpics de Mèxic, la primera dona a fer-ho.", "en": "Enriqueta Basilio lights the cauldron at the opening of the Mexico Olympic Games, the first woman to do so." },
+        "texto": { "es": "Enriqueta Basilio enciende el pebetero en la inauguración de los Juegos Olímpicos de México, la primera mujer en hacerlo.", "ca": "Enriqueta Basilio encén el peveter a la inauguració dels Jocs Olímpics de Mèxic, la primera dona a fer-ho.", "gl": "Enriqueta Basilio acende o facho olímpico na inauguración dos Xogos Olímpicos de México, a primeira muller en facelo.", "eu": "Enriqueta Basiliok Mexikoko Olinpiar Jokoen inaugurazioan sua piztu du: hori egin duen lehen emakumea da.", "oc": "Enriqueta Basilio alugue eth peveter ena inauguracion des Jòcs Olimpics de Mexic, era prumèra hemna a hèr-ac.", "en": "Enriqueta Basilio lights the cauldron at the opening of the Mexico Olympic Games, the first woman to do so." },
         "fuentes": [
           { "nombre": "Gaceta UNAM: Enriqueta Basilio", "url": "https://www.gaceta.unam.mx/jo-enriqueta-basilio/" },
           { "nombre": "La Razón: Enriqueta Basilio brilló hace 50 años", "url": "https://www.razon.com.mx/deportes/brilla-enriqueta-basilio-como-hace-50-anos/" }
@@ -3789,7 +3789,7 @@
     "10-13": [
       {
         "principal": true, "tipo": "hito", "anio": 1975, "pais": "Nueva Zelanda", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "Oceanía",
-        "texto": { "es": "Whina Cooper lidera la marcha por la tierra māori, que llega al Parlamento de Wellington con una petición de 60.000 firmas.", "ca": "Whina Cooper lidera la marxa per la terra maori, que arriba al Parlament de Wellington amb una petició de 60.000 signatures.", "en": "Whina Cooper leads the Māori land march, which reaches Parliament in Wellington with a petition of 60,000 signatures." },
+        "texto": { "es": "Whina Cooper lidera la marcha por la tierra māori, que llega al Parlamento de Wellington con una petición de 60.000 firmas.", "ca": "Whina Cooper lidera la marxa per la terra maori, que arriba al Parlament de Wellington amb una petició de 60.000 signatures.", "gl": "Whina Cooper lidera a marcha pola terra maorí, que chega ao Parlamento de Wellington cunha petición de 60.000 sinaturas.", "eu": "Whina Cooper maorien lurraren aldeko martxaren buru da; 60.000 sinadurako eskaera batekin iritsi dira Wellingtongo Parlamentura.", "oc": "Whina Cooper lidère era marcha pera tèrra maorí, qu'arribe en Parlament de Wellington damb ua peticion de 60.000 signatures.", "en": "Whina Cooper leads the Māori land march, which reaches Parliament in Wellington with a petition of 60,000 signatures." },
         "fuentes": [
           { "nombre": "Ngā Taonga: los 50 años de la marcha por la tierra māori", "url": "https://www.ngataonga.org.nz/explore-stories/stories/new-zealand-history/te-ihi-te-mana-te-tapu-maranga-ra-50-years-of-the-maori-land-march/te-ihi-te-mana-te-tapu-maranga-ra-50-years-of-the-maori-land-march/" },
           { "nombre": "RNZ: «ni un acre más»", "url": "https://www.rnz.co.nz/news/te-manu-korihi/284130/'not-one-more-acre'" }
@@ -3801,7 +3801,7 @@
     "10-14": [
       {
         "principal": true, "tipo": "hito", "anio": 1920, "pais": "Reino Unido", "mujer": null, "tema": "educación", "region": "Europa",
-        "texto": { "es": "Oxford concede por primera vez títulos a mujeres, una semana después de su primera ceremonia de matriculación.", "ca": "Oxford concedeix per primera vegada títols a dones, una setmana després de la seva primera cerimònia de matriculació.", "en": "Oxford awards degrees to women for the first time, a week after their first matriculation ceremony." },
+        "texto": { "es": "Oxford concede por primera vez títulos a mujeres, una semana después de su primera ceremonia de matriculación.", "ca": "Oxford concedeix per primera vegada títols a dones, una setmana després de la seva primera cerimònia de matriculació.", "va": "Oxford concedeix per primera vegada títols a dones, una setmana després de la seua primera cerimònia de matriculació.", "gl": "Oxford concede por primeira vez títulos a mulleres, unha semana despois da súa primeira cerimonia de matriculación.", "eu": "Oxfordek lehen aldiz eman dizkie tituluak emakumeei, haien lehen matrikulazio-zeremoniatik astebetera.", "oc": "Oxford concedís per prumèr viatge títols a hemnes, ua setmana dempús dera sua prumèra ceremonia de matriculacion.", "en": "Oxford awards degrees to women for the first time, a week after their first matriculation ceremony." },
         "fuentes": [
           { "nombre": "Asociación de Mujeres de Oxford: cronología", "url": "https://owcah.site.ox.ac.uk/timeline" }
         ],
@@ -3812,7 +3812,7 @@
     "10-15": [
       {
         "principal": true, "tipo": "hito", "anio": 2017, "pais": "EE. UU.", "mujer": null, "tema": "violencia y justicia", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "Tarana Burke inició en 2006 el movimiento «me too»; el 15 de octubre de 2017 el hashtag #MeToo se hizo viral en las redes.", "ca": "Tarana Burke va iniciar el 2006 el moviment «me too»; el 15 d'octubre de 2017 el hashtag #MeToo es va fer viral a les xarxes.", "en": "Tarana Burke started the \"me too\" movement in 2006; on 15 October 2017 the hashtag #MeToo went viral on social media." },
+        "texto": { "es": "Tarana Burke inició en 2006 el movimiento «me too»; el 15 de octubre de 2017 el hashtag #MeToo se hizo viral en las redes.", "ca": "Tarana Burke va iniciar el 2006 el moviment «me too»; el 15 d'octubre de 2017 el hashtag #MeToo es va fer viral a les xarxes.", "gl": "Tarana Burke iniciou en 2006 o movemento «me too»; o 15 de outubro de 2017 o hashtag #MeToo fíxose viral nas redes.", "eu": "Tarana Burkek 2006an abiatu zuen «me too» mugimendua; 2017ko urriaren 15ean #MeToo traola birala egin zen sareetan.", "oc": "Tarana Burke inicièc en 2006 eth movement «me too»; eth 15 d'octobre de 2017 eth hashtag #MeToo se hec virau enes hilats.", "en": "Tarana Burke started the \"me too\" movement in 2006; on 15 October 2017 the hashtag #MeToo went viral on social media." },
         "fuentes": [
           { "nombre": "Me Too Movement: historia y origen", "url": "https://metoomvmt.org/get-to-know-us/history-inception/" },
           { "nombre": "TIME: aniversario de #MeToo y Tarana Burke", "url": "https://time.com/6221110/tarana-burke-me-too-anniversary/" }
@@ -3824,7 +3824,7 @@
     "10-16": [
       {
         "principal": true, "tipo": "premio", "anio": 1992, "pais": "Guatemala", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "América Latina", "viva": true,
-        "texto": { "es": "Rigoberta Menchú gana el Nobel de la Paz por su lucha por la justicia social y los derechos de los pueblos indígenas.", "ca": "Rigoberta Menchú guanya el Nobel de la Pau per la seva lluita per la justícia social i els drets dels pobles indígenes.", "en": "Rigoberta Menchú wins the Nobel Peace Prize for her struggle for social justice and the rights of Indigenous peoples." },
+        "texto": { "es": "Rigoberta Menchú gana el Nobel de la Paz por su lucha por la justicia social y los derechos de los pueblos indígenas.", "ca": "Rigoberta Menchú guanya el Nobel de la Pau per la seva lluita per la justícia social i els drets dels pobles indígenes.", "va": "Rigoberta Menchú guanya el Nobel de la Pau per la seua lluita per la justícia social i els drets dels pobles indígenes.", "gl": "Rigoberta Menchú gaña o Nobel da Paz pola súa loita pola xustiza social e os dereitos dos pobos indíxenas.", "eu": "Rigoberta Menchúk Bakearen Nobel saria irabazi du, gizarte-justiziaren eta herri indigenen eskubideen aldeko borrokagatik.", "oc": "Rigoberta Menchú ganhe eth Nobel dera Patz pera sua lucha pera justícia sociau e es drets des pòbles indigènes.", "en": "Rigoberta Menchú wins the Nobel Peace Prize for her struggle for social justice and the rights of Indigenous peoples." },
         "fuentes": [
           { "nombre": "The Christian Science Monitor: Rigoberta Menchú, Nobel de la Paz de 1992", "url": "https://www.csmonitor.com/1992/1019/19032.html" },
           { "nombre": "Nobel Prize: comunicado de prensa de la Paz de 1992", "url": "https://www.nobelprize.org/nobel_prizes/peace/laureates/1992/press.html" }
@@ -3834,7 +3834,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1916, "pais": "EE. UU.", "mujer": null, "tema": "salud y derechos reproductivos", "region": "América del Norte",
-        "texto": { "es": "Margaret Sanger abre en Brooklyn una de las primeras clínicas de control de natalidad de EE. UU.; la policía la cierra a los diez días.", "ca": "Margaret Sanger obre a Brooklyn una de les primeres clíniques de control de natalitat dels EUA; la policia la tanca als deu dies.", "en": "Margaret Sanger opens one of the first birth control clinics in the US in Brooklyn; the police close it ten days later." },
+        "texto": { "es": "Margaret Sanger abre en Brooklyn una de las primeras clínicas de control de natalidad de EE. UU.; la policía la cierra a los diez días.", "ca": "Margaret Sanger obre a Brooklyn una de les primeres clíniques de control de natalitat dels EUA; la policia la tanca als deu dies.", "gl": "Margaret Sanger abre en Brooklyn unha das primeiras clínicas de control de natalidade dos EUA; a policía péchaa aos dez días.", "eu": "Margaret Sangerrek AEBko lehen jaiotza-kontroleko kliniketako bat ireki du Brooklynen; poliziak hamar egunera itxi du.", "oc": "Margaret Sanger daurís en Brooklyn ua des prumères cliniques de contròl de natalitat des EE. UU.; era policia la barre as dètz dies.", "en": "Margaret Sanger opens one of the first birth control clinics in the US in Brooklyn; the police close it ten days later." },
         "fuentes": [
           { "nombre": "Universidad de Nueva York: la clínica de Brownsville (Margaret Sanger)", "url": "https://sanger.hosting.nyu.edu/aboutms/organization_brownsville_clinic/" },
           { "nombre": "Embryo Project (Arizona State University): la clínica de Brownsville, 1916", "url": "https://embryo.asu.edu/pages/first-american-birth-control-clinic-brownsville-clinic-1916" }
@@ -3846,7 +3846,7 @@
     "10-17": [
       {
         "principal": true, "tipo": "derecho", "anio": 1953, "pais": "México", "mujer": null, "tema": "voto y derechos políticos", "region": "América Latina", "ancla": true, "precision": "dia",
-        "texto": { "es": "México publica en el Diario Oficial la reforma de la Constitución que reconoce a las mujeres como ciudadanas con derecho al voto.", "ca": "Mèxic publica al Diario Oficial la reforma de la Constitució que reconeix les dones com a ciutadanes amb dret al vot.", "en": "Mexico publishes in the Diario Oficial the constitutional reform recognising women as citizens with the right to vote." },
+        "texto": { "es": "México publica en el Diario Oficial la reforma de la Constitución que reconoce a las mujeres como ciudadanas con derecho al voto.", "ca": "Mèxic publica al Diario Oficial la reforma de la Constitució que reconeix les dones com a ciutadanes amb dret al vot.", "gl": "México publica no Diario Oficial a reforma da Constitución que recoñece as mulleres como cidadás con dereito ao voto.", "eu": "Mexikok emakumeak boto-eskubidea duten herritar gisa aitortzen dituen Konstituzioaren erreforma argitaratu du Aldizkari Ofizialean.", "oc": "Mexic publique en Diari Oficiau era reforma dera Constitucion qu'arreconeish es hemnes coma ciutadanes damb dret ath vòt.", "en": "Mexico publishes in the Diario Oficial the constitutional reform recognising women as citizens with the right to vote." },
         "fuentes": [
           { "nombre": "Cámara de Diputados de México: Constitución, artículo 34 y reformas", "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm" },
           { "nombre": "Cámara de Diputados de México: reformas por periodo presidencial", "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_per.htm" }
@@ -3858,7 +3858,7 @@
     "10-18": [
       {
         "principal": true, "tipo": "derecho", "anio": 1929, "pais": "Canadá", "mujer": null, "tema": "derechos e igualdad", "region": "América del Norte",
-        "texto": { "es": "El Consejo Privado británico declara que las mujeres son «personas» y pueden ser nombradas senadoras en Canadá.", "ca": "El Consell Privat britànic declara que les dones són «persones» i poden ser nomenades senadores al Canadà.", "en": "The British Privy Council declares that women are \"persons\" and can be appointed senators in Canada." },
+        "texto": { "es": "El Consejo Privado británico declara que las mujeres son «personas» y pueden ser nombradas senadoras en Canadá.", "ca": "El Consell Privat britànic declara que les dones són «persones» i poden ser nomenades senadores al Canadà.", "gl": "O Consello Privado británico declara que as mulleres son «persoas» e poden ser nomeadas senadoras en Canadá.", "eu": "Britainiar Kontseilu Pribatuak ebatzi du emakumeak «pertsonak» direla eta Kanadan senatari izenda daitezkeela.", "oc": "Eth Conselh Privat britanic declare qu'es hemnes son «persones» e pòden èster nomentades senadores en Canadà.", "en": "The British Privy Council declares that women are \"persons\" and can be appointed senators in Canada." },
         "fuentes": [
           { "nombre": "Famous 5 Foundation: el caso de las personas", "url": "https://www.famous5.ca/the-persons-case" }
         ],
@@ -3867,7 +3867,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2019, "pais": "EE. UU. (Estación Espacial Internacional)", "mujer": null, "tema": "exploración y aventura", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Christina Koch y Jessica Meir realizan en la Estación Espacial Internacional el primer paseo espacial de dos mujeres solas.", "ca": "Christina Koch i Jessica Meir fan a l'Estació Espacial Internacional el primer passeig espacial de dues dones soles.", "en": "Christina Koch and Jessica Meir carry out the first all-woman spacewalk at the International Space Station." },
+        "texto": { "es": "Christina Koch y Jessica Meir realizan en la Estación Espacial Internacional el primer paseo espacial de dos mujeres solas.", "ca": "Christina Koch i Jessica Meir fan a l'Estació Espacial Internacional el primer passeig espacial de dues dones soles.", "va": "Christina Koch i Jessica Meir fan a l'Estació Espacial Internacional el primer passeig espacial de dos dones soles.", "gl": "Christina Koch e Jessica Meir realizan na Estación Espacial Internacional o primeiro paseo espacial de dúas mulleres soas.", "eu": "Christina Kochek eta Jessica Meirek bi emakume bakarrik egindako lehen espazio-ibilaldia egin dute Nazioarteko Espazio Estazioan.", "oc": "Christina Koch e Jessica Meir realizen ena Estacion Espaciau Internacionau eth prumèr passeg espaciau de dues hemnes soletes.", "en": "Christina Koch and Jessica Meir carry out the first all-woman spacewalk at the International Space Station." },
         "fuentes": [
           { "nombre": "Guinness World Records: primer paseo espacial íntegramente femenino", "url": "https://www.guinnessworldrecords.com/world-records/601706-first-all-female-spacewalk" }
         ],
@@ -3878,7 +3878,7 @@
     "10-19": [
       {
         "principal": true, "tipo": "hito", "anio": 2016, "pais": "Argentina", "mujer": null, "tema": "justicia y violencia", "region": "América Latina", "sensible": true,
-        "texto": { "es": "Miles de mujeres paran una hora y marchan en todo el país contra la violencia machista, tras un femicidio que conmocionó a Argentina.", "ca": "Milers de dones aturen una hora i marxen arreu del país contra la violència masclista, després d'un feminicidi que va commocionar l'Argentina.", "en": "Thousands of women stop work for an hour and march across the country against gender-based violence, after a femicide that shocked Argentina." },
+        "texto": { "es": "Miles de mujeres paran una hora y marchan en todo el país contra la violencia machista, tras un femicidio que conmocionó a Argentina.", "ca": "Milers de dones aturen una hora i marxen arreu del país contra la violència masclista, després d'un feminicidi que va commocionar l'Argentina.", "gl": "Miles de mulleres paran unha hora e marchan en todo o país contra a violencia machista, tras un feminicidio que conmocionou a Arxentina.", "eu": "Milaka emakumek ordubetez lana utzi eta herrialde osoan martxa egin dute indarkeria matxistaren aurka, Argentina astindu zuen feminizidio baten ondoren.", "oc": "Milèrs de hemnes arturen ua ora e marchen en tot eth país contra era violéncia masclista, dempús d'un feminicidi que commocionèc Argentina.", "en": "Thousands of women stop work for an hour and march across the country against gender-based violence, after a femicide that shocked Argentina." },
         "fuentes": [
           { "nombre": "Letra P: «Vivas nos queremos», histórica marcha en todo el país", "url": "https://www.letrap.com.ar/nota/2016-10-19--vivasnosqueremos-historica-marcha-en-todo-el-pais-contra-la-violencia-de-genero" },
           { "nombre": "Tiempo Argentino: a cinco años del paro que consolidó el reclamo feminista", "url": "https://www.tiempoar.com.ar/ta_article/a-cinco-anos-del-paro-que-consolido-el-reclamo-feminista-contra-la-violencia-patriarcal/" }
@@ -3890,7 +3890,7 @@
     "10-20": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1964, "pais": "EE. UU.", "mujer": null, "tema": "poder político", "region": "América del Norte", "viva": true,
-        "texto": { "es": "Nace en Oakland (California) Kamala Harris, abogada y política estadounidense.", "ca": "Neix a Oakland (Califòrnia) Kamala Harris, advocada i política nord-americana.", "en": "Kamala Harris, American lawyer and politician, is born in Oakland (California)." },
+        "texto": { "es": "Nace en Oakland (California) Kamala Harris, abogada y política estadounidense.", "ca": "Neix a Oakland (Califòrnia) Kamala Harris, advocada i política nord-americana.", "va": "Naix a Oakland (Califòrnia) Kamala Harris, advocada i política nord-americana.", "gl": "Nace en Oakland (California) Kamala Harris, avogada e política estadounidense.", "eu": "Kamala Harris abokatu eta politikari estatubatuarra Oaklanden (Kalifornia) jaio da.", "oc": "Nèish en Oakland (Califòrnia) Kamala Harris, avocada e politica estatunidenca.", "en": "Kamala Harris, American lawyer and politician, is born in Oakland (California)." },
         "fuentes": [
           { "nombre": "Voteview (UCLA): Kamala Devi Harris", "url": "https://voteview.com/person/41701/kamala-devi-harris" },
           { "nombre": "EBSCO Research Starters: Kamala Harris", "url": "https://www.ebsco.com/research-starters/womens-studies-and-feminism/kamala-harris" }
@@ -3902,7 +3902,7 @@
     "10-21": [
       {
         "principal": true, "tipo": "derecho", "anio": 1945, "pais": "Francia", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Las francesas votan por primera vez en un escrutinio nacional, un año después de que una ordenanza les reconociera el voto.", "ca": "Les franceses voten per primera vegada en un escrutini nacional, un any després que una ordenança els reconegués el vot.", "en": "Frenchwomen vote for the first time in a national ballot, a year after an ordinance granted them the vote." },
+        "texto": { "es": "Las francesas votan por primera vez en un escrutinio nacional, un año después de que una ordenanza les reconociera el voto.", "ca": "Les franceses voten per primera vegada en un escrutini nacional, un any després que una ordenança els reconegués el vot.", "va": "Les franceses voten per primera vegada en un escrutini nacional, un any després que una ordenança els reconeguera el vot.", "gl": "As francesas votan por primeira vez nun escrutinio nacional, un ano despois de que unha ordenanza lles recoñecese o voto.", "eu": "Frantziako emakumeek lehen aldiz bozkatu dute estatu mailako bozketa batean, ordenantza batek botoa aitortu eta urtebetera.", "oc": "Es franceses vòten per prumèr viatge en un escrutini nacionau, un an dempús qu'ua ordenança les arreconeishesse eth vòt.", "en": "Frenchwomen vote for the first time in a national ballot, a year after an ordinance granted them the vote." },
         "fuentes": [
           { "nombre": "Asamblea Nacional de Francia: las 33 mujeres elegidas diputadas en 1945", "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-conquete-de-la-citoyennete-politique-des-femmes/les-33-femmes-elues-deputees-pour-la-premiere-fois-en-1945" },
           { "nombre": "Ministerio de Cultura de Francia: exposición de los Archivos Nacionales sobre el voto de las mujeres", "url": "https://www.culture.gouv.fr/fr/Actualites/Archives-nationales-trois-raisons-de-ne-pas-manquer-l-exposition-sur-le-droit-de-vote-des-femmes" }
@@ -3914,7 +3914,7 @@
     "10-22": [
       {
         "principal": true, "tipo": "derecho", "anio": 2019, "pais": "Reino Unido (Irlanda del Norte)", "mujer": null, "tema": "salud y derechos reproductivos", "region": "Europa",
-        "texto": { "es": "Deja de ser delito el aborto en Irlanda del Norte, al entrar en vigor el cambio de ley aprobado en Westminster.", "ca": "L'avortament deixa de ser delicte a Irlanda del Nord, en entrar en vigor el canvi de llei aprovat a Westminster.", "en": "Abortion stops being a crime in Northern Ireland, as the change in the law passed at Westminster comes into force." },
+        "texto": { "es": "Deja de ser delito el aborto en Irlanda del Norte, al entrar en vigor el cambio de ley aprobado en Westminster.", "ca": "L'avortament deixa de ser delicte a Irlanda del Nord, en entrar en vigor el canvi de llei aprovat a Westminster.", "gl": "Deixa de ser delito o aborto en Irlanda do Norte, ao entrar en vigor o cambio de lei aprobado en Westminster.", "eu": "Abortua delitu izateari utzi dio Ipar Irlandan, Westminsterren onartutako lege-aldaketa indarrean sartzean.", "oc": "Er avortament dèishe d'èster delicte en Irlanda deth Nòrd, quan entre en vigor eth cambiament de lei aprovat en Westminster.", "en": "Abortion stops being a crime in Northern Ireland, as the change in the law passed at Westminster comes into force." },
         "fuentes": [
           { "nombre": "ITV News: entra en vigor el cambio de ley que despenaliza el aborto en Irlanda del Norte", "url": "https://www.itv.com/news/2019-10-22/law-change-decriminalising-abortion-in-northern-ireland-comes-into-effect" },
           { "nombre": "BMJ: despenalización del aborto en Irlanda del Norte", "url": "https://www.bmj.com/content/367/bmj.l6145.full" }
@@ -3924,7 +3924,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1977, "pais": "Argentina", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "América Latina",
-        "texto": { "es": "Se funda en Buenos Aires la asociación Abuelas de Plaza de Mayo, que busca a las nietas y nietos desaparecidos.", "ca": "Es funda a Buenos Aires l'associació Àvies de la Plaça de Maig, que busca les nétes i els néts desapareguts.", "en": "The Grandmothers of the Plaza de Mayo association is founded in Buenos Aires, searching for their disappeared grandchildren." },
+        "texto": { "es": "Se funda en Buenos Aires la asociación Abuelas de Plaza de Mayo, que busca a las nietas y nietos desaparecidos.", "ca": "Es funda a Buenos Aires l'associació Àvies de la Plaça de Maig, que busca les nétes i els néts desapareguts.", "gl": "Fúndase en Buenos Aires a asociación Avoas de Praza de Maio, que busca as netas e netos desaparecidos.", "eu": "Maiatzeko Plazako Amonak elkartea sortu da Buenos Airesen; desagertutako bilobak bilatzen ditu.", "oc": "Se fonde en Buenos Aires era associacion Mairies dera Plaça de Mai, que cèrque es nètes e es nèts despareishudi.", "en": "The Grandmothers of the Plaza de Mayo association is founded in Buenos Aires, searching for their disappeared grandchildren." },
         "fuentes": [
           { "nombre": "Página/12: Abuelas de Plaza de Mayo cumplen 25 años", "url": "https://www.pagina12.com.ar/diario/elpais/1-11842-2002-10-22.html" }
         ],
@@ -3935,7 +3935,7 @@
     "10-23": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1981, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "Nace en Barcelona Leticia Dolera, actriz, guionista y directora que aborda la perspectiva feminista en su obra.", "ca": "Neix a Barcelona Leticia Dolera, actriu, guionista i directora que aborda la perspectiva feminista en la seva obra.", "en": "Leticia Dolera, actress, screenwriter and director who brings a feminist perspective to her work, is born in Barcelona." },
+        "texto": { "es": "Nace en Barcelona Leticia Dolera, actriz, guionista y directora que aborda la perspectiva feminista en su obra.", "ca": "Neix a Barcelona Leticia Dolera, actriu, guionista i directora que aborda la perspectiva feminista en la seva obra.", "va": "Naix a Barcelona Leticia Dolera, actriu, guionista i directora que aborda la perspectiva feminista en la seua obra.", "gl": "Nace en Barcelona Leticia Dolera, actriz, guionista e directora que aborda a perspectiva feminista na súa obra.", "eu": "Leticia Dolera Bartzelonan jaio da; aktorea, gidoilaria eta zuzendaria da, eta bere lanean ikuspegi feminista lantzen du.", "oc": "Nèish en Barcelona Leticia Dolera, actritz, guionista e directora que tracte era perspectiva feminista ena sua òbra.", "en": "Leticia Dolera, actress, screenwriter and director who brings a feminist perspective to her work, is born in Barcelona." },
         "fuentes": [
           { "nombre": "decine21: Leticia Dolera", "url": "https://decine21.com/Biografias/Leticia-Dolera-5414" },
           { "nombre": "SensaCine: biografía de Leticia Dolera", "url": "https://www.sensacine.com/actores/actor-103931/biografia/" }
@@ -3945,7 +3945,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1964, "pais": "Japón", "mujer": null, "tema": "deporte", "region": "Asia",
-        "texto": { "es": "El equipo femenino de voleibol de Japón gana el oro olímpico en Tokio al vencer 3-0 a la URSS.", "ca": "L'equip femení de voleibol del Japó guanya l'or olímpic a Tòquio en vèncer 3-0 la URSS.", "en": "Japan's women's volleyball team wins Olympic gold in Tokyo, beating the USSR 3-0." },
+        "texto": { "es": "El equipo femenino de voleibol de Japón gana el oro olímpico en Tokio al vencer 3-0 a la URSS.", "ca": "L'equip femení de voleibol del Japó guanya l'or olímpic a Tòquio en vèncer 3-0 la URSS.", "va": "L'equip femení de voleibol del Japó guanya l'or olímpic a Tòquio en véncer 3-0 la URSS.", "gl": "O equipo feminino de voleibol do Xapón gaña o ouro olímpico en Toquio ao vencer 3-0 á URSS.", "eu": "Japoniako emakumeen boleibol-taldeak urrezko domina olinpikoa irabazi du Tokion, SESB 3-0 mendean hartuta.", "oc": "Er equip femenin de voleibòl de Japon ganhe er òr olimpic en Tòquio en véncer 3-0 ara URSS.", "en": "Japan's women's volleyball team wins Olympic gold in Tokyo, beating the USSR 3-0." },
         "fuentes": [
           { "nombre": "Comité Olímpico Japonés: los Juegos de Tokio 1964", "url": "https://joc.or.jp/english/historyjapan/tokyo1964.html" },
           { "nombre": "Olympics.com: Japón y el voleibol en Tokio 1964", "url": "https://olympics.com/en/news/olympic-history-21-27-october-japan-perfection-volleyball-victory-tokyo-1964" }
@@ -3957,7 +3957,7 @@
     "10-24": [
       {
         "principal": true, "tipo": "hito", "anio": 1975, "pais": "Islandia", "mujer": null, "tema": "trabajo y economía", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Las mujeres de Islandia dejan por un día el trabajo y las tareas del hogar; según las organizadoras, hasta el 90 % participó.", "ca": "Les dones d'Islàndia deixen per un dia la feina i les tasques de la llar; segons les organitzadores, fins al 90 % hi va participar.", "en": "Icelandic women leave work and housework for a day; according to the organisers, up to 90% took part." },
+        "texto": { "es": "Las mujeres de Islandia dejan por un día el trabajo y las tareas del hogar; según las organizadoras, hasta el 90 % participó.", "ca": "Les dones d'Islàndia deixen per un dia la feina i les tasques de la llar; segons les organitzadores, fins al 90 % hi va participar.", "va": "Les dones d'Islàndia deixen per un dia la faena i les tasques de la llar; segons les organitzadores, fins al 90 % hi va participar.", "gl": "As mulleres de Islandia deixan por un día o traballo e as tarefas do fogar; segundo as organizadoras, ata o 90 % participou.", "eu": "Islandiako emakumeek egun batez lana eta etxeko lanak utzi dituzte; antolatzaileen arabera, % 90ek parte hartu zuen, gehienez.", "oc": "Es hemnes d'Islàndia dèishen per un dia eth trabalh e es prètzhèts dera casa; segontes es organizadores, enquiath 90 % i participèc.", "en": "Icelandic women leave work and housework for a day; according to the organisers, up to 90% took part." },
         "fuentes": [
           { "nombre": "Biblioteca del Congreso de EE. UU.: el día que las islandesas hicieron huelga", "url": "https://blogs.loc.gov/law/2022/03/kvennafridagurinn-the-day-icelandic-women-went-on-strike/" },
           { "nombre": "Archivo de Historia de las Mujeres de Islandia: 50 años", "url": "https://50ar.kvennasogusafn.is/?p=5722" }
@@ -3969,7 +3969,7 @@
     "10-25": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1900, "pais": "Nigeria", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África", "ancla": true, "precision": "dia",
-        "texto": { "es": "Nace Funmilayo Ransome-Kuti, activista nigeriana, que dirigió la Unión de Mujeres de Abeokuta en protestas contra un impuesto a las mujeres.", "ca": "Neix Funmilayo Ransome-Kuti, activista nigeriana, que va dirigir la Unió de Dones d'Abeokuta en protestes contra un impost a les dones.", "en": "Funmilayo Ransome-Kuti is born, a Nigerian activist who led the Abeokuta Women's Union in protests against a tax on women." },
+        "texto": { "es": "Nace Funmilayo Ransome-Kuti, activista nigeriana, que dirigió la Unión de Mujeres de Abeokuta en protestas contra un impuesto a las mujeres.", "ca": "Neix Funmilayo Ransome-Kuti, activista nigeriana, que va dirigir la Unió de Dones d'Abeokuta en protestes contra un impost a les dones.", "va": "Naix Funmilayo Ransome-Kuti, activista nigeriana, que va dirigir la Unió de Dones d'Abeokuta en protestes contra un impost a les dones.", "gl": "Nace Funmilayo Ransome-Kuti, activista nixeriana, que dirixiu a Unión de Mulleres de Abeokuta en protestas contra un imposto ás mulleres.", "eu": "Funmilayo Ransome-Kuti ekintzaile nigeriarra jaio da; Abeokutako Emakumeen Batasuna zuzendu zuen, emakumeei ezarritako zerga baten aurkako protestetan.", "oc": "Nèish Funmilayo Ransome-Kuti, activista nigeriana, que dirigic era Union de Hemnes d'Abeokuta en protèstes contra un impòst as hemnes.", "en": "Funmilayo Ransome-Kuti is born, a Nigerian activist who led the Abeokuta Women's Union in protests against a tax on women." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Funmilayo Ransome-Kuti (1900-1978)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/ransome-kuti-funmilayo-1900-1978" },
           { "nombre": "South African History Online: Funmilayo Ransome-Kuti", "url": "https://sahistory.org.za/dated-event/nigerian-political-campaigner-womens-rights-activist-and-traditional-aristocrat-0" }
@@ -3981,7 +3981,7 @@
     "10-26": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1881, "pais": "Ecuador", "mujer": null, "tema": "educación", "region": "América Latina",
-        "texto": { "es": "Nace Dolores Cacuango, líder indígena que impulsó escuelas bilingües quechua-español en Cayambe.", "ca": "Neix Dolores Cacuango, líder indígena que va impulsar escoles bilingües quítxua-castellà a Cayambe.", "en": "Dolores Cacuango is born, an Indigenous leader who promoted bilingual Quechua-Spanish schools in Cayambe." },
+        "texto": { "es": "Nace Dolores Cacuango, líder indígena que impulsó escuelas bilingües quechua-español en Cayambe.", "ca": "Neix Dolores Cacuango, líder indígena que va impulsar escoles bilingües quítxua-castellà a Cayambe.", "va": "Naix Dolores Cacuango, líder indígena que va impulsar escoles bilingües quítxua-castellà a Cayambe.", "gl": "Nace Dolores Cacuango, líder indíxena que impulsou escolas bilingües quechua-español en Cayambe.", "eu": "Dolores Cacuango buruzagi indigena jaio da; kitxua eta gaztelania irakasten zuten eskola elebidunak bultzatu zituen Cayamben.", "oc": "Nèish Dolores Cacuango, lidèra indigèna qu'impulsèc escòles bilingües quíchoa-espanhòl en Cayambe.", "en": "Dolores Cacuango is born, an Indigenous leader who promoted bilingual Quechua-Spanish schools in Cayambe." },
         "fuentes": [
           { "nombre": "Marxists Internet Archive: Dolores Cacuango", "url": "https://www.marxists.org/espanol/cacuango/index.htm" },
           { "nombre": "Portal Latinoamericano (USP): Dolores Cacuango", "url": "https://sites.usp.br/portalatinoamericano/es/espanol-cacuando-dolores" }
@@ -3993,7 +3993,7 @@
     "10-27": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1931, "pais": "Egipto", "mujer": null, "tema": "arte y literatura", "region": "África", "ancla": true, "precision": "dia",
-        "texto": { "es": "Nace Nawal El Saadawi, médica y escritora egipcia, que defendió los derechos de las mujeres en el mundo árabe.", "ca": "Neix Nawal El Saadawi, metgessa i escriptora egípcia, que va defensar els drets de les dones al món àrab.", "en": "Nawal El Saadawi is born, an Egyptian physician and writer who defended women's rights in the Arab world." },
+        "texto": { "es": "Nace Nawal El Saadawi, médica y escritora egipcia, que defendió los derechos de las mujeres en el mundo árabe.", "ca": "Neix Nawal El Saadawi, metgessa i escriptora egípcia, que va defensar els drets de les dones al món àrab.", "va": "Naix Nawal El Saadawi, metgessa i escriptora egípcia, que va defensar els drets de les dones al món àrab.", "gl": "Nace Nawal El Saadawi, médica e escritora exipcia, que defendeu os dereitos das mulleres no mundo árabe.", "eu": "Nawal El Saadawi mediku eta idazle egiptoarra jaio da; emakumeen eskubideak defendatu zituen mundu arabiarrean.", "oc": "Nèish Nawal El Saadawi, mètgessa e escrivana egipcia, que defenec es drets des hemnes en mon arabe.", "en": "Nawal El Saadawi is born, an Egyptian physician and writer who defended women's rights in the Arab world." },
         "fuentes": [
           { "nombre": "The Irish Times: obituario de Nawal El Saadawi", "url": "https://www.irishtimes.com/life-and-style/people/nawal-el-saadawi-obituary-outspoken-advocate-for-rights-of-egyptian-women-1.4519972" },
           { "nombre": "Al Jazeera: muere Nawal El Saadawi", "url": "https://www.aljazeera.com/news/2021/3/21/nawal-el-saadawi-egyptian-author-women-rights-icon-dies" }
@@ -4005,7 +4005,7 @@
     "10-28": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1867, "pais": "India (nacida en Irlanda)", "mujer": null, "tema": "educación", "region": "Asia",
-        "texto": { "es": "Nace Margaret Noble, la futura Hermana Nivedita, educadora que en 1898 abrió en Calcuta una escuela para niñas.", "ca": "Neix Margaret Noble, la futura Germana Nivedita, educadora que el 1898 va obrir a Calcuta una escola per a nenes.", "en": "Margaret Noble is born, the future Sister Nivedita, an educator who in 1898 opened a school for girls in Calcutta." },
+        "texto": { "es": "Nace Margaret Noble, la futura Hermana Nivedita, educadora que en 1898 abrió en Calcuta una escuela para niñas.", "ca": "Neix Margaret Noble, la futura Germana Nivedita, educadora que el 1898 va obrir a Calcuta una escola per a nenes.", "va": "Naix Margaret Noble, la futura Germana Nivedita, educadora que el 1898 va obrir a Calcuta una escola per a nenes.", "gl": "Nace Margaret Noble, a futura Irmá Nivedita, educadora que en 1898 abriu en Calcuta unha escola para nenas.", "eu": "Margaret Noble jaio da, gerora Nivedita Arreba izango zena; hezitzaile horrek 1898an neskentzako eskola bat ireki zuen Kalkutan.", "oc": "Nèish Margaret Noble, era futura Fraia Nivedita, educadora qu'en 1898 dauric en Calcuta ua escòla entà mainades.", "en": "Margaret Noble is born, the future Sister Nivedita, an educator who in 1898 opened a school for girls in Calcutta." },
         "fuentes": [
           { "nombre": "Who Was Who in Indology: Hermana Nivedita", "url": "https://whowaswho-indology.info/4388/" },
           { "nombre": "Banglapedia: Hermana Nivedita", "url": "https://en.banglapedia.org/index.php/Nivedita,_Sister" }
@@ -4015,7 +4015,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1958, "pais": "EE. UU.", "mujer": null, "tema": "trabajo y economía", "region": "América del Norte",
-        "texto": { "es": "Mary Roebling es elegida gobernadora de la Bolsa Americana, la primera mujer en ese cargo.", "ca": "Mary Roebling és escollida governadora de la Borsa Americana, la primera dona en aquest càrrec.", "en": "Mary Roebling is elected a governor of the American Stock Exchange, the first woman in that post." },
+        "texto": { "es": "Mary Roebling es elegida gobernadora de la Bolsa Americana, la primera mujer en ese cargo.", "ca": "Mary Roebling és escollida governadora de la Borsa Americana, la primera dona en aquest càrrec.", "va": "Mary Roebling és triada governadora de la Borsa Americana, la primera dona en este càrrec.", "gl": "Mary Roebling é elixida gobernadora da Bolsa Americana, a primeira muller nese cargo.", "eu": "Mary Roebling Amerikako Burtsako gobernadore hautatu dute: kargu horretan dagoen lehen emakumea da.", "oc": "Mary Roebling ei elegida governadora dera Borsa Americana, era prumèra hemna en aguest cargue.", "en": "Mary Roebling is elected a governor of the American Stock Exchange, the first woman in that post." },
         "fuentes": [
           { "nombre": "Rutgers (Archivos Especiales): Mary Roebling", "url": "https://www.libraries.rutgers.edu/scua/roebling" }
         ],
@@ -4026,7 +4026,7 @@
     "10-29": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1938, "pais": "Liberia", "mujer": null, "tema": "poder político", "region": "África", "viva": true,
-        "texto": { "es": "Nace Ellen Johnson Sirleaf, economista y política liberiana; fue la primera mujer elegida presidenta de un país africano.", "ca": "Neix Ellen Johnson Sirleaf, economista i política liberiana; va ser la primera dona elegida presidenta d'un país africà.", "en": "Ellen Johnson Sirleaf is born, a Liberian economist and politician; she was the first woman elected president of an African country." },
+        "texto": { "es": "Nace Ellen Johnson Sirleaf, economista y política liberiana; fue la primera mujer elegida presidenta de un país africano.", "ca": "Neix Ellen Johnson Sirleaf, economista i política liberiana; va ser la primera dona elegida presidenta d'un país africà.", "va": "Naix Ellen Johnson Sirleaf, economista i política liberiana; va ser la primera dona elegida presidenta d'un país africà.", "gl": "Nace Ellen Johnson Sirleaf, economista e política liberiana; foi a primeira muller elixida presidenta dun país africano.", "eu": "Ellen Johnson Sirleaf ekonomialari eta politikari liberiarra jaio da; Afrikako herrialde bateko presidente hautatu zuten lehen emakumea izan zen.", "oc": "Nèish Ellen Johnson Sirleaf, economista e politica liberiana; siguec era prumèra hemna elegida presidenta d'un país african.", "en": "Ellen Johnson Sirleaf is born, a Liberian economist and politician; she was the first woman elected president of an African country." },
         "fuentes": [
           { "nombre": "South African History Online: Ellen Johnson Sirleaf", "url": "https://www.sahistory.org.za/archive/biography-ellen-johnson-sirleaf-liberias-iron-lady-alistair-boddy-evans-updated-08-august" },
           { "nombre": "Nobel Prize: Ellen Johnson Sirleaf, biografía", "url": "https://nobelprize.org/prizes/peace/2011/johnson_sirleaf/biographical" }
@@ -4036,7 +4036,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 2026, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa", "viva": true,
-        "texto": { "es": "La politóloga y divulgadora feminista Júlia Salander publica su primera novela, «Uñas sucias».", "ca": "La politòloga i divulgadora feminista Júlia Salander publica la seva primera novel·la, «Uñas sucias».", "en": "Political scientist and feminist communicator Júlia Salander publishes her first novel, «Uñas sucias»." },
+        "texto": { "es": "La politóloga y divulgadora feminista Júlia Salander publica su primera novela, «Uñas sucias».", "ca": "La politòloga i divulgadora feminista Júlia Salander publica la seva primera novel·la, «Uñas sucias».", "va": "La politòloga i divulgadora feminista Júlia Salander publica la seua primera novel·la, «Uñas sucias».", "gl": "A politóloga e divulgadora feminista Júlia Salander publica a súa primeira novela, «Uñas sucias».", "eu": "Júlia Salander politologo eta dibulgatzaile feministak bere lehen eleberria argitaratu du, «Uñas sucias».", "oc": "Era politològa e divulgadora feminista Júlia Salander publique era sua prumèra novela, «Uñas sucias».", "en": "Political scientist and feminist communicator Júlia Salander publishes her first novel, «Uñas sucias»." },
         "fuentes": [
           { "nombre": "Casa del Libro: «Uñas sucias» (Montena)", "url": "https://www.casadellibro.com/libro-unas-sucias/9791387724450/18283572" },
           { "nombre": "todostuslibros (librerías CEGAL): «Uñas sucias»", "url": "https://www.todostuslibros.com/busquedas?keyword=9791387724450" }
@@ -4048,7 +4048,7 @@
     "10-30": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1902, "pais": "México", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Nace María Izquierdo, pintora mexicana pionera del arte moderno, que expuso en Nueva York a comienzos de los años treinta.", "ca": "Neix María Izquierdo, pintora mexicana pionera de l'art modern, que va exposar a Nova York a principis dels anys trenta.", "en": "María Izquierdo is born, a Mexican painter and pioneer of modern art, who exhibited in New York in the early 1930s." },
+        "texto": { "es": "Nace María Izquierdo, pintora mexicana pionera del arte moderno, que expuso en Nueva York a comienzos de los años treinta.", "ca": "Neix María Izquierdo, pintora mexicana pionera de l'art modern, que va exposar a Nova York a principis dels anys trenta.", "va": "Naix María Izquierdo, pintora mexicana pionera de l'art modern, que va exposar a Nova York a principis dels anys trenta.", "gl": "Nace María Izquierdo, pintora mexicana pioneira da arte moderna, que expuxo en Nova York a comezos dos anos trinta.", "eu": "María Izquierdo jaio da, arte modernoaren aitzindari izan zen margolari mexikarra; hogeita hamarreko hamarkadaren hasieran erakutsi zituen bere lanak New Yorken.", "oc": "Nèish María Izquierdo, pintora mexicana pionèra der art modèrn, qu'expausèc en Nòva York a principis des ans trenta.", "en": "María Izquierdo is born, a Mexican painter and pioneer of modern art, who exhibited in New York in the early 1930s." },
         "fuentes": [
           { "nombre": "Vanguardia: María Izquierdo, autora de una pintura espontánea e inquietante", "url": "https://vanguardia.com.mx/show/artes/2963130-fue-maria-izquierdo-autora-de-una-pintura-espontanea-e-inquietante-BWVG2963130" }
         ],
@@ -4059,7 +4059,7 @@
     "10-31": [
       {
         "principal": true, "tipo": "derecho", "anio": 2000, "pais": "ONU (internacional)", "mujer": null, "tema": "paz y seguridad", "region": "Mundial", "ancla": true, "precision": "dia",
-        "texto": { "es": "El Consejo de Seguridad de la ONU aprueba la Resolución 1325 sobre mujeres, paz y seguridad.", "ca": "El Consell de Seguretat de l'ONU aprova la Resolució 1325 sobre dones, pau i seguretat.", "en": "The UN Security Council adopts Resolution 1325 on women, peace and security." },
+        "texto": { "es": "El Consejo de Seguridad de la ONU aprueba la Resolución 1325 sobre mujeres, paz y seguridad.", "ca": "El Consell de Seguretat de l'ONU aprova la Resolució 1325 sobre dones, pau i seguretat.", "gl": "O Consello de Seguridade da ONU aproba a Resolución 1325 sobre mulleres, paz e seguridade.", "eu": "NBEren Segurtasun Kontseiluak emakumeei, bakeari eta segurtasunari buruzko 1325 Ebazpena onartu du.", "oc": "Eth Conselh de Seguretat dera ONU apròve era Resolucion 1325 sus hemnes, patz e seguretat.", "en": "The UN Security Council adopts Resolution 1325 on women, peace and security." },
         "fuentes": [
           { "nombre": "ONU Mujeres: Women, Peace and Security", "url": "https://www.un.org/womenwatch/osagi/wps/" },
           { "nombre": "Georgetown Institute for Women, Peace and Security", "url": "https://giwps.georgetown.edu/?p=28293" }
