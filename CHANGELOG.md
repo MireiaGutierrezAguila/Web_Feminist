@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Contacto en el pie** de todas las páginas: correo e Instagram, sin formulario (`Contacto.astro`, `src/data/contacto.json`), en las 7 lenguas.
 - **Portada:** bienvenida de Mireia arriba, separada con una línea dorada; «El videojuego Feminist» con su protagonista en grande y la sección en tres columnas. Texto de arriba más compacto y poste de carteles algo menor, para que asomen los remolinos. Textos en las 7 lenguas (traducciones pendientes de revisión).
 - **Favicon:** icono de la pestaña y de la pantalla de inicio del móvil con la chica de Feminist, con las esquinas redondeadas en la pestaña (`public/favicon.ico`, `favicon-192.png`, `apple-touch-icon.png`).
 - **Entrada de la portada:** animación con círculos, la chica de Feminist (dibujo de Mireia), estrellas, «mujer» en 12 lenguas en círculo y brillo violeta; se salta con un toque y no sale con «reducir movimiento» ni al navegar dentro de la web.

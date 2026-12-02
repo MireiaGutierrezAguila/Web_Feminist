@@ -2,6 +2,7 @@
 // Pie de la portada: firma de Mireia y enlace a la página de referencias (obligatorio en todas las páginas).
 import Firma from './Firma.astro';
 import EnlaceAnuncios from './EnlaceAnuncios.astro';
+import Contacto from './Contacto.astro';
 import { usarTextos } from '../i18n';
 interface Props {
   lang?: string;
@@ -12,7 +13,10 @@ const t = usarTextos(lang);
 <footer id="fuentes">
   <div class="wrap">
     <Firma lang={lang} />
-    <p class="fuente-pie ref-enlace">{t('pie.refAntes')} <a href={`/${lang}/fuentes/`} target="_blank" rel="noopener" aria-label={`${t('pie.refEnlace')} ${t('comun.pestanaNueva')}`}>{t('pie.refEnlace')}</a>{t('pie.refDespues')}</p>
-    <EnlaceAnuncios lang={lang} />
+    <div class="pie-enlaces">
+      <p class="fuente-pie ref-enlace">{t('pie.refAntes')} <a href={`/${lang}/fuentes/`} target="_blank" rel="noopener" aria-label={`${t('pie.refEnlace')} ${t('comun.pestanaNueva')}`}>{t('pie.refEnlace')}</a>{t('pie.refDespues')}</p>
+      <EnlaceAnuncios lang={lang} />
+    </div>
+    <Contacto lang={lang} />
   </div>
 </footer>

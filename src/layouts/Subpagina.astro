@@ -4,6 +4,7 @@
 // Cada página añade sus estilos (slot "head"), su cabecera (slot "cabecera"), su línea del pie (slot "pie") y sus scripts.
 import Firma from '../components/Firma.astro';
 import EnlaceAnuncios from '../components/EnlaceAnuncios.astro';
+import Contacto from '../components/Contacto.astro';
 import TextosScripts from '../components/TextosScripts.astro';
 import CaminoNeuronas from '../components/CaminoNeuronas.astro';
 import { etiquetaIdioma } from '../i18n';   // <html lang> con el código oficial (p. ej. valenciano = ca-valencia)
@@ -50,8 +51,11 @@ const { title, lang, secciones = [], description } = Astro.props;
 
     <footer><div class="envoltorio">
       <Firma lang={lang} />
-      <slot name="pie" />
-      <EnlaceAnuncios lang={lang} />
+      <div class="pie-enlaces">
+        <slot name="pie" />
+        <EnlaceAnuncios lang={lang} />
+      </div>
+      <Contacto lang={lang} />
     </div></footer>
 
     <TextosScripts lang={lang} secciones={secciones} />

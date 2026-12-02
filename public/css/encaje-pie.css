@@ -11,3 +11,12 @@ html footer .firma { margin: 0; }
 html footer .fuente-pie { margin: 4px 0 0; }
 /* deja sitio por encima del pie para que el encaje no tape el final del contenido */
 html main { padding-bottom: 40px; }
+
+/* Referencias y «¿Por qué hay anuncios?» seguidos en la misma línea, con un guion (Mireia, 02-12-2026) */
+footer .pie-enlaces { margin-top: 4px; line-height: 1.7; }
+html footer .pie-enlaces .fuente-pie { display: inline; margin: 0; }
+footer .pie-enlaces p + .enlace-anuncios::before { content: " – "; }
+/* Contacto del pie (components/Contacto.astro), lo más junto posible */
+html footer .contacto-pie { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; margin: 2px 0 0; }
+.contacto-pie a { display: inline-flex; align-items: center; gap: 5px; min-height: 30px; overflow-wrap: anywhere; }
+.contacto-ig span { width: 18px; height: 18px; background: currentColor; -webkit-mask: url(/img/redes/instagram.svg) center / contain no-repeat; mask: url(/img/redes/instagram.svg) center / contain no-repeat; }
