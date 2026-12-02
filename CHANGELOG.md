@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Datos (bloque 4): fotos de las mujeres.** `public/data/fotos.json`: texto alternativo, crédito corto y crédito completo de las 21 imágenes ganan `gl`, `eu`, `oc` (y `va` donde difiere del catalán), pendientes de revisión. Autoras, licencias, títulos de obras y datos no cambian. Comprobadas las páginas de cada mujer, el dorso de las tarjetas y la página de referencias en las 4 lenguas a 390 y 1280 px.
 - **Datos (bloque 3): «Mujeres de hoy» en gallego, euskera y aranés, 2.ª tanda.** `public/data/mujeres-hoy.json`: de Inés Hernand a Rocío Vidal (6 fichas) ganan `gl`, `eu` y `oc`, con `revisada: false`. Títulos de obras en su original. Comprobadas las páginas y el carrusel a 390 y 1280 px. Con esto termina el bloque 3 (fichas).
 - **Datos (bloque 3): «Mujeres de hoy» en gallego, euskera y aranés, 1.ª tanda.** `public/data/mujeres-hoy.json`: de Henar Álvarez a Helena Sotoca (7 fichas) ganan `gl`, `eu` y `oc`, con `revisada: false`. Títulos de obras en su original. Comprobadas las páginas y el carrusel a 390 y 1280 px.
 - **Texto de Inés Hernand (a petición de Mireia):** «su canal Inés responde» pasa a «redes sociales», en castellano, catalán, valenciano e inglés (`public/data/mujeres-hoy.json`).
