@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "aviso": "Textos en español redactados con palabras propias, pendientes de revisión de Mireia. ca y en: traducciones de Claude (la última tanda, 28-11-2026); el catalán, pendiente de revisión de Mireia. El calendario solo enseña las entradas con estado 'verificada'. calidadFuentes 'basica' = dos páginas abiertas pero sin fuente institucional: repasar antes de publicar. Más datos y dudas en docs/efemerides-noviembre-borrador.md",
+  "aviso": "Textos en español redactados con palabras propias, pendientes de revisión de Mireia. ca y en: traducciones de Claude (la última tanda, 28-11-2026); el catalán, pendiente de revisión de Mireia. El calendario solo enseña las entradas con estado 'verificada'. calidadFuentes 'basica' = dos páginas abiertas pero sin fuente institucional: repasar antes de publicar. Más datos y dudas en docs/efemerides-noviembre-borrador.md Traducciones gl, eu, oc y va (Claude, 02-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "dias": {
     "01-02": [
       {
         "principal": true, "tipo": "muerte", "anio": 1981, "pais": "Argentina", "mujer": null, "tema": "ciencia y tecnología", "region": "América Latina",
-        "texto": { "es": "Muere en el exilio, en Barcelona, Cora Ratto de Sadosky, matemática argentina que enseñó en la Universidad de Buenos Aires.", "ca": "Mor a l'exili, a Barcelona, Cora Ratto de Sadosky, matemàtica argentina que va ensenyar a la Universitat de Buenos Aires.", "en": "Cora Ratto de Sadosky, an Argentine mathematician who taught at the University of Buenos Aires, dies in exile in Barcelona." },
+        "texto": { "es": "Muere en el exilio, en Barcelona, Cora Ratto de Sadosky, matemática argentina que enseñó en la Universidad de Buenos Aires.", "ca": "Mor a l'exili, a Barcelona, Cora Ratto de Sadosky, matemàtica argentina que va ensenyar a la Universitat de Buenos Aires.", "gl": "Morre no exilio, en Barcelona, Cora Ratto de Sadosky, matemática arxentina que ensinou na Universidade de Buenos Aires.", "eu": "Cora Ratto de Sadosky matematikari argentinarra, Buenos Airesko Unibertsitatean irakatsi zuena, erbestean hil da, Bartzelonan.", "oc": "Morís en exili, en Barcelona, Cora Ratto de Sadosky, matematica argentina qu'ensenhèc ena Universitat de Buenos Aires.", "en": "Cora Ratto de Sadosky, an Argentine mathematician who taught at the University of Buenos Aires, dies in exile in Barcelona." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Cora Ratto de Sadosky", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ratto_de_Sadosky" },
           { "nombre": "Universidad de Buenos Aires: UBA Ciencia", "url": "https://www.uba.ar/ubaciencia/noticias/777" }
@@ -17,7 +17,7 @@
     "01-03": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1831, "pais": "India", "mujer": null, "tema": "educación", "region": "Asia",
-        "texto": { "es": "Nace Savitribai Phule, maestra y reformadora social que impulsó la educación de las niñas en la India del siglo XIX.", "ca": "Neix Savitribai Phule, mestra i reformadora social que va impulsar l'educació de les nenes a l'Índia del segle XIX.", "en": "Birth of Savitribai Phule, a teacher and social reformer who promoted the education of girls in 19th-century India." },
+        "texto": { "es": "Nace Savitribai Phule, maestra y reformadora social que impulsó la educación de las niñas en la India del siglo XIX.", "ca": "Neix Savitribai Phule, mestra i reformadora social que va impulsar l'educació de les nenes a l'Índia del segle XIX.", "va": "Naix Savitribai Phule, mestra i reformadora social que va impulsar l'educació de les nenes a l'Índia del segle XIX.", "gl": "Nace Savitribai Phule, mestra e reformadora social que impulsou a educación das nenas na India do século XIX.", "eu": "Savitribai Phule jaio da, XIX. mendeko Indian neskatoen hezkuntza bultzatu zuen maistra eta gizarte-erreformatzailea.", "oc": "Nèish Savitribai Phule, mèstra e reformadora sociau qu'impulsèc era educacion des mainades ena India deth sègle XIX.", "en": "Birth of Savitribai Phule, a teacher and social reformer who promoted the education of girls in 19th-century India." },
         "fuentes": [
           { "nombre": "The Week: Savitribai Phule, pionera de la educación de las mujeres", "url": "https://www.theweek.in/news/india/2020/01/03/savitribai-phule-the-pioneer-of-womens-education-in-india.amp.html" },
           { "nombre": "All India Radio: homenaje a Savitribai Phule en su aniversario", "url": "https://newsonair.gov.in/pm-modi-pays-tribute-to-savitribai-phule-on-birth-anniversary" }
@@ -29,7 +29,7 @@
     "01-04": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1883, "pais": "Países Bajos", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Johanna Westerdijk, fitopatóloga neerlandesa, nombrada en 1917 la primera catedrática de los Países Bajos.", "ca": "Neix Johanna Westerdijk, fitopatòloga neerlandesa, nomenada el 1917 la primera catedràtica dels Països Baixos.", "en": "Birth of Johanna Westerdijk, a Dutch plant pathologist, appointed in 1917 as the first woman professor in the Netherlands." },
+        "texto": { "es": "Nace Johanna Westerdijk, fitopatóloga neerlandesa, nombrada en 1917 la primera catedrática de los Países Bajos.", "ca": "Neix Johanna Westerdijk, fitopatòloga neerlandesa, nomenada el 1917 la primera catedràtica dels Països Baixos.", "va": "Naix Johanna Westerdijk, fitopatòloga neerlandesa, nomenada el 1917 la primera catedràtica dels Països Baixos.", "gl": "Nace Johanna Westerdijk, fitopatóloga neerlandesa, nomeada en 1917 a primeira catedrática dos Países Baixos.", "eu": "Johanna Westerdijk fitopatologo nederlandarra jaio da; 1917an Herbehereetako lehen emakume katedraduna izendatu zuten.", "oc": "Nèish Johanna Westerdijk, fitopatològa neerlandesa, nomentada en 1917 era prumèra catedratica des Païsi Baishi.", "en": "Birth of Johanna Westerdijk, a Dutch plant pathologist, appointed in 1917 as the first woman professor in the Netherlands." },
         "fuentes": [
           { "nombre": "Huygens (Países Bajos): Johanna Westerdijk, Lexicón de mujeres", "url": "https://resources.huygens.knaw.nl/vrouwenlexicon/lemmata/data/Westerdijk" },
           { "nombre": "Universidad de Utrecht: ¿quién fue Johanna Westerdijk?", "url": "https://www.uu.nl/en/organisation/westerdijk-anniversary/who-was-johanna-westerdijk" }
@@ -41,7 +41,7 @@
     "01-05": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1902, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Maruja Mallo, pintora española de la vanguardia y de la Generación del 27.", "ca": "Neix Maruja Mallo, pintora espanyola de l'avantguarda i de la Generació del 27.", "en": "Birth of Maruja Mallo, a Spanish avant-garde painter of the Generation of '27." },
+        "texto": { "es": "Nace Maruja Mallo, pintora española de la vanguardia y de la Generación del 27.", "ca": "Neix Maruja Mallo, pintora espanyola de l'avantguarda i de la Generació del 27.", "va": "Naix Maruja Mallo, pintora espanyola de l'avantguarda i de la Generació del 27.", "gl": "Nace Maruja Mallo, pintora española da vangarda e da Xeración do 27.", "eu": "Maruja Mallo jaio da, abangoardiako eta 27ko Belaunaldiko margolari espainiarra.", "oc": "Nèish Maruja Mallo, pintora espanhòla dera avantgarda e dera Generacion deth 27.", "en": "Birth of Maruja Mallo, a Spanish avant-garde painter of the Generation of '27." },
         "fuentes": [
           { "nombre": "La Nación: Maruja Mallo, una vida al servicio del arte", "url": "https://www.lanacion.com.ar/ideas/maruja-mallo-una-vida-intensa-al-servicio-del-arte-nid03012026/" },
           { "nombre": "Fundación MAPFRE: Maruja Mallo", "url": "https://fundacionmapfre.org/en/art-and-culture/collections/maruja-mallo" }
@@ -53,7 +53,7 @@
     "01-06": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1937, "pais": "Ghana", "mujer": null, "tema": "exploración y aventura", "region": "África",
-        "texto": { "es": "Nace Melody Danquah, piloto ghanesa que hizo su primer vuelo en solitario en 1964, en la Fuerza Aérea de Ghana.", "ca": "Neix Melody Danquah, pilot ghanesa que va fer el seu primer vol en solitari el 1964, a la Força Aèria de Ghana.", "en": "Birth of Melody Danquah, a Ghanaian pilot who made her first solo flight in 1964, in the Ghana Air Force." },
+        "texto": { "es": "Nace Melody Danquah, piloto ghanesa que hizo su primer vuelo en solitario en 1964, en la Fuerza Aérea de Ghana.", "ca": "Neix Melody Danquah, pilot ghanesa que va fer el seu primer vol en solitari el 1964, a la Força Aèria de Ghana.", "va": "Naix Melody Danquah, pilot ghanesa que va fer el seu primer vol en solitari el 1964, a la Força Aèria de Ghana.", "gl": "Nace Melody Danquah, piloto ghanesa que fixo o seu primeiro voo en solitario en 1964, na Forza Aérea de Ghana.", "eu": "Melody Danquah pilotu ghanatarra jaio da; 1964an egin zuen lehen aldiz bakarkako hegaldia, Ghanako Aire Armadan.", "oc": "Nèish Melody Danquah, pilòta ghanesa que hec eth sòn prumèr vòl en solitari en 1964, ena Fòrça Aeria de Ghana.", "en": "Birth of Melody Danquah, a Ghanaian pilot who made her first solo flight in 1964, in the Ghana Air Force." },
         "fuentes": [
           { "nombre": "Graphic Online (Ghana): Melody Danquah", "url": "https://www.graphic.com.gh/features/features/melody-takes-her-last-flight.html" }
         ],
@@ -64,7 +64,7 @@
     "01-07": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1891, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte",
-        "texto": { "es": "Nace Zora Neale Hurston, novelista y folklorista estadounidense, autora de «Their Eyes Were Watching God».", "ca": "Neix Zora Neale Hurston, novel·lista i folklorista estatunidenca, autora de «Their Eyes Were Watching God».", "en": "Birth of Zora Neale Hurston, an American novelist and folklorist, author of \"Their Eyes Were Watching God\"." },
+        "texto": { "es": "Nace Zora Neale Hurston, novelista y folklorista estadounidense, autora de «Their Eyes Were Watching God».", "ca": "Neix Zora Neale Hurston, novel·lista i folklorista estatunidenca, autora de «Their Eyes Were Watching God».", "va": "Naix Zora Neale Hurston, novel·lista i folklorista estatunidenca, autora de «Their Eyes Were Watching God».", "gl": "Nace Zora Neale Hurston, novelista e folclorista estadounidense, autora de «Their Eyes Were Watching God».", "eu": "Zora Neale Hurston jaio da, nobelagile eta folklorista estatubatuarra, «Their Eyes Were Watching God» lanaren egilea.", "oc": "Nèish Zora Neale Hurston, novelista e folclorista estatunidenca, autora de «Their Eyes Were Watching God».", "en": "Birth of Zora Neale Hurston, an American novelist and folklorist, author of \"Their Eyes Were Watching God\"." },
         "fuentes": [
           { "nombre": "Encyclopedia of Alabama: Zora Neale Hurston", "url": "https://encyclopediaofalabama.org/article/zora-neale-hurston/" },
           { "nombre": "History.com: nace Zora Neale Hurston", "url": "https://www.history.com/this-day-in-history/zora-neale-hurston-is-born" }
@@ -76,7 +76,7 @@
     "01-08": [
       {
         "principal": true, "tipo": "muerte", "anio": 2017, "pais": "Liberia", "mujer": null, "tema": "poder político", "region": "África",
-        "texto": { "es": "Muere Ruth Perry, política liberiana que presidió el Consejo de Estado de Liberia entre 1996 y 1997, en la transición de posguerra.", "ca": "Mor Ruth Perry, política liberiana que va presidir el Consell d'Estat de Libèria entre 1996 i 1997, durant la transició de postguerra.", "en": "Ruth Perry, a Liberian politician who chaired the Council of State of Liberia between 1996 and 1997, during the post-war transition, dies." },
+        "texto": { "es": "Muere Ruth Perry, política liberiana que presidió el Consejo de Estado de Liberia entre 1996 y 1997, en la transición de posguerra.", "ca": "Mor Ruth Perry, política liberiana que va presidir el Consell d'Estat de Libèria entre 1996 i 1997, durant la transició de postguerra.", "gl": "Morre Ruth Perry, política liberiana que presidiu o Consello de Estado de Liberia entre 1996 e 1997, na transición de posguerra.", "eu": "Ruth Perry politikari liberiarra hil da; Liberiako Estatu Kontseiluko presidente izan zen 1996 eta 1997 artean, gerraosteko trantsizioan.", "oc": "Morís Ruth Perry, politica liberiana que presidic eth Conselh d'Estat de Liberia entre 1996 e 1997, ena transicion de dempús dera guèrra.", "en": "Ruth Perry, a Liberian politician who chaired the Council of State of Liberia between 1996 and 1997, during the post-war transition, dies." },
         "fuentes": [
           { "nombre": "Ministerio de Exteriores de Liberia: Ruth Perry", "url": "https://mofa.gov.lr/node/5074" },
           { "nombre": "FrontPage Africa: funeral de Ruth Perry", "url": "https://frontpageafricaonline.com/president-attends-memorial-service-of-late-council-of-state-chairperson-ruth-perry/" }
@@ -86,7 +86,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1638, "pais": "Italia", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Elisabetta Sirani, pintora boloñesa del siglo XVII.", "ca": "Neix Elisabetta Sirani, pintora bolonyesa del segle XVII.", "en": "Birth of Elisabetta Sirani, a 17th-century painter from Bologna." },
+        "texto": { "es": "Nace Elisabetta Sirani, pintora boloñesa del siglo XVII.", "ca": "Neix Elisabetta Sirani, pintora bolonyesa del segle XVII.", "va": "Naix Elisabetta Sirani, pintora bolonyesa del segle XVII.", "gl": "Nace Elisabetta Sirani, pintora boloñesa do século XVII.", "eu": "Elisabetta Sirani jaio da, XVII. mendeko margolari boloniarra.", "oc": "Nèish Elisabetta Sirani, pintora bolonhesa deth sègle XVII.", "en": "Birth of Elisabetta Sirani, a 17th-century painter from Bologna." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Elisabetta Sirani", "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/elisabetta-sirani" },
           { "nombre": "Nationalmuseum (Suecia): Elisabetta Sirani", "url": "https://collection.nationalmuseum.se/en/artists/artist/10272" }
@@ -98,7 +98,7 @@
     "01-09": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1908, "pais": "Francia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa",
-        "texto": { "es": "Nace Simone de Beauvoir, filósofa y escritora francesa, autora de «El segundo sexo» (1949).", "ca": "Neix Simone de Beauvoir, filòsofa i escriptora francesa, autora d'«El segon sexe» (1949).", "en": "Birth of Simone de Beauvoir, a French philosopher and writer, author of \"The Second Sex\" (1949)." },
+        "texto": { "es": "Nace Simone de Beauvoir, filósofa y escritora francesa, autora de «El segundo sexo» (1949).", "ca": "Neix Simone de Beauvoir, filòsofa i escriptora francesa, autora d'«El segon sexe» (1949).", "va": "Naix Simone de Beauvoir, filòsofa i escriptora francesa, autora d'«El segon sexe» (1949).", "gl": "Nace Simone de Beauvoir, filósofa e escritora francesa, autora de «O segundo sexo» (1949).", "eu": "Simone de Beauvoir jaio da, filosofo eta idazle frantsesa, «Bigarren sexua» (1949) lanaren egilea.", "oc": "Nèish Simone de Beauvoir, filosòfa e escrivana francesa, autora de «Eth segon sèxe» (1949).", "en": "Birth of Simone de Beauvoir, a French philosopher and writer, author of \"The Second Sex\" (1949)." },
         "fuentes": [
           { "nombre": "Agencia Federal de Educación Cívica de Alemania (bpb): Simone de Beauvoir", "url": "https://www.bpb.de/apuz/302117/simone-de-beauvoir-19081986-ein-kurzportraet?p=0" },
           { "nombre": "Internet Encyclopedia of Philosophy: Simone de Beauvoir", "url": "https://iep.utm.edu/beauvoir/" }
@@ -110,7 +110,7 @@
     "01-10": [
       {
         "principal": true, "tipo": "muerte", "anio": 1957, "pais": "Chile", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Muere en Hempstead (Nueva York) la poeta chilena Gabriela Mistral.", "ca": "Mor a Hempstead (Nova York) la poeta xilena Gabriela Mistral.", "en": "The Chilean poet Gabriela Mistral dies in Hempstead (New York)." },
+        "texto": { "es": "Muere en Hempstead (Nueva York) la poeta chilena Gabriela Mistral.", "ca": "Mor a Hempstead (Nova York) la poeta xilena Gabriela Mistral.", "gl": "Morre en Hempstead (Nova York) a poeta chilena Gabriela Mistral.", "eu": "Gabriela Mistral poeta txiletarra Hempsteaden (New York) hil da.", "oc": "Morís en Hempstead (Nòva York) era poètessa chilena Gabriela Mistral.", "en": "The Chilean poet Gabriela Mistral dies in Hempstead (New York)." },
         "fuentes": [
           { "nombre": "Memoria Chilena (Biblioteca Nacional de Chile): Gabriela Mistral", "url": "https://www.memoriachilena.gob.cl/602/w3-article-3429.html" },
           { "nombre": "Universidad de Chile: Gabriela Mistral", "url": "https://uchile.cl/presentacion/historia/grandes-figuras/premios-nacionales/literatura/gabriela-mistral" }
@@ -122,7 +122,7 @@
     "01-11": [
       {
         "principal": true, "tipo": "curiosidad", "anio": 1935, "pais": "EE. UU.", "mujer": null, "tema": "exploración y aventura", "region": "América del Norte",
-        "texto": { "es": "Amelia Earhart despega de Honolulu en el primer vuelo en solitario de Hawái a Norteamérica; aterriza en Oakland al día siguiente.", "ca": "Amelia Earhart enlaira el vol d'Honolulu en el primer vol en solitari de Hawaii a Amèrica del Nord; aterra a Oakland l'endemà.", "en": "Amelia Earhart takes off from Honolulu on the first solo flight from Hawaii to North America; she lands in Oakland the following day." },
+        "texto": { "es": "Amelia Earhart despega de Honolulu en el primer vuelo en solitario de Hawái a Norteamérica; aterriza en Oakland al día siguiente.", "ca": "Amelia Earhart s'enlaira d'Honolulu en el primer vol en solitari de Hawaii a Amèrica del Nord; aterra a Oakland l'endemà.", "gl": "Amelia Earhart despega de Honolulu no primeiro voo en solitario de Hawai a Norteamérica; aterra en Oakland ao día seguinte.", "eu": "Amelia Earhart Honolulutik aireratu da, Hawaiitik Ipar Amerikara bakarka egindako lehen hegaldian; biharamunean Oaklanden lurreratu da.", "oc": "Amelia Earhart s'enlaire de Honolulu en prumèr vòl en solitari de Hawaii a America deth Nòrd; atèrre en Oakland londeman.", "en": "Amelia Earhart takes off from Honolulu on the first solo flight from Hawaii to North America; she lands in Oakland the following day." },
         "fuentes": [
           { "nombre": "Guinness World Records: primer vuelo de Hawái a Norteamérica", "url": "https://www.guinnessworldrecords.com/world-records/first-flight-from-hawaii-to-north-america" },
           { "nombre": "Aviación de Hawái (Gobierno): Amelia Earhart", "url": "https://aviation.hawaii.gov/aviation-pioneers/amelia-earhart" }
@@ -134,7 +134,7 @@
     "01-12": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1914, "pais": "Japón", "mujer": null, "tema": "salud", "region": "Asia",
-        "texto": { "es": "Nace Mieko Kamiya, psiquiatra japonesa.", "ca": "Neix Mieko Kamiya, psiquiatra japonesa.", "en": "Birth of Mieko Kamiya, a Japanese psychiatrist." },
+        "texto": { "es": "Nace Mieko Kamiya, psiquiatra japonesa.", "ca": "Neix Mieko Kamiya, psiquiatra japonesa.", "va": "Naix Mieko Kamiya, psiquiatra japonesa.", "gl": "Nace Mieko Kamiya, psiquiatra xaponesa.", "eu": "Mieko Kamiya psikiatra japoniarra jaio da.", "oc": "Nèish Mieko Kamiya, psiquiatra japonesa.", "en": "Birth of Mieko Kamiya, a Japanese psychiatrist." },
         "fuentes": [
           { "nombre": "Igaku-Shoin (revista médica): Mieko Kamiya", "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1401101718" }
         ],
@@ -145,7 +145,7 @@
     "01-13": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1931, "pais": "Nigeria", "mujer": null, "tema": "arte y literatura", "region": "África",
-        "texto": { "es": "Nace Flora Nwapa, novelista nigeriana cuya novela «Efuru» (1966) es una de las primeras de una autora africana publicadas en inglés.", "ca": "Neix Flora Nwapa, novel·lista nigeriana la novel·la de la qual «Efuru» (1966) és una de les primeres d'una autora africana publicades en anglès.", "en": "Birth of Flora Nwapa, a Nigerian novelist whose novel \"Efuru\" (1966) is one of the first by an African woman author to be published in English." },
+        "texto": { "es": "Nace Flora Nwapa, novelista nigeriana cuya novela «Efuru» (1966) es una de las primeras de una autora africana publicadas en inglés.", "ca": "Neix Flora Nwapa, novel·lista nigeriana la novel·la de la qual «Efuru» (1966) és una de les primeres d'una autora africana publicades en anglès.", "va": "Naix Flora Nwapa, novel·lista nigeriana la novel·la de la qual «Efuru» (1966) és una de les primeres d'una autora africana publicades en anglès.", "gl": "Nace Flora Nwapa, novelista nixeriana cuxa novela «Efuru» (1966) é unha das primeiras dunha autora africana publicadas en inglés.", "eu": "Flora Nwapa nobelagile nigeriarra jaio da; haren «Efuru» eleberria (1966) Afrikako emakume batek ingelesez argitaratutako lehenetako bat da.", "oc": "Nèish Flora Nwapa, novelista nigeriana que era sua novela «Efuru» (1966) ei ua des prumères d'ua autora africana publicades en anglés.", "en": "Birth of Flora Nwapa, a Nigerian novelist whose novel \"Efuru\" (1966) is one of the first by an African woman author to be published in English." },
         "fuentes": [
           { "nombre": "South African History Online: Flora Nwapa", "url": "https://sahistory.org.za/node/124611" },
           { "nombre": "Encyclopedia.com: Flora Nwapa (1931-1993)", "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/nwapa-flora-1931-1993" }
@@ -157,7 +157,7 @@
     "01-14": [
       {
         "principal": false, "tipo": "derecho", "anio": 2021, "pais": "Argentina", "mujer": null, "tema": "salud y derechos reproductivos", "region": "América Latina", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se promulga en Argentina la Ley 27.610 de acceso a la interrupción voluntaria del embarazo, que se publica el 15 de enero.", "ca": "Es promulga a l'Argentina la Llei 27.610 d'accés a la interrupció voluntària de l'embaràs, que es publica el 15 de gener.", "en": "Argentina enacts Law 27,610 on access to voluntary termination of pregnancy, which is published on 15 January." },
+        "texto": { "es": "Se promulga en Argentina la Ley 27.610 de acceso a la interrupción voluntaria del embarazo, que se publica el 15 de enero.", "ca": "Es promulga a l'Argentina la Llei 27.610 d'accés a la interrupció voluntària de l'embaràs, que es publica el 15 de gener.", "gl": "Promúlgase na Arxentina a Lei 27.610 de acceso á interrupción voluntaria do embarazo, que se publica o 15 de xaneiro.", "eu": "Argentinan haurdunaldia borondatez eteteko aukerari buruzko 27.610 Legea aldarrikatu da; urtarrilaren 15ean argitaratu da.", "oc": "Se promulgue en Argentina era Lei 27.610 d'accès ara interrupcion voluntària der embaràs, que se publique eth 15 de gèr.", "en": "Argentina enacts Law 27,610 on access to voluntary termination of pregnancy, which is published on 15 January." },
         "fuentes": [
           { "nombre": "Argentina.gob.ar: Decreto 14/2021", "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-14-2021-346232/texto" },
           { "nombre": "Presidencia de la Nación Argentina: promulgación de la Ley 27.610", "url": "https://www.argentina.gob.ar/node/236864" }
@@ -169,7 +169,7 @@
     "01-15": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1850, "pais": "Rusia", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Sofía Kovaléyskaya, matemática rusa que estudió ecuaciones diferenciales y fue catedrática en la Universidad de Estocolmo.", "ca": "Neix Sofia Kovalévskaia, matemàtica russa que va estudiar equacions diferencials i va ser catedràtica a la Universitat d'Estocolm.", "en": "Birth of Sofia Kovalevskaya, a Russian mathematician who studied differential equations and was a professor at Stockholm University." },
+        "texto": { "es": "Nace Sofía Kovaléyskaya, matemática rusa que estudió ecuaciones diferenciales y fue catedrática en la Universidad de Estocolmo.", "ca": "Neix Sofia Kovalévskaia, matemàtica russa que va estudiar equacions diferencials i va ser catedràtica a la Universitat d'Estocolm.", "va": "Naix Sofia Kovalévskaia, matemàtica russa que va estudiar equacions diferencials i va ser catedràtica a la Universitat d'Estocolm.", "gl": "Nace Sofia Kovalévskaia, matemática rusa que estudou ecuacións diferenciais e foi catedrática na Universidade de Estocolmo.", "eu": "Sofia Kovalevskaia matematikari errusiarra jaio da; ekuazio diferentzialak ikertu zituen eta Stockholmeko Unibertsitatean katedraduna izan zen.", "oc": "Nèish Sofia Kovalevskaia, matematica russa qu'estudièc ecuacions diferenciaus e siguec catedratica ena Universitat d'Estocolm.", "en": "Birth of Sofia Kovalevskaya, a Russian mathematician who studied differential equations and was a professor at Stockholm University." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Sofía Kovalévskaya", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kovalevskaya/" },
           { "nombre": "Agnes Scott College: Sofía Kovalévskaya", "url": "https://mathwomen.agnesscott.org/women/kova.htm" }
@@ -181,7 +181,7 @@
     "01-16": [
       {
         "principal": true, "tipo": "hito", "anio": 2006, "pais": "Liberia", "mujer": null, "tema": "poder político", "region": "África",
-        "texto": { "es": "Ellen Johnson Sirleaf toma posesión como presidenta de Liberia, la primera mujer elegida jefa de Estado en África.", "ca": "Ellen Johnson Sirleaf pren possessió com a presidenta de Libèria, la primera dona elegida cap d'Estat a l'Àfrica.", "en": "Ellen Johnson Sirleaf takes office as President of Liberia, the first elected woman head of state in Africa." },
+        "texto": { "es": "Ellen Johnson Sirleaf toma posesión como presidenta de Liberia, la primera mujer elegida jefa de Estado en África.", "ca": "Ellen Johnson Sirleaf pren possessió com a presidenta de Libèria, la primera dona elegida cap d'Estat a l'Àfrica.", "gl": "Ellen Johnson Sirleaf toma posesión como presidenta de Liberia, a primeira muller elixida xefa de Estado en África.", "eu": "Ellen Johnson Sirleafek Liberiako presidente kargua hartu du: Afrikan estatuburu hautatu duten lehen emakumea da.", "oc": "Ellen Johnson Sirleaf pren possession coma presidenta de Liberia, era prumèra hemna elegida cap d'Estat en Africa.", "en": "Ellen Johnson Sirleaf takes office as President of Liberia, the first elected woman head of state in Africa." },
         "fuentes": [
           { "nombre": "South African History Online: Ellen Johnson Sirleaf", "url": "https://sahistory.org.za/dated-event/ellen-johnson-sirleaf-becomes-first-woman-be-head-state-africa" },
           { "nombre": "Archivo de la Casa Blanca (G. W. Bush): Liberia", "url": "https://georgewbush-whitehouse.archives.gov/firstlady/photoessays/westafrica/2/text/01.html" }
@@ -193,7 +193,7 @@
     "01-17": [
       {
         "principal": true, "tipo": "derecho", "anio": 1975, "pais": "Francia", "mujer": null, "tema": "salud y derechos reproductivos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se promulga en Francia la ley sobre la interrupción voluntaria del embarazo, que al principio se aplica durante un periodo de prueba de cinco años.", "ca": "Es promulga a França la llei sobre la interrupció voluntària de l'embaràs, que al principi s'aplica durant un període de prova de cinc anys.", "en": "France enacts the law on voluntary termination of pregnancy, which at first applies for a trial period of five years." },
+        "texto": { "es": "Se promulga en Francia la ley sobre la interrupción voluntaria del embarazo, que al principio se aplica durante un periodo de prueba de cinco años.", "ca": "Es promulga a França la llei sobre la interrupció voluntària de l'embaràs, que al principi s'aplica durant un període de prova de cinc anys.", "gl": "Promúlgase en Francia a lei sobre a interrupción voluntaria do embarazo, que ao principio se aplica durante un período de proba de cinco anos.", "eu": "Frantzian haurdunaldiaren borondatezko etenari buruzko legea aldarrikatu da; hasieran bost urteko probaldian aplikatu da.", "oc": "Se promulgue en França era lei sus era interrupcion voluntària der embaràs, qu'ath principi s'apliqüe pendent un periòde de pròva de cinc ans.", "en": "France enacts the law on voluntary termination of pregnancy, which at first applies for a trial period of five years." },
         "fuentes": [
           { "nombre": "Légifrance: Loi n.º 75-17 del 17 de enero de 1975", "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000700230" },
           { "nombre": "INA: la ley Veil", "url": "https://www.ina.fr/ina-eclaire-actu/avortement-ivg-1974-simone-veil-france-assemblee-nationale" }
@@ -205,7 +205,7 @@
     "01-18": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1982, "pais": "Kenia", "mujer": null, "tema": "deporte", "region": "África", "viva": true,
-        "texto": { "es": "Nace Mary Keitany, atleta keniana, campeona mundial de media maratón.", "ca": "Neix Mary Keitany, atleta keniana, campiona mundial de mitja marató.", "en": "Birth of Mary Keitany, a Kenyan athlete and half marathon world champion." },
+        "texto": { "es": "Nace Mary Keitany, atleta keniana, campeona mundial de media maratón.", "ca": "Neix Mary Keitany, atleta keniana, campiona mundial de mitja marató.", "va": "Naix Mary Keitany, atleta keniana, campiona mundial de mitja marató.", "gl": "Nace Mary Keitany, atleta kenyana, campioa mundial de media maratón.", "eu": "Mary Keitany atleta kenyarra jaio da, maratoi erdiko munduko txapelduna.", "oc": "Nèish Mary Keitany, atlèta keniana, campiona mondiau de miei maraton.", "en": "Birth of Mary Keitany, a Kenyan athlete and half marathon world champion." },
         "fuentes": [
           { "nombre": "Olympedia: Mary Keitany", "url": "https://www.olympedia.org/athletes/121756" },
           { "nombre": "World Athletics: Mary Keitany", "url": "https://www.worldathletics.org/athcode=231010" }
@@ -217,7 +217,7 @@
     "01-19": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1893, "pais": "Brasil", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Nace Magda Tagliaferro, pianista brasileña que estudió en París y tocó en el Carnegie Hall.", "ca": "Neix Magda Tagliaferro, pianista brasilera que va estudiar a París i va tocar al Carnegie Hall.", "en": "Birth of Magda Tagliaferro, a Brazilian pianist who studied in Paris and played at Carnegie Hall." },
+        "texto": { "es": "Nace Magda Tagliaferro, pianista brasileña que estudió en París y tocó en el Carnegie Hall.", "ca": "Neix Magda Tagliaferro, pianista brasilera que va estudiar a París i va tocar al Carnegie Hall.", "va": "Naix Magda Tagliaferro, pianista brasilera que va estudiar a París i va tocar al Carnegie Hall.", "gl": "Nace Magda Tagliaferro, pianista brasileira que estudou en París e tocou no Carnegie Hall.", "eu": "Magda Tagliaferro piano-jotzaile brasildarra jaio da; Parisen ikasi eta Carnegie Hallen jo zuen.", "oc": "Nèish Magda Tagliaferro, pianista brasilèra qu'estudièc en París e toquèc en Carnegie Hall.", "en": "Birth of Magda Tagliaferro, a Brazilian pianist who studied in Paris and played at Carnegie Hall." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Magda Tagliaferro (1893-1986)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/tagliaferro-magda-1893-1986" },
           { "nombre": "Revista Pesquisa FAPESP: Magda Tagliaferro", "url": "https://revistapesquisa.fapesp.br/en/magda-tagliaferro/" }
@@ -229,7 +229,7 @@
     "01-20": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1927, "pais": "India", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Qurratulain Hyder, escritora en urdu, autora de la novela «Aag Ka Darya» y premio Jnanpith.", "ca": "Neix Qurratulain Hyder, escriptora en urdú, autora de la novel·la «Aag Ka Darya» i premi Jnanpith.", "en": "Birth of Qurratulain Hyder, an Urdu-language writer, author of the novel \"Aag Ka Darya\" and Jnanpith Award winner." },
+        "texto": { "es": "Nace Qurratulain Hyder, escritora en urdu, autora de la novela «Aag Ka Darya» y premio Jnanpith.", "ca": "Neix Qurratulain Hyder, escriptora en urdú, autora de la novel·la «Aag Ka Darya» i premi Jnanpith.", "va": "Naix Qurratulain Hyder, escriptora en urdú, autora de la novel·la «Aag Ka Darya» i premi Jnanpith.", "gl": "Nace Qurratulain Hyder, escritora en urdú, autora da novela «Aag Ka Darya» e premio Jnanpith.", "eu": "Qurratulain Hyder urduzko idazlea jaio da, «Aag Ka Darya» eleberriaren egilea eta Jnanpith saria jaso zuena.", "oc": "Nèish Qurratulain Hyder, escrivana en urdu, autora dera novela «Aag Ka Darya» e prèmi Jnanpith.", "en": "Birth of Qurratulain Hyder, an Urdu-language writer, author of the novel \"Aag Ka Darya\" and Jnanpith Award winner." },
         "fuentes": [
           { "nombre": "Scroll.in: Qurratulain Hyder", "url": "https://scroll.in/article/934218/qurratulain-hyder-was-modern-and-experimental-before-most-other-indian-writers-walked-on-that-road" },
           { "nombre": "Dawn: muere la novelista Qurratulain Hyder", "url": "https://dawn.com/news/262438/celebrated-novelist-qurratulain-hyder-dead" }
@@ -241,7 +241,7 @@
     "01-21": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1840, "pais": "Reino Unido", "mujer": null, "tema": "educación", "region": "Europa",
-        "texto": { "es": "Nace Sophia Jex-Blake, médica británica que lideró la lucha para que las mujeres pudieran estudiar Medicina en Edimburgo.", "ca": "Neix Sophia Jex-Blake, metgessa britànica que va liderar la lluita perquè les dones poguessin estudiar Medicina a Edimburg.", "en": "Birth of Sophia Jex-Blake, a British doctor who led the fight for women to be able to study Medicine in Edinburgh." },
+        "texto": { "es": "Nace Sophia Jex-Blake, médica británica que lideró la lucha para que las mujeres pudieran estudiar Medicina en Edimburgo.", "ca": "Neix Sophia Jex-Blake, metgessa britànica que va liderar la lluita perquè les dones poguessin estudiar Medicina a Edimburg.", "va": "Naix Sophia Jex-Blake, metgessa britànica que va liderar la lluita perquè les dones pogueren estudiar Medicina a Edimburg.", "gl": "Nace Sophia Jex-Blake, médica británica que liderou a loita para que as mulleres puidesen estudar Medicina en Edimburgo.", "eu": "Sophia Jex-Blake mediku britainiarra jaio da; Edinburgon emakumeek Medikuntza ikasi ahal izateko borrokaren buru izan zen.", "oc": "Nèish Sophia Jex-Blake, mètgessa britanica que liderèc era lucha entà qu'es hemnes poguessen estudiar Medecina en Edimborg.", "en": "Birth of Sophia Jex-Blake, a British doctor who led the fight for women to be able to study Medicine in Edinburgh." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Sophia Jex-Blake", "url": "https://www.encyclopedia.com/people/medicine/medicine-biographies/sophia-jex-blake" },
           { "nombre": "Archivos Nacionales del Reino Unido: Sophia Jex-Blake", "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/sophia-jex-blake/" }
@@ -251,7 +251,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1924, "pais": "Azerbaiyán", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Shafiga Akhundova, compositora azerbaiyana que compuso su primera ópera en 1972.", "ca": "Neix Shafiga Akhundova, compositora azerbaidjanesa que va compondre la seva primera òpera el 1972.", "en": "Birth of Shafiga Akhundova, an Azerbaijani composer who wrote her first opera in 1972." },
+        "texto": { "es": "Nace Shafiga Akhundova, compositora azerbaiyana que compuso su primera ópera en 1972.", "ca": "Neix Shafiga Akhundova, compositora azerbaidjanesa que va compondre la seva primera òpera el 1972.", "va": "Naix Shafiga Akhundova, compositora azerbaidjanesa que va compondre la seua primera òpera el 1972.", "gl": "Nace Shafiga Akhundova, compositora acerbaixana que compuxo a súa primeira ópera en 1972.", "eu": "Shafiga Akhundova konpositore azerbaijandarra jaio da; 1972an konposatu zuen bere lehen opera.", "oc": "Nèish Shafiga Akhundova, compositora azerbaijanesa que componec era sua prumèra opèra en 1972.", "en": "Birth of Shafiga Akhundova, an Azerbaijani composer who wrote her first opera in 1972." },
         "fuentes": [
           { "nombre": "AzerNews: Shafiga Akhundova", "url": "https://www.azernews.az/culture/220639.html" },
           { "nombre": "Revista Nargis: Her Story", "url": "https://nargismagazine.az/en/articles/article_her-story-6/" }
@@ -263,7 +263,7 @@
     "01-22": [
       {
         "principal": true, "tipo": "hito", "anio": 1973, "pais": "EE. UU.", "mujer": null, "tema": "salud y derechos reproductivos", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "El Tribunal Supremo de EE. UU. dicta la sentencia Roe contra Wade, sobre el aborto y la Constitución.", "ca": "El Tribunal Suprem dels Estats Units dicta la sentència Roe contra Wade, sobre l'avortament i la Constitució.", "en": "The US Supreme Court issues its ruling in Roe v. Wade, on abortion and the Constitution." },
+        "texto": { "es": "El Tribunal Supremo de EE. UU. dicta la sentencia Roe contra Wade, sobre el aborto y la Constitución.", "ca": "El Tribunal Suprem dels Estats Units dicta la sentència Roe contra Wade, sobre l'avortament i la Constitució.", "gl": "O Tribunal Supremo dos EUA dita a sentenza Roe contra Wade, sobre o aborto e a Constitución.", "eu": "AEBko Auzitegi Gorenak Roe versus Wade epaia eman du, abortuari eta Konstituzioari buruzkoa.", "oc": "Eth Tribunau Suprèm des EE. UU. dicte era senténcia Roe contra Wade, sus er avortament e era Constitucion.", "en": "The US Supreme Court issues its ruling in Roe v. Wade, on abortion and the Constitution." },
         "fuentes": [
           { "nombre": "Cornell Law School: Roe v. Wade, 410 U.S. 113 (1973)", "url": "https://www.law.cornell.edu/supremecourt/text/410/113" },
           { "nombre": "GovInfo: United States Reports, vol. 410, p. 113", "url": "https://www.govinfo.gov/content/pkg/USREPORTS-410/pdf/USREPORTS-410-113.pdf" }
@@ -275,7 +275,7 @@
     "01-23": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1813, "pais": "Noruega", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa",
-        "texto": { "es": "Nace Camilla Collett, escritora noruega y pionera del feminismo en su país.", "ca": "Neix Camilla Collett, escriptora noruega i pionera del feminisme al seu país.", "en": "Birth of Camilla Collett, a Norwegian writer and a pioneer of feminism in her country." },
+        "texto": { "es": "Nace Camilla Collett, escritora noruega y pionera del feminismo en su país.", "ca": "Neix Camilla Collett, escriptora noruega i pionera del feminisme al seu país.", "va": "Naix Camilla Collett, escriptora noruega i pionera del feminisme al seu país.", "gl": "Nace Camilla Collett, escritora norueguesa e pioneira do feminismo no seu país.", "eu": "Camilla Collett jaio da, idazle norvegiarra eta feminismoaren aitzindaria bere herrialdean.", "oc": "Nèish Camilla Collett, escrivana noruega e pionèra deth feminisme en sòn país.", "en": "Birth of Camilla Collett, a Norwegian writer and a pioneer of feminism in her country." },
         "fuentes": [
           { "nombre": "Store norske leksikon: Camilla Collett", "url": "https://snl.no/Camilla_Collett" },
           { "nombre": "Lex.dk (Dinamarca): Camilla Collett", "url": "https://lex.dk/Camilla_Collett" }
@@ -287,7 +287,7 @@
     "01-24": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1915, "pais": "Chequia", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Vítězslava Kaprálová, compositora y directora de orquesta checa que compuso más de cincuenta obras.", "ca": "Neix Vítězslava Kaprálová, compositora i directora d'orquestra txeca que va compondre més de cinquanta obres.", "en": "Birth of Vítězslava Kaprálová, a Czech composer and conductor who composed more than fifty works." },
+        "texto": { "es": "Nace Vítězslava Kaprálová, compositora y directora de orquesta checa que compuso más de cincuenta obras.", "ca": "Neix Vítězslava Kaprálová, compositora i directora d'orquestra txeca que va compondre més de cinquanta obres.", "va": "Naix Vítězslava Kaprálová, compositora i directora d'orquestra txeca que va compondre més de cinquanta obres.", "gl": "Nace Vítězslava Kaprálová, compositora e directora de orquestra checa que compuxo máis de cincuenta obras.", "eu": "Vítězslava Kaprálová jaio da, berrogeita hamar lan baino gehiago konposatu zituen konpositore eta orkestra-zuzendari txekiarra.", "oc": "Nèish Vítězslava Kaprálová, compositora e directora d'orquèstra chèca que componec mès de cinquanta òbres.", "en": "Birth of Vítězslava Kaprálová, a Czech composer and conductor who composed more than fifty works." },
         "fuentes": [
           { "nombre": "Orquesta Sinfónica de Albany (ASO): Vítězslava Kaprálová", "url": "https://www.aso.org/artists/detail/vitezslava-kapralova" },
           { "nombre": "E15: 80 años de la muerte de Vítězslava Kaprálová", "url": "https://www.e15.cz/magazin/80-let-od-predcasne-smrti-skladatelky-vitezslavy-kapralove-1370636" }
@@ -299,7 +299,7 @@
     "01-25": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1882, "pais": "Reino Unido", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Virginia Woolf, escritora británica, autora de «Mrs Dalloway» y «Una habitación propia».", "ca": "Neix Virginia Woolf, escriptora britànica, autora de «La senyora Dalloway» i «Una cambra pròpia».", "en": "Birth of Virginia Woolf, a British writer, author of \"Mrs Dalloway\" and \"A Room of One's Own\"." },
+        "texto": { "es": "Nace Virginia Woolf, escritora británica, autora de «Mrs Dalloway» y «Una habitación propia».", "ca": "Neix Virginia Woolf, escriptora britànica, autora de «La senyora Dalloway» i «Una cambra pròpia».", "va": "Naix Virginia Woolf, escriptora britànica, autora de «La senyora Dalloway» i «Una cambra pròpia».", "gl": "Nace Virginia Woolf, escritora británica, autora de «A señora Dalloway» e «Un cuarto propio».", "eu": "Virginia Woolf idazle britainiarra jaio da, «Dalloway andrea» eta «Norberaren gela bat» lanen egilea.", "oc": "Nèish Virginia Woolf, escrivana britanica, autora de «Era senhora Dalloway» e «Ua cramba pròpia».", "en": "Birth of Virginia Woolf, a British writer, author of \"Mrs Dalloway\" and \"A Room of One's Own\"." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Virginia Woolf (1882-1941)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/woolf-virginia-1882-1941" },
           { "nombre": "Modernist Archives: Virginia Woolf", "url": "https://modernistarchives.com/person/virginia-woolf" }
@@ -311,7 +311,7 @@
     "01-26": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1892, "pais": "EE. UU.", "mujer": null, "tema": "exploración y aventura", "region": "América del Norte",
-        "texto": { "es": "Nace Bessie Coleman, aviadora estadounidense que obtuvo en 1921 la licencia internacional de piloto.", "ca": "Neix Bessie Coleman, aviadora estatunidenca que va obtenir el 1921 la llicència internacional de pilot.", "en": "Birth of Bessie Coleman, an American aviator who obtained her international pilot's licence in 1921." },
+        "texto": { "es": "Nace Bessie Coleman, aviadora estadounidense que obtuvo en 1921 la licencia internacional de piloto.", "ca": "Neix Bessie Coleman, aviadora estatunidenca que va obtenir el 1921 la llicència internacional de pilot.", "va": "Naix Bessie Coleman, aviadora estatunidenca que va obtenir el 1921 la llicència internacional de pilot.", "gl": "Nace Bessie Coleman, aviadora estadounidense que obtivo en 1921 a licenza internacional de piloto.", "eu": "Bessie Coleman abiadore estatubatuarra jaio da; 1921ean lortu zuen nazioarteko pilotu-lizentzia.", "oc": "Nèish Bessie Coleman, aviadora estatunidenca qu'obtenguec en 1921 era licéncia internacionau de pilòt.", "en": "Birth of Bessie Coleman, an American aviator who obtained her international pilot's licence in 1921." },
         "fuentes": [
           { "nombre": "Museo de la Ciencia de Londres: cumpleaños de Bessie Coleman", "url": "https://blog.sciencemuseum.org.uk/happy-birthday-bessie-coleman/" },
           { "nombre": "Notable Biographies: Bessie Coleman", "url": "http://www.notablebiographies.com/Co-Da/Coleman-Bessie.html" }
@@ -323,7 +323,7 @@
     "01-27": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1941, "pais": "Nueva Zelanda", "mujer": null, "tema": "ciencia y tecnología", "region": "Oceanía",
-        "texto": { "es": "Nace Beatrice Tinsley, astrónoma que estudió la evolución de las galaxias y fue profesora en la Universidad de Yale.", "ca": "Neix Beatrice Tinsley, astrònoma que va estudiar l'evolució de les galàxies i va ser professora a la Universitat de Yale.", "en": "Birth of Beatrice Tinsley, an astronomer who studied the evolution of galaxies and was a professor at Yale University." },
+        "texto": { "es": "Nace Beatrice Tinsley, astrónoma que estudió la evolución de las galaxias y fue profesora en la Universidad de Yale.", "ca": "Neix Beatrice Tinsley, astrònoma que va estudiar l'evolució de les galàxies i va ser professora a la Universitat de Yale.", "va": "Naix Beatrice Tinsley, astrònoma que va estudiar l'evolució de les galàxies i va ser professora a la Universitat de Yale.", "gl": "Nace Beatrice Tinsley, astrónoma que estudou a evolución das galaxias e foi profesora na Universidade de Yale.", "eu": "Beatrice Tinsley astronomoa jaio da; galaxien bilakaera ikertu zuen eta Yaleko Unibertsitateko irakaslea izan zen.", "oc": "Nèish Beatrice Tinsley, astronòma qu'estudièc era evolucion des galaxies e siguec professora ena Universitat de Yale.", "en": "Birth of Beatrice Tinsley, an astronomer who studied the evolution of galaxies and was a professor at Yale University." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Beatrice Tinsley", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Tinsley/" },
           { "nombre": "Universidad de Yale: profesora Beatrice Tinsley", "url": "https://tinsleyworkshop.yale.edu/professor-beatrice-tinsley" }
@@ -335,7 +335,7 @@
     "01-28": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1873, "pais": "Francia", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Colette, escritora francesa, en Saint-Sauveur-en-Puisaye.", "ca": "Neix Colette, escriptora francesa, a Saint-Sauveur-en-Puisaye.", "en": "Birth of Colette, a French writer, in Saint-Sauveur-en-Puisaye." },
+        "texto": { "es": "Nace Colette, escritora francesa, en Saint-Sauveur-en-Puisaye.", "ca": "Neix Colette, escriptora francesa, a Saint-Sauveur-en-Puisaye.", "va": "Naix Colette, escriptora francesa, a Saint-Sauveur-en-Puisaye.", "gl": "Nace Colette, escritora francesa, en Saint-Sauveur-en-Puisaye.", "eu": "Colette idazle frantsesa Saint-Sauveur-en-Puisayen jaio da.", "oc": "Nèish Colette, escrivana francesa, en Saint-Sauveur-en-Puisaye.", "en": "Birth of Colette, a French writer, in Saint-Sauveur-en-Puisaye." },
         "fuentes": [
           { "nombre": "Biblioteca Nacional de Francia (BnF): Colette en algunas fechas", "url": "https://essentiels.bnf.fr/fr/article/2e0ffa18-f667-484a-8f1f-be37dc5a23b7-colette-en-quelques-dates" }
         ],
@@ -346,7 +346,7 @@
     "01-29": [
       {
         "principal": true, "tipo": "hito", "anio": 1891, "pais": "Reino de Hawái (hoy EE. UU.)", "mujer": null, "tema": "poder político", "region": "Oceanía",
-        "texto": { "es": "Liliʻuokalani es proclamada reina del Reino de Hawái, en sucesión de su hermano Kalākaua.", "ca": "Liliʻuokalani és proclamada reina del Regne de Hawaii, en successió del seu germà Kalākaua.", "en": "Liliʻuokalani is proclaimed Queen of the Kingdom of Hawaii, succeeding her brother Kalākaua." },
+        "texto": { "es": "Liliʻuokalani es proclamada reina del Reino de Hawái, en sucesión de su hermano Kalākaua.", "ca": "Liliʻuokalani és proclamada reina del Regne de Hawaii, en successió del seu germà Kalākaua.", "gl": "Liliʻuokalani é proclamada raíña do Reino de Hawai, en sucesión do seu irmán Kalākaua.", "eu": "Liliʻuokalani Hawaiiko Erresumako erregina aldarrikatu dute, Kalākaua nebaren ondorengo.", "oc": "Liliʻuokalani ei proclamada reina deth Reiaume de Hawaii, en succession deth sòn frair Kalākaua.", "en": "Liliʻuokalani is proclaimed Queen of the Kingdom of Hawaii, succeeding her brother Kalākaua." },
         "fuentes": [
           { "nombre": "Washington Place (Hawái): la reina Liliʻuokalani", "url": "https://washingtonplace.hawaii.gov/queen-liliuokalani/queen-at-washington-place" },
           { "nombre": "Departamento de Estado de EE. UU. (FRUS 1891): documento 583", "url": "https://history.state.gov/historicaldocuments/frus1891/d583" }
@@ -358,7 +358,7 @@
     "01-30": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1931, "pais": "Australia", "mujer": null, "tema": "arte y literatura", "region": "Oceanía",
-        "texto": { "es": "Nace Shirley Hazzard, escritora australiana cuya novela «The Great Fire» ganó el National Book Award de EE. UU. en 2003.", "ca": "Neix Shirley Hazzard, escriptora australiana la novel·la de la qual «The Great Fire» va guanyar el National Book Award dels Estats Units el 2003.", "en": "Birth of Shirley Hazzard, an Australian writer whose novel \"The Great Fire\" won the US National Book Award in 2003." },
+        "texto": { "es": "Nace Shirley Hazzard, escritora australiana cuya novela «The Great Fire» ganó el National Book Award de EE. UU. en 2003.", "ca": "Neix Shirley Hazzard, escriptora australiana la novel·la de la qual «The Great Fire» va guanyar el National Book Award dels Estats Units el 2003.", "va": "Naix Shirley Hazzard, escriptora australiana la novel·la de la qual «The Great Fire» va guanyar el National Book Award dels Estats Units el 2003.", "gl": "Nace Shirley Hazzard, escritora australiana cuxa novela «The Great Fire» gañou o National Book Award dos EUA en 2003.", "eu": "Shirley Hazzard idazle australiarra jaio da; haren «The Great Fire» eleberriak AEBko National Book Award saria irabazi zuen 2003an.", "oc": "Nèish Shirley Hazzard, escrivana australiana qu'era sua novela «The Great Fire» ganhèc eth National Book Award des EE. UU. en 2003.", "en": "Birth of Shirley Hazzard, an Australian writer whose novel \"The Great Fire\" won the US National Book Award in 2003." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Shirley Hazzard (1931)", "url": "https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/hazzard-shirley-1931" }
         ],
@@ -369,7 +369,7 @@
     "01-31": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1902, "pais": "Suecia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa",
-        "texto": { "es": "Nace Alva Myrdal, socióloga y diplomática sueca, Premio Nobel de la Paz en 1982 por su trabajo a favor del desarme.", "ca": "Neix Alva Myrdal, sociòloga i diplomàtica sueca, Premi Nobel de la Pau el 1982 pel seu treball a favor del desarmament.", "en": "Birth of Alva Myrdal, a Swedish sociologist and diplomat, Nobel Peace Prize laureate in 1982 for her work in favour of disarmament." },
+        "texto": { "es": "Nace Alva Myrdal, socióloga y diplomática sueca, Premio Nobel de la Paz en 1982 por su trabajo a favor del desarme.", "ca": "Neix Alva Myrdal, sociòloga i diplomàtica sueca, Premi Nobel de la Pau el 1982 pel seu treball a favor del desarmament.", "va": "Naix Alva Myrdal, sociòloga i diplomàtica sueca, Premi Nobel de la Pau el 1982 pel seu treball a favor del desarmament.", "gl": "Nace Alva Myrdal, socióloga e diplomática sueca, Premio Nobel da Paz en 1982 polo seu traballo a favor do desarmamento.", "eu": "Alva Myrdal jaio da, soziologo eta diplomazialari suediarra; 1982an Bakearen Nobel saria jaso zuen armagabetzearen aldeko lanagatik.", "oc": "Nèish Alva Myrdal, sociològa e diplomatica suèca, Prèmi Nobel dera Patz en 1982 peth sòn trabalh en favor deth desarmament.", "en": "Birth of Alva Myrdal, a Swedish sociologist and diplomat, Nobel Peace Prize laureate in 1982 for her work in favour of disarmament." },
         "fuentes": [
           { "nombre": "Diccionario Biográfico de Mujeres Suecas (SKBL): Alva Myrdal", "url": "https://www.skbl.se/en/article/AlvaMyrdal" },
           { "nombre": "Encyclopedia.com: Alva Myrdal (1902-1986)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/myrdal-alva-1902-1986" }
