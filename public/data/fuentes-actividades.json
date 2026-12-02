@@ -1,5 +1,5 @@
 {
-  "aviso": "Fuentes de actividades que no tienen su propio archivo de datos con fuentes. Una fila por dato; mismo formato que el resto de la página de fuentes. «dato» y «sub» van en castellano, catalán e inglés (traducción de Claude, 28-11-2026; el catalán, pendiente de revisión de Mireia).",
+  "aviso": "Fuentes de actividades que no tienen su propio archivo de datos con fuentes. Una fila por dato; mismo formato que el resto de la página de fuentes. «dato» y «sub» van en castellano, catalán e inglés (traducción de Claude, 28-11-2026; el catalán, pendiente de revisión de Mireia). Traducciones gl, eu, oc y va (Claude, 02-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "filas": [
     {
       "donde": {
@@ -3741,11 +3741,18 @@
       "dato": {
         "es": "«Para liberarse, la mujer debe sentirse libre, no para rivalizar con los hombres, sino libres en sus capacidades y personalidad.» — Indira Gandhi (1917-1984)",
         "ca": "«Per alliberar-se, la dona ha de sentir-se lliure, no per rivalitzar amb els homes, sinó lliure en les seves capacitats i personalitat.» — Indira Gandhi (1917-1984)",
+        "va": "«Per a alliberar-se, la dona ha de sentir-se lliure, no per a rivalitzar amb els hòmens, sinó lliure en les seues capacitats i personalitat.» — Indira Gandhi (1917-1984)",
+        "gl": "«Para liberarse, a muller debe sentirse libre, non para rivalizar cos homes, senón libre nas súas capacidades e personalidade.» — Indira Gandhi (1917-1984)",
+        "eu": "«Askatzeko, emakumeak aske sentitu behar du, ez gizonekin lehiatzeko, baizik eta bere gaitasunetan eta nortasunean aske.» — Indira Gandhi (1917-1984)",
+        "oc": "«Entà liberar-se, era hemna a de sentir-se liura, non entà rivalizar damb es òmes, senon liura enes sues capacitats e personalitat.» — Indira Gandhi (1917-1984)",
         "en": "“To be liberated, a woman must feel free, not to compete with men, but free in her abilities and personality.” — Indira Gandhi (1917-1984)"
       },
       "sub": {
         "es": "Discurso «True Liberation of Women» (26-3-1980), en Selected Speeches and Writings of Indira Gandhi, Publications Division, 1984, pp. 417-418. El original dice «to be herself».",
         "ca": "Discurs «True Liberation of Women» (26-3-1980), a Selected Speeches and Writings of Indira Gandhi, Publications Division, 1984, pp. 417-418. L'original diu «to be herself».",
+        "gl": "Discurso «True Liberation of Women» (26-3-1980), en Selected Speeches and Writings of Indira Gandhi, Publications Division, 1984, pp. 417-418. O orixinal di «to be herself».",
+        "eu": "«True Liberation of Women» hitzaldia (26-3-1980), Selected Speeches and Writings of Indira Gandhi lanean, Publications Division, 1984, 417-418 or. Jatorrizkoak «to be herself» dio.",
+        "oc": "Discors «True Liberation of Women» (26-3-1980), en Selected Speeches and Writings of Indira Gandhi, Publications Division, 1984, pp. 417-418. Er originau ditz «to be herself».",
         "en": "Speech “True Liberation of Women” (26-3-1980), in Selected Speeches and Writings of Indira Gandhi, Publications Division, 1984, pp. 417-418. The original says “to be herself”."
       },
       "region": "",
@@ -3772,11 +3779,17 @@
       "dato": {
         "es": "«El mayor peligro que nos depara el futuro es la apatía.» — Jane Goodall (1934-2025)",
         "ca": "«El major perill que ens depara el futur és l'apatia.» — Jane Goodall (1934-2025)",
+        "gl": "«O maior perigo que nos depara o futuro é a apatía.» — Jane Goodall (1934-2025)",
+        "eu": "«Etorkizunak dakarkigun arriskurik handiena axolagabekeria da.» — Jane Goodall (1934-2025)",
+        "oc": "«Eth màger perilh que mos depare eth futur ei era apatia.» — Jane Goodall (1934-2025)",
         "en": "“The greatest danger to our future is apathy.” — Jane Goodall (1934-2025)"
       },
       "sub": {
         "es": "Jane Goodall, «The Power of One», TIME, 26-8-2002. Original: «The greatest danger to our future is apathy.»",
         "ca": "Jane Goodall, «The Power of One», TIME, 26-8-2002. Original: «The greatest danger to our future is apathy.»",
+        "gl": "Jane Goodall, «The Power of One», TIME, 26-8-2002. Orixinal: «The greatest danger to our future is apathy.»",
+        "eu": "Jane Goodall, «The Power of One», TIME, 26-8-2002. Jatorrizkoa: «The greatest danger to our future is apathy.»",
+        "oc": "Jane Goodall, «The Power of One», TIME, 26-8-2002. Originau: «The greatest danger to our future is apathy.»",
         "en": "Jane Goodall, “The Power of One”, TIME, 26-8-2002. Original: “The greatest danger to our future is apathy.”"
       },
       "region": "",
@@ -3807,11 +3820,19 @@
       "dato": {
         "es": "«Debemos decirles a nuestras jóvenes que sus voces son importantes.» — Malala Yousafzai (1997)",
         "ca": "«Hem de dir a les nostres joves que les seves veus són importants.» — Malala Yousafzai (1997)",
+        "va": "«Hem de dir a les nostres jóvens que les seues veus són importants.» — Malala Yousafzai (1997)",
+        "gl": "«Debemos dicirlles ás nosas mozas que as súas voces son importantes.» — Malala Yousafzai (1997)",
+        "eu": "«Gure neska gazteei esan behar diegu haien ahotsak garrantzitsuak direla.» — Malala Yousafzai (1997)",
+        "oc": "«Mos cau díder as nòstes joenes que es sues votz son importantes.» — Malala Yousafzai (1997)",
         "en": "“We must tell our young women that their voices are important.” — Malala Yousafzai (1997)"
       },
       "sub": {
         "es": "Se le atribuye: no hemos encontrado esas palabras. Lo más parecido es «tu voz es importante; tu voz puede cambiar el mundo» (ONU, 2017).",
         "ca": "Se li atribueix: no hem trobat aquestes paraules. El més semblant és «la teva veu és important; la teva veu pot canviar el món» (ONU, 2017).",
+        "va": "Se li atribueix: no hem trobat estes paraules. El més semblant és «la teua veu és important; la teua veu pot canviar el món» (ONU, 2017).",
+        "gl": "Atribúeselle: non atopamos esas palabras. O máis parecido é «a túa voz é importante; a túa voz pode cambiar o mundo» (ONU, 2017).",
+        "eu": "Egozten zaio: ez ditugu hitz horiek aurkitu. Antzekoena hau da: «zure ahotsa garrantzitsua da; zure ahotsak mundua alda dezake» (NBE, 2017).",
+        "oc": "Se li atribuís: non auem trobat aguestes paraules. Çò de mès semblant ei «era tua votz ei importanta; era tua votz pòt cambiar eth mon» (ONU, 2017).",
         "en": "Attributed to her: we have not found these words. The closest is “your voice is important; your voice can change the world” (UN, 2017)."
       },
       "region": "",
@@ -3842,11 +3863,18 @@
       "dato": {
         "es": "«Un feminista es cualquiera que reconozca la igualdad y plena humanidad en mujeres y hombres.» — Gloria Steinem (1934-2026)",
         "ca": "«Un feminista és qualsevol persona que reconegui la igualtat i la plena humanitat de dones i homes.» — Gloria Steinem (1934-2026)",
+        "va": "«Un feminista és qualsevol persona que reconega la igualtat i la plena humanitat de dones i hòmens.» — Gloria Steinem (1934-2026)",
+        "gl": "«Un feminista é calquera que recoñeza a igualdade e a plena humanidade de mulleres e homes.» — Gloria Steinem (1934-2026)",
+        "eu": "«Feminista da emakumeen eta gizonen berdintasuna eta gizatasun osoa onartzen duen edonor.» — Gloria Steinem (1934-2026)",
+        "oc": "«Un feminista ei quinsevolh persona que arreconeishe era egalitat e era plea umanitat de hemnes e òmes.» — Gloria Steinem (1934-2026)",
         "en": "“A feminist is anyone who recognizes the equality and full humanity of women and men.” — Gloria Steinem (1934-2026)"
       },
       "sub": {
         "es": "Se le atribuye: Ms. Magazine la sitúa en «Outrageous Acts and Everyday Rebellions» (1983), sin página; no hemos encontrado la fuente primaria.",
         "ca": "Se li atribueix: Ms. Magazine la situa a «Outrageous Acts and Everyday Rebellions» (1983), sense pàgina; no hem trobat la font primària.",
+        "gl": "Atribúeselle: Ms. Magazine sitúaa en «Outrageous Acts and Everyday Rebellions» (1983), sen páxina; non atopamos a fonte primaria.",
+        "eu": "Egozten zaio: Ms. Magazine aldizkariak «Outrageous Acts and Everyday Rebellions» (1983) lanean kokatzen du, orrialderik gabe; ez dugu iturri primarioa aurkitu.",
+        "oc": "Se li atribuís: Ms. Magazine la plaça en «Outrageous Acts and Everyday Rebellions» (1983), sense pagina; non auem trobat era hònt primària.",
         "en": "Attributed to her: Ms. Magazine places it in “Outrageous Acts and Everyday Rebellions” (1983), with no page; we have not found the primary source."
       },
       "region": "",
@@ -3877,11 +3905,18 @@
       "dato": {
         "es": "«Sería bueno sentir menos curiosidad por las personas y más por las ideas.» — Marie Curie (1867-1934)",
         "ca": "«Seria bo sentir menys curiositat per les persones i més per les idees.» — Marie Curie (1867-1934)",
+        "gl": "«Sería bo sentir menos curiosidade polas persoas e máis polas ideas.» — Marie Curie (1867-1934)",
+        "eu": "«Ona litzateke pertsonekiko jakin-min gutxiago eta ideiekiko gehiago izatea.» — Marie Curie (1867-1934)",
+        "oc": "«Serie bon sentir mens curiositat pes persones e mès pes idèes.» — Marie Curie (1867-1934)",
         "en": "“It would be good to feel less curiosity about people and more about ideas.” — Marie Curie (1867-1934)"
       },
       "sub": {
         "es": "Se le atribuye: la primera fuente es de 1972 (posterior a su muerte); no hemos encontrado fuente primaria.",
         "ca": "Se li atribueix: la primera font és del 1972 (posterior a la seva mort); no hem trobat font primària.",
+        "va": "Se li atribueix: la primera font és del 1972 (posterior a la seua mort); no hem trobat font primària.",
+        "gl": "Atribúeselle: a primeira fonte é de 1972 (posterior á súa morte); non atopamos fonte primaria.",
+        "eu": "Egozten zaio: lehen iturria 1972koa da (hil ondorengoa); ez dugu iturri primariorik aurkitu.",
+        "oc": "Se li atribuís: era prumèra hònt ei de 1972 (posteriora ara sua mòrt); non auem trobat hònt primària.",
         "en": "Attributed to her: the earliest source is from 1972 (after her death); we have not found a primary source."
       },
       "region": "",
@@ -3912,11 +3947,17 @@
       "dato": {
         "es": "«Una vez que nos cansamos de buscar aprobación, nos damos cuenta de que es más fácil ganarse el respeto.» — Gloria Steinem (1934-2026)",
         "ca": "«Quan ens cansem de buscar aprovació, ens adonem que és més fàcil guanyar-se el respecte.» — Gloria Steinem (1934-2026)",
+        "gl": "«Unha vez que nos cansamos de buscar aprobación, decatámonos de que é máis doado gañar o respecto.» — Gloria Steinem (1934-2026)",
+        "eu": "«Onespena bilatzeaz nekatzen garenean, konturatzen gara errazagoa dela errespetua irabaztea.» — Gloria Steinem (1934-2026)",
+        "oc": "«Quan mos cansam de cercar aprobacion, mos n'adonam qu'ei mès aisit ganhar-se eth respècte.» — Gloria Steinem (1934-2026)",
         "en": "“Once we give up searching for approval we often find it easier to earn respect.” — Gloria Steinem (1934-2026)"
       },
       "sub": {
         "es": "Se le atribuye: solo la recogen webs de citas, que la sitúan en «Outrageous Acts and Everyday Rebellions» (1983) sin página. El original en inglés es «Once we give up searching for approval we often find it easier to earn respect».",
         "ca": "Se li atribueix: només la recullen webs de cites, que la situen a «Outrageous Acts and Everyday Rebellions» (1983) sense pàgina. L'original en anglès és «Once we give up searching for approval we often find it easier to earn respect».",
+        "gl": "Atribúeselle: só a recollen webs de citas, que a sitúan en «Outrageous Acts and Everyday Rebellions» (1983) sen páxina. O orixinal en inglés é «Once we give up searching for approval we often find it easier to earn respect».",
+        "eu": "Egozten zaio: aipu-webguneek baino ez dute jasotzen, eta «Outrageous Acts and Everyday Rebellions» (1983) lanean kokatzen dute, orrialderik gabe. Ingelesezko jatorrizkoa: «Once we give up searching for approval we often find it easier to earn respect».",
+        "oc": "Se li atribuís: sonque la cuelhen webs de citacions, que la placen en «Outrageous Acts and Everyday Rebellions» (1983) sense pagina. Er originau en anglés ei «Once we give up searching for approval we often find it easier to earn respect».",
         "en": "Attributed to her: only quotation websites include it, placing it in “Outrageous Acts and Everyday Rebellions” (1983) with no page. The English original is “Once we give up searching for approval we often find it easier to earn respect”."
       },
       "region": "",
@@ -3943,11 +3984,18 @@
       "dato": {
         "es": "«No podemos dejar que las percepciones de los demás terminen definiéndonos.» — Virginia Satir (1916-1988)",
         "ca": "«No podem deixar que les percepcions dels altres acabin definint-nos.» — Virginia Satir (1916-1988)",
+        "va": "«No podem deixar que les percepcions dels altres acaben definint-nos.» — Virginia Satir (1916-1988)",
+        "gl": "«Non podemos deixar que as percepcións dos demais acaben definíndonos.» — Virginia Satir (1916-1988)",
+        "eu": "«Ezin dugu utzi besteen pertzepzioek gu definitzen amaitzea.» — Virginia Satir (1916-1988)",
+        "oc": "«Non podem deishar que es percepcions des auti acaben definint-mos.» — Virginia Satir (1916-1988)",
         "en": "“We must not allow other people's limited perceptions to define us.” — Virginia Satir (1916-1988)"
       },
       "sub": {
         "es": "Se le atribuye: no hemos encontrado libro ni página; la versión habitual en inglés es «We must not allow other people's limited perceptions to define us».",
         "ca": "Se li atribueix: no hem trobat llibre ni pàgina; la versió habitual en anglès és «We must not allow other people's limited perceptions to define us».",
+        "gl": "Atribúeselle: non atopamos libro nin páxina; a versión habitual en inglés é «We must not allow other people's limited perceptions to define us».",
+        "eu": "Egozten zaio: ez dugu libururik ez orrialderik aurkitu; ingelesezko ohiko bertsioa: «We must not allow other people's limited perceptions to define us».",
+        "oc": "Se li atribuís: non auem trobat libre ne pagina; era version abituau en anglés ei «We must not allow other people's limited perceptions to define us».",
         "en": "Attributed to her: we have not found a book or page; the usual English version is “We must not allow other people's limited perceptions to define us”."
       },
       "region": "",
@@ -3974,11 +4022,17 @@
       "dato": {
         "es": "«Nunca debes tener miedo de lo que estás haciendo cuando es correcto.» — Rosa Parks (1913-2005)",
         "ca": "«Mai no has de tenir por del que estàs fent quan és correcte.» — Rosa Parks (1913-2005)",
+        "gl": "«Nunca debes ter medo do que estás a facer cando é correcto.» — Rosa Parks (1913-2005)",
+        "eu": "«Ez duzu inoiz beldurrik izan behar egiten ari zarenaz, zuzena denean.» — Rosa Parks (1913-2005)",
+        "oc": "«Jamès as d'auer pòur de çò que hès quan ei corrècte.» — Rosa Parks (1913-2005)",
         "en": "“You must never be fearful about what you are doing when it is right.” — Rosa Parks (1913-2005)"
       },
       "sub": {
         "es": "Se le atribuye: no hemos encontrado fuente primaria. Una idea parecida aparece en «Quiet Strength» (2000): «knowing what must be done does away with fear».",
         "ca": "Se li atribueix: no hem trobat font primària. Una idea semblant apareix a «Quiet Strength» (2000): «knowing what must be done does away with fear».",
+        "gl": "Atribúeselle: non atopamos fonte primaria. Unha idea parecida aparece en «Quiet Strength» (2000): «knowing what must be done does away with fear».",
+        "eu": "Egozten zaio: ez dugu iturri primariorik aurkitu. Antzeko ideia bat «Quiet Strength» (2000) lanean ageri da: «knowing what must be done does away with fear».",
+        "oc": "Se li atribuís: non auem trobat hònt primària. Ua idia semblanta apareish en «Quiet Strength» (2000): «knowing what must be done does away with fear».",
         "en": "Attributed to her: we have not found a primary source. A similar idea appears in “Quiet Strength” (2000): “knowing what must be done does away with fear”."
       },
       "region": "",
@@ -4005,11 +4059,17 @@
       "dato": {
         "es": "«No estoy aceptando las cosas que no puedo cambiar, estoy cambiando las cosas que no puedo aceptar.» — Angela Davis (1944)",
         "ca": "«No estic acceptant les coses que no puc canviar, estic canviant les coses que no puc acceptar.» — Angela Davis (1944)",
+        "gl": "«Non estou aceptando as cousas que non podo cambiar, estou cambiando as cousas que non podo aceptar.» — Angela Davis (1944)",
+        "eu": "«Ez nago aldatu ezin ditudan gauzak onartzen; onartu ezin ditudan gauzak aldatzen ari naiz.» — Angela Davis (1944)",
+        "oc": "«Non accepti es causes que non pòdi cambiar: cambi es causes que non pòdi acceptar.» — Angela Davis (1944)",
         "en": "“I am no longer accepting the things I cannot change. I am changing the things I cannot accept.” — Angela Davis (1944)"
       },
       "sub": {
         "es": "Se le atribuye: no hemos encontrado fuente primaria. La versión habitual en inglés es «I am no longer accepting the things I cannot change. I am changing the things I cannot accept».",
         "ca": "Se li atribueix: no hem trobat font primària. La versió habitual en anglès és «I am no longer accepting the things I cannot change. I am changing the things I cannot accept».",
+        "gl": "Atribúeselle: non atopamos fonte primaria. A versión habitual en inglés é «I am no longer accepting the things I cannot change. I am changing the things I cannot accept».",
+        "eu": "Egozten zaio: ez dugu iturri primariorik aurkitu. Ingelesezko ohiko bertsioa: «I am no longer accepting the things I cannot change. I am changing the things I cannot accept».",
+        "oc": "Se li atribuís: non auem trobat hònt primària. Era version abituau en anglés ei «I am no longer accepting the things I cannot change. I am changing the things I cannot accept».",
         "en": "Attributed to her: we have not found a primary source. The usual English version is “I am no longer accepting the things I cannot change. I am changing the things I cannot accept”."
       },
       "region": "",
@@ -4036,11 +4096,17 @@
       "dato": {
         "es": "«En una sociedad racista no ser racista no es suficiente. Tenemos que ser antirracistas.» — Angela Davis (1944)",
         "ca": "«En una societat racista no ser racista no és suficient. Hem de ser antiracistes.» — Angela Davis (1944)",
+        "gl": "«Nunha sociedade racista non ser racista non abonda. Temos que ser antirracistas.» — Angela Davis (1944)",
+        "eu": "«Gizarte arrazista batean, arrazista ez izatea ez da nahikoa. Antiarrazistak izan behar dugu.» — Angela Davis (1944)",
+        "oc": "«En ua societat racista, non èster racista non ei pro. Mos cau èster antiracistes.» — Angela Davis (1944)",
         "en": "“In a racist society, it is not enough to be non-racist, we must be anti-racist.” — Angela Davis (1944)"
       },
       "sub": {
         "es": "Se le atribuye: no hemos encontrado fuente primaria. La versión habitual en inglés es «In a racist society, it is not enough to be non-racist, we must be anti-racist».",
         "ca": "Se li atribueix: no hem trobat font primària. La versió habitual en anglès és «In a racist society, it is not enough to be non-racist, we must be anti-racist».",
+        "gl": "Atribúeselle: non atopamos fonte primaria. A versión habitual en inglés é «In a racist society, it is not enough to be non-racist, we must be anti-racist».",
+        "eu": "Egozten zaio: ez dugu iturri primariorik aurkitu. Ingelesezko ohiko bertsioa: «In a racist society, it is not enough to be non-racist, we must be anti-racist».",
+        "oc": "Se li atribuís: non auem trobat hònt primària. Era version abituau en anglés ei «In a racist society, it is not enough to be non-racist, we must be anti-racist».",
         "en": "Attributed to her: we have not found a primary source. The usual English version is “In a racist society, it is not enough to be non-racist, we must be anti-racist”."
       },
       "region": "",
@@ -4067,11 +4133,18 @@
       "dato": {
         "es": "«Para hacerme poderosa solo necesito una cosa: educación.» — Malala Yousafzai (1997)",
         "ca": "«Per fer-me poderosa només necessito una cosa: educació.» — Malala Yousafzai (1997)",
+        "va": "«Per a fer-me poderosa només necessite una cosa: educació.» — Malala Yousafzai (1997)",
+        "gl": "«Para facerme poderosa só necesito unha cousa: educación.» — Malala Yousafzai (1997)",
+        "eu": "«Ahaltsu izateko gauza bakarra behar dut: hezkuntza.» — Malala Yousafzai (1997)",
+        "oc": "«Entà hèr-me poderosa sonque me cau ua causa: educacion.» — Malala Yousafzai (1997)",
         "en": "“To become powerful I only need one thing: education.” — Malala Yousafzai (1997)"
       },
       "sub": {
         "es": "Se le atribuye: no aparece en su discurso en la ONU de 2013 ni en Wikiquote; puede ser una paráfrasis de otra intervención.",
         "ca": "Se li atribueix: no apareix al seu discurs a l'ONU del 2013 ni a Wikiquote; pot ser una paràfrasi d'una altra intervenció.",
+        "gl": "Atribúeselle: non aparece no seu discurso na ONU de 2013 nin en Wikiquote; pode ser unha paráfrase doutra intervención.",
+        "eu": "Egozten zaio: ez da ageri 2013an NBEn egin zuen hitzaldian, ez Wikiquoten; beste esku-hartze baten parafrasia izan daiteke.",
+        "oc": "Se li atribuís: non apareish en sòn discors ena ONU de 2013 ne en Wikiquote; pòt èster ua parafrasi d'ua auta intervencion.",
         "en": "Attributed to her: it does not appear in her 2013 UN speech or on Wikiquote; it may be a paraphrase of another talk."
       },
       "region": "",
@@ -4102,11 +4175,18 @@
       "dato": {
         "es": "«No hay barrera, cerradura, ni cerrojo que puedas imponer a la libertad de mi mente.» — Virginia Woolf (1882-1941)",
         "ca": "«No hi ha barrera, pany ni forrellat que puguis imposar a la llibertat de la meva ment.» — Virginia Woolf (1882-1941)",
+        "va": "«No hi ha barrera, pany ni forrellat que pugues imposar a la llibertat de la meua ment.» — Virginia Woolf (1882-1941)",
+        "gl": "«Non hai barreira, pechadura nin ferrollo que poidas impoñer á liberdade da miña mente.» — Virginia Woolf (1882-1941)",
+        "eu": "«Ez dago nire gogoaren askatasunari jar diezaiokezun hesirik, sarrailarik edo krisketarik.» — Virginia Woolf (1882-1941)",
+        "oc": "«Non i a barrèra, sarralha ni barrolh que pogues impausar ara libertat dera mia ment.» — Virginia Woolf (1882-1941)",
         "en": "“There is no gate, no lock, no bolt that you can set upon the freedom of my mind.” — Virginia Woolf (1882-1941)"
       },
       "sub": {
         "es": "Virginia Woolf, «A Room of One's Own» (1929), capítulo 4. Original: «there is no gate, no lock, no bolt that you can set upon the freedom of my mind». La traducción «barrera» es libre.",
         "ca": "Virginia Woolf, «A Room of One's Own» (1929), capítol 4. Original: «there is no gate, no lock, no bolt that you can set upon the freedom of my mind». La traducció «barrera» és lliure.",
+        "gl": "Virginia Woolf, «A Room of One's Own» (1929), capítulo 4. Orixinal: «there is no gate, no lock, no bolt that you can set upon the freedom of my mind». A tradución «barreira» é libre.",
+        "eu": "Virginia Woolf, «A Room of One's Own» (1929), 4. kapitulua. Jatorrizkoa: «there is no gate, no lock, no bolt that you can set upon the freedom of my mind». «Hesi» itzulpena librea da.",
+        "oc": "Virginia Woolf, «A Room of One's Own» (1929), capítol 4. Originau: «there is no gate, no lock, no bolt that you can set upon the freedom of my mind». Era traduccion «barrèra» ei liura.",
         "en": "Virginia Woolf, “A Room of One's Own” (1929), chapter 4. Original: “there is no gate, no lock, no bolt that you can set upon the freedom of my mind”."
       },
       "region": "",
@@ -4137,11 +4217,18 @@
       "dato": {
         "es": "«Requiere menos esfuerzo intelectual el condenar que el pensar.» — Emma Goldman (1869-1940)",
         "ca": "«Requereix menys esforç intel·lectual condemnar que pensar.» — Emma Goldman (1869-1940)",
+        "va": "«Requerix menys esforç intel·lectual condemnar que pensar.» — Emma Goldman (1869-1940)",
+        "gl": "«Require menos esforzo intelectual condenar que pensar.» — Emma Goldman (1869-1940)",
+        "eu": "«Kondenatzeak pentsatzeak baino ahalegin intelektual gutxiago eskatzen du.» — Emma Goldman (1869-1940)",
+        "oc": "«Demane mens esfòrç intellectuau condemnar que pensar.» — Emma Goldman (1869-1940)",
         "en": "“It requires less mental effort to condemn than to think.” — Emma Goldman (1869-1940)"
       },
       "sub": {
         "es": "Emma Goldman, «Anarchism: What It Really Stands For», en «Anarchism and Other Essays» (1910). Original: «Someone has said that it requires less mental effort to condemn than to think».",
         "ca": "Emma Goldman, «Anarchism: What It Really Stands For», a «Anarchism and Other Essays» (1910). Original: «Someone has said that it requires less mental effort to condemn than to think».",
+        "gl": "Emma Goldman, «Anarchism: What It Really Stands For», en «Anarchism and Other Essays» (1910). Orixinal: «Someone has said that it requires less mental effort to condemn than to think».",
+        "eu": "Emma Goldman, «Anarchism: What It Really Stands For», «Anarchism and Other Essays» (1910) liburuan. Jatorrizkoa: «Someone has said that it requires less mental effort to condemn than to think».",
+        "oc": "Emma Goldman, «Anarchism: What It Really Stands For», en «Anarchism and Other Essays» (1910). Originau: «Someone has said that it requires less mental effort to condemn than to think».",
         "en": "Emma Goldman, “Anarchism: What It Really Stands For”, in “Anarchism and Other Essays” (1910). Original: “Someone has said that it requires less mental effort to condemn than to think”."
       },
       "region": "",
@@ -4168,11 +4255,18 @@
       "dato": {
         "es": "«Prefiero ser rebelde que una esclava.» — Emmeline Pankhurst (1858-1928)",
         "ca": "«Prefereixo ser rebel que una esclava.» — Emmeline Pankhurst (1858-1928)",
+        "va": "«Preferisc ser rebel que una esclava.» — Emmeline Pankhurst (1858-1928)",
+        "gl": "«Prefiro ser rebelde que unha escrava.» — Emmeline Pankhurst (1858-1928)",
+        "eu": "«Nahiago dut matxinoa izan esklaboa baino.» — Emmeline Pankhurst (1858-1928)",
+        "oc": "«M'estimi mès èster rebèla qu'ua esclava.» — Emmeline Pankhurst (1858-1928)",
         "en": "“I would rather be a rebel than a slave.” — Emmeline Pankhurst (1858-1928)"
       },
       "sub": {
         "es": "Se le atribuye: se cita como dicha en un acto de 1913, pero no aparece en las transcripciones de su discurso «Freedom or Death» (Hartford, 13-11-1913).",
         "ca": "Se li atribueix: es cita com a dita en un acte del 1913, però no apareix a les transcripcions del seu discurs «Freedom or Death» (Hartford, 13-11-1913).",
+        "gl": "Atribúeselle: cítase como dita nun acto de 1913, pero non aparece nas transcricións do seu discurso «Freedom or Death» (Hartford, 13-11-1913).",
+        "eu": "Egozten zaio: 1913ko ekitaldi batean esandakotzat aipatzen da, baina ez da ageri «Freedom or Death» hitzaldiaren transkripzioetan (Hartford, 13-11-1913).",
+        "oc": "Se li atribuís: se cite coma dita en un acte de 1913, mès non apareish enes transcripcions deth sòn discors «Freedom or Death» (Hartford, 13-11-1913).",
         "en": "Attributed to her: it is quoted as said at a 1913 event, but it does not appear in the transcripts of her speech “Freedom or Death” (Hartford, 13-11-1913)."
       },
       "region": "",
@@ -4203,11 +4297,17 @@
       "dato": {
         "es": "Definiciones de las 136 palabras del glosario (castellano y catalán), reproducidas sin cambios",
         "ca": "Definicions de les 136 paraules del glossari (castellà i català), reproduïdes sense canvis",
+        "gl": "Definicións das 136 palabras do glosario (castelán e catalán), reproducidas sen cambios",
+        "eu": "Glosarioko 136 hitzen definizioak (gaztelania eta katalana), aldaketarik gabe erreproduzituak",
+        "oc": "Definicions des 136 paraules deth glossari (castelhan e catalan), reprodusides sense cambis",
         "en": "Definitions of the 136 words in the glossary (Spanish and Catalan), reproduced unchanged"
       },
       "sub": {
         "es": "Glosario de «Dones i feminismes», Ajuntament de Barcelona (consultado el 25-11-2026). Su aviso legal permite reutilizar la información si no se altera, no se distorsiona su sentido y se cita la fuente. La versión inglesa no existe en la fuente: la traduce Claude y está pendiente de revisión.",
         "ca": "Glossari de «Dones i feminismes», Ajuntament de Barcelona (consultat el 25-11-2026). El seu avís legal permet reutilitzar la informació si no s'altera, no se'n distorsiona el sentit i se'n cita la font. La versió anglesa no existeix a la font: la tradueix Claude i està pendent de revisió.",
+        "gl": "Glosario de «Dones i feminismes», Ajuntament de Barcelona (consultado o 25-11-2026). O seu aviso legal permite reutilizar a información se non se altera, non se distorsiona o seu sentido e se cita a fonte. A versión inglesa non existe na fonte: tradúcea Claude e está pendente de revisión.",
+        "eu": "«Dones i feminismes» glosarioa, Ajuntament de Barcelona (kontsulta: 25-11-2026). Haren lege-oharrak informazioa berrerabiltzea baimentzen du, aldatzen ez bada, zentzua desitxuratzen ez bada eta iturria aipatzen bada. Ingelesezko bertsiorik ez dago iturrian: Claudek itzulia da eta berrikusteke dago.",
+        "oc": "Glossari de «Dones i feminismes», Ajuntament de Barcelona (consultat eth 25-11-2026). Eth sòn avís legau permet reutilizar era informacion se non s'altère, non se distorsione eth sòn sens e se cite era hònt. Era version anglesa non existís ena hònt: la tradusís Claude e ei pendenta de revision.",
         "en": "Glossary of “Dones i feminismes”, Barcelona City Council (consulted on 25-11-2026). Its legal notice allows the information to be reused if it is not altered, its meaning is not distorted and the source is cited. The English version does not exist in the source: it is translated by Claude and is pending review."
       },
       "region": "",
