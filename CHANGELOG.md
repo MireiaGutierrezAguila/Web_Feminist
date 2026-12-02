@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-02
 
+- **Datos (bloque 1): etiquetas de «¿Qué anuncios te salen?».** `public/data/anuncios-categorias.json`: las 13 categorías ganan `gl`, `eu` y `oc` (el valenciano es igual que el catalán) y el `_nota` del archivo avisa de que están pendientes de revisión. Comprobado en las 4 lenguas a 390 y 1280 px: las 13 etiquetas aparecen, sin errores ni scroll lateral.
 - **Mapa «Mujeres al frente del país»: quitada una nota interna (decisión de Mireia).** Las fichas de Bélgica y Eslovaquia mostraban al público «Solo una fuente abierta.». Se elimina esa nota en todas las lenguas; las mandatarias y sus fechas no cambian. Queda apuntado aquí que, según esa nota, el dato de esos dos países se apoyaba en una sola fuente abierta: conviene buscar una segunda antes de publicar.
 - **Datos (bloque 1): tema «Mujeres al frente del país» del mapa.** `public/data/mapa-mujeres-gobierno.json`: 208 textos visibles (título, subtítulo, categorías, avisos, chip, juego, las líneas «nombre, cargo (fechas)» y las notas por país) ganan `gl`, `eu` y `oc`; `va` solo donde difiere del catalán (este, seua, hui, huit, «dos» en femenino, «triada»). Las líneas de mandatarias se generan con un script a partir de un diccionario de cargos y fechas; nombres y años no cambian. `criterio` y `detalleTitulo` no se muestran y no se traducen. Comprobado en las 4 lenguas a 390 y 1280 px y abriendo la ficha de Islandia: sin errores de página ni scroll lateral (el único aviso de consola es que falta el favicon).
 
