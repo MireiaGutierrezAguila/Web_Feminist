@@ -381,7 +381,7 @@
     "02-01": [
       {
         "principal": true, "tipo": "muerte", "anio": 2012, "pais": "Polonia", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Muere en Cracovia Wisława Szymborska, poeta polaca, Premio Nobel de Literatura en 1996.", "ca": "Mor a Cracòvia Wisława Szymborska, poeta polonesa, Premi Nobel de Literatura el 1996.", "en": "Wisława Szymborska, a Polish poet and Nobel Prize in Literature laureate in 1996, dies in Kraków." },
+        "texto": { "es": "Muere en Cracovia Wisława Szymborska, poeta polaca, Premio Nobel de Literatura en 1996.", "ca": "Mor a Cracòvia Wisława Szymborska, poeta polonesa, Premi Nobel de Literatura el 1996.", "gl": "Morre en Cracovia Wisława Szymborska, poeta polaca, Premio Nobel de Literatura en 1996.", "eu": "Wisława Szymborska poeta poloniarra Krakovian hil da; 1996an Literaturako Nobel saria jaso zuen.", "oc": "Morís en Cracòvia Wisława Szymborska, poètessa polonesa, Prèmi Nobel de Literatura en 1996.", "en": "Wisława Szymborska, a Polish poet and Nobel Prize in Literature laureate in 1996, dies in Kraków." },
         "fuentes": [
           { "nombre": "Fundación Wisława Szymborska: biografía", "url": "https://www.szymborska.org.pl/?p=2750" },
           { "nombre": "Ayuntamiento de Cracovia: Wisława Szymborska", "url": "https://krakow.pl/ludzie/1283,artykul,wislawaszymborska.html" }
@@ -391,7 +391,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1972, "pais": "Liberia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África", "viva": true,
-        "texto": { "es": "Nace Leymah Gbowee, activista por la paz que lideró el movimiento de mujeres que ayudó a poner fin a la guerra civil de Liberia.", "ca": "Neix Leymah Gbowee, activista per la pau que va liderar el moviment de dones que va ajudar a posar fi a la guerra civil de Libèria.", "en": "Birth of Leymah Gbowee, a peace activist who led the women's movement that helped bring an end to Liberia's civil war." },
+        "texto": { "es": "Nace Leymah Gbowee, activista por la paz que lideró el movimiento de mujeres que ayudó a poner fin a la guerra civil de Liberia.", "ca": "Neix Leymah Gbowee, activista per la pau que va liderar el moviment de dones que va ajudar a posar fi a la guerra civil de Libèria.", "va": "Naix Leymah Gbowee, activista per la pau que va liderar el moviment de dones que va ajudar a posar fi a la guerra civil de Libèria.", "gl": "Nace Leymah Gbowee, activista pola paz que liderou o movemento de mulleres que axudou a poñer fin á guerra civil de Liberia.", "eu": "Leymah Gbowee bakearen aldeko ekintzailea jaio da; Liberiako gerra zibila amaitzen lagundu zuen emakumeen mugimenduaren buru izan zen.", "oc": "Nèish Leymah Gbowee, activista pera patz que liderèc eth movement de hemnes qu'ajudèc a botar fin ara guèrra civiu de Liberia.", "en": "Birth of Leymah Gbowee, a peace activist who led the women's movement that helped bring an end to Liberia's civil war." },
         "fuentes": [
           { "nombre": "Centro de Estudios Africanos de Leiden: Leymah Gbowee", "url": "https://www.ascleiden.nl/content/library-weekly/leymah-gbowee" },
           { "nombre": "Gbowee Peace Foundation Africa: quiénes somos", "url": "https://gboweepeaceafrica.org/who_we_are" }
@@ -403,7 +403,7 @@
     "02-02": [
       {
         "principal": true, "tipo": "muerte", "anio": 1970, "pais": "Noruega (nacida en Suecia)", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Muere Hannah Ryggen, artista textil sueco-noruega cuyos tapices denunciaron la guerra y la injusticia social.", "ca": "Mor Hannah Ryggen, artista tèxtil sueco-noruega els tapissos de la qual van denunciar la guerra i la injustícia social.", "en": "Hannah Ryggen, a Swedish-Norwegian textile artist whose tapestries denounced war and social injustice, dies." },
+        "texto": { "es": "Muere Hannah Ryggen, artista textil sueco-noruega cuyos tapices denunciaron la guerra y la injusticia social.", "ca": "Mor Hannah Ryggen, artista tèxtil sueco-noruega els tapissos de la qual van denunciar la guerra i la injustícia social.", "gl": "Morre Hannah Ryggen, artista téxtil sueco-norueguesa cuxos tapices denunciaron a guerra e a inxustiza social.", "eu": "Hannah Ryggen suediar-norvegiar ehun-artista hil da; haren tapizek gerra eta bidegabekeria soziala salatu zituzten.", "oc": "Morís Hannah Ryggen, artista textil suèco-noruega qu'es sòns tapís denoncièren era guèrra e era injustícia sociau.", "en": "Hannah Ryggen, a Swedish-Norwegian textile artist whose tapestries denounced war and social injustice, dies." },
         "fuentes": [
           { "nombre": "Museo Nacional de Noruega: Hannah Ryggen", "url": "https://www.nasjonalmuseet.no/en/collection/producer/54150" },
           { "nombre": "Store norske leksikon: Hannah Ryggen", "url": "https://snl.no/Hannah_Ryggen" }
@@ -415,7 +415,7 @@
     "02-03": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1821, "pais": "Reino Unido / EE. UU.", "mujer": null, "tema": "salud y educación", "region": "Europa",
-        "texto": { "es": "Nace Elizabeth Blackwell, médica británica que se graduó en 1849 en Nueva York y fundó un hospital atendido por mujeres.", "ca": "Neix Elizabeth Blackwell, metgessa britànica que es va graduar el 1849 a Nova York i va fundar un hospital atès per dones.", "en": "Birth of Elizabeth Blackwell, a British doctor who graduated in 1849 in New York and founded a hospital staffed by women." },
+        "texto": { "es": "Nace Elizabeth Blackwell, médica británica que se graduó en 1849 en Nueva York y fundó un hospital atendido por mujeres.", "ca": "Neix Elizabeth Blackwell, metgessa britànica que es va graduar el 1849 a Nova York i va fundar un hospital atès per dones.", "va": "Naix Elizabeth Blackwell, metgessa britànica que es va graduar el 1849 a Nova York i va fundar un hospital atès per dones.", "gl": "Nace Elizabeth Blackwell, médica británica que se graduou en 1849 en Nova York e fundou un hospital atendido por mulleres.", "eu": "Elizabeth Blackwell mediku britainiarra jaio da; 1849an New Yorken graduatu zen eta emakumeek artatutako ospitale bat sortu zuen.", "oc": "Nèish Elizabeth Blackwell, mètgessa britanica que se graduèc en 1849 en Nòva York e fondèc un espitau atengut per hemnes.", "en": "Birth of Elizabeth Blackwell, a British doctor who graduated in 1849 in New York and founded a hospital staffed by women." },
         "fuentes": [
           { "nombre": "Embryo Project (Arizona State University): Elizabeth Blackwell", "url": "https://embryo.asu.edu/pages/elizabeth-blackwell-1821-1910" },
           { "nombre": "Encyclopedia.com: Elizabeth Blackwell (1821-1910)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/blackwell-elizabeth-1821-1910" }
@@ -425,7 +425,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1995, "pais": "EE. UU.", "mujer": null, "tema": "exploración y aventura", "region": "América del Norte",
-        "texto": { "es": "Despega el transbordador Discovery (STS-63) con Eileen Collins, la primera mujer piloto de un transbordador espacial.", "ca": "Enlaira el transbordador Discovery (STS-63) amb Eileen Collins, la primera dona pilot d'un transbordador espacial.", "en": "The space shuttle Discovery (STS-63) lifts off with Eileen Collins, the first woman to pilot a space shuttle." },
+        "texto": { "es": "Despega el transbordador Discovery (STS-63) con Eileen Collins, la primera mujer piloto de un transbordador espacial.", "ca": "S'enlaira el transbordador Discovery (STS-63) amb Eileen Collins, la primera dona pilot d'un transbordador espacial.", "gl": "Despega o transbordador Discovery (STS-63) con Eileen Collins, a primeira muller piloto dun transbordador espacial.", "eu": "Discovery transbordadorea (STS-63) aireratu da, Eileen Collins barruan dela: espazio-transbordador bateko lehen emakume pilotua.", "oc": "S'enlaire eth transbordador Discovery (STS-63) damb Eileen Collins, era prumèra hemna pilòta d'un transbordador espaciau.", "en": "The space shuttle Discovery (STS-63) lifts off with Eileen Collins, the first woman to pilot a space shuttle." },
         "fuentes": [
           { "nombre": "NASA: misión STS-63", "url": "https://www.nasa.gov/mission_pages/shuttle/shuttlemissions/archives/sts-63.html" },
           { "nombre": "Museo Espacial de Nuevo México: Eileen Collins", "url": "https://www.nmspacemuseum.org/?p=569" }
@@ -437,7 +437,7 @@
     "02-04": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1943, "pais": "Polonia", "mujer": null, "tema": "deporte y exploración", "region": "Europa",
-        "texto": { "es": "Nace Wanda Rutkiewicz, alpinista polaca, la primera mujer en subir al K2 (1986).", "ca": "Neix Wanda Rutkiewicz, alpinista polonesa, la primera dona a pujar al K2 (1986).", "en": "Birth of Wanda Rutkiewicz, a Polish mountaineer, the first woman to climb K2 (1986)." },
+        "texto": { "es": "Nace Wanda Rutkiewicz, alpinista polaca, la primera mujer en subir al K2 (1986).", "ca": "Neix Wanda Rutkiewicz, alpinista polonesa, la primera dona a pujar al K2 (1986).", "va": "Naix Wanda Rutkiewicz, alpinista polonesa, la primera dona a pujar al K2 (1986).", "gl": "Nace Wanda Rutkiewicz, alpinista polaca, a primeira muller en subir ao K2 (1986).", "eu": "Wanda Rutkiewicz alpinista poloniarra jaio da, K2ra igo zen lehen emakumea (1986).", "oc": "Nèish Wanda Rutkiewicz, alpinista polonesa, era prumèra hemna a pujar ath K2 (1986).", "en": "Birth of Wanda Rutkiewicz, a Polish mountaineer, the first woman to climb K2 (1986)." },
         "fuentes": [
           { "nombre": "Ayuntamiento de Breslavia: museo virtual de Wanda Rutkiewicz", "url": "https://www.wroclaw.pl/sport/powstaje-wirtualne-muzeum-wandy-rutkiewicz-zwiazana-z-wroclawiem-himalaistka-juz-za-zycia-byla-legenda" },
           { "nombre": "National Geographic Polonia: quién fue Wanda Rutkiewicz", "url": "https://www.national-geographic.pl/ludzie/wanda-rutkiewicz-kim-byla-najwybitniejsza-polska-alpinistka/" }
@@ -449,7 +449,7 @@
     "02-05": [
       {
         "principal": true, "tipo": "muerte", "anio": 1972, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte",
-        "texto": { "es": "Muere Marianne Moore, poeta estadounidense, ganadora del Premio Pulitzer y del National Book Award en 1951.", "ca": "Mor Marianne Moore, poeta estatunidenca, guanyadora del Premi Pulitzer i del National Book Award el 1951.", "en": "Marianne Moore, an American poet and winner of the Pulitzer Prize and the National Book Award in 1951, dies." },
+        "texto": { "es": "Muere Marianne Moore, poeta estadounidense, ganadora del Premio Pulitzer y del National Book Award en 1951.", "ca": "Mor Marianne Moore, poeta estatunidenca, guanyadora del Premi Pulitzer i del National Book Award el 1951.", "gl": "Morre Marianne Moore, poeta estadounidense, gañadora do Premio Pulitzer e do National Book Award en 1951.", "eu": "Marianne Moore poeta estatubatuarra hil da; 1951n Pulitzer saria eta National Book Award saria irabazi zituen.", "oc": "Morís Marianne Moore, poètessa estatunidenca, ganhadora deth Prèmi Pulitzer e deth National Book Award en 1951.", "en": "Marianne Moore, an American poet and winner of the Pulitzer Prize and the National Book Award in 1951, dies." },
         "fuentes": [
           { "nombre": "Poets.org: Marianne Moore", "url": "https://poets.org/poet/marianne-moore" },
           { "nombre": "Encyclopedia.com: Marianne Moore (1887-1972)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/moore-marianne-1887-1972" }
@@ -461,7 +461,7 @@
     "02-06": [
       {
         "principal": true, "tipo": "derecho", "anio": 2012, "pais": "ONU (internacional)", "mujer": null, "tema": "salud y derechos", "region": "Mundial", "ancla": true, "precision": "dia",
-        "texto": { "es": "La ONU fija el 6 de febrero como Día Internacional de Tolerancia Cero con la mutilación genital femenina.", "ca": "L'ONU fixa el 6 de febrer com a Dia Internacional de Tolerància Zero amb la Mutilació Genital Femenina.", "en": "The UN sets 6 February as the International Day of Zero Tolerance for Female Genital Mutilation." },
+        "texto": { "es": "La ONU fija el 6 de febrero como Día Internacional de Tolerancia Cero con la mutilación genital femenina.", "ca": "L'ONU fixa el 6 de febrer com a Dia Internacional de Tolerància Zero amb la Mutilació Genital Femenina.", "gl": "A ONU fixa o 6 de febreiro como Día Internacional de Tolerancia Cero coa mutilación xenital feminina.", "eu": "NBEk otsailaren 6a Emakumeen Mutilazio Genitalaren aurkako Zero Tolerantziaren Nazioarteko Eguna izendatu du.", "oc": "Era ONU fixe eth 6 de hereuèr coma Dia Internacionau de Tolerància Zèro damb era mutilacion genitau femenina.", "en": "The UN sets 6 February as the International Day of Zero Tolerance for Female Genital Mutilation." },
         "fuentes": [
           { "nombre": "ONU: Día Internacional de Tolerancia Cero con la MGF", "url": "https://www.un.org/en/observances/female-genital-mutilation-day" },
           { "nombre": "OMS (PMNCH): día internacional de tolerancia cero con la MGF", "url": "https://pmnch.who.int/news-and-events/events/item/2025/02/06/international-days/international-day-of-zero-tolerance-for-female-genital-mutilation" }
@@ -473,7 +473,7 @@
     "02-07": [
       {
         "principal": true, "tipo": "derecho", "anio": 1971, "pais": "Suiza", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Los votantes suizos, solo hombres, aprueban en referéndum el voto y la elegibilidad de las mujeres a nivel federal, con un 65,7 % a favor.", "ca": "Els votants suïssos, només homes, aproven en referèndum el vot i l'elegibilitat de les dones a escala federal, amb un 65,7 % a favor.", "en": "Swiss voters, men only, approve in a referendum women's right to vote and to stand for election at federal level, with 65.7% in favour." },
+        "texto": { "es": "Los votantes suizos, solo hombres, aprueban en referéndum el voto y la elegibilidad de las mujeres a nivel federal, con un 65,7 % a favor.", "ca": "Els votants suïssos, només homes, aproven en referèndum el vot i l'elegibilitat de les dones a escala federal, amb un 65,7 % a favor.", "gl": "Os votantes suízos, só homes, aproban en referendo o voto e a elixibilidade das mulleres a nivel federal, cun 65,7 % a favor.", "eu": "Suitzako hautesleek, gizonek soilik, emakumeek maila federalean botoa emateko eta hautatuak izateko eskubidea onartu dute erreferendumean, aldeko % 65,7rekin.", "oc": "Es votants soïssi, sonque òmes, apròven en referendum eth vòt e era elegibilitat des hemnes a nivèu federau, damb un 65,7 % a favor.", "en": "Swiss voters, men only, approve in a referendum women's right to vote and to stand for election at federal level, with 65.7% in favour." },
         "fuentes": [
           { "nombre": "Parlamento suizo: las mujeres votan", "url": "https://www.parlament.ch/de/%C3%BCber-das-parlament/Seiten/Frauen-stimmen.aspx" },
           { "nombre": "Biblioteca del Congreso de EE. UU.: 50 años del voto femenino en Suiza", "url": "https://blogs.loc.gov/law/2021/04/50-years-of-womens-suffrage-in-switzerland/" }
@@ -485,7 +485,7 @@
     "02-08": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1876, "pais": "Alemania", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Paula Modersohn-Becker, pintora alemana que retrató a gente sencilla y a madres con sus hijos y anticipó el expresionismo alemán.", "ca": "Neix Paula Modersohn-Becker, pintora alemanya que va retratar gent senzilla i mares amb els seus fills i va anticipar l'expressionisme alemany.", "en": "Birth of Paula Modersohn-Becker, a German painter who portrayed ordinary people and mothers with their children and anticipated German Expressionism." },
+        "texto": { "es": "Nace Paula Modersohn-Becker, pintora alemana que retrató a gente sencilla y a madres con sus hijos y anticipó el expresionismo alemán.", "ca": "Neix Paula Modersohn-Becker, pintora alemanya que va retratar gent senzilla i mares amb els seus fills i va anticipar l'expressionisme alemany.", "va": "Naix Paula Modersohn-Becker, pintora alemanya que va retratar gent senzilla i mares amb els seus fills i va anticipar l'expressionisme alemany.", "gl": "Nace Paula Modersohn-Becker, pintora alemá que retratou a xente sinxela e nais cos seus fillos e anticipou o expresionismo alemán.", "eu": "Paula Modersohn-Becker margolari alemaniarra jaio da; jende xumea eta amak seme-alabekin erretratatu zituen, eta espresionismo alemaniarraren aurrekaria izan zen.", "oc": "Nèish Paula Modersohn-Becker, pintora alemanda que retratèc gent senzilha e mairs damb es sòns hilhs e anticipèc er expressionisme alemand.", "en": "Birth of Paula Modersohn-Becker, a German painter who portrayed ordinary people and mothers with their children and anticipated German Expressionism." },
         "fuentes": [
           { "nombre": "Museo Histórico Alemán (LeMO): Paula Modersohn-Becker", "url": "https://www.dhm.de/lemo/biografie/paula-modersohn-becker" },
           { "nombre": "Deutsche Biographie: Paula Modersohn-Becker", "url": "https://www.deutsche-biographie.de/sfz2582.html" }
@@ -497,7 +497,7 @@
     "02-09": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1854, "pais": "Países Bajos", "mujer": null, "tema": "salud y educación", "region": "Europa",
-        "texto": { "es": "Nace Aletta Jacobs, médica neerlandesa que abrió una consulta gratuita para mujeres pobres.", "ca": "Neix Aletta Jacobs, metgessa neerlandesa que va obrir una consulta gratuïta per a dones pobres.", "en": "Birth of Aletta Jacobs, a Dutch doctor who opened a free clinic for poor women." },
+        "texto": { "es": "Nace Aletta Jacobs, médica neerlandesa que abrió una consulta gratuita para mujeres pobres.", "ca": "Neix Aletta Jacobs, metgessa neerlandesa que va obrir una consulta gratuïta per a dones pobres.", "va": "Naix Aletta Jacobs, metgessa neerlandesa que va obrir una consulta gratuïta per a dones pobres.", "gl": "Nace Aletta Jacobs, médica neerlandesa que abriu unha consulta gratuíta para mulleres pobres.", "eu": "Aletta Jacobs mediku nederlandarra jaio da; emakume pobreentzako doako kontsulta bat ireki zuen.", "oc": "Nèish Aletta Jacobs, mètgessa neerlandesa que dauric ua consulta gratuïta entà hemnes praubes.", "en": "Birth of Aletta Jacobs, a Dutch doctor who opened a free clinic for poor women." },
         "fuentes": [
           { "nombre": "Universidad de Ámsterdam (Album Academicum): Aletta Jacobs", "url": "https://albumacademicum.uva.nl/en/id/id1600068708376" },
           { "nombre": "Europeana: Aletta Jacobs, pionera", "url": "https://www.europeana.eu/el/exhibitions/pioneers/aletta-jacobs" }
@@ -507,7 +507,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 2013, "pais": "Japón / EE. UU.", "mujer": null, "tema": "deporte", "region": "Asia",
-        "texto": { "es": "Muere Keiko Fukuda, yudoca que dedicó su vida a enseñar yudo a mujeres.", "ca": "Mor Keiko Fukuda, judoka que va dedicar la seva vida a ensenyar judo a dones.", "en": "Keiko Fukuda, a judoka who dedicated her life to teaching judo to women, dies." },
+        "texto": { "es": "Muere Keiko Fukuda, yudoca que dedicó su vida a enseñar yudo a mujeres.", "ca": "Mor Keiko Fukuda, judoka que va dedicar la seva vida a ensenyar judo a dones.", "va": "Mor Keiko Fukuda, judoka que va dedicar la seua vida a ensenyar judo a dones.", "gl": "Morre Keiko Fukuda, iudoca que dedicou a súa vida a ensinar iudo a mulleres.", "eu": "Keiko Fukuda judoka hil da; bizitza emakumeei judoa irakasten eman zuen.", "oc": "Morís Keiko Fukuda, judoka que dediquèc era sua vida a ensenhar judo a hemnes.", "en": "Keiko Fukuda, a judoka who dedicated her life to teaching judo to women, dies." },
         "fuentes": [
           { "nombre": "Rafu Shimpo: el yudo pierde a una pionera indomable", "url": "https://rafu.com/2013/02/judo-loses-an-indomitable-pioneer/" },
           { "nombre": "AWMAI: Salón de la Fama, Keiko Fukuda", "url": "https://awmai.wildapricot.org/HOF-Keiko-Fukuda" }
@@ -519,7 +519,7 @@
     "02-10": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1890, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Pastora Pavón, «La Niña de los Peines», cantaora de flamenco.", "ca": "Neix Pastora Pavón, «La Niña de los Peines», cantaora de flamenc.", "en": "Birth of Pastora Pavón, \"La Niña de los Peines\", a flamenco singer." },
+        "texto": { "es": "Nace Pastora Pavón, «La Niña de los Peines», cantaora de flamenco.", "ca": "Neix Pastora Pavón, «La Niña de los Peines», cantaora de flamenc.", "va": "Naix Pastora Pavón, «La Niña de los Peines», cantaora de flamenc.", "gl": "Nace Pastora Pavón, «La Niña de los Peines», cantaora de flamenco.", "eu": "Pastora Pavón jaio da, «La Niña de los Peines», flamenko-kantaria.", "oc": "Nèish Pastora Pavón, «La Niña de los Peines», cantaora de flamenc.", "en": "Birth of Pastora Pavón, \"La Niña de los Peines\", a flamenco singer." },
         "fuentes": [
           { "nombre": "Boletín Oficial de la Junta de Andalucía (BOJA, 1999)", "url": "https://www.juntadeandalucia.es/boja/1999/76/50" },
           { "nombre": "Junta de Andalucía: Consejo de Gobierno", "url": "https://www.juntadeandalucia.es/consejo/970599.htm" }
@@ -529,7 +529,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1842, "pais": "Irlanda", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Agnes Mary Clerke, astrónoma irlandesa que escribió una historia de la astronomía del siglo XIX.", "ca": "Neix Agnes Mary Clerke, astrònoma irlandesa que va escriure una història de l'astronomia del segle XIX.", "en": "Birth of Agnes Mary Clerke, an Irish astronomer who wrote a history of 19th-century astronomy." },
+        "texto": { "es": "Nace Agnes Mary Clerke, astrónoma irlandesa que escribió una historia de la astronomía del siglo XIX.", "ca": "Neix Agnes Mary Clerke, astrònoma irlandesa que va escriure una història de l'astronomia del segle XIX.", "va": "Naix Agnes Mary Clerke, astrònoma irlandesa que va escriure una història de l'astronomia del segle XIX.", "gl": "Nace Agnes Mary Clerke, astrónoma irlandesa que escribiu unha historia da astronomía do século XIX.", "eu": "Agnes Mary Clerke astronomo irlandarra jaio da; XIX. mendeko astronomiaren historia bat idatzi zuen.", "oc": "Nèish Agnes Mary Clerke, astronòma irlandesa qu'escriuec ua istòria dera astronomia deth sègle XIX.", "en": "Birth of Agnes Mary Clerke, an Irish astronomer who wrote a history of 19th-century astronomy." },
         "fuentes": [
           { "nombre": "MacTutor (Univ. de St Andrews): Agnes Mary Clerke", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Clerke/" },
           { "nombre": "Victorian Women Writers Project (Univ. de Victoria): Agnes Mary Clerke", "url": "https://dvpp.uvic.ca/cler2.html" }
@@ -541,7 +541,7 @@
     "02-11": [
       {
         "principal": true, "tipo": "hito", "anio": 2015, "pais": "ONU (internacional)", "mujer": null, "tema": "ciencia y educación", "region": "Mundial", "ancla": true, "precision": "dia",
-        "texto": { "es": "La ONU proclama el 11 de febrero como Día Internacional de la Mujer y la Niña en la Ciencia.", "ca": "L'ONU proclama l'11 de febrer com a Dia Internacional de la Dona i la Nena en la Ciència.", "en": "The UN proclaims 11 February as the International Day of Women and Girls in Science." },
+        "texto": { "es": "La ONU proclama el 11 de febrero como Día Internacional de la Mujer y la Niña en la Ciencia.", "ca": "L'ONU proclama l'11 de febrer com a Dia Internacional de la Dona i la Nena en la Ciència.", "gl": "A ONU proclama o 11 de febreiro como Día Internacional da Muller e a Nena na Ciencia.", "eu": "NBEk otsailaren 11 Emakume eta Neskato Zientzialarien Nazioarteko Eguna aldarrikatu du.", "oc": "Era ONU proclame eth 11 de hereuèr coma Dia Internacionau dera Hemna e era Mainada ena Sciéncia.", "en": "The UN proclaims 11 February as the International Day of Women and Girls in Science." },
         "fuentes": [
           { "nombre": "ONU, Anuario: apoyo a las mujeres y las niñas en la ciencia", "url": "https://www.un.org/en/yearbook/support-women-and-girls-science" },
           { "nombre": "UNESCO: Día Internacional de la Mujer y la Niña en la Ciencia", "url": "https://www.unesco.org/en/days/women-girls-science" }
@@ -551,7 +551,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1916, "pais": "EE. UU.", "mujer": "emma-goldman", "tema": "salud y derechos reproductivos", "region": "América del Norte",
-        "texto": { "es": "Detienen en Nueva York a la anarquista Emma Goldman por dar información sobre métodos anticonceptivos.", "ca": "Detenen a Nova York l'anarquista Emma Goldman per donar informació sobre mètodes anticonceptius.", "en": "The anarchist Emma Goldman is arrested in New York for giving out information about contraception." },
+        "texto": { "es": "Detienen en Nueva York a la anarquista Emma Goldman por dar información sobre métodos anticonceptivos.", "ca": "Detenen a Nova York l'anarquista Emma Goldman per donar informació sobre mètodes anticonceptius.", "gl": "Deteñen en Nova York a anarquista Emma Goldman por dar información sobre métodos anticonceptivos.", "eu": "Emma Goldman anarkista atxilotu dute New Yorken, antisorgailuei buruzko informazioa emateagatik.", "oc": "Arrèsten en Nòva York era anarquista Emma Goldman per dar informacion sus metòdes anticonceptius.", "en": "The anarchist Emma Goldman is arrested in New York for giving out information about contraception." },
         "fuentes": [
           { "nombre": "PBS American Experience: Emma Goldman contra la ley", "url": "https://www.pbs.org/wgbh/americanexperience/features/goldman-she-fought-law/" },
           { "nombre": "TIME: Emma Goldman, 1916", "url": "https://time.com/4208056/emma-goldman-1916-birth-control" }
@@ -563,7 +563,7 @@
     "02-12": [
       {
         "principal": true, "tipo": "hito", "anio": 1983, "pais": "Pakistán", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Asia",
-        "texto": { "es": "Mujeres marchan en Lahore contra una propuesta de ley que reducía a la mitad el valor de su testimonio.", "ca": "Dones marxen a Lahore contra una proposta de llei que reduïa a la meitat el valor del seu testimoni.", "en": "Women march in Lahore against a proposed law that would have halved the value of their testimony." },
+        "texto": { "es": "Mujeres marchan en Lahore contra una propuesta de ley que reducía a la mitad el valor de su testimonio.", "ca": "Dones marxen a Lahore contra una proposta de llei que reduïa a la meitat el valor del seu testimoni.", "gl": "Mulleres marchan en Lahore contra unha proposta de lei que reducía á metade o valor do seu testemuño.", "eu": "Emakumeek manifestazioa egin dute Lahoren, haien testigantzaren balioa erdira murrizten zuen lege-proposamen baten aurka.", "oc": "Hemnes marchen en Lahore contra ua proposicion de lei que redusie ara mitat eth valor deth sòn testimòni.", "en": "Women march in Lahore against a proposed law that would have halved the value of their testimony." },
         "fuentes": [
           { "nombre": "Dawn: las mujeres recuerdan la histórica manifestación de 1983", "url": "https://dawn.com/news/1463551/women-remember-iconic-1983-demo-vow-to-fight-oppression" },
           { "nombre": "LUMS Herstory: Foro de Acción de las Mujeres, Lahore", "url": "https://herstory.lums.edu.pk/women%E2%80%99s-action-forum-lahore" }
@@ -573,7 +573,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1905, "pais": "España", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa",
-        "texto": { "es": "Nace Federica Montseny, escritora y activista libertaria que fue ministra de Sanidad entre 1936 y 1937.", "ca": "Neix Federica Montseny, escriptora i activista llibertària que va ser ministra de Sanitat entre 1936 i 1937.", "en": "Birth of Federica Montseny, a libertarian writer and activist who was Minister of Health between 1936 and 1937." },
+        "texto": { "es": "Nace Federica Montseny, escritora y activista libertaria que fue ministra de Sanidad entre 1936 y 1937.", "ca": "Neix Federica Montseny, escriptora i activista llibertària que va ser ministra de Sanitat entre 1936 i 1937.", "va": "Naix Federica Montseny, escriptora i activista llibertària que va ser ministra de Sanitat entre 1936 i 1937.", "gl": "Nace Federica Montseny, escritora e activista libertaria que foi ministra de Sanidade entre 1936 e 1937.", "eu": "Federica Montseny idazle eta ekintzaile libertarioa jaio da; Osasun ministro izan zen 1936 eta 1937 artean.", "oc": "Nèish Federica Montseny, escrivana e activista libertària que siguec ministra de Santat entre 1936 e 1937.", "en": "Birth of Federica Montseny, a libertarian writer and activist who was Minister of Health between 1936 and 1937." },
         "fuentes": [
           { "nombre": "Gran Enciclopèdia Catalana: Federica Montseny", "url": "https://www.enciclopedia.cat/EC-GEC-0044093" },
           { "nombre": "Universitat de València: Federica Montseny", "url": "https://www.uv.es/%7Edones/temasinteres/historia/federica.htm" }
@@ -585,7 +585,7 @@
     "02-13": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1879, "pais": "India", "mujer": null, "tema": "arte y literatura", "region": "Asia",
-        "texto": { "es": "Nace Sarojini Naidu, poeta y activista india que encabezó a mujeres en la Marcha de la Sal de 1930.", "ca": "Neix Sarojini Naidu, poeta i activista índia que va encapçalar dones a la Marxa de la Sal de 1930.", "en": "Birth of Sarojini Naidu, an Indian poet and activist who led women in the Salt March of 1930." },
+        "texto": { "es": "Nace Sarojini Naidu, poeta y activista india que encabezó a mujeres en la Marcha de la Sal de 1930.", "ca": "Neix Sarojini Naidu, poeta i activista índia que va encapçalar dones a la Marxa de la Sal de 1930.", "va": "Naix Sarojini Naidu, poeta i activista índia que va encapçalar dones a la Marxa de la Sal de 1930.", "gl": "Nace Sarojini Naidu, poeta e activista india que encabezou mulleres na Marcha do Sal de 1930.", "eu": "Sarojini Naidu poeta eta ekintzaile indiarra jaio da; 1930eko Gatzaren Martxan emakumeen buru izan zen.", "oc": "Nèish Sarojini Naidu, poètessa e activista india que siguec ath cap de hemnes ena Marcha dera Sau de 1930.", "en": "Birth of Sarojini Naidu, an Indian poet and activist who led women in the Salt March of 1930." },
         "fuentes": [
           { "nombre": "Banglapedia: Sarojini Naidu", "url": "https://en.banglapedia.org/index.php/Naidu,_Sarojini" },
           { "nombre": "Encyclopedia.com: Sarojini Naidu", "url": "https://www.encyclopedia.com/people/history/south-asian-history-biographies/sarojini-naidu" }
@@ -597,7 +597,7 @@
     "02-14": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1914, "pais": "Argentina", "mujer": null, "tema": "ciencia y tecnología", "region": "América Latina",
-        "texto": { "es": "Nace Maevia Noemí Correa, botánica argentina que dirigió la «Flora Patagónica».", "ca": "Neix Maevia Noemí Correa, botànica argentina que va dirigir la «Flora Patagónica».", "en": "Birth of Maevia Noemí Correa, an Argentine botanist who directed the \"Flora Patagónica\"." },
+        "texto": { "es": "Nace Maevia Noemí Correa, botánica argentina que dirigió la «Flora Patagónica».", "ca": "Neix Maevia Noemí Correa, botànica argentina que va dirigir la «Flora Patagónica».", "va": "Naix Maevia Noemí Correa, botànica argentina que va dirigir la «Flora Patagónica».", "gl": "Nace Maevia Noemí Correa, botánica arxentina que dirixiu a «Flora Patagónica».", "eu": "Maevia Noemí Correa botanikari argentinarra jaio da, «Flora Patagónica» lanaren zuzendaria.", "oc": "Nèish Maevia Noemí Correa, botanica argentina que dirigic era «Flora Patagónica».", "en": "Birth of Maevia Noemí Correa, an Argentine botanist who directed the \"Flora Patagónica\"." },
         "fuentes": [
           { "nombre": "Lankesteriana (Univ. de Costa Rica): Maevia Noemí Correa", "url": "https://revistas.ucr.ac.cr/index.php/rlankesteriana/article/view/8047" }
         ],
@@ -606,7 +606,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1838, "pais": "EE. UU.", "mujer": null, "tema": "ciencia y tecnología", "region": "América del Norte",
-        "texto": { "es": "Nace Margaret E. Knight, inventora estadounidense que creó una máquina para fabricar bolsas de papel de fondo plano.", "ca": "Neix Margaret E. Knight, inventora estatunidenca que va crear una màquina per fabricar bosses de paper de fons pla.", "en": "Birth of Margaret E. Knight, an American inventor who created a machine for making flat-bottomed paper bags." },
+        "texto": { "es": "Nace Margaret E. Knight, inventora estadounidense que creó una máquina para fabricar bolsas de papel de fondo plano.", "ca": "Neix Margaret E. Knight, inventora estatunidenca que va crear una màquina per fabricar bosses de paper de fons pla.", "va": "Naix Margaret E. Knight, inventora estatunidenca que va crear una màquina per a fabricar bosses de paper de fons pla.", "gl": "Nace Margaret E. Knight, inventora estadounidense que creou unha máquina para fabricar bolsas de papel de fondo plano.", "eu": "Margaret E. Knight asmatzaile estatubatuarra jaio da; hondo laueko paperezko poltsak egiteko makina bat sortu zuen.", "oc": "Nèish Margaret E. Knight, inventora estatunidenca que creèc ua maquina entà fabricar bosses de papèr de hons plan.", "en": "Birth of Margaret E. Knight, an American inventor who created a machine for making flat-bottomed paper bags." },
         "fuentes": [
           { "nombre": "National Inventors Hall of Fame: Margaret E. Knight", "url": "https://invent.org/inductees/margaret-e-knight" },
           { "nombre": "Encyclopedia.com: Margaret E. Knight", "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/margaret-e-knight" }
@@ -618,7 +618,7 @@
     "02-15": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1935, "pais": "EE. UU.", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América del Norte",
-        "texto": { "es": "Nace en Brooklyn (Nueva York) Susan Brownmiller, periodista y escritora; su libro «Against Our Will» (1975) cambió la forma de entender la violación.", "ca": "Neix a Brooklyn (Nova York) Susan Brownmiller, periodista i escriptora; el seu llibre «Against Our Will» (1975) va canviar la manera d'entendre la violació.", "en": "Susan Brownmiller, journalist and writer, is born in Brooklyn (New York); her book «Against Our Will» (1975) changed how rape was understood." },
+        "texto": { "es": "Nace en Brooklyn (Nueva York) Susan Brownmiller, periodista y escritora; su libro «Against Our Will» (1975) cambió la forma de entender la violación.", "ca": "Neix a Brooklyn (Nova York) Susan Brownmiller, periodista i escriptora; el seu llibre «Against Our Will» (1975) va canviar la manera d'entendre la violació.", "va": "Naix a Brooklyn (Nova York) Susan Brownmiller, periodista i escriptora; el seu llibre «Against Our Will» (1975) va canviar la manera d'entendre la violació.", "gl": "Nace en Brooklyn (Nova York) Susan Brownmiller, xornalista e escritora; o seu libro «Against Our Will» (1975) cambiou a forma de entender a violación.", "eu": "Susan Brownmiller kazetari eta idazlea Brooklynen (New York) jaio da; haren «Against Our Will» liburuak (1975) bortxaketa ulertzeko modua aldatu zuen.", "oc": "Nèish en Brooklyn (Nòva York) Susan Brownmiller, jornalista e escrivana; eth sòn libre «Against Our Will» (1975) cambièc era manèra d'enténer era violacion.", "en": "Susan Brownmiller, journalist and writer, is born in Brooklyn (New York); her book «Against Our Will» (1975) changed how rape was understood." },
         "fuentes": [
           { "nombre": "Boston Globe: muere Susan Brownmiller (2025)", "url": "https://www.bostonglobe.com/2025/05/25/metro/susan-brownmiller-who-reshaped-views-about-rape-dies-90/" },
           { "nombre": "New York State Literary Tree: Susan Brownmiller", "url": "https://nyslittree.org/?p=18719" }
@@ -630,7 +630,7 @@
     "02-16": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1906, "pais": "Rusia / Reino Unido", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Nace Vera Menchik, ajedrecista, la primera campeona del mundo de ajedrez femenino (1927).", "ca": "Neix Vera Menchik, escaquista, la primera campiona del món d'escacs femenins (1927).", "en": "Birth of Vera Menchik, a chess player, the first Women's World Chess Champion (1927)." },
+        "texto": { "es": "Nace Vera Menchik, ajedrecista, la primera campeona del mundo de ajedrez femenino (1927).", "ca": "Neix Vera Menchik, escaquista, la primera campiona del món d'escacs femenins (1927).", "va": "Naix Vera Menchik, escaquista, la primera campiona del món d'escacs femenins (1927).", "gl": "Nace Vera Menchik, xadrecista, a primeira campioa do mundo de xadrez feminino (1927).", "eu": "Vera Menchik xake-jokalaria jaio da, emakumezkoen xakeko lehen munduko txapelduna (1927).", "oc": "Nèish Vera Menchik, escaquista, era prumèra campiona deth mon d'escacs femenins (1927).", "en": "Birth of Vera Menchik, a chess player, the first Women's World Chess Champion (1927)." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Vera Menchik (1906-1944)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/menchik-vera-1906-1944" },
           { "nombre": "British Chess News: Vera Menchik", "url": "https://britishchessnews.com/?p=16431" }
@@ -640,7 +640,7 @@
       },
       {
         "principal": false, "tipo": "muerte", "anio": 1997, "pais": "China / EE. UU.", "mujer": null, "tema": "ciencia y tecnología", "region": "Asia",
-        "texto": { "es": "Muere Chien-Shiung Wu, física cuyo experimento con cobalto-60 demostró que la paridad no se conserva en la desintegración beta.", "ca": "Mor Chien-Shiung Wu, física l'experiment de la qual amb cobalt-60 va demostrar que la paritat no es conserva en la desintegració beta.", "en": "Chien-Shiung Wu, a physicist whose cobalt-60 experiment showed that parity is not conserved in beta decay, dies." },
+        "texto": { "es": "Muere Chien-Shiung Wu, física cuyo experimento con cobalto-60 demostró que la paridad no se conserva en la desintegración beta.", "ca": "Mor Chien-Shiung Wu, física l'experiment de la qual amb cobalt-60 va demostrar que la paritat no es conserva en la desintegració beta.", "gl": "Morre Chien-Shiung Wu, física cuxo experimento con cobalto-60 demostrou que a paridade non se conserva na desintegración beta.", "eu": "Chien-Shiung Wu fisikaria hil da; kobalto-60arekin egindako haren esperimentuak frogatu zuen paritatea ez dela kontserbatzen beta desintegrazioan.", "oc": "Morís Chien-Shiung Wu, fisica qu'eth sòn experiment damb cobalt-60 demostrèc qu'era paritat non se conserve ena desintegracion beta.", "en": "Chien-Shiung Wu, a physicist whose cobalt-60 experiment showed that parity is not conserved in beta decay, dies." },
         "fuentes": [
           { "nombre": "Servicio de Parques Nacionales de EE. UU.: Chien-Shiung Wu", "url": "https://www.nps.gov/people/dr-chien-shiung-wu-the-first-lady-of-physics.htm" },
           { "nombre": "Museo Nacional de Ciencia Nuclear: Chien-Shiung Wu", "url": "https://ahf.nuclearmuseum.org/?p=31258" }
@@ -652,7 +652,7 @@
     "02-17": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1848, "pais": "Australia", "mujer": null, "tema": "trabajo y economía", "region": "Oceanía",
-        "texto": { "es": "Nace Louisa Lawson, editora australiana que fundó en 1888 la revista The Dawn, dedicada a los asuntos de las mujeres.", "ca": "Neix Louisa Lawson, editora australiana que va fundar el 1888 la revista The Dawn, dedicada als assumptes de les dones.", "en": "Birth of Louisa Lawson, an Australian publisher who founded in 1888 the magazine The Dawn, devoted to women's affairs." },
+        "texto": { "es": "Nace Louisa Lawson, editora australiana que fundó en 1888 la revista The Dawn, dedicada a los asuntos de las mujeres.", "ca": "Neix Louisa Lawson, editora australiana que va fundar el 1888 la revista The Dawn, dedicada als assumptes de les dones.", "va": "Naix Louisa Lawson, editora australiana que va fundar el 1888 la revista The Dawn, dedicada als assumptes de les dones.", "gl": "Nace Louisa Lawson, editora australiana que fundou en 1888 a revista The Dawn, dedicada aos asuntos das mulleres.", "eu": "Louisa Lawson editore australiarra jaio da; 1888an The Dawn aldizkaria sortu zuen, emakumeen gaiei eskainia.", "oc": "Nèish Louisa Lawson, editora australiana que fondèc en 1888 era revista The Dawn, dedicada as ahèrs des hemnes.", "en": "Birth of Louisa Lawson, an Australian publisher who founded in 1888 the magazine The Dawn, devoted to women's affairs." },
         "fuentes": [
           { "nombre": "Australian Women's Register: Louisa Lawson", "url": "https://womenaustralia.info/entries/lawson-louisa" },
           { "nombre": "Encyclopedia.com: Louisa Lawson (1848-1920)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lawson-louisa-1848-1920" }
@@ -664,7 +664,7 @@
     "02-19": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1914, "pais": "Nueva Zelanda", "mujer": null, "tema": "deporte", "region": "Oceanía",
-        "texto": { "es": "Nace Thelma Kench, velocista neozelandesa que igualó el récord mundial de 100 m en 1930 y compitió en los Juegos de Los Ángeles de 1932.", "ca": "Neix Thelma Kench, velocista neozelandesa que va igualar el rècord mundial dels 100 m el 1930 i va competir als Jocs de Los Angeles de 1932.", "en": "Birth of Thelma Kench, a New Zealand sprinter who equalled the 100 m world record in 1930 and competed at the Los Angeles Games of 1932." },
+        "texto": { "es": "Nace Thelma Kench, velocista neozelandesa que igualó el récord mundial de 100 m en 1930 y compitió en los Juegos de Los Ángeles de 1932.", "ca": "Neix Thelma Kench, velocista neozelandesa que va igualar el rècord mundial dels 100 m el 1930 i va competir als Jocs de Los Angeles de 1932.", "va": "Naix Thelma Kench, velocista neozelandesa que va igualar el rècord mundial dels 100 m el 1930 i va competir als Jocs de Los Angeles de 1932.", "gl": "Nace Thelma Kench, velocista neozelandesa que igualou o récord mundial de 100 m en 1930 e competiu nos Xogos dos Ánxeles de 1932.", "eu": "Thelma Kench abiadura-korrikalari zeelandaberritarra jaio da; 1930ean 100 metroko munduko errekorra berdindu zuen eta 1932ko Los Angelesko Jokoetan lehiatu zen.", "oc": "Nèish Thelma Kench, velocista neozelandesa qu'egalèc eth recòrd mondiau de 100 m en 1930 e competic enes Jòcs de Los Angeles de 1932.", "en": "Birth of Thelma Kench, a New Zealand sprinter who equalled the 100 m world record in 1930 and competed at the Los Angeles Games of 1932." },
         "fuentes": [
           { "nombre": "Olympedia: Thelma Kench", "url": "https://www.olympedia.org/athletes/74274" },
           { "nombre": "Comité Olímpico de Nueva Zelanda: Thelma Kench", "url": "https://olympic.org.nz/athletes/thelma-kench" }
@@ -674,7 +674,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1877, "pais": "Alemania", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Gabriele Münter, pintora alemana que cofundó en 1911 el grupo expresionista Der Blaue Reiter.", "ca": "Neix Gabriele Münter, pintora alemanya que va cofundar el 1911 el grup expressionista Der Blaue Reiter.", "en": "Gabriele Münter is born, a German painter who co-founded the Expressionist group Der Blaue Reiter in 1911." },
+        "texto": { "es": "Nace Gabriele Münter, pintora alemana que cofundó en 1911 el grupo expresionista Der Blaue Reiter.", "ca": "Neix Gabriele Münter, pintora alemanya que va cofundar el 1911 el grup expressionista Der Blaue Reiter.", "va": "Naix Gabriele Münter, pintora alemanya que va cofundar el 1911 el grup expressionista Der Blaue Reiter.", "gl": "Nace Gabriele Münter, pintora alemá que cofundou en 1911 o grupo expresionista Der Blaue Reiter.", "eu": "Gabriele Münter margolari alemaniarra jaio da; 1911n Der Blaue Reiter talde espresionista sortu zuenetako bat izan zen.", "oc": "Nèish Gabriele Münter, pintora alemanda que cofondèc en 1911 eth grop expressionista Der Blaue Reiter.", "en": "Gabriele Münter is born, a German painter who co-founded the Expressionist group Der Blaue Reiter in 1911." },
         "fuentes": [
           { "nombre": "National Museum of Women in the Arts: Gabriele Münter", "url": "https://nmwa.org/art/artists/gabriele-munter/" },
           { "nombre": "Encyclopedia.com: Gabriele Münter (1877-1962)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/munter-gabriele-1877-1962" }
@@ -686,7 +686,7 @@
     "02-20": [
       {
         "principal": true, "tipo": "curiosidad", "anio": 1935, "pais": "Noruega", "mujer": null, "tema": "exploración y aventura", "region": "Europa",
-        "texto": { "es": "Caroline Mikkelsen desembarca en las islas Tryne (Antártida) y durante años fue considerada la primera mujer en pisar el continente.", "ca": "Caroline Mikkelsen desembarca a les illes Tryne (Antàrtida) i durant anys va ser considerada la primera dona a trepitjar el continent.", "en": "Caroline Mikkelsen lands on the Tryne Islands (Antarctica) and for years was considered the first woman to set foot on the continent." },
+        "texto": { "es": "Caroline Mikkelsen desembarca en las islas Tryne (Antártida) y durante años fue considerada la primera mujer en pisar el continente.", "ca": "Caroline Mikkelsen desembarca a les illes Tryne (Antàrtida) i durant anys va ser considerada la primera dona a trepitjar el continent.", "gl": "Caroline Mikkelsen desembarca nas illas Tryne (Antártida) e durante anos foi considerada a primeira muller en pisar o continente.", "eu": "Caroline Mikkelsen Tryne uharteetan (Antartika) lehorreratu da; urte askoan kontinentea zapaldu zuen lehen emakumetzat jo zuten.", "oc": "Caroline Mikkelsen desembarque enes isles Tryne (Antartida) e pendent ans siguec considerada era prumèra hemna a caushigar eth continent.", "en": "Caroline Mikkelsen lands on the Tryne Islands (Antarctica) and for years was considered the first woman to set foot on the continent." },
         "fuentes": [
           { "nombre": "Instituto Polar Noruego: la primera mujer en la Antártida fue noruega", "url": "https://sorpolen2011.npolar.no/en/did-you-know/2011-11-02-the-first-woman-in-antarctica-was-norwegian.html" },
           { "nombre": "Earth Magazine: primeras mujeres en la Antártida", "url": "https://www.earthmagazine.org/article/benchmarks-february-5-1931-and-february-20-1935-antarctic-firsts-women/" }
@@ -698,7 +698,7 @@
     "02-21": [
       {
         "principal": true, "tipo": "muerte", "anio": 2017, "pais": "Guinea", "mujer": null, "tema": "educación y política exterior", "region": "África",
-        "texto": { "es": "Muere Jeanne Martin Cissé, maestra y diplomática guineana, la primera mujer en presidir el Consejo de Seguridad de la ONU, según la Unión Africana.", "ca": "Mor Jeanne Martin Cissé, mestra i diplomàtica guineana, la primera dona a presidir el Consell de Seguretat de l'ONU, segons la Unió Africana.", "en": "Jeanne Martin Cissé dies, a Guinean teacher and diplomat, the first woman to preside over the UN Security Council, according to the African Union." },
+        "texto": { "es": "Muere Jeanne Martin Cissé, maestra y diplomática guineana, la primera mujer en presidir el Consejo de Seguridad de la ONU, según la Unión Africana.", "ca": "Mor Jeanne Martin Cissé, mestra i diplomàtica guineana, la primera dona a presidir el Consell de Seguretat de l'ONU, segons la Unió Africana.", "gl": "Morre Jeanne Martin Cissé, mestra e diplomática guineana, a primeira muller en presidir o Consello de Seguridade da ONU, segundo a Unión Africana.", "eu": "Jeanne Martin Cissé maistra eta diplomazialari ginearra hil da; Afrikar Batasunaren arabera, NBEren Segurtasun Kontseiluko presidente izan zen lehen emakumea.", "oc": "Morís Jeanne Martin Cissé, mèstra e diplomatica guineana, era prumèra hemna a presidir eth Conselh de Seguretat dera ONU, segontes era Union Africana.", "en": "Jeanne Martin Cissé dies, a Guinean teacher and diplomat, the first woman to preside over the UN Security Council, according to the African Union." },
         "fuentes": [
           { "nombre": "Unión Africana: condolencias a Guinea y a la PAWO", "url": "https://au.int/en/pressreleases/20170314/au-sends-condolences-republic-guinea-and-pawo" },
           { "nombre": "Encyclopedia.com: Jeanne Martin Cissé", "url": "https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/cisse-jeanne-martin-1926" }
@@ -710,7 +710,7 @@
     "02-22": [
       {
         "principal": true, "tipo": "muerte", "anio": 1944, "pais": "India", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Asia",
-        "texto": { "es": "Muere Kasturba Gandhi, activista que participó en campañas de resistencia pacífica y promovió la educación de las mujeres.", "ca": "Mor Kasturba Gandhi, activista que va participar en campanyes de resistència pacífica i va promoure l'educació de les dones.", "en": "Kasturba Gandhi dies, an activist who took part in peaceful resistance campaigns and promoted women's education." },
+        "texto": { "es": "Muere Kasturba Gandhi, activista que participó en campañas de resistencia pacífica y promovió la educación de las mujeres.", "ca": "Mor Kasturba Gandhi, activista que va participar en campanyes de resistència pacífica i va promoure l'educació de les dones.", "gl": "Morre Kasturba Gandhi, activista que participou en campañas de resistencia pacífica e promoveu a educación das mulleres.", "eu": "Kasturba Gandhi ekintzailea hil da; erresistentzia baketsuko kanpainetan parte hartu eta emakumeen hezkuntza sustatu zuen.", "oc": "Morís Kasturba Gandhi, activista que participèc en campanhes de resisténcia pacifica e promoiguec era educacion des hemnes.", "en": "Kasturba Gandhi dies, an activist who took part in peaceful resistance campaigns and promoted women's education." },
         "fuentes": [
           { "nombre": "South African History Online: Kasturba Gandhi", "url": "https://sahistory.org.za/people/kasturba-gandhi" },
           { "nombre": "MKGandhi.org: Kasturba", "url": "https://www.mkgandhi.org/articles/kasturba.php" }
@@ -722,7 +722,7 @@
     "02-23": [
       {
         "principal": true, "tipo": "muerte", "anio": 1931, "pais": "Australia", "mujer": null, "tema": "arte y literatura", "region": "Oceanía",
-        "texto": { "es": "Muere Nellie Melba, soprano australiana de fama internacional que debutó en la ópera en 1887.", "ca": "Mor Nellie Melba, soprano australiana de fama internacional que va debutar a l'òpera el 1887.", "en": "Nellie Melba dies, an internationally famous Australian soprano who made her opera debut in 1887." },
+        "texto": { "es": "Muere Nellie Melba, soprano australiana de fama internacional que debutó en la ópera en 1887.", "ca": "Mor Nellie Melba, soprano australiana de fama internacional que va debutar a l'òpera el 1887.", "gl": "Morre Nellie Melba, soprano australiana de fama internacional que debutou na ópera en 1887.", "eu": "Nellie Melba nazioartean ospetsua izan zen soprano australiarra hil da; 1887an debutatu zuen operan.", "oc": "Morís Nellie Melba, soprano australiana de fama internacionau que debutèc ena opèra en 1887.", "en": "Nellie Melba dies, an internationally famous Australian soprano who made her opera debut in 1887." },
         "fuentes": [
           { "nombre": "Galería Nacional de Retratos de Australia: Nellie Melba", "url": "https://portrait.gov.au/portraitofanation/melba-biography.html" },
           { "nombre": "Banco de la Reserva de Australia: Dame Nellie Melba", "url": "http://banknotes.rba.gov.au/australias-banknotes/people-on-the-banknotes/dame-nellie-melba/" }
@@ -734,7 +734,7 @@
     "02-24": [
       {
         "principal": true, "tipo": "derecho", "anio": 1932, "pais": "Brasil", "mujer": null, "tema": "voto y derechos políticos", "region": "América Latina", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se firma en Brasil el decreto del Código Electoral, que reconoce a las mujeres el derecho a votar y a ser elegidas.", "ca": "Es signa al Brasil el decret del Codi Electoral, que reconeix a les dones el dret a votar i a ser elegides.", "en": "The decree of the Electoral Code is signed in Brazil, recognising women's right to vote and to be elected." },
+        "texto": { "es": "Se firma en Brasil el decreto del Código Electoral, que reconoce a las mujeres el derecho a votar y a ser elegidas.", "ca": "Es signa al Brasil el decret del Codi Electoral, que reconeix a les dones el dret a votar i a ser elegides.", "gl": "Asínase no Brasil o decreto do Código Electoral, que recoñece ás mulleres o dereito a votar e a ser elixidas.", "eu": "Brasilen Hauteskunde Kodearen dekretua sinatu da: emakumeei botoa emateko eta hautatuak izateko eskubidea aitortzen die.", "oc": "Se signe en Brasil eth decrèt deth Còdi Electorau, qu'arreconeish as hemnes eth dret a votar e a èster elegides.", "en": "The decree of the Electoral Code is signed in Brazil, recognising women's right to vote and to be elected." },
         "fuentes": [
           { "nombre": "Cámara de Diputados de Brasil: 24 de febrero, voto femenino", "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/24-de-fevereiro-dia-da-conquista-do-voto-feminino-no-brasil" },
           { "nombre": "Senado Federal de Brasil: 92 años del voto femenino", "url": "https://www12.senado.leg.br/noticias/materias/2024/02/26/direito-ao-voto-feminino-no-brasil-completa-92-anos" }
@@ -746,7 +746,7 @@
     "02-25": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1896, "pais": "Alemania", "mujer": null, "tema": "ciencia y tecnología", "region": "Europa",
-        "texto": { "es": "Nace Ida Noddack, química alemana que propuso en 1934 que un núcleo pesado podía romperse en fragmentos.", "ca": "Neix Ida Noddack, química alemanya que va proposar el 1934 que un nucli pesant podia trencar-se en fragments.", "en": "Ida Noddack is born, a German chemist who proposed in 1934 that a heavy nucleus could break into fragments." },
+        "texto": { "es": "Nace Ida Noddack, química alemana que propuso en 1934 que un núcleo pesado podía romperse en fragmentos.", "ca": "Neix Ida Noddack, química alemanya que va proposar el 1934 que un nucli pesant podia trencar-se en fragments.", "va": "Naix Ida Noddack, química alemanya que va proposar el 1934 que un nucli pesant podia trencar-se en fragments.", "gl": "Nace Ida Noddack, química alemá que propuxo en 1934 que un núcleo pesado podía romper en fragmentos.", "eu": "Ida Noddack kimikari alemaniarra jaio da; 1934an proposatu zuen nukleo astun bat zatitan hauts zitekeela.", "oc": "Nèish Ida Noddack, quimica alemanda que prepausèc en 1934 qu'un nuclèu pesant podie trincar-se en fragments.", "en": "Ida Noddack is born, a German chemist who proposed in 1934 that a heavy nucleus could break into fragments." },
         "fuentes": [
           { "nombre": "Sociedad Química Alemana (GDCh): Ida Noddack", "url": "https://gdch.de/en/discover-chemistry/biographies-of-female-chemists/ida-noddack-biography" },
           { "nombre": "Museo Nacional de Ciencia Nuclear: Ida Noddack", "url": "https://ahf.nuclearmuseum.org/ahf/profile/ida-noddack" }
@@ -758,7 +758,7 @@
     "02-26": [
       {
         "principal": true, "tipo": "muerte", "anio": 1887, "pais": "India", "mujer": null, "tema": "salud", "region": "Asia",
-        "texto": { "es": "Muere Anandi Gopal Joshi, médica india que se graduó en 1886 en el Woman's Medical College de Pensilvania.", "ca": "Mor Anandi Gopal Joshi, metgessa índia que es va graduar el 1886 al Woman's Medical College de Pennsilvània.", "en": "Anandi Gopal Joshi dies, an Indian doctor who graduated in 1886 from the Woman's Medical College of Pennsylvania." },
+        "texto": { "es": "Muere Anandi Gopal Joshi, médica india que se graduó en 1886 en el Woman's Medical College de Pensilvania.", "ca": "Mor Anandi Gopal Joshi, metgessa índia que es va graduar el 1886 al Woman's Medical College de Pennsilvània.", "gl": "Morre Anandi Gopal Joshi, médica india que se graduou en 1886 no Woman's Medical College de Pensilvania.", "eu": "Anandi Gopal Joshi mediku indiarra hil da; 1886an graduatu zen Pennsylvaniako Woman's Medical College-n.", "oc": "Morís Anandi Gopal Joshi, mètgessa india que se graduèc en 1886 en Woman's Medical College de Pennsilvania.", "en": "Anandi Gopal Joshi dies, an Indian doctor who graduated in 1886 from the Woman's Medical College of Pennsylvania." },
         "fuentes": [
           { "nombre": "Biblioteca del Congreso de EE. UU.: Anandibai Joshee", "url": "https://blogs.loc.gov/international-collections/2020/03/anandibai-joshee-the-first-indian-woman-to-earn-a-medical-degree-in-the-united-states/" },
           { "nombre": "PubMed Central: Anandibai Joshee", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11470828/" }
@@ -770,7 +770,7 @@
     "02-27": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1859, "pais": "Austria", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Europa",
-        "texto": { "es": "Nace Bertha Pappenheim, activista que fundó en 1904 la Federación de Asociaciones de Mujeres Judías.", "ca": "Neix Bertha Pappenheim, activista que va fundar el 1904 la Federació d'Associacions de Dones Jueves.", "en": "Bertha Pappenheim is born, an activist who founded the League of Jewish Women (Federation of Jewish Women's Associations) in 1904." },
+        "texto": { "es": "Nace Bertha Pappenheim, activista que fundó en 1904 la Federación de Asociaciones de Mujeres Judías.", "ca": "Neix Bertha Pappenheim, activista que va fundar el 1904 la Federació d'Associacions de Dones Jueves.", "va": "Naix Bertha Pappenheim, activista que va fundar el 1904 la Federació d'Associacions de Dones Jueves.", "gl": "Nace Bertha Pappenheim, activista que fundou en 1904 a Federación de Asociacións de Mulleres Xudías.", "eu": "Bertha Pappenheim ekintzailea jaio da; 1904an Emakume Juduen Elkarteen Federazioa sortu zuen.", "oc": "Nèish Bertha Pappenheim, activista que fondèc en 1904 era Federacion d'Associacions de Hemnes Josives.", "en": "Bertha Pappenheim is born, an activist who founded the League of Jewish Women (Federation of Jewish Women's Associations) in 1904." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Bertha Pappenheim (1859-1936)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pappenheim-bertha-1859-1936" }
         ],
@@ -781,7 +781,7 @@
     "02-28": [
       {
         "principal": true, "tipo": "muerte", "anio": 2004, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Muere Carmen Laforet, escritora española, autora de la novela «Nada».", "ca": "Mor Carmen Laforet, escriptora espanyola, autora de la novel·la «Nada».", "en": "Carmen Laforet dies, a Spanish writer, author of the novel «Nada»." },
+        "texto": { "es": "Muere Carmen Laforet, escritora española, autora de la novela «Nada».", "ca": "Mor Carmen Laforet, escriptora espanyola, autora de la novel·la «Nada».", "gl": "Morre Carmen Laforet, escritora española, autora da novela «Nada».", "eu": "Carmen Laforet idazle espainiarra hil da, «Nada» eleberriaren egilea.", "oc": "Morís Carmen Laforet, escrivana espanhòla, autora dera novela «Nada».", "en": "Carmen Laforet dies, a Spanish writer, author of the novel «Nada»." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Carmen Laforet (1921-2004)", "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/laforet-carmen-1921-2004" },
           { "nombre": "Encyclopædia Universalis: Carmen Laforet", "url": "https://www.universalis.fr/encyclopedie/carmen-laforet/" }
@@ -793,7 +793,7 @@
     "02-29": [
       {
         "principal": true, "tipo": "premio", "anio": 1940, "pais": "EE. UU.", "mujer": null, "tema": "arte y literatura", "region": "América del Norte",
-        "texto": { "es": "Hattie McDaniel gana el Óscar a la mejor actriz de reparto por «Lo que el viento se llevó».", "ca": "Hattie McDaniel guanya l'Oscar a la millor actriu de repartiment per «Allò que el vent s'endugué».", "en": "Hattie McDaniel wins the Oscar for Best Supporting Actress for «Gone with the Wind»." },
+        "texto": { "es": "Hattie McDaniel gana el Óscar a la mejor actriz de reparto por «Lo que el viento se llevó».", "ca": "Hattie McDaniel guanya l'Oscar a la millor actriu de repartiment per «Allò que el vent s'endugué».", "gl": "Hattie McDaniel gaña o Óscar á mellor actriz de repartición por «O que o vento levou».", "eu": "Hattie McDanielek bigarren mailako aktore onenaren Oscar saria irabazi du, «Haizeak eramandakoa» filmagatik.", "oc": "Hattie McDaniel ganhe er Òscar ara mielhor actritz de repartiment per «Çò qu'eth vent s'emportèc».", "en": "Hattie McDaniel wins the Oscar for Best Supporting Actress for «Gone with the Wind»." },
         "fuentes": [
           { "nombre": "History.com: McDaniel gana el Óscar", "url": "https://www.history.com/this-day-in-history/february-29/mcdaniel-wins-oscar" },
           { "nombre": "Academia de Hollywood: ceremonia de los Óscar de 1940", "url": "https://www.oscars.org/oscars/ceremonies/1940" }
