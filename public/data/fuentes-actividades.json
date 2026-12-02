@@ -13,11 +13,17 @@
       "dato": {
         "es": "Países, fronteras y nombres del mapa (castellano e inglés)",
         "ca": "Països, fronteres i noms del mapa (castellà i anglès)",
+        "gl": "Países, fronteiras e nomes do mapa (castelán e inglés)",
+        "eu": "Maparen herrialdeak, mugak eta izenak (gaztelania eta ingelesa)",
+        "oc": "Païsi, termièrs e nòms deth mapa (castelhan e anglés)",
         "en": "Countries, borders and names on the map (Spanish and English)"
       },
       "sub": {
         "es": "Natural Earth, ne_50m_admin_0_countries: 241 territorios, sin la Antártida",
         "ca": "Natural Earth, ne_50m_admin_0_countries: 241 territoris, sense l'Antàrtida",
+        "gl": "Natural Earth, ne_50m_admin_0_countries: 241 territorios, sen a Antártida",
+        "eu": "Natural Earth, ne_50m_admin_0_countries: 241 lurralde, Antartida gabe",
+        "oc": "Natural Earth, ne_50m_admin_0_countries: 241 territòris, sense era Antartida",
         "en": "Natural Earth, ne_50m_admin_0_countries: 241 territories, without Antarctica"
       },
       "region": "",
@@ -50,11 +56,19 @@
       "dato": {
         "es": "Proyección Equal Earth (igual área): los países se ven a su tamaño real",
         "ca": "Projecció Equal Earth (d'àrea igual): els països es veuen a la seva mida real",
+        "va": "Projecció Equal Earth (d'àrea igual): els països es veuen a la seua mida real",
+        "gl": "Proxección Equal Earth (de igual área): os países vense no seu tamaño real",
+        "eu": "Equal Earth proiekzioa (azalera berdinekoa): herrialdeak beren benetako tamainan ikusten dira",
+        "oc": "Projeccion Equal Earth (de superfícia egau): es païsi se veden ara sua mida reau",
         "en": "Equal Earth projection (equal-area): countries are shown at their true size"
       },
       "sub": {
         "es": "Los tamaños de los países son los reales; África sale de su tamaño",
         "ca": "Les mides dels països són les reals; l'Àfrica surt de la seva mida",
+        "va": "Les mides dels països són les reals; l'Àfrica surt de la seua mida",
+        "gl": "Os tamaños dos países son os reais; África sae no seu tamaño",
+        "eu": "Herrialdeen tamainak benetakoak dira; Afrika bere tamainan ageri da",
+        "oc": "Es mides des païsi son es reaus; Africa apareish ena sua mida",
         "en": "Country sizes are the real ones; Africa appears at its true size"
       },
       "region": "",
@@ -83,11 +97,17 @@
       "dato": {
         "es": "Territorios en disputa (Sáhara Occidental, Palestina, Kosovo, Taiwán, Somalilandia, Norte de Chipre…)",
         "ca": "Territoris en disputa (Sàhara Occidental, Palestina, Kosovo, Taiwan, Somalilàndia, Xipre del Nord…)",
+        "gl": "Territorios en disputa (Sáhara Occidental, Palestina, Kosovo, Taiwán, Somalilandia, Norte de Chipre…)",
+        "eu": "Eztabaidapeko lurraldeak (Mendebaldeko Sahara, Palestina, Kosovo, Taiwan, Somaliland, Ipar Zipre…)",
+        "oc": "Territòris en disputa (Sahara Occidentau, Palestina, Kosovo, Taiwan, Somalilàndia, Chipre deth Nòrd…)",
         "en": "Disputed territories (Western Sahara, Palestine, Kosovo, Taiwan, Somaliland, Northern Cyprus…)"
       },
       "sub": {
         "es": "Cómo se dibujan es una decisión pendiente",
         "ca": "Com es dibuixen és una decisió pendent",
+        "gl": "Como se debuxan é unha decisión pendente",
+        "eu": "Nola marraztu erabakitzeke dago",
+        "oc": "Com se dessenhen ei ua decision pendenta",
         "en": "How to draw them is still to be decided"
       },
       "region": "",
@@ -111,11 +131,18 @@
       "dato": {
         "es": "Barbados: Hoy manda una mujer. Mia Mottley, primera ministra (desde 2018)",
         "ca": "Barbados: Avui mana una dona. Mia Mottley, primera ministra (des del 2018)",
+        "va": "Barbados: Hui mana una dona. Mia Mottley, primera ministra (des del 2018)",
+        "gl": "Barbados: Hoxe manda unha muller. Mia Mottley, primeira ministra (desde 2018)",
+        "eu": "Barbados: Gaur emakume batek agintzen du. Mia Mottley, lehen ministroa (2018tik)",
+        "oc": "Barbados: Aué mane ua hemna. Mia Mottley, prumèra ministra (dempús 2018)",
         "en": "Barbados: A woman is in charge today. Mia Mottley, prime minister (since 2018)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -148,11 +175,18 @@
       "dato": {
         "es": "Costa Rica: Hoy manda una mujer. Laura Fernández Delgado, presidenta (desde mayo de 2026) · Laura Chinchilla, presidenta (2010-2014)",
         "ca": "Costa Rica: Avui mana una dona. Laura Fernández Delgado, presidenta (des del maig del 2026) · Laura Chinchilla, presidenta (2010-2014)",
+        "va": "Costa Rica: Hui mana una dona. Laura Fernández Delgado, presidenta (des del maig del 2026) · Laura Chinchilla, presidenta (2010-2014)",
+        "gl": "Costa Rica: Hoxe manda unha muller. Laura Fernández Delgado, presidenta (desde maio de 2026) · Laura Chinchilla, presidenta (2010-2014)",
+        "eu": "Costa Rica: Gaur emakume batek agintzen du. Laura Fernández Delgado, presidentea (2026ko maiatzetik) · Laura Chinchilla, presidentea (2010-2014)",
+        "oc": "Costa Rica: Aué mane ua hemna. Laura Fernández Delgado, presidenta (dempús mai de 2026) · Laura Chinchilla, presidenta (2010-2014)",
         "en": "Costa Rica: A woman is in charge today. Laura Fernández Delgado, president (since May 2026) · Laura Chinchilla, president (2010-2014)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -189,11 +223,18 @@
       "dato": {
         "es": "Dinamarca: Hoy manda una mujer. Mette Frederiksen, primera ministra (desde 2019) · Helle Thorning-Schmidt, primera ministra (2011-2015)",
         "ca": "Dinamarca: Avui mana una dona. Mette Frederiksen, primera ministra (des del 2019) · Helle Thorning-Schmidt, primera ministra (2011-2015)",
+        "va": "Dinamarca: Hui mana una dona. Mette Frederiksen, primera ministra (des del 2019) · Helle Thorning-Schmidt, primera ministra (2011-2015)",
+        "gl": "Dinamarca: Hoxe manda unha muller. Mette Frederiksen, primeira ministra (desde 2019) · Helle Thorning-Schmidt, primeira ministra (2011-2015)",
+        "eu": "Danimarka: Gaur emakume batek agintzen du. Mette Frederiksen, lehen ministroa (2019tik) · Helle Thorning-Schmidt, lehen ministroa (2011-2015)",
+        "oc": "Danemarc: Aué mane ua hemna. Mette Frederiksen, prumèra ministra (dempús 2019) · Helle Thorning-Schmidt, prumèra ministra (2011-2015)",
         "en": "Denmark: A woman is in charge today. Mette Frederiksen, prime minister (since 2019) · Helle Thorning-Schmidt, prime minister (2011-2015)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -226,11 +267,18 @@
       "dato": {
         "es": "Islandia: Hoy manda una mujer. Kristrún Frostadóttir, primera ministra (desde diciembre de 2024) · Jóhanna Sigurðardóttir, primera ministra (2009-2013) · Katrín Jakobsdóttir, primera ministra (2017-2024). La presidenta de Islandia tiene un cargo ceremonial; manda la primera ministra.",
         "ca": "Islàndia: Avui mana una dona. Kristrún Frostadóttir, primera ministra (des del desembre del 2024) · Jóhanna Sigurðardóttir, primera ministra (2009-2013) · Katrín Jakobsdóttir, primera ministra (2017-2024). La presidenta d'Islàndia té un càrrec cerimonial; mana la primera ministra.",
+        "va": "Islàndia: Hui mana una dona. Kristrún Frostadóttir, primera ministra (des del desembre del 2024) · Jóhanna Sigurðardóttir, primera ministra (2009-2013) · Katrín Jakobsdóttir, primera ministra (2017-2024). La presidenta d'Islàndia té un càrrec cerimonial; mana la primera ministra.",
+        "gl": "Islandia: Hoxe manda unha muller. Kristrún Frostadóttir, primeira ministra (desde decembro de 2024) · Jóhanna Sigurðardóttir, primeira ministra (2009-2013) · Katrín Jakobsdóttir, primeira ministra (2017-2024). A presidenta de Islandia ten un cargo cerimonial; manda a primeira ministra.",
+        "eu": "Islandia: Gaur emakume batek agintzen du. Kristrún Frostadóttir, lehen ministroa (2024ko abendutik) · Jóhanna Sigurðardóttir, lehen ministroa (2009-2013) · Katrín Jakobsdóttir, lehen ministroa (2017-2024). Islandiako presidenteak kargu zeremoniala du; lehen ministroak agintzen du.",
+        "oc": "Islàndia: Aué mane ua hemna. Kristrún Frostadóttir, prumèra ministra (dempús deseme de 2024) · Jóhanna Sigurðardóttir, prumèra ministra (2009-2013) · Katrín Jakobsdóttir, prumèra ministra (2017-2024). Era presidenta d'Islàndia a un carg ceremoniau; mane era prumèra ministra.",
         "en": "Iceland: A woman is in charge today. Kristrún Frostadóttir, prime minister (since December 2024) · Jóhanna Sigurðardóttir, prime minister (2009-2013) · Katrín Jakobsdóttir, prime minister (2017-2024). Iceland's president holds a ceremonial office; the prime minister is in charge."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -263,11 +311,18 @@
       "dato": {
         "es": "Islas Marshall: Hoy manda una mujer. Hilda Heine, presidenta (2016-2020 y desde 2024)",
         "ca": "Illes Marshall: Avui mana una dona. Hilda Heine, presidenta (2016-2020 i des del 2024)",
+        "va": "Illes Marshall: Hui mana una dona. Hilda Heine, presidenta (2016-2020 i des del 2024)",
+        "gl": "Illas Marshall: Hoxe manda unha muller. Hilda Heine, presidenta (2016-2020 e desde 2024)",
+        "eu": "Marshall Uharteak: Gaur emakume batek agintzen du. Hilda Heine, presidentea (2016-2020 eta 2024tik)",
+        "oc": "Illes Marshall: Aué mane ua hemna. Hilda Heine, presidenta (2016-2020 e dempús 2024)",
         "en": "Marshall Islands: A woman is in charge today. Hilda Heine, president (2016-2020 and since 2024)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Oceanía",
@@ -300,11 +355,18 @@
       "dato": {
         "es": "Italia: Hoy manda una mujer. Giorgia Meloni, presidenta del Consejo de Ministros (desde 2022)",
         "ca": "Itàlia: Avui mana una dona. Giorgia Meloni, presidenta del Consell de Ministres (des del 2022)",
+        "va": "Itàlia: Hui mana una dona. Giorgia Meloni, presidenta del Consell de Ministres (des del 2022)",
+        "gl": "Italia: Hoxe manda unha muller. Giorgia Meloni, presidenta do Consello de Ministros (desde 2022)",
+        "eu": "Italia: Gaur emakume batek agintzen du. Giorgia Meloni, Ministro Kontseiluko presidentea (2022tik)",
+        "oc": "Itàlia: Aué mane ua hemna. Giorgia Meloni, presidenta deth Conselh de Ministres (dempús 2022)",
         "en": "Italy: A woman is in charge today. Giorgia Meloni, President of the Council of Ministers (since 2022)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -337,11 +399,18 @@
       "dato": {
         "es": "Japón: Hoy manda una mujer. Sanae Takaichi, primera ministra (desde octubre de 2025)",
         "ca": "Japó: Avui mana una dona. Sanae Takaichi, primera ministra (des de l'octubre del 2025)",
+        "va": "Japó: Hui mana una dona. Sanae Takaichi, primera ministra (des de l'octubre del 2025)",
+        "gl": "Xapón: Hoxe manda unha muller. Sanae Takaichi, primeira ministra (desde outubro de 2025)",
+        "eu": "Japonia: Gaur emakume batek agintzen du. Sanae Takaichi, lehen ministroa (2025eko urritik)",
+        "oc": "Japon: Aué mane ua hemna. Sanae Takaichi, prumèra ministra (dempús octobre de 2025)",
         "en": "Japan: A woman is in charge today. Sanae Takaichi, prime minister (since October 2025)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -374,11 +443,18 @@
       "dato": {
         "es": "México: Hoy manda una mujer. Claudia Sheinbaum, presidenta (desde octubre de 2024)",
         "ca": "Mèxic: Avui mana una dona. Claudia Sheinbaum, presidenta (des de l'octubre del 2024)",
+        "va": "Mèxic: Hui mana una dona. Claudia Sheinbaum, presidenta (des de l'octubre del 2024)",
+        "gl": "México: Hoxe manda unha muller. Claudia Sheinbaum, presidenta (desde outubro de 2024)",
+        "eu": "Mexiko: Gaur emakume batek agintzen du. Claudia Sheinbaum, presidentea (2024ko urritik)",
+        "oc": "Mexic: Aué mane ua hemna. Claudia Sheinbaum, presidenta (dempús octobre de 2024)",
         "en": "Mexico: A woman is in charge today. Claudia Sheinbaum, president (since October 2024)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -411,11 +487,18 @@
       "dato": {
         "es": "Namibia: Hoy manda una mujer. Netumbo Nandi-Ndaitwah, presidenta (desde marzo de 2025)",
         "ca": "Namíbia: Avui mana una dona. Netumbo Nandi-Ndaitwah, presidenta (des del març del 2025)",
+        "va": "Namíbia: Hui mana una dona. Netumbo Nandi-Ndaitwah, presidenta (des del març del 2025)",
+        "gl": "Namibia: Hoxe manda unha muller. Netumbo Nandi-Ndaitwah, presidenta (desde marzo de 2025)",
+        "eu": "Namibia: Gaur emakume batek agintzen du. Netumbo Nandi-Ndaitwah, presidentea (2025eko martxotik)",
+        "oc": "Namibia: Aué mane ua hemna. Netumbo Nandi-Ndaitwah, presidenta (dempús març de 2025)",
         "en": "Namibia: A woman is in charge today. Netumbo Nandi-Ndaitwah, president (since March 2025)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -448,11 +531,18 @@
       "dato": {
         "es": "Perú: Hoy manda una mujer. Keiko Fujimori, presidenta (desde julio de 2026) · Dina Boluarte, presidenta (2022-2025). En Perú manda el presidente; también ha habido varias mujeres primeras ministras, que no se cuentan aquí.",
         "ca": "Perú: Avui mana una dona. Keiko Fujimori, presidenta (des del juliol del 2026) · Dina Boluarte, presidenta (2022-2025). Al Perú mana el president; també hi ha hagut diverses dones primeres ministres, que aquí no es compten.",
+        "va": "Perú: Hui mana una dona. Keiko Fujimori, presidenta (des del juliol del 2026) · Dina Boluarte, presidenta (2022-2025). Al Perú mana el president; també hi ha hagut diverses dones primeres ministres, que aquí no es compten.",
+        "gl": "Perú: Hoxe manda unha muller. Keiko Fujimori, presidenta (desde xullo de 2026) · Dina Boluarte, presidenta (2022-2025). En Perú manda o presidente; tamén houbo varias mulleres primeiras ministras, que non se contan aquí.",
+        "eu": "Peru: Gaur emakume batek agintzen du. Keiko Fujimori, presidentea (2026ko uztailetik) · Dina Boluarte, presidentea (2022-2025). Perun presidenteak agintzen du; lehen ministro emakume batzuk ere izan dira, hemen kontatzen ez direnak.",
+        "oc": "Peru: Aué mane ua hemna. Keiko Fujimori, presidenta (dempús junhsèga de 2026) · Dina Boluarte, presidenta (2022-2025). En Perú mane eth president; tanben i a auut diuèrses hemnes prumères ministres, que non se compden aciu.",
         "en": "Peru: A woman is in charge today. Keiko Fujimori, president (since July 2026) · Dina Boluarte, president (2022-2025). In Peru the president is in charge; there have also been several women prime ministers, who are not counted here."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -489,11 +579,18 @@
       "dato": {
         "es": "Surinam: Hoy manda una mujer. Jennifer Geerlings-Simons, presidenta (desde julio de 2025)",
         "ca": "Surinam: Avui mana una dona. Jennifer Geerlings-Simons, presidenta (des del juliol del 2025)",
+        "va": "Surinam: Hui mana una dona. Jennifer Geerlings-Simons, presidenta (des del juliol del 2025)",
+        "gl": "Suriname: Hoxe manda unha muller. Jennifer Geerlings-Simons, presidenta (desde xullo de 2025)",
+        "eu": "Surinam: Gaur emakume batek agintzen du. Jennifer Geerlings-Simons, presidentea (2025eko uztailetik)",
+        "oc": "Surinam: Aué mane ua hemna. Jennifer Geerlings-Simons, presidenta (dempús junhsèga de 2025)",
         "en": "Suriname: A woman is in charge today. Jennifer Geerlings-Simons, president (since July 2025)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -526,11 +623,18 @@
       "dato": {
         "es": "Tanzania: Hoy manda una mujer. Samia Suluhu Hassan, presidenta (desde marzo de 2021). Su reelección de 2025 fue discutida.",
         "ca": "Tanzània: Avui mana una dona. Samia Suluhu Hassan, presidenta (des del març del 2021). La seva reelecció del 2025 va ser discutida.",
+        "va": "Tanzània: Hui mana una dona. Samia Suluhu Hassan, presidenta (des del març del 2021). La seua reelecció del 2025 va ser discutida.",
+        "gl": "Tanzania: Hoxe manda unha muller. Samia Suluhu Hassan, presidenta (desde marzo de 2021). A súa reelección de 2025 foi discutida.",
+        "eu": "Tanzania: Gaur emakume batek agintzen du. Samia Suluhu Hassan, presidentea (2021eko martxotik). 2025eko berrautaketa eztabaidatua izan zen.",
+        "oc": "Tanzania: Aué mane ua hemna. Samia Suluhu Hassan, presidenta (dempús març de 2021). Era sua reeleccion de 2025 siguec discutida.",
         "en": "Tanzania: A woman is in charge today. Samia Suluhu Hassan, president (since March 2021). Her 2025 re-election was disputed."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -563,11 +667,18 @@
       "dato": {
         "es": "Trinidad y Tobago: Hoy manda una mujer. Kamla Persad-Bissessar, primera ministra (2010-2015 y desde 2025). La presidenta del país (Christine Kangaloo) tiene un cargo ceremonial.",
         "ca": "Trinitat i Tobago: Avui mana una dona. Kamla Persad-Bissessar, primera ministra (2010-2015 i des del 2025). La presidenta del país (Christine Kangaloo) té un càrrec cerimonial.",
+        "va": "Trinitat i Tobago: Hui mana una dona. Kamla Persad-Bissessar, primera ministra (2010-2015 i des del 2025). La presidenta del país (Christine Kangaloo) té un càrrec cerimonial.",
+        "gl": "Trinidad e Tobago: Hoxe manda unha muller. Kamla Persad-Bissessar, primeira ministra (2010-2015 e desde 2025). A presidenta do país (Christine Kangaloo) ten un cargo cerimonial.",
+        "eu": "Trinidad eta Tobago: Gaur emakume batek agintzen du. Kamla Persad-Bissessar, lehen ministroa (2010-2015 eta 2025etik). Herrialdeko presidenteak (Christine Kangaloo) kargu zeremoniala du.",
+        "oc": "Trinitat e Tobago: Aué mane ua hemna. Kamla Persad-Bissessar, prumèra ministra (2010-2015 e dempús 2025). Era presidenta deth país (Christine Kangaloo) a un carg ceremoniau.",
         "en": "Trinidad and Tobago: A woman is in charge today. Kamla Persad-Bissessar, prime minister (2010-2015 and since 2025). The country's president (Christine Kangaloo) holds a ceremonial office."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -600,11 +711,18 @@
       "dato": {
         "es": "Venezuela: Hoy manda una mujer. Delcy Rodríguez, presidenta encargada (desde enero de 2026). Es presidenta encargada (interina) y su situación legal es discutida.",
         "ca": "Veneçuela: Avui mana una dona. Delcy Rodríguez, presidenta encarregada (des del gener del 2026). És presidenta encarregada (interina) i la seva situació legal és discutida.",
+        "va": "Veneçuela: Hui mana una dona. Delcy Rodríguez, presidenta encarregada (des del gener del 2026). És presidenta encarregada (interina) i la seua situació legal és discutida.",
+        "gl": "Venezuela: Hoxe manda unha muller. Delcy Rodríguez, presidenta encargada (desde xaneiro de 2026). É presidenta encargada (interina) e a súa situación legal é discutida.",
+        "eu": "Venezuela: Gaur emakume batek agintzen du. Delcy Rodríguez, karguan dagoen presidentea (2026ko urtarriletik). Karguan dagoen presidentea da (bitartekoa), eta haren egoera legala eztabaidatua da.",
+        "oc": "Veneçuèla: Aué mane ua hemna. Delcy Rodríguez, presidenta encargada (dempús gèr de 2026). Ei presidenta encargada (interina) e era sua situacion legau ei discutida.",
         "en": "Venezuela: A woman is in charge today. Delcy Rodríguez, acting president (since January 2026). She is acting (interim) president and her legal status is disputed."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -637,11 +755,18 @@
       "dato": {
         "es": "Alemania: Hoy manda un hombre, pero ya ha mandado una mujer. Angela Merkel, canciller (2005-2021)",
         "ca": "Alemanya: Avui mana un home, però ja ha manat una dona. Angela Merkel, cancellera (2005-2021)",
+        "va": "Alemanya: Hui mana un home, però ja ha manat una dona. Angela Merkel, cancellera (2005-2021)",
+        "gl": "Alemaña: Hoxe manda un home, pero xa mandou unha muller. Angela Merkel, chanceler (2005-2021)",
+        "eu": "Alemania: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Angela Merkel, kantzilerra (2005-2021)",
+        "oc": "Alemanha: Aué mane un òme, mès ja a manat ua hemna. Angela Merkel, cancelèra (2005-2021)",
         "en": "Germany: A man is in charge today, but a woman has been in charge before. Angela Merkel, chancellor (2005-2021)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -674,11 +799,18 @@
       "dato": {
         "es": "Argentina: Hoy manda un hombre, pero ya ha mandado una mujer. Isabel Perón, presidenta (1974-1976) · Cristina Fernández de Kirchner, presidenta (2007-2015)",
         "ca": "Argentina: Avui mana un home, però ja ha manat una dona. Isabel Perón, presidenta (1974-1976) · Cristina Fernández de Kirchner, presidenta (2007-2015)",
+        "va": "Argentina: Hui mana un home, però ja ha manat una dona. Isabel Perón, presidenta (1974-1976) · Cristina Fernández de Kirchner, presidenta (2007-2015)",
+        "gl": "Arxentina: Hoxe manda un home, pero xa mandou unha muller. Isabel Perón, presidenta (1974-1976) · Cristina Fernández de Kirchner, presidenta (2007-2015)",
+        "eu": "Argentina: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Isabel Perón, presidentea (1974-1976) · Cristina Fernández de Kirchner, presidentea (2007-2015)",
+        "oc": "Argentina: Aué mane un òme, mès ja a manat ua hemna. Isabel Perón, presidenta (1974-1976) · Cristina Fernández de Kirchner, presidenta (2007-2015)",
         "en": "Argentina: A man is in charge today, but a woman has been in charge before. Isabel Perón, president (1974-1976) · Cristina Fernández de Kirchner, president (2007-2015)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -715,11 +847,18 @@
       "dato": {
         "es": "Australia: Hoy manda un hombre, pero ya ha mandado una mujer. Julia Gillard, primera ministra (2010-2013)",
         "ca": "Austràlia: Avui mana un home, però ja ha manat una dona. Julia Gillard, primera ministra (2010-2013)",
+        "va": "Austràlia: Hui mana un home, però ja ha manat una dona. Julia Gillard, primera ministra (2010-2013)",
+        "gl": "Australia: Hoxe manda un home, pero xa mandou unha muller. Julia Gillard, primeira ministra (2010-2013)",
+        "eu": "Australia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Julia Gillard, lehen ministroa (2010-2013)",
+        "oc": "Austràlia: Aué mane un òme, mès ja a manat ua hemna. Julia Gillard, prumèra ministra (2010-2013)",
         "en": "Australia: A man is in charge today, but a woman has been in charge before. Julia Gillard, prime minister (2010-2013)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Oceanía",
@@ -752,11 +891,18 @@
       "dato": {
         "es": "Austria: Hoy manda un hombre, pero ya ha mandado una mujer. Brigitte Bierlein, canciller (2019-2020). Dirigió un gobierno de expertos de transición.",
         "ca": "Àustria: Avui mana un home, però ja ha manat una dona. Brigitte Bierlein, cancellera (2019-2020). Va dirigir un govern d'experts de transició.",
+        "va": "Àustria: Hui mana un home, però ja ha manat una dona. Brigitte Bierlein, cancellera (2019-2020). Va dirigir un govern d'experts de transició.",
+        "gl": "Austria: Hoxe manda un home, pero xa mandou unha muller. Brigitte Bierlein, chanceler (2019-2020). Dirixiu un goberno de expertos de transición.",
+        "eu": "Austria: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Brigitte Bierlein, kantzilerra (2019-2020). Trantsiziorako adituen gobernu bat zuzendu zuen.",
+        "oc": "Àustria: Aué mane un òme, mès ja a manat ua hemna. Brigitte Bierlein, cancelèra (2019-2020). Dirigic un govèrn d'expèrts de transicion.",
         "en": "Austria: A man is in charge today, but a woman has been in charge before. Brigitte Bierlein, chancellor (2019-2020). She led a transitional government of experts."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -789,11 +935,18 @@
       "dato": {
         "es": "Bangladés: Hoy manda un hombre, pero ya ha mandado una mujer. Khaleda Zia, primera ministra (1991-1996 y 2001-2006) · Sheikh Hasina, primera ministra (1996-2001 y 2009-2024)",
         "ca": "Bangladesh: Avui mana un home, però ja ha manat una dona. Khaleda Zia, primera ministra (1991-1996 i 2001-2006) · Sheikh Hasina, primera ministra (1996-2001 i 2009-2024)",
+        "va": "Bangladesh: Hui mana un home, però ja ha manat una dona. Khaleda Zia, primera ministra (1991-1996 i 2001-2006) · Sheikh Hasina, primera ministra (1996-2001 i 2009-2024)",
+        "gl": "Bangladesh: Hoxe manda un home, pero xa mandou unha muller. Khaleda Zia, primeira ministra (1991-1996 e 2001-2006) · Sheikh Hasina, primeira ministra (1996-2001 e 2009-2024)",
+        "eu": "Bangladesh: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Khaleda Zia, lehen ministroa (1991-1996 eta 2001-2006) · Sheikh Hasina, lehen ministroa (1996-2001 eta 2009-2024)",
+        "oc": "Bangladesh: Aué mane un òme, mès ja a manat ua hemna. Khaleda Zia, prumèra ministra (1991-1996 e 2001-2006) · Sheikh Hasina, prumèra ministra (1996-2001 e 2009-2024)",
         "en": "Bangladesh: A man is in charge today, but a woman has been in charge before. Khaleda Zia, prime minister (1991-1996 and 2001-2006) · Sheikh Hasina, prime minister (1996-2001 and 2009-2024)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -826,11 +979,18 @@
       "dato": {
         "es": "Birmania: Hoy manda un hombre, pero ya ha mandado una mujer. Aung San Suu Kyi, consejera de Estado y jefa de facto del gobierno (2016-2021). Se creó para ella el cargo de consejera de Estado.",
         "ca": "Myanmar: Avui mana un home, però ja ha manat una dona. Aung San Suu Kyi, consellera d'Estat i cap de facto del govern (2016-2021). Es va crear per a ella el càrrec de consellera d'Estat.",
+        "va": "Myanmar: Hui mana un home, però ja ha manat una dona. Aung San Suu Kyi, consellera d'Estat i cap de facto del govern (2016-2021). Es va crear per a ella el càrrec de consellera d'Estat.",
+        "gl": "Myanmar: Hoxe manda un home, pero xa mandou unha muller. Aung San Suu Kyi, conselleira de Estado e xefa de facto do goberno (2016-2021). Creouse para ela o cargo de conselleira de Estado.",
+        "eu": "Myanmar: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Aung San Suu Kyi, Estatu-kontseilaria eta gobernuko de facto burua (2016-2021). Harentzat sortu zen Estatu-kontseilari kargua.",
+        "oc": "Myanmar: Aué mane un òme, mès ja a manat ua hemna. Aung San Suu Kyi, conselhèra d'Estat e caps de facto deth govèrn (2016-2021). Se creèc entada era eth carg de conselhèra d'Estat.",
         "en": "Myanmar: A man is in charge today, but a woman has been in charge before. Aung San Suu Kyi, State Counsellor and de facto head of government (2016-2021). The office of State Counsellor was created for her."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -863,11 +1023,18 @@
       "dato": {
         "es": "Bolivia: Hoy manda un hombre, pero ya ha mandado una mujer. Lidia Gueiler Tejada, presidenta (interina, 1979-1980) · Jeanine Áñez, presidenta (interina, 2019-2020). Las dos presidieron el país de forma interina durante varios meses.",
         "ca": "Bolívia: Avui mana un home, però ja ha manat una dona. Lidia Gueiler Tejada, presidenta (interina, 1979-1980) · Jeanine Áñez, presidenta (interina, 2019-2020). Totes dues van presidir el país de manera interina durant uns quants mesos.",
+        "va": "Bolívia: Hui mana un home, però ja ha manat una dona. Lidia Gueiler Tejada, presidenta (interina, 1979-1980) · Jeanine Áñez, presidenta (interina, 2019-2020). Les dos van presidir el país de manera interina durant uns quants mesos.",
+        "gl": "Bolivia: Hoxe manda un home, pero xa mandou unha muller. Lidia Gueiler Tejada, presidenta (interina, 1979-1980) · Jeanine Áñez, presidenta (interina, 2019-2020). As dúas presidiron o país de forma interina durante varios meses.",
+        "eu": "Bolivia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Lidia Gueiler Tejada, presidentea (bitarteko, 1979-1980) · Jeanine Áñez, presidentea (bitarteko, 2019-2020). Biek hainbat hilabetez zuzendu zuten herrialdea bitarteko gisa.",
+        "oc": "Bolívia: Aué mane un òme, mès ja a manat ua hemna. Lidia Gueiler Tejada, presidenta (interina, 1979-1980) · Jeanine Áñez, presidenta (interina, 2019-2020). Es dues presidiren eth país de manèra interina pendent diuèrsi mesi.",
         "en": "Bolivia: A man is in charge today, but a woman has been in charge before. Lidia Gueiler Tejada, president (interim, 1979-1980) · Jeanine Áñez, president (interim, 2019-2020). Both led the country on an interim basis for several months."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -900,11 +1067,18 @@
       "dato": {
         "es": "Brasil: Hoy manda un hombre, pero ya ha mandado una mujer. Dilma Rousseff, presidenta (2011-2016)",
         "ca": "Brasil: Avui mana un home, però ja ha manat una dona. Dilma Rousseff, presidenta (2011-2016)",
+        "va": "Brasil: Hui mana un home, però ja ha manat una dona. Dilma Rousseff, presidenta (2011-2016)",
+        "gl": "Brasil: Hoxe manda un home, pero xa mandou unha muller. Dilma Rousseff, presidenta (2011-2016)",
+        "eu": "Brasil: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Dilma Rousseff, presidentea (2011-2016)",
+        "oc": "Brasil: Aué mane un òme, mès ja a manat ua hemna. Dilma Rousseff, presidenta (2011-2016)",
         "en": "Brazil: A man is in charge today, but a woman has been in charge before. Dilma Rousseff, president (2011-2016)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -937,11 +1111,18 @@
       "dato": {
         "es": "Bulgaria: Hoy manda un hombre, pero ya ha mandado una mujer. Reneta Indzhova, primera ministra de un gobierno de transición (1994-1995). Dirigió el gobierno unos tres meses.",
         "ca": "Bulgària: Avui mana un home, però ja ha manat una dona. Reneta Indzhova, primera ministra d'un govern de transició (1994-1995). Va dirigir el govern uns tres mesos.",
+        "va": "Bulgària: Hui mana un home, però ja ha manat una dona. Reneta Indzhova, primera ministra d'un govern de transició (1994-1995). Va dirigir el govern uns tres mesos.",
+        "gl": "Bulgaria: Hoxe manda un home, pero xa mandou unha muller. Reneta Indzhova, primeira ministra dun goberno de transición (1994-1995). Dirixiu o goberno uns tres meses.",
+        "eu": "Bulgaria: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Reneta Indzhova, trantsizio-gobernu bateko lehen ministroa (1994-1995). Hiru bat hilabetez zuzendu zuen gobernua.",
+        "oc": "Bulgària: Aué mane un òme, mès ja a manat ua hemna. Reneta Indzhova, prumèra ministra d'un govèrn de transicion (1994-1995). Dirigic eth govèrn uns tres mesi.",
         "en": "Bulgaria: A man is in charge today, but a woman has been in charge before. Reneta Indzhova, prime minister of a transitional government (1994-1995). She led the government for about three months."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -974,11 +1155,18 @@
       "dato": {
         "es": "Burundi: Hoy manda un hombre, pero ya ha mandado una mujer. Sylvie Kinigi, primera ministra (1993-1994), asumió el control del gobierno tras el asesinato del presidente. Dirigió el país unos meses tras el asesinato del presidente Ndadaye (octubre de 1993).",
         "ca": "Burundi: Avui mana un home, però ja ha manat una dona. Sylvie Kinigi, primera ministra (1993-1994), va assumir el control del govern després de l'assassinat del president. Va dirigir el país uns mesos després de l'assassinat del president Ndadaye (octubre del 1993).",
+        "va": "Burundi: Hui mana un home, però ja ha manat una dona. Sylvie Kinigi, primera ministra (1993-1994), va assumir el control del govern després de l'assassinat del president. Va dirigir el país uns mesos després de l'assassinat del president Ndadaye (octubre del 1993).",
+        "gl": "Burundi: Hoxe manda un home, pero xa mandou unha muller. Sylvie Kinigi, primeira ministra (1993-1994), asumiu o control do goberno tras o asasinato do presidente. Dirixiu o país uns meses tras o asasinato do presidente Ndadaye (outubro de 1993).",
+        "eu": "Burundi: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Sylvie Kinigi, lehen ministroa (1993-1994); presidentea hil ondoren, gobernuaren kontrola hartu zuen. Hilabete batzuez zuzendu zuen herrialdea Ndadaye presidentea hil ondoren (1993ko urria).",
+        "oc": "Burundi: Aué mane un òme, mès ja a manat ua hemna. Sylvie Kinigi, prumèra ministra (1993-1994), assumic eth contraròtle deth govèrn dempús der assassinat deth president. Dirigic eth país uns mesi dempús der assassinat deth president Ndadaye (octobre de 1993).",
         "en": "Burundi: A man is in charge today, but a woman has been in charge before. Sylvie Kinigi, prime minister (1993-1994), took control of the government after the president's assassination. She led the country for a few months after the assassination of President Ndadaye (October 1993)."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -1015,11 +1203,18 @@
       "dato": {
         "es": "Bélgica: Hoy manda un hombre, pero ya ha mandado una mujer. Sophie Wilmès, primera ministra (2019-2020). Solo una fuente abierta.",
         "ca": "Bèlgica: Avui mana un home, però ja ha manat una dona. Sophie Wilmès, primera ministra (2019-2020). Només una font oberta.",
+        "va": "Bèlgica: Hui mana un home, però ja ha manat una dona. Sophie Wilmès, primera ministra (2019-2020). Només una font oberta.",
+        "gl": "Bélxica: Hoxe manda un home, pero xa mandou unha muller. Sophie Wilmès, primeira ministra (2019-2020). Só unha fonte aberta.",
+        "eu": "Belgika: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Sophie Wilmès, lehen ministroa (2019-2020). Iturri ireki bakarra.",
+        "oc": "Belgica: Aué mane un òme, mès ja a manat ua hemna. Sophie Wilmès, prumèra ministra (2019-2020). Sonque ua hònt dubèrta.",
         "en": "Belgium: A man is in charge today, but a woman has been in charge before. Sophie Wilmès, prime minister (2019-2020). Only one open source."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -1052,11 +1247,18 @@
       "dato": {
         "es": "Canadá: Hoy manda un hombre, pero ya ha mandado una mujer. Kim Campbell, primera ministra (1993)",
         "ca": "Canadà: Avui mana un home, però ja ha manat una dona. Kim Campbell, primera ministra (1993)",
+        "va": "Canadà: Hui mana un home, però ja ha manat una dona. Kim Campbell, primera ministra (1993)",
+        "gl": "Canadá: Hoxe manda un home, pero xa mandou unha muller. Kim Campbell, primeira ministra (1993)",
+        "eu": "Kanada: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Kim Campbell, lehen ministroa (1993)",
+        "oc": "Canadà: Aué mane un òme, mès ja a manat ua hemna. Kim Campbell, prumèra ministra (1993)",
         "en": "Canada: A man is in charge today, but a woman has been in charge before. Kim Campbell, prime minister (1993)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América del Norte",
@@ -1089,11 +1291,18 @@
       "dato": {
         "es": "Chile: Hoy manda un hombre, pero ya ha mandado una mujer. Michelle Bachelet, presidenta (2006-2010 y 2014-2018)",
         "ca": "Xile: Avui mana un home, però ja ha manat una dona. Michelle Bachelet, presidenta (2006-2010 i 2014-2018)",
+        "va": "Xile: Hui mana un home, però ja ha manat una dona. Michelle Bachelet, presidenta (2006-2010 i 2014-2018)",
+        "gl": "Chile: Hoxe manda un home, pero xa mandou unha muller. Michelle Bachelet, presidenta (2006-2010 e 2014-2018)",
+        "eu": "Txile: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Michelle Bachelet, presidentea (2006-2010 eta 2014-2018)",
+        "oc": "Chile: Aué mane un òme, mès ja a manat ua hemna. Michelle Bachelet, presidenta (2006-2010 e 2014-2018)",
         "en": "Chile: A man is in charge today, but a woman has been in charge before. Michelle Bachelet, president (2006-2010 and 2014-2018)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -1126,11 +1335,18 @@
       "dato": {
         "es": "Corea del Sur: Hoy manda un hombre, pero ya ha mandado una mujer. Park Geun-hye, presidenta (2013-2017)",
         "ca": "Corea del Sud: Avui mana un home, però ja ha manat una dona. Park Geun-hye, presidenta (2013-2017)",
+        "va": "Corea del Sud: Hui mana un home, però ja ha manat una dona. Park Geun-hye, presidenta (2013-2017)",
+        "gl": "Corea do Sur: Hoxe manda un home, pero xa mandou unha muller. Park Geun-hye, presidenta (2013-2017)",
+        "eu": "Hego Korea: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Park Geun-hye, presidentea (2013-2017)",
+        "oc": "Corea deth Sud: Aué mane un òme, mès ja a manat ua hemna. Park Geun-hye, presidenta (2013-2017)",
         "en": "South Korea: A man is in charge today, but a woman has been in charge before. Park Geun-hye, president (2013-2017)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -1163,11 +1379,18 @@
       "dato": {
         "es": "Croacia: Hoy manda un hombre, pero ya ha mandado una mujer. Jadranka Kosor, primera ministra (2009-2011)",
         "ca": "Croàcia: Avui mana un home, però ja ha manat una dona. Jadranka Kosor, primera ministra (2009-2011)",
+        "va": "Croàcia: Hui mana un home, però ja ha manat una dona. Jadranka Kosor, primera ministra (2009-2011)",
+        "gl": "Croacia: Hoxe manda un home, pero xa mandou unha muller. Jadranka Kosor, primeira ministra (2009-2011)",
+        "eu": "Kroazia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Jadranka Kosor, lehen ministroa (2009-2011)",
+        "oc": "Croàcia: Aué mane un òme, mès ja a manat ua hemna. Jadranka Kosor, prumèra ministra (2009-2011)",
         "en": "Croatia: A man is in charge today, but a woman has been in charge before. Jadranka Kosor, prime minister (2009-2011)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -1200,11 +1423,18 @@
       "dato": {
         "es": "Dominica: Hoy manda un hombre, pero ya ha mandado una mujer. Eugenia Charles, primera ministra (1980-1995)",
         "ca": "Dominica: Avui mana un home, però ja ha manat una dona. Eugenia Charles, primera ministra (1980-1995)",
+        "va": "Dominica: Hui mana un home, però ja ha manat una dona. Eugenia Charles, primera ministra (1980-1995)",
+        "gl": "Dominica: Hoxe manda un home, pero xa mandou unha muller. Eugenia Charles, primeira ministra (1980-1995)",
+        "eu": "Dominika: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Eugenia Charles, lehen ministroa (1980-1995)",
+        "oc": "Dominica: Aué mane un òme, mès ja a manat ua hemna. Eugenia Charles, prumèra ministra (1980-1995)",
         "en": "Dominica: A man is in charge today, but a woman has been in charge before. Eugenia Charles, prime minister (1980-1995)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -1237,11 +1467,18 @@
       "dato": {
         "es": "Eslovaquia: Hoy manda un hombre, pero ya ha mandado una mujer. Iveta Radičová, primera ministra (2010-2012). Solo una fuente abierta.",
         "ca": "Eslovàquia: Avui mana un home, però ja ha manat una dona. Iveta Radičová, primera ministra (2010-2012). Només una font oberta.",
+        "va": "Eslovàquia: Hui mana un home, però ja ha manat una dona. Iveta Radičová, primera ministra (2010-2012). Només una font oberta.",
+        "gl": "Eslovaquia: Hoxe manda un home, pero xa mandou unha muller. Iveta Radičová, primeira ministra (2010-2012). Só unha fonte aberta.",
+        "eu": "Eslovakia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Iveta Radičová, lehen ministroa (2010-2012). Iturri ireki bakarra.",
+        "oc": "Eslovaquia: Aué mane un òme, mès ja a manat ua hemna. Iveta Radičová, prumèra ministra (2010-2012). Sonque ua hònt dubèrta.",
         "en": "Slovakia: A man is in charge today, but a woman has been in charge before. Iveta Radičová, prime minister (2010-2012). Only one open source."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -1274,11 +1511,18 @@
       "dato": {
         "es": "Eslovenia: Hoy manda un hombre, pero ya ha mandado una mujer. Alenka Bratušek, primera ministra (2013-2014). Anunció su dimisión el 5-5-2014 y siguió en funciones hasta que se formó el nuevo gobierno.",
         "ca": "Eslovènia: Avui mana un home, però ja ha manat una dona. Alenka Bratušek, primera ministra (2013-2014). Va anunciar la seva dimissió el 5-5-2014 i va continuar en funcions fins que es va formar el nou govern.",
+        "va": "Eslovènia: Hui mana un home, però ja ha manat una dona. Alenka Bratušek, primera ministra (2013-2014). Va anunciar la seua dimissió el 5-5-2014 i va continuar en funcions fins que es va formar el nou govern.",
+        "gl": "Eslovenia: Hoxe manda un home, pero xa mandou unha muller. Alenka Bratušek, primeira ministra (2013-2014). Anunciou a súa dimisión o 5-5-2014 e seguiu en funcións ata que se formou o novo goberno.",
+        "eu": "Eslovenia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Alenka Bratušek, lehen ministroa (2013-2014). 2014-5-5ean iragarri zuen dimisioa, eta jardunean jarraitu zuen gobernu berria osatu arte.",
+        "oc": "Eslovènia: Aué mane un òme, mès ja a manat ua hemna. Alenka Bratušek, prumèra ministra (2013-2014). Anoncièc era sua dimission eth 5-5-2014 e seguic en foncions enquia que se formèc eth nau govèrn.",
         "en": "Slovenia: A man is in charge today, but a woman has been in charge before. Alenka Bratušek, prime minister (2013-2014). She announced her resignation on 5-5-2014 and stayed on as caretaker until the new government was formed."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -1311,11 +1555,18 @@
       "dato": {
         "es": "Estonia: Hoy manda un hombre, pero ya ha mandado una mujer. Kaja Kallas, primera ministra (2021-2024)",
         "ca": "Estònia: Avui mana un home, però ja ha manat una dona. Kaja Kallas, primera ministra (2021-2024)",
+        "va": "Estònia: Hui mana un home, però ja ha manat una dona. Kaja Kallas, primera ministra (2021-2024)",
+        "gl": "Estonia: Hoxe manda un home, pero xa mandou unha muller. Kaja Kallas, primeira ministra (2021-2024)",
+        "eu": "Estonia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Kaja Kallas, lehen ministroa (2021-2024)",
+        "oc": "Estònia: Aué mane un òme, mès ja a manat ua hemna. Kaja Kallas, prumèra ministra (2021-2024)",
         "en": "Estonia: A man is in charge today, but a woman has been in charge before. Kaja Kallas, prime minister (2021-2024)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -1348,11 +1599,18 @@
       "dato": {
         "es": "Filipinas: Hoy manda un hombre, pero ya ha mandado una mujer. Corazon Aquino, presidenta (1986-1992) · Gloria Macapagal Arroyo, presidenta (2001-2010)",
         "ca": "Filipines: Avui mana un home, però ja ha manat una dona. Corazon Aquino, presidenta (1986-1992) · Gloria Macapagal Arroyo, presidenta (2001-2010)",
+        "va": "Filipines: Hui mana un home, però ja ha manat una dona. Corazon Aquino, presidenta (1986-1992) · Gloria Macapagal Arroyo, presidenta (2001-2010)",
+        "gl": "Filipinas: Hoxe manda un home, pero xa mandou unha muller. Corazon Aquino, presidenta (1986-1992) · Gloria Macapagal Arroyo, presidenta (2001-2010)",
+        "eu": "Filipinak: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Corazon Aquino, presidentea (1986-1992) · Gloria Macapagal Arroyo, presidentea (2001-2010)",
+        "oc": "Filipines: Aué mane un òme, mès ja a manat ua hemna. Corazon Aquino, presidenta (1986-1992) · Gloria Macapagal Arroyo, presidenta (2001-2010)",
         "en": "Philippines: A man is in charge today, but a woman has been in charge before. Corazon Aquino, president (1986-1992) · Gloria Macapagal Arroyo, president (2001-2010)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -1385,11 +1643,18 @@
       "dato": {
         "es": "Finlandia: Hoy manda un hombre, pero ya ha mandado una mujer. Anneli Jäätteenmäki, primera ministra (2003) · Mari Kiviniemi, primera ministra (2010-2011) · Sanna Marin, primera ministra (2019-2023)",
         "ca": "Finlàndia: Avui mana un home, però ja ha manat una dona. Anneli Jäätteenmäki, primera ministra (2003) · Mari Kiviniemi, primera ministra (2010-2011) · Sanna Marin, primera ministra (2019-2023)",
+        "va": "Finlàndia: Hui mana un home, però ja ha manat una dona. Anneli Jäätteenmäki, primera ministra (2003) · Mari Kiviniemi, primera ministra (2010-2011) · Sanna Marin, primera ministra (2019-2023)",
+        "gl": "Finlandia: Hoxe manda un home, pero xa mandou unha muller. Anneli Jäätteenmäki, primeira ministra (2003) · Mari Kiviniemi, primeira ministra (2010-2011) · Sanna Marin, primeira ministra (2019-2023)",
+        "eu": "Finlandia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Anneli Jäätteenmäki, lehen ministroa (2003) · Mari Kiviniemi, lehen ministroa (2010-2011) · Sanna Marin, lehen ministroa (2019-2023)",
+        "oc": "Finlàndia: Aué mane un òme, mès ja a manat ua hemna. Anneli Jäätteenmäki, prumèra ministra (2003) · Mari Kiviniemi, prumèra ministra (2010-2011) · Sanna Marin, prumèra ministra (2019-2023)",
         "en": "Finland: A man is in charge today, but a woman has been in charge before. Anneli Jäätteenmäki, prime minister (2003) · Mari Kiviniemi, prime minister (2010-2011) · Sanna Marin, prime minister (2019-2023)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -1422,11 +1687,18 @@
       "dato": {
         "es": "Gabón: Hoy manda un hombre, pero ya ha mandado una mujer. Rose Francine Rogombé, presidenta interina (2009). Presidió la transición unos cuatro meses.",
         "ca": "Gabon: Avui mana un home, però ja ha manat una dona. Rose Francine Rogombé, presidenta interina (2009). Va presidir la transició uns quatre mesos.",
+        "va": "Gabon: Hui mana un home, però ja ha manat una dona. Rose Francine Rogombé, presidenta interina (2009). Va presidir la transició uns quatre mesos.",
+        "gl": "Gabón: Hoxe manda un home, pero xa mandou unha muller. Rose Francine Rogombé, presidenta interina (2009). Presidiu a transición uns catro meses.",
+        "eu": "Gabon: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Rose Francine Rogombé, bitarteko presidentea (2009). Lau bat hilabetez izan zen trantsizioko buru.",
+        "oc": "Gabon: Aué mane un òme, mès ja a manat ua hemna. Rose Francine Rogombé, presidenta interina (2009). Presidic era transicion uns quate mesi.",
         "en": "Gabon: A man is in charge today, but a woman has been in charge before. Rose Francine Rogombé, interim president (2009). She presided over the transition for about four months."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -1463,11 +1735,18 @@
       "dato": {
         "es": "Guyana: Hoy manda un hombre, pero ya ha mandado una mujer. Janet Jagan, primera ministra y luego presidenta (1997-1999)",
         "ca": "Guyana: Avui mana un home, però ja ha manat una dona. Janet Jagan, primera ministra i després presidenta (1997-1999)",
+        "va": "Guyana: Hui mana un home, però ja ha manat una dona. Janet Jagan, primera ministra i després presidenta (1997-1999)",
+        "gl": "Güiana: Hoxe manda un home, pero xa mandou unha muller. Janet Jagan, primeira ministra e logo presidenta (1997-1999)",
+        "eu": "Guyana: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Janet Jagan, lehen ministroa eta gero presidentea (1997-1999)",
+        "oc": "Guyana: Aué mane un òme, mès ja a manat ua hemna. Janet Jagan, prumèra ministra e dempús presidenta (1997-1999)",
         "en": "Guyana: A man is in charge today, but a woman has been in charge before. Janet Jagan, prime minister and then president (1997-1999)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -1500,11 +1779,18 @@
       "dato": {
         "es": "Honduras: Hoy manda un hombre, pero ya ha mandado una mujer. Xiomara Castro, presidenta (2022-2026)",
         "ca": "Hondures: Avui mana un home, però ja ha manat una dona. Xiomara Castro, presidenta (2022-2026)",
+        "va": "Hondures: Hui mana un home, però ja ha manat una dona. Xiomara Castro, presidenta (2022-2026)",
+        "gl": "Honduras: Hoxe manda un home, pero xa mandou unha muller. Xiomara Castro, presidenta (2022-2026)",
+        "eu": "Honduras: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Xiomara Castro, presidentea (2022-2026)",
+        "oc": "Honduras: Aué mane un òme, mès ja a manat ua hemna. Xiomara Castro, presidenta (2022-2026)",
         "en": "Honduras: A man is in charge today, but a woman has been in charge before. Xiomara Castro, president (2022-2026)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -1537,11 +1823,18 @@
       "dato": {
         "es": "India: Hoy manda un hombre, pero ya ha mandado una mujer. Indira Gandhi, primera ministra (1966-1977 y 1980-1984). La presidenta de la India (Droupadi Murmu) tiene un cargo ceremonial; manda el primer ministro.",
         "ca": "Índia: Avui mana un home, però ja ha manat una dona. Indira Gandhi, primera ministra (1966-1977 i 1980-1984). La presidenta de l'Índia (Droupadi Murmu) té un càrrec cerimonial; mana el primer ministre.",
+        "va": "Índia: Hui mana un home, però ja ha manat una dona. Indira Gandhi, primera ministra (1966-1977 i 1980-1984). La presidenta de l'Índia (Droupadi Murmu) té un càrrec cerimonial; mana el primer ministre.",
+        "gl": "India: Hoxe manda un home, pero xa mandou unha muller. Indira Gandhi, primeira ministra (1966-1977 e 1980-1984). A presidenta da India (Droupadi Murmu) ten un cargo cerimonial; manda o primeiro ministro.",
+        "eu": "India: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Indira Gandhi, lehen ministroa (1966-1977 eta 1980-1984). Indiako presidenteak (Droupadi Murmu) kargu zeremoniala du; lehen ministroak agintzen du.",
+        "oc": "Índia: Aué mane un òme, mès ja a manat ua hemna. Indira Gandhi, prumèra ministra (1966-1977 e 1980-1984). Era presidenta dera Índia (Droupadi Murmu) a un carg ceremoniau; mane eth prumèr ministre.",
         "en": "India: A man is in charge today, but a woman has been in charge before. Indira Gandhi, prime minister (1966-1977 and 1980-1984). India's president (Droupadi Murmu) holds a ceremonial office; the prime minister is in charge."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -1574,11 +1867,18 @@
       "dato": {
         "es": "Indonesia: Hoy manda un hombre, pero ya ha mandado una mujer. Megawati Sukarnoputri, presidenta (2001-2004)",
         "ca": "Indonèsia: Avui mana un home, però ja ha manat una dona. Megawati Sukarnoputri, presidenta (2001-2004)",
+        "va": "Indonèsia: Hui mana un home, però ja ha manat una dona. Megawati Sukarnoputri, presidenta (2001-2004)",
+        "gl": "Indonesia: Hoxe manda un home, pero xa mandou unha muller. Megawati Sukarnoputri, presidenta (2001-2004)",
+        "eu": "Indonesia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Megawati Sukarnoputri, presidentea (2001-2004)",
+        "oc": "Indonesia: Aué mane un òme, mès ja a manat ua hemna. Megawati Sukarnoputri, presidenta (2001-2004)",
         "en": "Indonesia: A man is in charge today, but a woman has been in charge before. Megawati Sukarnoputri, president (2001-2004)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -1615,11 +1915,18 @@
       "dato": {
         "es": "Israel: Hoy manda un hombre, pero ya ha mandado una mujer. Golda Meir, primera ministra (1969-1974)",
         "ca": "Israel: Avui mana un home, però ja ha manat una dona. Golda Meir, primera ministra (1969-1974)",
+        "va": "Israel: Hui mana un home, però ja ha manat una dona. Golda Meir, primera ministra (1969-1974)",
+        "gl": "Israel: Hoxe manda un home, pero xa mandou unha muller. Golda Meir, primeira ministra (1969-1974)",
+        "eu": "Israel: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Golda Meir, lehen ministroa (1969-1974)",
+        "oc": "Israèl: Aué mane un òme, mès ja a manat ua hemna. Golda Meir, prumèra ministra (1969-1974)",
         "en": "Israel: A man is in charge today, but a woman has been in charge before. Golda Meir, prime minister (1969-1974)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -1652,11 +1959,18 @@
       "dato": {
         "es": "Jamaica: Hoy manda un hombre, pero ya ha mandado una mujer. Portia Simpson-Miller, primera ministra (2006-2007 y 2012-2016)",
         "ca": "Jamaica: Avui mana un home, però ja ha manat una dona. Portia Simpson-Miller, primera ministra (2006-2007 i 2012-2016)",
+        "va": "Jamaica: Hui mana un home, però ja ha manat una dona. Portia Simpson-Miller, primera ministra (2006-2007 i 2012-2016)",
+        "gl": "Xamaica: Hoxe manda un home, pero xa mandou unha muller. Portia Simpson-Miller, primeira ministra (2006-2007 e 2012-2016)",
+        "eu": "Jamaika: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Portia Simpson-Miller, lehen ministroa (2006-2007 eta 2012-2016)",
+        "oc": "Jamaica: Aué mane un òme, mès ja a manat ua hemna. Portia Simpson-Miller, prumèra ministra (2006-2007 e 2012-2016)",
         "en": "Jamaica: A man is in charge today, but a woman has been in charge before. Portia Simpson-Miller, prime minister (2006-2007 and 2012-2016)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -1689,11 +2003,18 @@
       "dato": {
         "es": "Letonia: Hoy manda un hombre, pero ya ha mandado una mujer. Laimdota Straujuma, primera ministra (2014-2016) · Evika Siliņa, primera ministra (2023-2026)",
         "ca": "Letònia: Avui mana un home, però ja ha manat una dona. Laimdota Straujuma, primera ministra (2014-2016) · Evika Siliņa, primera ministra (2023-2026)",
+        "va": "Letònia: Hui mana un home, però ja ha manat una dona. Laimdota Straujuma, primera ministra (2014-2016) · Evika Siliņa, primera ministra (2023-2026)",
+        "gl": "Letonia: Hoxe manda un home, pero xa mandou unha muller. Laimdota Straujuma, primeira ministra (2014-2016) · Evika Siliņa, primeira ministra (2023-2026)",
+        "eu": "Letonia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Laimdota Straujuma, lehen ministroa (2014-2016) · Evika Siliņa, lehen ministroa (2023-2026)",
+        "oc": "Letònia: Aué mane un òme, mès ja a manat ua hemna. Laimdota Straujuma, prumèra ministra (2014-2016) · Evika Siliņa, prumèra ministra (2023-2026)",
         "en": "Latvia: A man is in charge today, but a woman has been in charge before. Laimdota Straujuma, prime minister (2014-2016) · Evika Siliņa, prime minister (2023-2026)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -1726,11 +2047,18 @@
       "dato": {
         "es": "Liberia: Hoy manda un hombre, pero ya ha mandado una mujer. Ellen Johnson Sirleaf, presidenta (2006-2018) · Ruth Perry, presidenta del Consejo de Estado (1996-1997). Ellen Johnson Sirleaf fue la primera mujer elegida presidenta en África.",
         "ca": "Libèria: Avui mana un home, però ja ha manat una dona. Ellen Johnson Sirleaf, presidenta (2006-2018) · Ruth Perry, presidenta del Consell d'Estat (1996-1997). Ellen Johnson Sirleaf va ser la primera dona escollida presidenta a l'Àfrica.",
+        "va": "Libèria: Hui mana un home, però ja ha manat una dona. Ellen Johnson Sirleaf, presidenta (2006-2018) · Ruth Perry, presidenta del Consell d'Estat (1996-1997). Ellen Johnson Sirleaf va ser la primera dona triada presidenta a l'Àfrica.",
+        "gl": "Liberia: Hoxe manda un home, pero xa mandou unha muller. Ellen Johnson Sirleaf, presidenta (2006-2018) · Ruth Perry, presidenta do Consello de Estado (1996-1997). Ellen Johnson Sirleaf foi a primeira muller elixida presidenta en África.",
+        "eu": "Liberia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Ellen Johnson Sirleaf, presidentea (2006-2018) · Ruth Perry, Estatu Kontseiluko presidentea (1996-1997). Ellen Johnson Sirleaf Afrikan presidente hautatu zuten lehen emakumea izan zen.",
+        "oc": "Libèria: Aué mane un òme, mès ja a manat ua hemna. Ellen Johnson Sirleaf, presidenta (2006-2018) · Ruth Perry, presidenta deth Conselh d'Estat (1996-1997). Ellen Johnson Sirleaf siguec era prumèra hemna elegida presidenta en Africa.",
         "en": "Liberia: A man is in charge today, but a woman has been in charge before. Ellen Johnson Sirleaf, president (2006-2018) · Ruth Perry, Chair of the Council of State (1996-1997). Ellen Johnson Sirleaf was the first woman elected president in Africa."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -1767,11 +2095,18 @@
       "dato": {
         "es": "Malaui: Hoy manda un hombre, pero ya ha mandado una mujer. Joyce Banda, presidenta (2012-2014)",
         "ca": "Malawi: Avui mana un home, però ja ha manat una dona. Joyce Banda, presidenta (2012-2014)",
+        "va": "Malawi: Hui mana un home, però ja ha manat una dona. Joyce Banda, presidenta (2012-2014)",
+        "gl": "Malawi: Hoxe manda un home, pero xa mandou unha muller. Joyce Banda, presidenta (2012-2014)",
+        "eu": "Malawi: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Joyce Banda, presidentea (2012-2014)",
+        "oc": "Malawi: Aué mane un òme, mès ja a manat ua hemna. Joyce Banda, presidenta (2012-2014)",
         "en": "Malawi: A man is in charge today, but a woman has been in charge before. Joyce Banda, president (2012-2014)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -1804,11 +2139,18 @@
       "dato": {
         "es": "Nepal: Hoy manda un hombre, pero ya ha mandado una mujer. Sushila Karki, primera ministra de un gobierno interino (2025-2026). Dirigió unos seis meses el gobierno interino que convocó elecciones.",
         "ca": "Nepal: Avui mana un home, però ja ha manat una dona. Sushila Karki, primera ministra d'un govern interí (2025-2026). Va dirigir uns sis mesos el govern interí que va convocar eleccions.",
+        "va": "Nepal: Hui mana un home, però ja ha manat una dona. Sushila Karki, primera ministra d'un govern interí (2025-2026). Va dirigir uns sis mesos el govern interí que va convocar eleccions.",
+        "gl": "Nepal: Hoxe manda un home, pero xa mandou unha muller. Sushila Karki, primeira ministra dun goberno interino (2025-2026). Dirixiu uns seis meses o goberno interino que convocou eleccións.",
+        "eu": "Nepal: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Sushila Karki, bitarteko gobernu bateko lehen ministroa (2025-2026). Sei bat hilabetez zuzendu zuen hauteskundeak deitu zituen bitarteko gobernua.",
+        "oc": "Nepal: Aué mane un òme, mès ja a manat ua hemna. Sushila Karki, prumèra ministra d'un govèrn interin (2025-2026). Dirigic uns sies mesi eth govèrn interin que convoquèc eleccions.",
         "en": "Nepal: A man is in charge today, but a woman has been in charge before. Sushila Karki, prime minister of an interim government (2025-2026). She led the interim government that called elections for about six months."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -1841,11 +2183,18 @@
       "dato": {
         "es": "Noruega: Hoy manda un hombre, pero ya ha mandado una mujer. Gro Harlem Brundtland, primera ministra (1981, 1986-1989 y 1990-1996) · Erna Solberg, primera ministra (2013-2021)",
         "ca": "Noruega: Avui mana un home, però ja ha manat una dona. Gro Harlem Brundtland, primera ministra (1981, 1986-1989 i 1990-1996) · Erna Solberg, primera ministra (2013-2021)",
+        "va": "Noruega: Hui mana un home, però ja ha manat una dona. Gro Harlem Brundtland, primera ministra (1981, 1986-1989 i 1990-1996) · Erna Solberg, primera ministra (2013-2021)",
+        "gl": "Noruega: Hoxe manda un home, pero xa mandou unha muller. Gro Harlem Brundtland, primeira ministra (1981, 1986-1989 e 1990-1996) · Erna Solberg, primeira ministra (2013-2021)",
+        "eu": "Norvegia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Gro Harlem Brundtland, lehen ministroa (1981, 1986-1989 eta 1990-1996) · Erna Solberg, lehen ministroa (2013-2021)",
+        "oc": "Norvègia: Aué mane un òme, mès ja a manat ua hemna. Gro Harlem Brundtland, prumèra ministra (1981, 1986-1989 e 1990-1996) · Erna Solberg, prumèra ministra (2013-2021)",
         "en": "Norway: A man is in charge today, but a woman has been in charge before. Gro Harlem Brundtland, prime minister (1981, 1986-1989 and 1990-1996) · Erna Solberg, prime minister (2013-2021)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -1878,11 +2227,18 @@
       "dato": {
         "es": "Nueva Zelanda: Hoy manda un hombre, pero ya ha mandado una mujer. Jenny Shipley, primera ministra (1997-1999) · Helen Clark, primera ministra (1999-2008) · Jacinda Ardern, primera ministra (2017-2023)",
         "ca": "Nova Zelanda: Avui mana un home, però ja ha manat una dona. Jenny Shipley, primera ministra (1997-1999) · Helen Clark, primera ministra (1999-2008) · Jacinda Ardern, primera ministra (2017-2023)",
+        "va": "Nova Zelanda: Hui mana un home, però ja ha manat una dona. Jenny Shipley, primera ministra (1997-1999) · Helen Clark, primera ministra (1999-2008) · Jacinda Ardern, primera ministra (2017-2023)",
+        "gl": "Nova Zelandia: Hoxe manda un home, pero xa mandou unha muller. Jenny Shipley, primeira ministra (1997-1999) · Helen Clark, primeira ministra (1999-2008) · Jacinda Ardern, primeira ministra (2017-2023)",
+        "eu": "Zeelanda Berria: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Jenny Shipley, lehen ministroa (1997-1999) · Helen Clark, lehen ministroa (1999-2008) · Jacinda Ardern, lehen ministroa (2017-2023)",
+        "oc": "Naua Zelanda: Aué mane un òme, mès ja a manat ua hemna. Jenny Shipley, prumèra ministra (1997-1999) · Helen Clark, prumèra ministra (1999-2008) · Jacinda Ardern, prumèra ministra (2017-2023)",
         "en": "New Zealand: A man is in charge today, but a woman has been in charge before. Jenny Shipley, prime minister (1997-1999) · Helen Clark, prime minister (1999-2008) · Jacinda Ardern, prime minister (2017-2023)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Oceanía",
@@ -1919,11 +2275,18 @@
       "dato": {
         "es": "Pakistán: Hoy manda un hombre, pero ya ha mandado una mujer. Benazir Bhutto, primera ministra (1988-1990 y 1993-1996)",
         "ca": "Pakistan: Avui mana un home, però ja ha manat una dona. Benazir Bhutto, primera ministra (1988-1990 i 1993-1996)",
+        "va": "Pakistan: Hui mana un home, però ja ha manat una dona. Benazir Bhutto, primera ministra (1988-1990 i 1993-1996)",
+        "gl": "Paquistán: Hoxe manda un home, pero xa mandou unha muller. Benazir Bhutto, primeira ministra (1988-1990 e 1993-1996)",
+        "eu": "Pakistan: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Benazir Bhutto, lehen ministroa (1988-1990 eta 1993-1996)",
+        "oc": "Pakistan: Aué mane un òme, mès ja a manat ua hemna. Benazir Bhutto, prumèra ministra (1988-1990 e 1993-1996)",
         "en": "Pakistan: A man is in charge today, but a woman has been in charge before. Benazir Bhutto, prime minister (1988-1990 and 1993-1996)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -1956,11 +2319,18 @@
       "dato": {
         "es": "Panamá: Hoy manda un hombre, pero ya ha mandado una mujer. Mireya Moscoso, presidenta (1999-2004)",
         "ca": "Panamà: Avui mana un home, però ja ha manat una dona. Mireya Moscoso, presidenta (1999-2004)",
+        "va": "Panamà: Hui mana un home, però ja ha manat una dona. Mireya Moscoso, presidenta (1999-2004)",
+        "gl": "Panamá: Hoxe manda un home, pero xa mandou unha muller. Mireya Moscoso, presidenta (1999-2004)",
+        "eu": "Panama: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Mireya Moscoso, presidentea (1999-2004)",
+        "oc": "Panamà: Aué mane un òme, mès ja a manat ua hemna. Mireya Moscoso, presidenta (1999-2004)",
         "en": "Panama: A man is in charge today, but a woman has been in charge before. Mireya Moscoso, president (1999-2004)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -1993,11 +2363,18 @@
       "dato": {
         "es": "Reino Unido: Hoy manda un hombre, pero ya ha mandado una mujer. Margaret Thatcher, primera ministra (1979-1990) · Theresa May, primera ministra (2016-2019) · Liz Truss, primera ministra (2022)",
         "ca": "Regne Unit: Avui mana un home, però ja ha manat una dona. Margaret Thatcher, primera ministra (1979-1990) · Theresa May, primera ministra (2016-2019) · Liz Truss, primera ministra (2022)",
+        "va": "Regne Unit: Hui mana un home, però ja ha manat una dona. Margaret Thatcher, primera ministra (1979-1990) · Theresa May, primera ministra (2016-2019) · Liz Truss, primera ministra (2022)",
+        "gl": "Reino Unido: Hoxe manda un home, pero xa mandou unha muller. Margaret Thatcher, primeira ministra (1979-1990) · Theresa May, primeira ministra (2016-2019) · Liz Truss, primeira ministra (2022)",
+        "eu": "Erresuma Batua: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Margaret Thatcher, lehen ministroa (1979-1990) · Theresa May, lehen ministroa (2016-2019) · Liz Truss, lehen ministroa (2022)",
+        "oc": "Reiaume Unit: Aué mane un òme, mès ja a manat ua hemna. Margaret Thatcher, prumèra ministra (1979-1990) · Theresa May, prumèra ministra (2016-2019) · Liz Truss, prumèra ministra (2022)",
         "en": "United Kingdom: A man is in charge today, but a woman has been in charge before. Margaret Thatcher, prime minister (1979-1990) · Theresa May, prime minister (2016-2019) · Liz Truss, prime minister (2022)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2030,11 +2407,18 @@
       "dato": {
         "es": "República Centroafricana: Hoy manda un hombre, pero ya ha mandado una mujer. Catherine Samba-Panza, presidenta de la transición (2014-2016)",
         "ca": "República Centreafricana: Avui mana un home, però ja ha manat una dona. Catherine Samba-Panza, presidenta de la transició (2014-2016)",
+        "va": "República Centreafricana: Hui mana un home, però ja ha manat una dona. Catherine Samba-Panza, presidenta de la transició (2014-2016)",
+        "gl": "República Centroafricana: Hoxe manda un home, pero xa mandou unha muller. Catherine Samba-Panza, presidenta da transición (2014-2016)",
+        "eu": "Afrika Erdiko Errepublika: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Catherine Samba-Panza, trantsizioko presidentea (2014-2016)",
+        "oc": "Republica Centreafricana: Aué mane un òme, mès ja a manat ua hemna. Catherine Samba-Panza, presidenta dera transicion (2014-2016)",
         "en": "Central African Republic: A man is in charge today, but a woman has been in charge before. Catherine Samba-Panza, transitional president (2014-2016)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -2067,11 +2451,18 @@
       "dato": {
         "es": "Samoa: Hoy manda un hombre, pero ya ha mandado una mujer. Fiamē Naomi Mataʻafa, primera ministra (2021-2025)",
         "ca": "Samoa: Avui mana un home, però ja ha manat una dona. Fiamē Naomi Mataʻafa, primera ministra (2021-2025)",
+        "va": "Samoa: Hui mana un home, però ja ha manat una dona. Fiamē Naomi Mataʻafa, primera ministra (2021-2025)",
+        "gl": "Samoa: Hoxe manda un home, pero xa mandou unha muller. Fiamē Naomi Mataʻafa, primeira ministra (2021-2025)",
+        "eu": "Samoa: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Fiamē Naomi Mataʻafa, lehen ministroa (2021-2025)",
+        "oc": "Samoa: Aué mane un òme, mès ja a manat ua hemna. Fiamē Naomi Mataʻafa, prumèra ministra (2021-2025)",
         "en": "Samoa: A man is in charge today, but a woman has been in charge before. Fiamē Naomi Mataʻafa, prime minister (2021-2025)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Oceanía",
@@ -2104,11 +2495,18 @@
       "dato": {
         "es": "Sri Lanka: Hoy manda un hombre, pero ya ha mandado una mujer. Sirimavo Bandaranaike, primera ministra (1960-1965 y 1970-1977) · Chandrika Kumaratunga, presidenta (1994-2005). Sirimavo Bandaranaike fue la primera mujer del mundo primera ministra (1960).",
         "ca": "Sri Lanka: Avui mana un home, però ja ha manat una dona. Sirimavo Bandaranaike, primera ministra (1960-1965 i 1970-1977) · Chandrika Kumaratunga, presidenta (1994-2005). Sirimavo Bandaranaike va ser la primera dona del món primera ministra (1960).",
+        "va": "Sri Lanka: Hui mana un home, però ja ha manat una dona. Sirimavo Bandaranaike, primera ministra (1960-1965 i 1970-1977) · Chandrika Kumaratunga, presidenta (1994-2005). Sirimavo Bandaranaike va ser la primera dona del món primera ministra (1960).",
+        "gl": "Sri Lanka: Hoxe manda un home, pero xa mandou unha muller. Sirimavo Bandaranaike, primeira ministra (1960-1965 e 1970-1977) · Chandrika Kumaratunga, presidenta (1994-2005). Sirimavo Bandaranaike foi a primeira muller do mundo primeira ministra (1960).",
+        "eu": "Sri Lanka: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Sirimavo Bandaranaike, lehen ministroa (1960-1965 eta 1970-1977) · Chandrika Kumaratunga, presidentea (1994-2005). Sirimavo Bandaranaike munduko lehen emakume lehen ministroa izan zen (1960).",
+        "oc": "Sri Lanka: Aué mane un òme, mès ja a manat ua hemna. Sirimavo Bandaranaike, prumèra ministra (1960-1965 e 1970-1977) · Chandrika Kumaratunga, presidenta (1994-2005). Sirimavo Bandaranaike siguec era prumèra hemna deth mon prumèra ministra (1960).",
         "en": "Sri Lanka: A man is in charge today, but a woman has been in charge before. Sirimavo Bandaranaike, prime minister (1960-1965 and 1970-1977) · Chandrika Kumaratunga, president (1994-2005). Sirimavo Bandaranaike was the world's first woman prime minister (1960)."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -2141,11 +2539,18 @@
       "dato": {
         "es": "Suecia: Hoy manda un hombre, pero ya ha mandado una mujer. Magdalena Andersson, primera ministra (2021-2022). En noviembre de 2026 el gobierno sueco está en funciones y puede cambiar en pocas semanas.",
         "ca": "Suècia: Avui mana un home, però ja ha manat una dona. Magdalena Andersson, primera ministra (2021-2022). El novembre del 2026 el govern suec està en funcions i pot canviar en poques setmanes.",
+        "va": "Suècia: Hui mana un home, però ja ha manat una dona. Magdalena Andersson, primera ministra (2021-2022). El novembre del 2026 el govern suec està en funcions i pot canviar en poques setmanes.",
+        "gl": "Suecia: Hoxe manda un home, pero xa mandou unha muller. Magdalena Andersson, primeira ministra (2021-2022). En novembro de 2026 o goberno sueco está en funcións e pode cambiar en poucas semanas.",
+        "eu": "Suedia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Magdalena Andersson, lehen ministroa (2021-2022). 2026ko azaroan Suediako gobernua jardunean dago eta aste gutxitan alda daiteke.",
+        "oc": "Sueda: Aué mane un òme, mès ja a manat ua hemna. Magdalena Andersson, prumèra ministra (2021-2022). En nouème de 2026 eth govèrn suèc ei en foncions e pòt cambiar en pòques setmanes.",
         "en": "Sweden: A man is in charge today, but a woman has been in charge before. Magdalena Andersson, prime minister (2021-2022). In November 2026 the Swedish government is a caretaker government and may change within a few weeks."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2178,11 +2583,18 @@
       "dato": {
         "es": "Tailandia: Hoy manda un hombre, pero ya ha mandado una mujer. Yingluck Shinawatra, primera ministra (2011-2014) · Paetongtarn Shinawatra, primera ministra (2024-2025)",
         "ca": "Tailàndia: Avui mana un home, però ja ha manat una dona. Yingluck Shinawatra, primera ministra (2011-2014) · Paetongtarn Shinawatra, primera ministra (2024-2025)",
+        "va": "Tailàndia: Hui mana un home, però ja ha manat una dona. Yingluck Shinawatra, primera ministra (2011-2014) · Paetongtarn Shinawatra, primera ministra (2024-2025)",
+        "gl": "Tailandia: Hoxe manda un home, pero xa mandou unha muller. Yingluck Shinawatra, primeira ministra (2011-2014) · Paetongtarn Shinawatra, primeira ministra (2024-2025)",
+        "eu": "Thailandia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Yingluck Shinawatra, lehen ministroa (2011-2014) · Paetongtarn Shinawatra, lehen ministroa (2024-2025)",
+        "oc": "Tailàndia: Aué mane un òme, mès ja a manat ua hemna. Yingluck Shinawatra, prumèra ministra (2011-2014) · Paetongtarn Shinawatra, prumèra ministra (2024-2025)",
         "en": "Thailand: A man is in charge today, but a woman has been in charge before. Yingluck Shinawatra, prime minister (2011-2014) · Paetongtarn Shinawatra, prime minister (2024-2025)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -2215,11 +2627,18 @@
       "dato": {
         "es": "Turquía: Hoy manda un hombre, pero ya ha mandado una mujer. Tansu Çiller, primera ministra (1993-1996)",
         "ca": "Turquia: Avui mana un home, però ja ha manat una dona. Tansu Çiller, primera ministra (1993-1996)",
+        "va": "Turquia: Hui mana un home, però ja ha manat una dona. Tansu Çiller, primera ministra (1993-1996)",
+        "gl": "Turquía: Hoxe manda un home, pero xa mandou unha muller. Tansu Çiller, primeira ministra (1993-1996)",
+        "eu": "Turkia: Gaur gizon batek agintzen du, baina emakume batek agindu du jada. Tansu Çiller, lehen ministroa (1993-1996)",
+        "oc": "Turquia: Aué mane un òme, mès ja a manat ua hemna. Tansu Çiller, prumèra ministra (1993-1996)",
         "en": "Turkey: A man is in charge today, but a woman has been in charge before. Tansu Çiller, prime minister (1993-1996)"
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -2252,11 +2671,17 @@
       "dato": {
         "es": "Bosnia y Herzegovina: El poder está repartido o es difícil de decir. Borjana Krišto, presidenta del Consejo de Ministros (desde 2023). El país lo dirige una presidencia de tres personas, con un alto representante internacional.",
         "ca": "Bòsnia i Hercegovina: El poder està repartit o és difícil de dir. Borjana Krišto, presidenta del Consell de Ministres (des del 2023). El país el dirigeix una presidència de tres persones, amb un alt representant internacional.",
+        "gl": "Bosnia e Hercegovina: O poder está repartido ou é difícil de dicir. Borjana Krišto, presidenta do Consello de Ministros (desde 2023). O país diríxeo unha presidencia de tres persoas, cun alto representante internacional.",
+        "eu": "Bosnia-Herzegovina: Boterea banatuta dago edo zaila da esatea. Borjana Krišto, Ministro Kontseiluko presidentea (2023tik). Herrialdea hiru pertsonako presidentetza batek zuzentzen du, nazioarteko ordezkari goren batekin.",
+        "oc": "Bòsnia e Ercegovina: Eth poder ei repartit o ei de mau díder. Borjana Krišto, presidenta deth Conselh de Ministres (dempús 2023). Eth país lo dirigís ua presidéncia de tres persones, damb un naut representant internacionau.",
         "en": "Bosnia and Herzegovina: Power is shared or hard to pin down. Borjana Krišto, Chair of the Council of Ministers (since 2023). The country is led by a three-member presidency, with an international High Representative."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2289,11 +2714,17 @@
       "dato": {
         "es": "Cabo Verde: El poder está repartido o es difícil de decir. Janira Hopffer Almada, presidenta interina (septiembre-noviembre de 2026). En Cabo Verde el poder se reparte entre la presidencia y el primer ministro.",
         "ca": "Cap Verd: El poder està repartit o és difícil de dir. Janira Hopffer Almada, presidenta interina (setembre-novembre del 2026). A Cap Verd el poder es reparteix entre la presidència i el primer ministre.",
+        "gl": "Cabo Verde: O poder está repartido ou é difícil de dicir. Janira Hopffer Almada, presidenta interina (setembro-novembro de 2026). En Cabo Verde o poder repártese entre a presidencia e o primeiro ministro.",
+        "eu": "Cabo Verde: Boterea banatuta dago edo zaila da esatea. Janira Hopffer Almada, bitarteko presidentea (2026ko iraila-azaroa). Cabo Verden presidentetzaren eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Cap Verd: Eth poder ei repartit o ei de mau díder. Janira Hopffer Almada, presidenta interina (seteme-nouème de 2026). En Cap Verd eth poder se repartís entre era presidéncia e eth prumèr ministre.",
         "en": "Cape Verde: Power is shared or hard to pin down. Janira Hopffer Almada, interim president (September-November 2026). In Cape Verde power is divided between the presidency and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -2326,11 +2757,17 @@
       "dato": {
         "es": "Ciudad del Vaticano: El poder está repartido o es difícil de decir. Raffaella Petrini, presidenta de la Gobernación (desde 2025). En el Vaticano el poder lo tiene el papa.",
         "ca": "Ciutat del Vaticà: El poder està repartit o és difícil de dir. Raffaella Petrini, presidenta de la Governació (des del 2025). Al Vaticà el poder el té el papa.",
+        "gl": "Cidade do Vaticano: O poder está repartido ou é difícil de dicir. Raffaella Petrini, presidenta da Gobernación (desde 2025). No Vaticano o poder teno o papa.",
+        "eu": "Vatikano Hiria: Boterea banatuta dago edo zaila da esatea. Raffaella Petrini, Gobernazioko presidentea (2025etik). Vatikanoan aita santuak du boterea.",
+        "oc": "Ciutat dera Vaticana: Eth poder ei repartit o ei de mau díder. Raffaella Petrini, presidenta dera Governacion (dempús 2025). En Vatican eth poder l'a eth papa.",
         "en": "Vatican City: Power is shared or hard to pin down. Raffaella Petrini, President of the Governorate (since 2025). In the Vatican, power lies with the Pope."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2359,11 +2796,17 @@
       "dato": {
         "es": "Francia: El poder está repartido o es difícil de decir. Édith Cresson, primera ministra (1991-1992) · Élisabeth Borne, primera ministra (2022-2024). En Francia el poder lo comparten el presidente y el primer ministro. Nunca ha habido una presidenta.",
         "ca": "França: El poder està repartit o és difícil de dir. Édith Cresson, primera ministra (1991-1992) · Élisabeth Borne, primera ministra (2022-2024). A França el poder el comparteixen el president i el primer ministre. Mai no hi ha hagut cap presidenta.",
+        "gl": "Francia: O poder está repartido ou é difícil de dicir. Édith Cresson, primeira ministra (1991-1992) · Élisabeth Borne, primeira ministra (2022-2024). En Francia o poder compárteno o presidente e o primeiro ministro. Nunca houbo unha presidenta.",
+        "eu": "Frantzia: Boterea banatuta dago edo zaila da esatea. Édith Cresson, lehen ministroa (1991-1992) · Élisabeth Borne, lehen ministroa (2022-2024). Frantzian presidenteak eta lehen ministroak partekatzen dute boterea. Inoiz ez da emakume presidenterik izan.",
+        "oc": "França: Eth poder ei repartit o ei de mau díder. Édith Cresson, prumèra ministra (1991-1992) · Élisabeth Borne, prumèra ministra (2022-2024). En França eth poder lo compartissen eth president e eth prumèr ministre. Jamès i a auut ua presidenta.",
         "en": "France: Power is shared or hard to pin down. Édith Cresson, prime minister (1991-1992) · Élisabeth Borne, prime minister (2022-2024). In France power is shared between the president and the prime minister. There has never been a woman president."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2392,11 +2835,18 @@
       "dato": {
         "es": "Georgia: El poder está repartido o es difícil de decir. Nino Burjanadze, presidenta interina (2003-2004 y 2007-2008). Georgia cambió de sistema de gobierno y sus presidentas interinas lo fueron solo unos meses.",
         "ca": "Geòrgia: El poder està repartit o és difícil de dir. Nino Burjanadze, presidenta interina (2003-2004 i 2007-2008). Geòrgia va canviar de sistema de govern i les seves presidentes interines ho van ser només uns mesos.",
+        "va": "Geòrgia: El poder està repartit o és difícil de dir. Nino Burjanadze, presidenta interina (2003-2004 i 2007-2008). Geòrgia va canviar de sistema de govern i les seues presidentes interines ho van ser només uns mesos.",
+        "gl": "Xeorxia: O poder está repartido ou é difícil de dicir. Nino Burjanadze, presidenta interina (2003-2004 e 2007-2008). Xeorxia cambiou de sistema de goberno e as súas presidentas interinas foron só uns meses.",
+        "eu": "Georgia: Boterea banatuta dago edo zaila da esatea. Nino Burjanadze, bitarteko presidentea (2003-2004 eta 2007-2008). Georgiak gobernu-sistema aldatu zuen, eta bitarteko presidente emakumeak hilabete batzuez baino ez ziren izan.",
+        "oc": "Geòrgia: Eth poder ei repartit o ei de mau díder. Nino Burjanadze, presidenta interina (2003-2004 e 2007-2008). Georgia cambièc de sistèma de govèrn e es sues presidentes interines ac sigueren sonque uns mesi.",
         "en": "Georgia: Power is shared or hard to pin down. Nino Burjanadze, interim president (2003-2004 and 2007-2008). Georgia changed its system of government, and its interim women presidents held office for only a few months."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -2433,11 +2883,17 @@
       "dato": {
         "es": "Guinea-Bisáu: El poder está repartido o es difícil de decir. Adiato Djaló Nandigna, primera ministra en funciones (2012) · Carmen Pereira, presidenta en funciones dos días (1984). En Guinea-Bisáu el poder se reparte entre el presidente y el primer ministro.",
         "ca": "Guinea Bissau: El poder està repartit o és difícil de dir. Adiato Djaló Nandigna, primera ministra en funcions (2012) · Carmen Pereira, presidenta en funcions dos dies (1984). A Guinea Bissau el poder es reparteix entre el president i el primer ministre.",
+        "gl": "Guinea Bissau: O poder está repartido ou é difícil de dicir. Adiato Djaló Nandigna, primeira ministra en funcións (2012) · Carmen Pereira, presidenta en funcións dous días (1984). En Guinea Bissau o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Ginea Bissau: Boterea banatuta dago edo zaila da esatea. Adiato Djaló Nandigna, jarduneko lehen ministroa (2012) · Carmen Pereira, jarduneko presidentea bi egunez (1984). Guinea Bissaun presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Guinèa Bissau: Eth poder ei repartit o ei de mau díder. Adiato Djaló Nandigna, prumèra ministra en foncions (2012) · Carmen Pereira, presidenta en foncions dus dies (1984). En Guinea Bissau eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "Guinea-Bissau: Power is shared or hard to pin down. Adiato Djaló Nandigna, acting prime minister (2012) · Carmen Pereira, acting president for two days (1984). In Guinea-Bissau power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -2470,11 +2926,17 @@
       "dato": {
         "es": "Haití: El poder está repartido o es difícil de decir. Ertha Pascal-Trouillot, presidenta provisional (1990-1991) · Claudette Werleigh, primera ministra (1995-1996) · Michèle Pierre-Louis, primera ministra (2008-2009). Haití ha tenido presidentes provisionales, primeros ministros y consejos de transición, y el poder real ha cambiado de manos. Las fechas exactas de Werleigh y Pierre-Louis no están confirmadas.",
         "ca": "Haití: El poder està repartit o és difícil de dir. Ertha Pascal-Trouillot, presidenta provisional (1990-1991) · Claudette Werleigh, primera ministra (1995-1996) · Michèle Pierre-Louis, primera ministra (2008-2009). Haití ha tingut presidents provisionals, primers ministres i consells de transició, i el poder real ha canviat de mans. Les dates exactes de Werleigh i Pierre-Louis no estan confirmades.",
+        "gl": "Haití: O poder está repartido ou é difícil de dicir. Ertha Pascal-Trouillot, presidenta provisional (1990-1991) · Claudette Werleigh, primeira ministra (1995-1996) · Michèle Pierre-Louis, primeira ministra (2008-2009). Haití tivo presidentes provisionais, primeiros ministros e consellos de transición, e o poder real cambiou de mans. As datas exactas de Werleigh e Pierre-Louis non están confirmadas.",
+        "eu": "Haiti: Boterea banatuta dago edo zaila da esatea. Ertha Pascal-Trouillot, behin-behineko presidentea (1990-1991) · Claudette Werleigh, lehen ministroa (1995-1996) · Michèle Pierre-Louis, lehen ministroa (2008-2009). Haitik behin-behineko presidenteak, lehen ministroak eta trantsizio-kontseiluak izan ditu, eta benetako boterea eskuz aldatu da. Werleighen eta Pierre-Louisen data zehatzak ez daude baieztatuta.",
+        "oc": "Haití: Eth poder ei repartit o ei de mau díder. Ertha Pascal-Trouillot, presidenta provisionau (1990-1991) · Claudette Werleigh, prumèra ministra (1995-1996) · Michèle Pierre-Louis, prumèra ministra (2008-2009). Haití a auut presidents provisionaus, prumèrs ministres e conselhs de transicion, e eth poder reau a cambiat de mans. Es dates exactes de Werleigh e Pierre-Louis non son confirmades.",
         "en": "Haiti: Power is shared or hard to pin down. Ertha Pascal-Trouillot, provisional president (1990-1991) · Claudette Werleigh, prime minister (1995-1996) · Michèle Pierre-Louis, prime minister (2008-2009). Haiti has had provisional presidents, prime ministers and transition councils, and real power has changed hands. The exact dates for Werleigh and Pierre-Louis are not confirmed."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -2523,11 +2985,17 @@
       "dato": {
         "es": "Kirguistán: El poder está repartido o es difícil de decir. Roza Otunbayeva, presidenta (interina, 2010-2011). Durante su mandato el poder pasó de la presidencia al gobierno.",
         "ca": "Kirguizistan: El poder està repartit o és difícil de dir. Roza Otunbayeva, presidenta (interina, 2010-2011). Durant el seu mandat el poder va passar de la presidència al govern.",
+        "gl": "Kirguizistán: O poder está repartido ou é difícil de dicir. Roza Otunbayeva, presidenta (interina, 2010-2011). Durante o seu mandato o poder pasou da presidencia ao goberno.",
+        "eu": "Kirgizistan: Boterea banatuta dago edo zaila da esatea. Roza Otunbayeva, presidentea (bitarteko, 2010-2011). Haren agintaldian boterea presidentetzatik gobernura pasatu zen.",
+        "oc": "Kirguizstan: Eth poder ei repartit o ei de mau díder. Roza Otunbayeva, presidenta (interina, 2010-2011). Pendent eth sòn mandat eth poder passèc dera presidéncia ath govèrn.",
         "en": "Kyrgyzstan: Power is shared or hard to pin down. Roza Otunbayeva, president (interim, 2010-2011). During her term, power passed from the presidency to the government."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -2560,11 +3028,17 @@
       "dato": {
         "es": "Liechtenstein: El poder está repartido o es difícil de decir. Brigitte Haas, jefa del gobierno (desde abril de 2025). El príncipe conserva gran parte del poder real.",
         "ca": "Liechtenstein: El poder està repartit o és difícil de dir. Brigitte Haas, cap del govern (des de l'abril del 2025). El príncep conserva gran part del poder real.",
+        "gl": "Liechtenstein: O poder está repartido ou é difícil de dicir. Brigitte Haas, xefa do goberno (desde abril de 2025). O príncipe conserva gran parte do poder real.",
+        "eu": "Liechtenstein: Boterea banatuta dago edo zaila da esatea. Brigitte Haas, gobernuburua (2025eko apiriletik). Printzeak benetako boterearen zati handi bat gordetzen du.",
+        "oc": "Liechtenstein: Eth poder ei repartit o ei de mau díder. Brigitte Haas, caps deth govèrn (dempús abriu de 2025). Eth prince consèrve ua grana part deth poder reau.",
         "en": "Liechtenstein: Power is shared or hard to pin down. Brigitte Haas, head of government (since April 2025). The prince keeps much of the real power."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2597,11 +3071,17 @@
       "dato": {
         "es": "Lituania: El poder está repartido o es difícil de decir. Kazimira Prunskienė, primera ministra (1990-1991) · Ingrida Šimonytė, primera ministra (2020-2024) · Inga Ruginienė, primera ministra (2025-2026) · Dalia Grybauskaitė, presidenta (2009-2019). Lituania reparte el poder entre la presidencia y la primera ministra.",
         "ca": "Lituània: El poder està repartit o és difícil de dir. Kazimira Prunskienė, primera ministra (1990-1991) · Ingrida Šimonytė, primera ministra (2020-2024) · Inga Ruginienė, primera ministra (2025-2026) · Dalia Grybauskaitė, presidenta (2009-2019). Lituània reparteix el poder entre la presidència i la primera ministra.",
+        "gl": "Lituania: O poder está repartido ou é difícil de dicir. Kazimira Prunskienė, primeira ministra (1990-1991) · Ingrida Šimonytė, primeira ministra (2020-2024) · Inga Ruginienė, primeira ministra (2025-2026) · Dalia Grybauskaitė, presidenta (2009-2019). Lituania reparte o poder entre a presidencia e a primeira ministra.",
+        "eu": "Lituania: Boterea banatuta dago edo zaila da esatea. Kazimira Prunskienė, lehen ministroa (1990-1991) · Ingrida Šimonytė, lehen ministroa (2020-2024) · Inga Ruginienė, lehen ministroa (2025-2026) · Dalia Grybauskaitė, presidentea (2009-2019). Lituaniak presidentetzaren eta lehen ministroaren artean banatzen du boterea.",
+        "oc": "Lituània: Eth poder ei repartit o ei de mau díder. Kazimira Prunskienė, prumèra ministra (1990-1991) · Ingrida Šimonytė, prumèra ministra (2020-2024) · Inga Ruginienė, prumèra ministra (2025-2026) · Dalia Grybauskaitė, presidenta (2009-2019). Lituània repartís eth poder entre era presidéncia e era prumèra ministra.",
         "en": "Lithuania: Power is shared or hard to pin down. Kazimira Prunskienė, prime minister (1990-1991) · Ingrida Šimonytė, prime minister (2020-2024) · Inga Ruginienė, prime minister (2025-2026) · Dalia Grybauskaitė, president (2009-2019). Lithuania divides power between the presidency and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2634,11 +3114,17 @@
       "dato": {
         "es": "Malí: El poder está repartido o es difícil de decir. Cissé Mariam Kaïdama Sidibé, primera ministra (2011-2012). En Malí el poder se ha repartido entre el presidente y el primer ministro.",
         "ca": "Mali: El poder està repartit o és difícil de dir. Cissé Mariam Kaïdama Sidibé, primera ministra (2011-2012). A Mali el poder s'ha repartit entre el president i el primer ministre.",
+        "gl": "Malí: O poder está repartido ou é difícil de dicir. Cissé Mariam Kaïdama Sidibé, primeira ministra (2011-2012). En Malí o poder repartiuse entre o presidente e o primeiro ministro.",
+        "eu": "Mali: Boterea banatuta dago edo zaila da esatea. Cissé Mariam Kaïdama Sidibé, lehen ministroa (2011-2012). Malin presidentearen eta lehen ministroaren artean banatu izan da boterea.",
+        "oc": "Mali: Eth poder ei repartit o ei de mau díder. Cissé Mariam Kaïdama Sidibé, prumèra ministra (2011-2012). En Mali eth poder s'a repartit entre eth president e eth prumèr ministre.",
         "en": "Mali: Power is shared or hard to pin down. Cissé Mariam Kaïdama Sidibé, prime minister (2011-2012). In Mali power has been divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -2671,11 +3157,17 @@
       "dato": {
         "es": "Marruecos: El poder está repartido o es difícil de decir. Fatima Ezzahra El Mansouri, primera ministra (desde septiembre de 2026). En Marruecos el rey es la máxima autoridad y nombra a la primera ministra.",
         "ca": "Marroc: El poder està repartit o és difícil de dir. Fatima Ezzahra El Mansouri, primera ministra (des del setembre del 2026). Al Marroc el rei és la màxima autoritat i nomena la primera ministra.",
+        "gl": "Marrocos: O poder está repartido ou é difícil de dicir. Fatima Ezzahra El Mansouri, primeira ministra (desde setembro de 2026). En Marrocos o rei é a máxima autoridade e nomea a primeira ministra.",
+        "eu": "Maroko: Boterea banatuta dago edo zaila da esatea. Fatima Ezzahra El Mansouri, lehen ministroa (2026ko irailetik). Marokon erregea da agintari gorena, eta berak izendatzen du lehen ministroa.",
+        "oc": "Maròc: Eth poder ei repartit o ei de mau díder. Fatima Ezzahra El Mansouri, prumèra ministra (dempús seteme de 2026). En Marròc eth rei ei era maxima autoritat e nomene era prumèra ministra.",
         "en": "Morocco: Power is shared or hard to pin down. Fatima Ezzahra El Mansouri, prime minister (since September 2026). In Morocco the king is the highest authority and appoints the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -2708,11 +3200,17 @@
       "dato": {
         "es": "Moldavia: El poder está repartido o es difícil de decir. Maia Sandu, presidenta (desde 2020) y antes primera ministra (2019) · Zinaida Greceanîi, primera ministra (2008-2009) · Natalia Gavrilița, primera ministra (2021-2023). En Moldavia el poder se reparte entre la presidenta y el primer ministro.",
         "ca": "Moldàvia: El poder està repartit o és difícil de dir. Maia Sandu, presidenta (des del 2020) i abans primera ministra (2019) · Zinaida Greceanîi, primera ministra (2008-2009) · Natalia Gavrilița, primera ministra (2021-2023). A Moldàvia el poder es reparteix entre la presidenta i el primer ministre.",
+        "gl": "Moldavia: O poder está repartido ou é difícil de dicir. Maia Sandu, presidenta (desde 2020) e antes primeira ministra (2019) · Zinaida Greceanîi, primeira ministra (2008-2009) · Natalia Gavrilița, primeira ministra (2021-2023). En Moldavia o poder repártese entre a presidenta e o primeiro ministro.",
+        "eu": "Moldavia: Boterea banatuta dago edo zaila da esatea. Maia Sandu, presidentea (2020tik) eta lehenago lehen ministroa (2019) · Zinaida Greceanîi, lehen ministroa (2008-2009) · Natalia Gavrilița, lehen ministroa (2021-2023). Moldavian presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Moldavia: Eth poder ei repartit o ei de mau díder. Maia Sandu, presidenta (dempús 2020) e abans prumèra ministra (2019) · Zinaida Greceanîi, prumèra ministra (2008-2009) · Natalia Gavrilița, prumèra ministra (2021-2023). En Moldàvia eth poder se repartís entre era presidenta e eth prumèr ministre.",
         "en": "Moldova: Power is shared or hard to pin down. Maia Sandu, president (since 2020) and before that prime minister (2019) · Zinaida Greceanîi, prime minister (2008-2009) · Natalia Gavrilița, prime minister (2021-2023). In Moldova power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2745,11 +3243,17 @@
       "dato": {
         "es": "Mónaco: El poder está repartido o es difícil de decir. Isabelle Berro-Amadeï, ministra de Estado en funciones (2025). En Mónaco el príncipe conserva el poder real. Ocupó el cargo en funciones desde el 10-1-2025, cuando el ministro de Estado fue hospitalizado, hasta el 21-7-2025.",
         "ca": "Mònaco: El poder està repartit o és difícil de dir. Isabelle Berro-Amadeï, ministra d'Estat en funcions (2025). A Mònaco el príncep conserva el poder real. Va ocupar el càrrec en funcions des del 10-1-2025, quan el ministre d'Estat va ser hospitalitzat, fins al 21-7-2025.",
+        "gl": "Mónaco: O poder está repartido ou é difícil de dicir. Isabelle Berro-Amadeï, ministra de Estado en funcións (2025). En Mónaco o príncipe conserva o poder real. Ocupou o cargo en funcións desde o 10-1-2025, cando o ministro de Estado foi hospitalizado, ata o 21-7-2025.",
+        "eu": "Monako: Boterea banatuta dago edo zaila da esatea. Isabelle Berro-Amadeï, jarduneko Estatu ministroa (2025). Monakon printzeak gordetzen du benetako boterea. Jarduneko kargua 2025-1-10etik, Estatu ministroa ospitaleratu zutenetik, 2025-7-21 arte bete zuen.",
+        "oc": "Mònaco: Eth poder ei repartit o ei de mau díder. Isabelle Berro-Amadeï, ministra d'Estat en foncions (2025). En Mónaco eth prince consèrve eth poder reau. Aucupèc eth carg en foncions dempús deth 10-1-2025, quan eth ministre d'Estat siguec espitalizat, enquiath 21-7-2025.",
         "en": "Monaco: Power is shared or hard to pin down. Isabelle Berro-Amadeï, acting Minister of State (2025). In Monaco the prince keeps the real power. She held the office in an acting capacity from 10-1-2025, when the Minister of State was taken to hospital, until 21-7-2025."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2782,11 +3286,18 @@
       "dato": {
         "es": "Nicaragua: El poder está repartido o es difícil de decir. Violeta Chamorro, presidenta (1990-1997) · Rosario Murillo, copresidenta junto a Daniel Ortega (desde 2025). Desde 2025 el cargo más alto lo comparten dos personas (copresidencia).",
         "ca": "Nicaragua: El poder està repartit o és difícil de dir. Violeta Chamorro, presidenta (1990-1997) · Rosario Murillo, copresidenta al costat de Daniel Ortega (des del 2025). Des del 2025 el càrrec més alt el comparteixen dues persones (copresidència).",
+        "va": "Nicaragua: El poder està repartit o és difícil de dir. Violeta Chamorro, presidenta (1990-1997) · Rosario Murillo, copresidenta al costat de Daniel Ortega (des del 2025). Des del 2025 el càrrec més alt el comparteixen dos persones (copresidència).",
+        "gl": "Nicaragua: O poder está repartido ou é difícil de dicir. Violeta Chamorro, presidenta (1990-1997) · Rosario Murillo, copresidenta xunto a Daniel Ortega (desde 2025). Desde 2025 o cargo máis alto compárteno dúas persoas (copresidencia).",
+        "eu": "Nikaragua: Boterea banatuta dago edo zaila da esatea. Violeta Chamorro, presidentea (1990-1997) · Rosario Murillo, presidentekidea Daniel Ortegarekin (2025etik). 2025etik kargu gorena bi pertsonak partekatzen dute (presidentekidetza).",
+        "oc": "Nicaragua: Eth poder ei repartit o ei de mau díder. Violeta Chamorro, presidenta (1990-1997) · Rosario Murillo, copresidenta damb Daniel Ortega (dempús 2025). Dempús 2025 eth carg mès naut lo compartissen dues persones (copresidéncia).",
         "en": "Nicaragua: Power is shared or hard to pin down. Violeta Chamorro, president (1990-1997) · Rosario Murillo, co-president alongside Daniel Ortega (since 2025). Since 2025 the highest office has been shared by two people (co-presidency)."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "América Latina",
@@ -2819,11 +3330,17 @@
       "dato": {
         "es": "Polonia: El poder está repartido o es difícil de decir. Hanna Suchocka, primera ministra (1992-1993) · Ewa Kopacz, primera ministra (2014-2015) · Beata Szydło, primera ministra (2015-2017). En Polonia el poder se reparte entre el presidente y el primer ministro.",
         "ca": "Polònia: El poder està repartit o és difícil de dir. Hanna Suchocka, primera ministra (1992-1993) · Ewa Kopacz, primera ministra (2014-2015) · Beata Szydło, primera ministra (2015-2017). A Polònia el poder es reparteix entre el president i el primer ministre.",
+        "gl": "Polonia: O poder está repartido ou é difícil de dicir. Hanna Suchocka, primeira ministra (1992-1993) · Ewa Kopacz, primeira ministra (2014-2015) · Beata Szydło, primeira ministra (2015-2017). En Polonia o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Polonia: Boterea banatuta dago edo zaila da esatea. Hanna Suchocka, lehen ministroa (1992-1993) · Ewa Kopacz, lehen ministroa (2014-2015) · Beata Szydło, lehen ministroa (2015-2017). Polonian presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Polonha: Eth poder ei repartit o ei de mau díder. Hanna Suchocka, prumèra ministra (1992-1993) · Ewa Kopacz, prumèra ministra (2014-2015) · Beata Szydło, prumèra ministra (2015-2017). En Polonha eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "Poland: Power is shared or hard to pin down. Hanna Suchocka, prime minister (1992-1993) · Ewa Kopacz, prime minister (2014-2015) · Beata Szydło, prime minister (2015-2017). In Poland power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2856,11 +3373,17 @@
       "dato": {
         "es": "Portugal: El poder está repartido o es difícil de decir. Maria de Lourdes Pintasilgo, primera ministra (1979-1980). En Portugal el poder se reparte entre el presidente y el primer ministro.",
         "ca": "Portugal: El poder està repartit o és difícil de dir. Maria de Lourdes Pintasilgo, primera ministra (1979-1980). A Portugal el poder es reparteix entre el president i el primer ministre.",
+        "gl": "Portugal: O poder está repartido ou é difícil de dicir. Maria de Lourdes Pintasilgo, primeira ministra (1979-1980). En Portugal o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Portugal: Boterea banatuta dago edo zaila da esatea. Maria de Lourdes Pintasilgo, lehen ministroa (1979-1980). Portugalen presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Portugau: Eth poder ei repartit o ei de mau díder. Maria de Lourdes Pintasilgo, prumèra ministra (1979-1980). En Portugal eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "Portugal: Power is shared or hard to pin down. Maria de Lourdes Pintasilgo, prime minister (1979-1980). In Portugal power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -2893,11 +3416,17 @@
       "dato": {
         "es": "República Democrática del Congo: El poder está repartido o es difícil de decir. Judith Suminwa Tuluka, primera ministra (desde 2024). En la República Democrática del Congo el poder se reparte entre el presidente y el primer ministro.",
         "ca": "República Democràtica del Congo: El poder està repartit o és difícil de dir. Judith Suminwa Tuluka, primera ministra (des del 2024). A la República Democràtica del Congo el poder es reparteix entre el president i el primer ministre.",
+        "gl": "República Democrática do Congo: O poder está repartido ou é difícil de dicir. Judith Suminwa Tuluka, primeira ministra (desde 2024). Na República Democrática do Congo o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Kongoko Errepublika Demokratikoa: Boterea banatuta dago edo zaila da esatea. Judith Suminwa Tuluka, lehen ministroa (2024tik). Kongoko Errepublika Demokratikoan presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Republica Democratica deth Còngo: Eth poder ei repartit o ei de mau díder. Judith Suminwa Tuluka, prumèra ministra (dempús 2024). Ena Republica Democratica deth Còngo eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "Democratic Republic of the Congo: Power is shared or hard to pin down. Judith Suminwa Tuluka, prime minister (since 2024). In the Democratic Republic of the Congo power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -2938,11 +3467,18 @@
       "dato": {
         "es": "República de China: El poder está repartido o es difícil de decir. Tsai Ing-wen, presidenta (2016-2024). En Taiwán el poder se reparte entre la presidencia y el primer ministro (nunca una mujer en este cargo).",
         "ca": "Taiwan: El poder està repartit o és difícil de dir. Tsai Ing-wen, presidenta (2016-2024). A Taiwan el poder es reparteix entre la presidència i el primer ministre (mai una dona en aquest càrrec).",
+        "va": "Taiwan: El poder està repartit o és difícil de dir. Tsai Ing-wen, presidenta (2016-2024). A Taiwan el poder es reparteix entre la presidència i el primer ministre (mai una dona en este càrrec).",
+        "gl": "Taiwán: O poder está repartido ou é difícil de dicir. Tsai Ing-wen, presidenta (2016-2024). En Taiwán o poder repártese entre a presidencia e o primeiro ministro (nunca unha muller neste cargo).",
+        "eu": "Taiwan: Boterea banatuta dago edo zaila da esatea. Tsai Ing-wen, presidentea (2016-2024). Taiwanen presidentetzaren eta lehen ministroaren artean banatzen da boterea (kargu horretan inoiz ez da emakumerik izan).",
+        "oc": "Taiwan: Eth poder ei repartit o ei de mau díder. Tsai Ing-wen, presidenta (2016-2024). En Taiwan eth poder se repartís entre era presidéncia e eth prumèr ministre (jamès ua hemna en aguest carg).",
         "en": "Taiwan: Power is shared or hard to pin down. Tsai Ing-wen, president (2016-2024). In Taiwan power is divided between the presidency and the premier (never a woman in this office)."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -2975,11 +3511,17 @@
       "dato": {
         "es": "Ruanda: El poder está repartido o es difícil de decir. Agathe Uwilingiyimana, primera ministra (1993-1994). En Ruanda el poder se repartía entre el presidente y el primer ministro.",
         "ca": "Ruanda: El poder està repartit o és difícil de dir. Agathe Uwilingiyimana, primera ministra (1993-1994). A Ruanda el poder es repartia entre el president i el primer ministre.",
+        "gl": "Ruanda: O poder está repartido ou é difícil de dicir. Agathe Uwilingiyimana, primeira ministra (1993-1994). En Ruanda o poder repartíase entre o presidente e o primeiro ministro.",
+        "eu": "Ruanda: Boterea banatuta dago edo zaila da esatea. Agathe Uwilingiyimana, lehen ministroa (1993-1994). Ruandan presidentearen eta lehen ministroaren artean banatzen zen boterea.",
+        "oc": "Ruanda: Eth poder ei repartit o ei de mau díder. Agathe Uwilingiyimana, prumèra ministra (1993-1994). En Ruanda eth poder se repartie entre eth president e eth prumèr ministre.",
         "en": "Rwanda: Power is shared or hard to pin down. Agathe Uwilingiyimana, prime minister (1993-1994). In Rwanda power was divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -3020,11 +3562,17 @@
       "dato": {
         "es": "Rumania: El poder está repartido o es difícil de decir. Viorica Dăncilă, primera ministra (2018-2019). En Rumanía el poder se reparte entre el presidente y el primer ministro.",
         "ca": "Romania: El poder està repartit o és difícil de dir. Viorica Dăncilă, primera ministra (2018-2019). A Romania el poder es reparteix entre el president i el primer ministre.",
+        "gl": "Romanía: O poder está repartido ou é difícil de dicir. Viorica Dăncilă, primeira ministra (2018-2019). En Romanía o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Errumania: Boterea banatuta dago edo zaila da esatea. Viorica Dăncilă, lehen ministroa (2018-2019). Errumanian presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Romania: Eth poder ei repartit o ei de mau díder. Viorica Dăncilă, prumèra ministra (2018-2019). En Romania eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "Romania: Power is shared or hard to pin down. Viorica Dăncilă, prime minister (2018-2019). In Romania power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -3053,11 +3601,18 @@
       "dato": {
         "es": "San Marino: El poder está repartido o es difícil de decir. Desde 1981 ha habido capitanas regentes (el cargo lo ocupan dos personas durante seis meses). San Marino tiene dos jefes de Estado a la vez, que cambian cada seis meses.",
         "ca": "San Marino: El poder està repartit o és difícil de dir. Des del 1981 hi ha hagut capitanes regents (el càrrec l'ocupen dues persones durant sis mesos). San Marino té dos caps d'Estat alhora, que canvien cada sis mesos.",
+        "va": "San Marino: El poder està repartit o és difícil de dir. Des del 1981 hi ha hagut capitanes regents (el càrrec l'ocupen dos persones durant sis mesos). San Marino té dos caps d'Estat alhora, que canvien cada sis mesos.",
+        "gl": "San Marino: O poder está repartido ou é difícil de dicir. Desde 1981 houbo capitás rexentes (o cargo ocúpano dúas persoas durante seis meses). San Marino ten dous xefes de Estado á vez, que cambian cada seis meses.",
+        "eu": "San Marino: Boterea banatuta dago edo zaila da esatea. 1981etik kapitain erregente emakumeak izan dira (kargua bi pertsonak betetzen dute sei hilabetez). San Marinok bi estatuburu ditu aldi berean, sei hilean behin aldatzen direnak.",
+        "oc": "Sant Marin: Eth poder ei repartit o ei de mau díder. Dempús 1981 i a auut capitanes regentes (eth carg l'aucupen dues persones pendent sies mesi). San Marino a dus caps d'Estat ath còp, que càmbien cada sies mesi.",
         "en": "San Marino: Power is shared or hard to pin down. Since 1981 there have been women Captains Regent (the office is held by two people for six months). San Marino has two heads of state at the same time, who change every six months."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -3086,11 +3641,17 @@
       "dato": {
         "es": "Santo Tomé y Príncipe: El poder está repartido o es difícil de decir. Maria das Neves, primera ministra (2002-2004) · Maria do Carmo Silveira, primera ministra (2005-2006). En Santo Tomé y Príncipe el poder se reparte entre el presidente y el primer ministro.",
         "ca": "São Tomé i Príncipe: El poder està repartit o és difícil de dir. Maria das Neves, primera ministra (2002-2004) · Maria do Carmo Silveira, primera ministra (2005-2006). A São Tomé i Príncipe el poder es reparteix entre el president i el primer ministre.",
+        "gl": "San Tomé e Príncipe: O poder está repartido ou é difícil de dicir. Maria das Neves, primeira ministra (2002-2004) · Maria do Carmo Silveira, primeira ministra (2005-2006). En San Tomé e Príncipe o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Sao Tome eta Principe: Boterea banatuta dago edo zaila da esatea. Maria das Neves, lehen ministroa (2002-2004) · Maria do Carmo Silveira, lehen ministroa (2005-2006). São Tomé eta Príncipen presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Sao Tomé e Principe: Eth poder ei repartit o ei de mau díder. Maria das Neves, prumèra ministra (2002-2004) · Maria do Carmo Silveira, prumèra ministra (2005-2006). En São Tomé e Principe eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "São Tomé and Príncipe: Power is shared or hard to pin down. Maria das Neves, prime minister (2002-2004) · Maria do Carmo Silveira, prime minister (2005-2006). In São Tomé and Príncipe power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -3131,11 +3692,17 @@
       "dato": {
         "es": "Senegal: El poder está repartido o es difícil de decir. Mame Madior Boye, primera ministra (2001-2002) · Aminata Touré, primera ministra (2013-2014). En Senegal el poder se reparte entre el presidente y el primer ministro.",
         "ca": "Senegal: El poder està repartit o és difícil de dir. Mame Madior Boye, primera ministra (2001-2002) · Aminata Touré, primera ministra (2013-2014). Al Senegal el poder es reparteix entre el president i el primer ministre.",
+        "gl": "Senegal: O poder está repartido ou é difícil de dicir. Mame Madior Boye, primeira ministra (2001-2002) · Aminata Touré, primeira ministra (2013-2014). En Senegal o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Senegal: Boterea banatuta dago edo zaila da esatea. Mame Madior Boye, lehen ministroa (2001-2002) · Aminata Touré, lehen ministroa (2013-2014). Senegalen presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Senegal: Eth poder ei repartit o ei de mau díder. Mame Madior Boye, prumèra ministra (2001-2002) · Aminata Touré, prumèra ministra (2013-2014). En Senegal eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "Senegal: Power is shared or hard to pin down. Mame Madior Boye, prime minister (2001-2002) · Aminata Touré, prime minister (2013-2014). In Senegal power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -3176,11 +3743,17 @@
       "dato": {
         "es": "Serbia: El poder está repartido o es difícil de decir. Ana Brnabić, primera ministra (2017-2024) y presidenta interina (2026). En Serbia el poder se reparte entre el presidente y la primera ministra.",
         "ca": "Sèrbia: El poder està repartit o és difícil de dir. Ana Brnabić, primera ministra (2017-2024) i presidenta interina (2026). A Sèrbia el poder es reparteix entre el president i la primera ministra.",
+        "gl": "Serbia: O poder está repartido ou é difícil de dicir. Ana Brnabić, primeira ministra (2017-2024) e presidenta interina (2026). En Serbia o poder repártese entre o presidente e a primeira ministra.",
+        "eu": "Serbia: Boterea banatuta dago edo zaila da esatea. Ana Brnabić, lehen ministroa (2017-2024) eta bitarteko presidentea (2026). Serbian presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Sèrbia: Eth poder ei repartit o ei de mau díder. Ana Brnabić, prumèra ministra (2017-2024) e presidenta interina (2026). En Sèrbia eth poder se repartís entre eth president e era prumèra ministra.",
         "en": "Serbia: Power is shared or hard to pin down. Ana Brnabić, prime minister (2017-2024) and interim president (2026). In Serbia power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -3213,11 +3786,17 @@
       "dato": {
         "es": "Suiza: El poder está repartido o es difícil de decir. Varias mujeres han presidido la Confederación Suiza (por turnos de un año), entre ellas Ruth Dreifuss (1999), Doris Leuthard (2010 y 2017), Simonetta Sommaruga (2015 y 2020) y Karin Keller-Sutter (2025). Suiza la gobierna un consejo de siete personas; la presidencia rota cada año.",
         "ca": "Suïssa: El poder està repartit o és difícil de dir. Diverses dones han presidit la Confederació Suïssa (per torns d'un any), entre les quals Ruth Dreifuss (1999), Doris Leuthard (2010 i 2017), Simonetta Sommaruga (2015 i 2020) i Karin Keller-Sutter (2025). Suïssa la governa un consell de set persones; la presidència canvia cada any.",
+        "gl": "Suíza: O poder está repartido ou é difícil de dicir. Varias mulleres presidiron a Confederación Suíza (por quendas dun ano), entre elas Ruth Dreifuss (1999), Doris Leuthard (2010 e 2017), Simonetta Sommaruga (2015 e 2020) e Karin Keller-Sutter (2025). Suíza gobérnaa un consello de sete persoas; a presidencia rota cada ano.",
+        "eu": "Suitza: Boterea banatuta dago edo zaila da esatea. Hainbat emakume izan dira Suitzako Konfederazioko presidente (urtebeteko txandetan), besteak beste: Ruth Dreifuss (1999), Doris Leuthard (2010 eta 2017), Simonetta Sommaruga (2015 eta 2020) eta Karin Keller-Sutter (2025). Suitza zazpi pertsonako kontseilu batek gobernatzen du; presidentetza urtero txandakatzen da.",
+        "oc": "Soïssa: Eth poder ei repartit o ei de mau díder. Diuèrses hemnes an presidit era Confederacion Soïssa (per torns d'un an), entre eres Ruth Dreifuss (1999), Doris Leuthard (2010 e 2017), Simonetta Sommaruga (2015 e 2020) e Karin Keller-Sutter (2025). Soïssa la governe un conselh de sèt persones; era presidéncia vire cada an.",
         "en": "Switzerland: Power is shared or hard to pin down. Several women have been President of the Swiss Confederation (in one-year turns), among them Ruth Dreifuss (1999), Doris Leuthard (2010 and 2017), Simonetta Sommaruga (2015 and 2020) and Karin Keller-Sutter (2025). Switzerland is governed by a council of seven people; the presidency rotates every year."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -3250,11 +3829,18 @@
       "dato": {
         "es": "Togo: El poder está repartido o es difícil de decir. Victoire Tomegah Dogbé, primera ministra (2020-2025). Togo cambió su sistema de gobierno en 2025: hoy manda el presidente del Consejo de Ministros. La primera ministra dimitió el 2-5-2025.",
         "ca": "Togo: El poder està repartit o és difícil de dir. Victoire Tomegah Dogbé, primera ministra (2020-2025). Togo va canviar el seu sistema de govern el 2025: avui mana el president del Consell de Ministres. La primera ministra va dimitir el 2-5-2025.",
+        "va": "Togo: El poder està repartit o és difícil de dir. Victoire Tomegah Dogbé, primera ministra (2020-2025). Togo va canviar el seu sistema de govern el 2025: hui mana el president del Consell de Ministres. La primera ministra va dimitir el 2-5-2025.",
+        "gl": "Togo: O poder está repartido ou é difícil de dicir. Victoire Tomegah Dogbé, primeira ministra (2020-2025). Togo cambiou o seu sistema de goberno en 2025: hoxe manda o presidente do Consello de Ministros. A primeira ministra dimitiu o 2-5-2025.",
+        "eu": "Togo: Boterea banatuta dago edo zaila da esatea. Victoire Tomegah Dogbé, lehen ministroa (2020-2025). Togok gobernu-sistema aldatu zuen 2025ean: gaur Ministro Kontseiluko presidenteak agintzen du. Lehen ministroak 2025-5-2an utzi zuen kargua.",
+        "oc": "Togo: Eth poder ei repartit o ei de mau díder. Victoire Tomegah Dogbé, prumèra ministra (2020-2025). Togo cambièc eth sòn sistèma de govèrn en 2025: aué mane eth president deth Conselh de Ministres. Era prumèra ministra dimitic eth 2-5-2025.",
         "en": "Togo: Power is shared or hard to pin down. Victoire Tomegah Dogbé, prime minister (2020-2025). Togo changed its system of government in 2025: today the President of the Council of Ministers is in charge. The prime minister resigned on 2-5-2025."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "África",
@@ -3291,11 +3877,17 @@
       "dato": {
         "es": "Ucrania: El poder está repartido o es difícil de decir. Yulia Tymoshenko, primera ministra (2005 y 2007-2010) · Yulia Svyrydenko, primera ministra (2025-2026). En Ucrania el poder se reparte entre el presidente y el primer ministro.",
         "ca": "Ucraïna: El poder està repartit o és difícil de dir. Yulia Tymoshenko, primera ministra (2005 i 2007-2010) · Yulia Svyrydenko, primera ministra (2025-2026). A Ucraïna el poder es reparteix entre el president i el primer ministre.",
+        "gl": "Ucraína: O poder está repartido ou é difícil de dicir. Yulia Tymoshenko, primeira ministra (2005 e 2007-2010) · Yulia Svyrydenko, primeira ministra (2025-2026). En Ucraína o poder repártese entre o presidente e o primeiro ministro.",
+        "eu": "Ukraina: Boterea banatuta dago edo zaila da esatea. Yulia Tymoshenko, lehen ministroa (2005 eta 2007-2010) · Yulia Svyrydenko, lehen ministroa (2025-2026). Ukrainan presidentearen eta lehen ministroaren artean banatzen da boterea.",
+        "oc": "Ucraïna: Eth poder ei repartit o ei de mau díder. Yulia Tymoshenko, prumèra ministra (2005 e 2007-2010) · Yulia Svyrydenko, prumèra ministra (2025-2026). En Ucraïna eth poder se repartís entre eth president e eth prumèr ministre.",
         "en": "Ukraine: Power is shared or hard to pin down. Yulia Tymoshenko, prime minister (2005 and 2007-2010) · Yulia Svyrydenko, prime minister (2025-2026). In Ukraine power is divided between the president and the prime minister."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -3328,11 +3920,17 @@
       "dato": {
         "es": "Kazajistán: Nunca ha mandado una mujer desde 1960.",
         "ca": "Kazakhstan: Mai no ha manat una dona des del 1960.",
+        "gl": "Kazakistán: Nunca mandou unha muller desde 1960.",
+        "eu": "Kazakhstan: 1960tik ez du inoiz emakume batek agindu.",
+        "oc": "Kazakhstan: Jamès a manat ua hemna dempús 1960.",
         "en": "Kazakhstan: No woman has been in charge since 1960."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Asia",
@@ -3373,11 +3971,17 @@
       "dato": {
         "es": "Kosovo: Nunca ha mandado una mujer desde 1960. Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) y Justina Shiroka Pula (desde octubre de 2026) han sido presidentas con poderes limitados. Manda el primer ministro, y nunca lo ha sido una mujer.",
         "ca": "Kosovo: Mai no ha manat una dona des del 1960. Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) i Justina Shiroka Pula (des de l'octubre del 2026) han estat presidentes amb poders limitats. Mana el primer ministre, i mai no ho ha estat cap dona.",
+        "gl": "Kosovo: Nunca mandou unha muller desde 1960. Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) e Justina Shiroka Pula (desde outubro de 2026) foron presidentas con poderes limitados. Manda o primeiro ministro, e nunca o foi unha muller.",
+        "eu": "Kosovo: 1960tik ez du inoiz emakume batek agindu. Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) eta Justina Shiroka Pula (2026ko urritik) botere mugatuko presidenteak izan dira. Lehen ministroak agintzen du, eta inoiz ez da emakumerik izan kargu horretan.",
+        "oc": "Kosovo: Jamès a manat ua hemna dempús 1960. Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) e Justina Shiroka Pula (dempús octobre de 2026) an estat presidentes damb poders limitadi. Mane eth prumèr ministre, e jamès ac a estat ua hemna.",
         "en": "Kosovo: No woman has been in charge since 1960. Atifete Jahjaga (2011-2016), Vjosa Osmani (2020-2026) and Justina Shiroka Pula (since October 2026) have been presidents with limited powers. The prime minister is in charge, and no woman has ever held that office."
       },
       "sub": {
         "es": "Quién manda de verdad (criterio de Mireia, opción A); comprobado el 22-11-2026",
         "ca": "Qui mana de debò (criteri de Mireia, opció A); comprovat el 22-11-2026",
+        "gl": "Quen manda de verdade (criterio de Mireia, opción A); comprobado o 22-11-2026",
+        "eu": "Benetan nork agintzen duen (Mireiaren irizpidea, A aukera); 22-11-2026an egiaztatua",
+        "oc": "Qui mane de vertat (critèri de Mireia, opcion A); verificat eth 22-11-2026",
         "en": "Who is really in charge (Mireia's criterion, option A); checked on 22-11-2026"
       },
       "region": "Europa",
@@ -3422,11 +4026,17 @@
       "dato": {
         "es": "Nunca ha mandado una mujer desde 1960 (América Latina): Antigua y Barbuda, Bahamas, Belice, Colombia, Cuba, Ecuador, El Salvador, Granada, Guatemala, Maldivas, Mauricio, Paraguay, República Dominicana, San Cristóbal y Nieves, San Vicente y las Granadinas, Santa Lucía, Seychelles, Uruguay.",
         "ca": "Mai no ha manat una dona des del 1960 (Amèrica Llatina): Antigua i Barbuda, Bahames, Belize, Colòmbia, Cuba, Equador, El Salvador, Grenada, Guatemala, Maldives, Maurici, Paraguai, República Dominicana, Saint Kitts i Nevis, Saint Vincent i les Grenadines, Saint Lucia, Seychelles, Uruguai.",
+        "gl": "Nunca mandou unha muller desde 1960 (América Latina): Antigua e Barbuda, Bahamas, Belize, Colombia, Cuba, Ecuador, O Salvador, Granada, Guatemala, Maldivas, Mauricio, Paraguai, República Dominicana, Saint Kitts e Nevis, San Vicente e as Granadinas, Santa Lucía, Seychelles, Uruguai.",
+        "eu": "1960tik emakume batek inoiz ez du agindu (Latinoamerika): Antigua eta Barbuda, Bahamak, Belize, Kolonbia, Kuba, Ekuador, El Salvador, Grenada, Guatemala, Maldivak, Maurizio, Paraguai, Dominikar Errepublika, Saint Kitts eta Nevis, Saint Vincent eta Grenadinak, Santa Luzia, Seychelleak, Uruguai.",
+        "oc": "Jamès a manat ua hemna des de 1960 (America Latina): Antigua e Barbuda, Bahames, Belize, Colòmbia, Cuba, Eqüador, Er Salvador, Grenada, Guatemala, Maldives, Maurici, Paraguai, Republica Dominicana, Sant Cristòfol e Nevis, Sant Vicenç e es Grenadines, Senta Lucia, Seychelles, Uruguai.",
         "en": "No woman has been in charge since 1960 (Latin America): Antigua and Barbuda, The Bahamas, Belize, Colombia, Cuba, Ecuador, El Salvador, Grenada, Guatemala, Maldives, Mauritius, Paraguay, Dominican Republic, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Saint Lucia, Seychelles, Uruguay."
       },
       "sub": {
         "es": "Comprobado por ausencia en las listas de líderes; es la parte menos sólida del tema",
         "ca": "Comprovat per absència a les llistes de líders; és la part menys sòlida del tema",
+        "gl": "Comprobado por ausencia nas listas de líderes; é a parte menos sólida do tema",
+        "eu": "Agintarien zerrendetan ez agertzeagatik egiaztatua; gaiaren alderik ahulena da",
+        "oc": "Verificat per abséncia enes listes de lidèrs; ei era part mens solida deth tèma",
         "en": "Checked by absence from the lists of leaders; it is the least solid part of the topic"
       },
       "region": "América Latina",
@@ -3467,11 +4077,17 @@
       "dato": {
         "es": "Nunca ha mandado una mujer desde 1960 (América del Norte): Estados Unidos.",
         "ca": "Mai no ha manat una dona des del 1960 (Amèrica del Nord): Estats Units.",
+        "gl": "Nunca mandou unha muller desde 1960 (América do Norte): Estados Unidos.",
+        "eu": "1960tik emakume batek inoiz ez du agindu (Ipar Amerika): Ameriketako Estatu Batuak.",
+        "oc": "Jamès a manat ua hemna des de 1960 (America deth Nòrd): Estats Units.",
         "en": "No woman has been in charge since 1960 (North America): United States of America."
       },
       "sub": {
         "es": "Comprobado por ausencia en las listas de líderes; es la parte menos sólida del tema",
         "ca": "Comprovat per absència a les llistes de líders; és la part menys sòlida del tema",
+        "gl": "Comprobado por ausencia nas listas de líderes; é a parte menos sólida do tema",
+        "eu": "Agintarien zerrendetan ez agertzeagatik egiaztatua; gaiaren alderik ahulena da",
+        "oc": "Verificat per abséncia enes listes de lidèrs; ei era part mens solida deth tèma",
         "en": "Checked by absence from the lists of leaders; it is the least solid part of the topic"
       },
       "region": "América del Norte",
@@ -3512,11 +4128,17 @@
       "dato": {
         "es": "Nunca ha mandado una mujer desde 1960 (Asia): Afganistán, Arabia Saudita, Armenia, Azerbaiyán, Baréin, Brunéi, Bután, Camboya, Catar, China, Chipre, Corea del Norte, Emiratos Árabes Unidos, Irak, Irán, Jordania, Kuwait, Laos, Líbano, Malasia, Mongolia, Omán, Palestina, Singapur, Siria, Tayikistán, Timor Oriental, Turkmenistán, Uzbekistán, Vietnam, Yemen.",
         "ca": "Mai no ha manat una dona des del 1960 (Àsia): Afganistan, Aràbia Saudita, Armènia, Azerbaidjan, Bahrain, Brunei, Bhutan, Cambodja, Qatar, Xina, Xipre, Corea del Nord, Emirats Àrabs Units, Iraq, Iran, Jordània, Kuwait, Laos, Líban, Malàisia, Mongòlia, Oman, Palestina, Singapur, Síria, Tadjikistan, Timor Oriental, Turkmenistan, Uzbekistan, Vietnam, Iemen.",
+        "gl": "Nunca mandou unha muller desde 1960 (Asia): Afganistán, Arabia Saudita, Armenia, Acerbaixán, Bahrain, Brunei, Bután, Camboxa, Qatar, China, Chipre, Corea do Norte, Emiratos Árabes Unidos, Iraq, Irán, Xordania, Kuwait, Laos, Líbano, Malaisia, Mongolia, Omán, Palestina, Singapur, Siria, Taxiquistán, Timor Leste, Turkmenistán, Uzbekistán, Vietnam, Iemen.",
+        "eu": "1960tik emakume batek inoiz ez du agindu (Asia): Afganistan, Saudi Arabia, Armenia, Azerbaijan, Bahrain, Brunei, Bhutan, Kanbodia, Qatar, Txina, Zipre, Ipar Korea, Arabiar Emirerri Batuak, Irak, Iran, Jordania, Kuwait, Laos, Libano, Malaysia, Mongolia, Oman, Palestina, Singapur, Siria, Tajikistan, Ekialdeko Timor, Turkmenistan, Uzbekistan, Vietnam, Yemen.",
+        "oc": "Jamès a manat ua hemna des de 1960 (Asia): Afganistan, Arabia Saudita, Armènia, Azerbaitjan, Bahrain, Brunei, Bhutan, Cambodja, Qatar, China, Chipre, Corea deth Nòrd, Emirats Arabs Units, Iraq, Iran, Jordània, Kuwait, Laos, Liban, Malàisia, Mongolia, Oman, Palestina, Singapur, Siria, Tadjikistan, Timor Orientau, Turkmenistan, Uzbequistan, Vietnam, Iemen.",
         "en": "No woman has been in charge since 1960 (Asia): Afghanistan, Saudi Arabia, Armenia, Azerbaijan, Bahrain, Brunei, Bhutan, Cambodia, Qatar, People's Republic of China, Cyprus, North Korea, United Arab Emirates, Iraq, Iran, Jordan, Kuwait, Laos, Lebanon, Malaysia, Mongolia, Oman, Palestine, Singapore, Syria, Tajikistan, East Timor, Turkmenistan, Uzbekistan, Vietnam, Yemen."
       },
       "sub": {
         "es": "Comprobado por ausencia en las listas de líderes; es la parte menos sólida del tema",
         "ca": "Comprovat per absència a les llistes de líders; és la part menys sòlida del tema",
+        "gl": "Comprobado por ausencia nas listas de líderes; é a parte menos sólida do tema",
+        "eu": "Agintarien zerrendetan ez agertzeagatik egiaztatua; gaiaren alderik ahulena da",
+        "oc": "Verificat per abséncia enes listes de lidèrs; ei era part mens solida deth tèma",
         "en": "Checked by absence from the lists of leaders; it is the least solid part of the topic"
       },
       "region": "Asia",
@@ -3557,11 +4179,17 @@
       "dato": {
         "es": "Nunca ha mandado una mujer desde 1960 (Europa): Albania, Andorra, Bielorrusia, España, Grecia, Hungría, Irlanda, Luxemburgo, Macedonia del Norte, Malta, Montenegro, Países Bajos, República Checa, Rusia.",
         "ca": "Mai no ha manat una dona des del 1960 (Europa): Albània, Andorra, Bielorússia, Espanya, Grècia, Hongria, Irlanda, Luxemburg, Macedònia del Nord, Malta, Montenegro, Països Baixos, Txèquia, Rússia.",
+        "gl": "Nunca mandou unha muller desde 1960 (Europa): Albania, Andorra, Belarús, España, Grecia, Hungría, Irlanda, Luxemburgo, Macedonia do Norte, Malta, Montenegro, Países Baixos, Chequia, Rusia.",
+        "eu": "1960tik emakume batek inoiz ez du agindu (Europa): Albania, Andorra, Bielorrusia, Espainia, Grezia, Hungaria, Irlanda, Luxenburgo, Ipar Mazedonia, Malta, Montenegro, Herbehereak, Txekia, Errusia.",
+        "oc": "Jamès a manat ua hemna des de 1960 (Euròpa): Albània, Andòrra, Bielorussia, Espanha, Grècia, Hongria, Irlanda, Luxemborg, Macedònia deth Nòrd, Malta, Montenegro, Païsi Baish, Chèquia, Russia.",
         "en": "No woman has been in charge since 1960 (Europe): Albania, Andorra, Belarus, Spain, Greece, Hungary, Ireland, Luxembourg, North Macedonia, Malta, Montenegro, Netherlands, Czech Republic, Russia."
       },
       "sub": {
         "es": "Comprobado por ausencia en las listas de líderes; es la parte menos sólida del tema",
         "ca": "Comprovat per absència a les llistes de líders; és la part menys sòlida del tema",
+        "gl": "Comprobado por ausencia nas listas de líderes; é a parte menos sólida do tema",
+        "eu": "Agintarien zerrendetan ez agertzeagatik egiaztatua; gaiaren alderik ahulena da",
+        "oc": "Verificat per abséncia enes listes de lidèrs; ei era part mens solida deth tèma",
         "en": "Checked by absence from the lists of leaders; it is the least solid part of the topic"
       },
       "region": "Europa",
@@ -3602,11 +4230,17 @@
       "dato": {
         "es": "Nunca ha mandado una mujer desde 1960 (Oceanía): Estados Federados de Micronesia, Fiyi, Islas Salomón, Kiribati, Nauru, Palaos, Papúa Nueva Guinea, Tonga, Tuvalu, Vanuatu.",
         "ca": "Mai no ha manat una dona des del 1960 (Oceania): Estats Federats de Micronèsia, Fiji, Illes Salomó, Kiribati, Nauru, Palau, Papua Nova Guinea, Tonga, Tuvalu, Vanuatu.",
+        "gl": "Nunca mandou unha muller desde 1960 (Oceanía): Micronesia, Fixi, Illas Salomón, Kiribati, Nauru, Palau, Papúa-Nova Guinea, Tonga, Tuvalu, Vanuatu.",
+        "eu": "1960tik emakume batek inoiz ez du agindu (Ozeania): Mikronesia, Fiji, Salomon Uharteak, Kiribati, Nauru, Palau, Papua Ginea Berria, Tonga, Tuvalu, Vanuatu.",
+        "oc": "Jamès a manat ua hemna des de 1960 (Oceania): Estats Federaus de Micronesia, Fiji, Illes Salomon, Kiribati, Nauru, Palau, Papua Naua Guinèa, Tonga, Tuvalu, Vanuatu.",
         "en": "No woman has been in charge since 1960 (Oceania): Federated States of Micronesia, Fiji, Solomon Islands, Kiribati, Nauru, Palau, Papua New Guinea, Tonga, Tuvalu, Vanuatu."
       },
       "sub": {
         "es": "Comprobado por ausencia en las listas de líderes; es la parte menos sólida del tema",
         "ca": "Comprovat per absència a les llistes de líders; és la part menys sòlida del tema",
+        "gl": "Comprobado por ausencia nas listas de líderes; é a parte menos sólida do tema",
+        "eu": "Agintarien zerrendetan ez agertzeagatik egiaztatua; gaiaren alderik ahulena da",
+        "oc": "Verificat per abséncia enes listes de lidèrs; ei era part mens solida deth tèma",
         "en": "Checked by absence from the lists of leaders; it is the least solid part of the topic"
       },
       "region": "Oceanía",
@@ -3647,11 +4281,17 @@
       "dato": {
         "es": "Nunca ha mandado una mujer desde 1960 (África): Angola, Argelia, Benín, Botsuana, Burkina Faso, Camerún, Chad, Comoras, Costa de Marfil, Egipto, Eritrea, Etiopía, Gambia, Ghana, Guinea, Guinea Ecuatorial, Kenia, Lesoto, Libia, Madagascar, Mauritania, Mozambique, Nigeria, Níger, República del Congo, Sierra Leona, Somalia, Somalilandia, Suazilandia, Sudáfrica, Sudán, Sudán del Sur, Túnez, Uganda, Yibuti, Zambia, Zimbabue.",
         "ca": "Mai no ha manat una dona des del 1960 (Àfrica): Angola, Algèria, Benín, Botswana, Burkina Faso, Camerun, Txad, Comores, Costa d'Ivori, Egipte, Eritrea, Etiòpia, Gàmbia, Ghana, Guinea, Guinea Equatorial, Kenya, Lesotho, Líbia, Madagascar, Mauritània, Moçambic, Nigèria, Níger, República del Congo, Sierra Leone, Somàlia, Somalilàndia, Eswatini, Sud-àfrica, Sudan, Sudan del Sud, Tunísia, Uganda, Djibouti, Zàmbia, Zimbàbue.",
+        "gl": "Nunca mandou unha muller desde 1960 (África): Angola, Alxeria, Benín, Botswana, Burkina Faso, Camerún, Chad, Comores, Costa do Marfil, Exipto, Eritrea, Etiopía, Gambia, Ghana, Guinea, Guinea Ecuatorial, Kenya, Lesotho, Libia, Madagascar, Mauritania, Mozambique, Nixeria, Níxer, República do Congo, Serra Leoa, Somalia, Somalilandia, Eswatini, Suráfrica, Sudán, Sudán do Sur, Tunisia, Uganda, Djibuti, Zambia, Zimbabwe.",
+        "eu": "1960tik emakume batek inoiz ez du agindu (Afrika): Angola, Aljeria, Benin, Botswana, Burkina Faso, Kamerun, Txad, Komoreak, Boli Kosta, Egipto, Eritrea, Etiopia, Gambia, Ghana, Ginea, Ekuatore Ginea, Kenya, Lesotho, Libia, Madagaskar, Mauritania, Mozambike, Nigeria, Niger, Kongo, Sierra Leona, Somalia, Somaliland, Eswatini, Hegoafrika, Sudan, Hego Sudan, Tunisia, Uganda, Djibuti, Zambia, Zimbabwe.",
+        "oc": "Jamès a manat ua hemna des de 1960 (Africa): Angola, Algeria, Benin, Botswana, Burkina Faso, Camerun, Chad, Comores, Còsta d'Evòri, Egipte, Eritrèa, Etiopia, Gàmbia, Ghana, Guinèa, Guinèa Eqüatoriau, Kenya, Lesotho, Libia, Madagascar, Mauritania, Moçambic, Nigèria, Nigèr, Republica deth Còngo, Sierra Leone, Somalia, Somalilàndia, Eswatini, Sudafrica, Sudan, Sudan deth Sud, Tunisia, Uganda, Djibouti, Zambia, Zimbabwe.",
         "en": "No woman has been in charge since 1960 (Africa): Angola, Algeria, Benin, Botswana, Burkina Faso, Cameroon, Chad, Comoros, Ivory Coast, Egypt, Eritrea, Ethiopia, The Gambia, Ghana, Guinea, Equatorial Guinea, Kenya, Lesotho, Libya, Madagascar, Mauritania, Mozambique, Nigeria, Niger, Republic of the Congo, Sierra Leone, Somalia, Somaliland, Eswatini, South Africa, Sudan, South Sudan, Tunisia, Uganda, Djibouti, Zambia, Zimbabwe."
       },
       "sub": {
         "es": "Comprobado por ausencia en las listas de líderes; es la parte menos sólida del tema",
         "ca": "Comprovat per absència a les llistes de líders; és la part menys sòlida del tema",
+        "gl": "Comprobado por ausencia nas listas de líderes; é a parte menos sólida do tema",
+        "eu": "Agintarien zerrendetan ez agertzeagatik egiaztatua; gaiaren alderik ahulena da",
+        "oc": "Verificat per abséncia enes listes de lidèrs; ei era part mens solida deth tèma",
         "en": "Checked by absence from the lists of leaders; it is the least solid part of the topic"
       },
       "region": "África",
@@ -3692,11 +4332,18 @@
       "dato": {
         "es": "Leyes sobre el aborto por país (197 países y territorios): en qué casos lo permite la ley",
         "ca": "Lleis sobre l'avortament per país (197 països i territoris): en quins casos el permet la llei",
+        "gl": "Leis sobre o aborto por país (197 países e territorios): en que casos o permite a lei",
+        "eu": "Abortuari buruzko legeak herrialdez herrialde (197 herrialde eta lurralde): legeak zein kasutan baimentzen duen",
+        "oc": "Leis sus er avortament per país (197 païsi e territòris): en quini casi lo permet era lei",
         "en": "Abortion laws by country (197 countries and territories): in which cases the law allows it"
       },
       "sub": {
         "es": "Datos de 2017 de la ONU, agrupados en cuatro categorías para el mapa; Colombia y Argentina se han actualizado a mano con su ley o sentencia (nota en su ficha). La ficha de cada país muestra los motivos permitidos",
         "ca": "Dades del 2017 de l'ONU, agrupades en quatre categories per al mapa; Colòmbia i l'Argentina s'han actualitzat a mà amb la seva llei o sentència (nota a la seva fitxa). La fitxa de cada país mostra els motius permesos",
+        "va": "Dades del 2017 de l'ONU, agrupades en quatre categories per al mapa; Colòmbia i l'Argentina s'han actualitzat a mà amb la seua llei o sentència (nota a la seua fitxa). La fitxa de cada país mostra els motius permesos",
+        "gl": "Datos de 2017 da ONU, agrupados en catro categorías para o mapa; Colombia e Arxentina actualizáronse a man coa súa lei ou sentenza (nota na súa ficha). A ficha de cada país amosa os motivos permitidos",
+        "eu": "NBEren 2017ko datuak, maparako lau kategoriatan bilduak; Kolonbia eta Argentina eskuz eguneratu dira, beren legearekin edo epaiarekin (oharra beren fitxan). Herrialde bakoitzaren fitxak baimendutako arrazoiak erakusten ditu",
+        "oc": "Donades de 2017 dera ONU, amassades en quate categories entath mapa; Colómbia e Argentina s'an actualizat a man damb era sua lei o senténcia (nòta ena sua ficha). Era ficha de cada país mòstre es motius permetudi",
         "en": "UN data from 2017, grouped into four categories for the map; Colombia and Argentina were updated by hand with their law or ruling (note on their card). Each country's card shows the permitted grounds"
       },
       "region": "",
