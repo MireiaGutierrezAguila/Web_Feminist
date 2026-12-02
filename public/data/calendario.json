@@ -2472,7 +2472,7 @@
     "07-01": [
       {
         "principal": true, "tipo": "hito", "anio": 1974, "pais": "Argentina", "mujer": null, "tema": "poder político", "region": "América Latina", "ancla": true, "precision": "dia",
-        "texto": { "es": "María Estela Martínez, Isabel Perón, asume la presidencia de Argentina tras la muerte de Juan Domingo Perón.", "ca": "María Estela Martínez, Isabel Perón, assumeix la presidència de l'Argentina després de la mort de Juan Domingo Perón.", "en": "María Estela Martínez, Isabel Perón, assumes the presidency of Argentina after the death of Juan Domingo Perón." },
+        "texto": { "es": "María Estela Martínez, Isabel Perón, asume la presidencia de Argentina tras la muerte de Juan Domingo Perón.", "ca": "María Estela Martínez, Isabel Perón, assumeix la presidència de l'Argentina després de la mort de Juan Domingo Perón.", "gl": "María Estela Martínez, Isabel Perón, asume a presidencia da Arxentina tras a morte de Juan Domingo Perón.", "eu": "María Estela Martínez, Isabel Perón, Argentinako presidente bihurtu da Juan Domingo Perón hil ondoren.", "oc": "María Estela Martínez, Isabel Perón, assumís era presidéncia d'Argentina dempús dera mòrt de Juan Domingo Perón.", "en": "María Estela Martínez, Isabel Perón, assumes the presidency of Argentina after the death of Juan Domingo Perón." },
         "fuentes": [
           { "nombre": "Casa Rosada: María Estela Martínez de Perón (1974-1976)", "url": "https://www.casarosada.gob.ar/nuestro-pais/presidentes/93-nuestro-pais/presidentes/47094-maria-estela-martinez-de-peron-1974-1976" },
           { "nombre": "Senado de la Nación Argentina", "url": "https://www.senado.gob.ar/prensa/22122/noticias" }
@@ -2484,7 +2484,7 @@
     "07-02": [
       {
         "principal": true, "tipo": "hito", "anio": 2010, "pais": "ONU (internacional)", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Mundial", "ancla": true, "precision": "dia",
-        "texto": { "es": "La Asamblea General de la ONU aprueba crear ONU Mujeres, entidad para la igualdad de género, que funciona desde el 1 de enero de 2011.", "ca": "L'Assemblea General de l'ONU aprova crear ONU Dones, entitat per a la igualtat de gènere, que funciona des de l'1 de gener de 2011.", "en": "The UN General Assembly approves the creation of UN Women, a body for gender equality, which has operated since 1 January 2011." },
+        "texto": { "es": "La Asamblea General de la ONU aprueba crear ONU Mujeres, entidad para la igualdad de género, que funciona desde el 1 de enero de 2011.", "ca": "L'Assemblea General de l'ONU aprova crear ONU Dones, entitat per a la igualtat de gènere, que funciona des de l'1 de gener de 2011.", "gl": "A Asemblea Xeral da ONU aproba crear ONU Mulleres, entidade para a igualdade de xénero, que funciona desde o 1 de xaneiro de 2011.", "eu": "NBEren Batzar Nagusiak ONU Emakumeak sortzea onartu du, genero-berdintasunerako erakundea; 2011ko urtarrilaren 1etik dabil.", "oc": "Era Assemblada Generau dera ONU apròve crear ONU Hemnes, entitat entara egalitat de genre, que foncione dempús deth 1 de gèr de 2011.", "en": "The UN General Assembly approves the creation of UN Women, a body for gender equality, which has operated since 1 January 2011." },
         "fuentes": [
           { "nombre": "ONU: resoluciones de la 64.ª Asamblea General (A/RES/64/289)", "url": "https://www.un.org/en/ga/64/resolutions.shtml" },
           { "nombre": "ONU Mujeres: Junta Ejecutiva, visión general", "url": "https://www.unwomen.org/en/executive-board/overview" }
@@ -2494,7 +2494,7 @@
       },
       {
         "principal": false, "tipo": "derecho", "anio": 1928, "pais": "Reino Unido", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Se sanciona en el Reino Unido la ley que iguala el derecho al voto de mujeres y hombres a partir de los 21 años.", "ca": "Se sanciona al Regne Unit la llei que iguala el dret de vot de dones i homes a partir dels 21 anys.", "en": "The law equalising the right to vote of women and men from the age of 21 is enacted in the United Kingdom." },
+        "texto": { "es": "Se sanciona en el Reino Unido la ley que iguala el derecho al voto de mujeres y hombres a partir de los 21 años.", "ca": "Se sanciona al Regne Unit la llei que iguala el dret de vot de dones i homes a partir dels 21 anys.", "gl": "Sanciónase no Reino Unido a lei que iguala o dereito ao voto de mulleres e homes a partir dos 21 anos.", "eu": "Erresuma Batuan emakumeen eta gizonen boto-eskubidea 21 urtetik aurrera berdintzen duen legea onetsi da.", "oc": "Se sancione en Reiaume Unit era lei qu'egale eth dret de vòt de hemnes e òmes a compdar des 21 ans.", "en": "The law equalising the right to vote of women and men from the age of 21 is enacted in the United Kingdom." },
         "fuentes": [
           { "nombre": "Hansard (Parlamento británico): sanción real del 2 de julio de 1928", "url": "https://api.parliament.uk/historic-hansard/commons/1928/jul/02/royal-assent" },
           { "nombre": "Hansard (Parlamento británico): debate del proyecto de ley en la Cámara de los Lores", "url": "https://api.parliament.uk/historic-hansard/lords/1928/may/21/representation-of-the-people-equal" }
@@ -2506,7 +2506,7 @@
     "07-03": [
       {
         "principal": true, "tipo": "derecho", "anio": 1955, "pais": "México", "mujer": null, "tema": "voto y derechos políticos", "region": "América Latina",
-        "texto": { "es": "Las mexicanas votan por primera vez en unas elecciones federales, las de la Cámara de Diputados.", "ca": "Les mexicanes voten per primera vegada en unes eleccions federals, les de la Cambra de Diputats.", "en": "Mexican women vote for the first time in federal elections, those for the Chamber of Deputies." },
+        "texto": { "es": "Las mexicanas votan por primera vez en unas elecciones federales, las de la Cámara de Diputados.", "ca": "Les mexicanes voten per primera vegada en unes eleccions federals, les de la Cambra de Diputats.", "gl": "As mexicanas votan por primeira vez nunhas eleccións federais, as da Cámara de Deputados.", "eu": "Mexikoko emakumeek lehen aldiz bozkatu dute hauteskunde federaletan, Diputatuen Ganberakoetan.", "oc": "Es mexicanes vòten per prumèr viatge en eleccions federaus, es dera Crampa de Deputats.", "en": "Mexican women vote for the first time in federal elections, those for the Chamber of Deputies." },
         "fuentes": [
           { "nombre": "Gobierno de Jalisco (Homujal): las mujeres mexicanas votan por primera vez", "url": "https://homujal.stjjalisco.gob.mx/noticias/show/66ba6eed-5ce8-40d1-87cf-02adac1f2c84" },
           { "nombre": "Milenio: por qué el 3 de julio cambió la historia de las mujeres en México", "url": "https://www.milenio.com/comunidad/por-que-el-3-de-julio-cambio-la-historia-de-las-mujeres-en-mexico" }
@@ -2518,7 +2518,7 @@
     "07-04": [
       {
         "principal": true, "tipo": "hito", "anio": 1876, "pais": "EE. UU.", "mujer": null, "tema": "movimientos sociales y resistencia", "region": "América del Norte",
-        "texto": { "es": "Susan B. Anthony y otras sufragistas entregan en Filadelfia una Declaración de Derechos de las Mujeres y la leen en público, durante los actos del centenario del país.", "ca": "Susan B. Anthony i altres sufragistes lliuren a Filadèlfia una Declaració de Drets de les Dones i la llegeixen en públic, durant els actes del centenari del país.", "en": "Susan B. Anthony and other suffragists present a Declaration of Rights of Women in Philadelphia and read it in public, during the country's centennial celebrations." },
+        "texto": { "es": "Susan B. Anthony y otras sufragistas entregan en Filadelfia una Declaración de Derechos de las Mujeres y la leen en público, durante los actos del centenario del país.", "ca": "Susan B. Anthony i altres sufragistes lliuren a Filadèlfia una Declaració de Drets de les Dones i la llegeixen en públic, durant els actes del centenari del país.", "gl": "Susan B. Anthony e outras sufraxistas entregan en Filadelfia unha Declaración de Dereitos das Mulleres e lena en público, durante os actos do centenario do país.", "eu": "Susan B. Anthonyk eta beste sufragista batzuek Emakumeen Eskubideen Adierazpena eman eta jendaurrean irakurri dute Filadelfian, herrialdearen mendeurreneko ekitaldietan.", "oc": "Susan B. Anthony e d'autes sufragistes liuren en Filadelfia ua Declaracion de Drets des Hemnes e la liegen en public, pendent es actes deth centenari deth país.", "en": "Susan B. Anthony and other suffragists present a Declaration of Rights of Women in Philadelphia and read it in public, during the country's centennial celebrations." },
         "fuentes": [
           { "nombre": "Servicio de Parques Nacionales de EE. UU.: Declaración de Derechos de las Mujeres de 1876", "url": "https://www.nps.gov/articles/the-declaration-of-rights-of-the-women-of-the-united-states.htm" },
           { "nombre": "Biblioteca del Congreso: el espíritu del 76 y la igualdad de las mujeres", "url": "https://blogs.loc.gov/manuscripts/2025/07/the-spirit-of-76-marches-on-inspiring-the-fight-for-womens-equality-2/" }
@@ -2530,7 +2530,7 @@
     "07-05": [
       {
         "principal": true, "tipo": "derecho", "anio": 1985, "pais": "España", "mujer": null, "tema": "salud y derechos reproductivos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "España despenaliza el aborto en tres supuestos mediante la Ley Orgánica 9/1985.", "ca": "Espanya despenalitza l'avortament en tres supòsits mitjançant la Llei orgànica 9/1985.", "en": "Spain decriminalises abortion in three cases through Organic Law 9/1985." },
+        "texto": { "es": "España despenaliza el aborto en tres supuestos mediante la Ley Orgánica 9/1985.", "ca": "Espanya despenalitza l'avortament en tres supòsits mitjançant la Llei orgànica 9/1985.", "gl": "España despenaliza o aborto en tres supostos mediante a Lei Orgánica 9/1985.", "eu": "Espainiak abortua despenalizatu du hiru kasutan, 9/1985 Lege Organikoaren bidez.", "oc": "Espanha despenalize er avortament en tres supòsits damb era Lei Organica 9/1985.", "en": "Spain decriminalises abortion in three cases through Organic Law 9/1985." },
         "fuentes": [
           { "nombre": "BOE: Ley Orgánica 9/1985 (BOE-A-1985-14138)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-14138" },
           { "nombre": "Repositorio CORE: estudio sobre la Ley Orgánica 9/1985", "url": "https://core.ac.uk/download/132468332.pdf" }
@@ -2542,7 +2542,7 @@
     "07-06": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1907, "pais": "México", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Nace Frida Kahlo, pintora mexicana. Su obra autobiográfica la convirtió en una de las artistas más reconocidas de México.", "ca": "Neix Frida Kahlo, pintora mexicana. La seva obra autobiogràfica la va convertir en una de les artistes més reconegudes de Mèxic.", "en": "Frida Kahlo is born, a Mexican painter. Her autobiographical work made her one of Mexico's best-known artists." },
+        "texto": { "es": "Nace Frida Kahlo, pintora mexicana. Su obra autobiográfica la convirtió en una de las artistas más reconocidas de México.", "ca": "Neix Frida Kahlo, pintora mexicana. La seva obra autobiogràfica la va convertir en una de les artistes més reconegudes de Mèxic.", "va": "Naix Frida Kahlo, pintora mexicana. La seua obra autobiogràfica la va convertir en una de les artistes més reconegudes de Mèxic.", "gl": "Nace Frida Kahlo, pintora mexicana. A súa obra autobiográfica converteuna nunha das artistas máis recoñecidas de México.", "eu": "Frida Kahlo margolari mexikarra jaio da. Bere lan autobiografikoak Mexikoko artista ospetsuenetako bat bihurtu zuen.", "oc": "Nèish Frida Kahlo, pintora mexicana. Era sua òbra autobiografica la convertic en ua des artistes mès arreconeishudes de Mexic.", "en": "Frida Kahlo is born, a Mexican painter. Her autobiographical work made her one of Mexico's best-known artists." },
         "fuentes": [
           { "nombre": "La Nación: la historia de Frida Kahlo", "url": "https://www.lanacion.com.ar/lifestyle/la-historia-de-frida-kahlo-en-un-nuevo-aniversario-de-su-nacimiento-nid06072021/" },
           { "nombre": "Banco de México: Frida Kahlo", "url": "https://www.banxico.org.mx/billetes-y-monedas/frida-kahlo-biografia-banco-m.html" }
@@ -2554,7 +2554,7 @@
     "07-07": [
       {
         "principal": true, "tipo": "derecho", "anio": 1981, "pais": "España", "mujer": null, "tema": "derechos civiles", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "España promulga la Ley 30/1981, que regula la nulidad, la separación y el divorcio del matrimonio.", "ca": "Espanya promulga la Llei 30/1981, que regula la nul·litat, la separació i el divorci del matrimoni.", "en": "Spain enacts Law 30/1981, which regulates the annulment, separation and divorce of marriage." },
+        "texto": { "es": "España promulga la Ley 30/1981, que regula la nulidad, la separación y el divorcio del matrimonio.", "ca": "Espanya promulga la Llei 30/1981, que regula la nul·litat, la separació i el divorci del matrimoni.", "gl": "España promulga a Lei 30/1981, que regula a nulidade, a separación e o divorcio do matrimonio.", "eu": "Espainiak 30/1981 Legea aldarrikatu du; ezkontzaren deuseztasuna, banantzea eta dibortzioa arautzen ditu.", "oc": "Espanha promulgue era Lei 30/1981, que regule era nullitat, era separacion e eth divòrci deth matrimòni.", "en": "Spain enacts Law 30/1981, which regulates the annulment, separation and divorce of marriage." },
         "fuentes": [
           { "nombre": "BOE: Ley 30/1981, de 7 de julio", "url": "https://www.boe.es/eli/es/l/1981/07/07/30/con/19810720" },
           { "nombre": "El Derecho: reflexiones sobre el aniversario de la ley del divorcio", "url": "https://elderecho.com/reflexiones-sobre-el-aniversario-de-la-ley-del-divorcio" }
@@ -2566,7 +2566,7 @@
     "07-08": [
       {
         "principal": true, "tipo": "muerte", "anio": 1998, "pais": "España", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Muere Lilí Álvarez, tenista española. Fue finalista de Wimbledon en 1926 y 1928.", "ca": "Mor Lilí Álvarez, tennista espanyola. Va ser finalista de Wimbledon el 1926 i el 1928.", "en": "Lilí Álvarez dies, a Spanish tennis player. She was a Wimbledon finalist in 1926 and 1928." },
+        "texto": { "es": "Muere Lilí Álvarez, tenista española. Fue finalista de Wimbledon en 1926 y 1928.", "ca": "Mor Lilí Álvarez, tennista espanyola. Va ser finalista de Wimbledon el 1926 i el 1928.", "gl": "Morre Lilí Álvarez, tenista española. Foi finalista de Wimbledon en 1926 e 1928.", "eu": "Lilí Álvarez tenislari espainiarra hil da. Wimbledoneko finalista izan zen 1926an eta 1928an.", "oc": "Morís Lilí Álvarez, tennista espanhòla. Siguec finalista de Wimbledon en 1926 e 1928.", "en": "Lilí Álvarez dies, a Spanish tennis player. She was a Wimbledon finalist in 1926 and 1928." },
         "fuentes": [
           { "nombre": "Olympedia: Lilí Álvarez", "url": "https://www.olympedia.org/athletes/2410" }
         ],
@@ -2577,7 +2577,7 @@
     "07-09": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1935, "pais": "Argentina", "mujer": null, "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Nace Mercedes Sosa, cantante argentina, referente de la música popular latinoamericana y figura del Nuevo Cancionero.", "ca": "Neix Mercedes Sosa, cantant argentina, referent de la música popular llatinoamericana i figura del Nuevo Cancionero.", "en": "Birth of Mercedes Sosa, Argentine singer, a leading figure of Latin American popular music and of the Nuevo Cancionero movement." },
+        "texto": { "es": "Nace Mercedes Sosa, cantante argentina, referente de la música popular latinoamericana y figura del Nuevo Cancionero.", "ca": "Neix Mercedes Sosa, cantant argentina, referent de la música popular llatinoamericana i figura del Nuevo Cancionero.", "va": "Naix Mercedes Sosa, cantant argentina, referent de la música popular llatinoamericana i figura del Nuevo Cancionero.", "gl": "Nace Mercedes Sosa, cantante arxentina, referente da música popular latinoamericana e figura do Nuevo Cancionero.", "eu": "Mercedes Sosa abeslari argentinarra jaio da, Latinoamerikako herri-musikaren erreferentea eta Nuevo Cancionero mugimenduko figura.", "oc": "Nèish Mercedes Sosa, cantaira argentina, referent dera musica populara latinoamericana e figura deth Nuevo Cancionero.", "en": "Birth of Mercedes Sosa, Argentine singer, a leading figure of Latin American popular music and of the Nuevo Cancionero movement." },
         "fuentes": [
           { "nombre": "Gran Enciclopèdia Catalana: Mercedes Sosa", "url": "https://www.enciclopedia.cat/EC-GEC-0516704" },
           { "nombre": "Gobierno de Argentina: Mercedes Sosa", "url": "https://www.argentina.gob.ar/node/516199" }
@@ -2589,7 +2589,7 @@
     "07-10": [
       {
         "principal": true, "tipo": "muerte", "anio": 1994, "pais": "Brasil", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América Latina",
-        "texto": { "es": "Muere Lélia Gonzalez, antropóloga y activista brasileña. Creó el concepto de «amefricanidad» y fue referente del feminismo negro.", "ca": "Mor Lélia Gonzalez, antropòloga i activista brasilera. Va crear el concepte d'«amefricanitat» i va ser referent del feminisme negre.", "en": "Death of Lélia Gonzalez, Brazilian anthropologist and activist. She created the concept of «Amefricanity» and was a leading figure of Black feminism." },
+        "texto": { "es": "Muere Lélia Gonzalez, antropóloga y activista brasileña. Creó el concepto de «amefricanidad» y fue referente del feminismo negro.", "ca": "Mor Lélia Gonzalez, antropòloga i activista brasilera. Va crear el concepte d'«amefricanitat» i va ser referent del feminisme negre.", "gl": "Morre Lélia Gonzalez, antropóloga e activista brasileira. Creou o concepto de «amefricanidade» e foi referente do feminismo negro.", "eu": "Lélia Gonzalez antropologo eta ekintzaile brasildarra hil da. «Amefrikanotasun» kontzeptua sortu zuen eta feminismo beltzaren erreferentea izan zen.", "oc": "Morís Lélia Gonzalez, antropològa e activista brasilèra. Creèc eth concèpte d'«amefricanitat» e siguec referent deth feminisme nere.", "en": "Death of Lélia Gonzalez, Brazilian anthropologist and activist. She created the concept of «Amefricanity» and was a leading figure of Black feminism." },
         "fuentes": [
           { "nombre": "Brasil de Fato: Lélia Gonzalez", "url": "https://www.brasildefato.com.br/2018/02/01/intelectual-e-feminista-lelia-gonzalez-a-mulher-que-revolucionou-o-movimento-negro/" },
           { "nombre": "USP (PET): Mulheridades, Lélia Gonzalez", "url": "https://sites.usp.br/pet/ocupa/mulheridades-2/" }
@@ -2601,7 +2601,7 @@
     "07-11": [
       {
         "principal": true, "tipo": "muerte", "anio": 969, "pais": "Rus de Kiev (actual Ucrania)", "mujer": null, "tema": "poder político", "region": "Europa",
-        "texto": { "es": "Muere Olga de Kiev, gobernante de la Rus de Kiev. Fue regente tras 945 y se la considera la primera gobernante conocida de la Rus.", "ca": "Mor Olga de Kíev, governant de la Rus de Kíev. Va ser regent després del 945 i se la considera la primera governant coneguda de la Rus.", "en": "Olga of Kyiv dies, ruler of Kyivan Rus'. She was regent after 945 and is considered the first known ruler of the Rus'." },
+        "texto": { "es": "Muere Olga de Kiev, gobernante de la Rus de Kiev. Fue regente tras 945 y se la considera la primera gobernante conocida de la Rus.", "ca": "Mor Olga de Kíev, governant de la Rus de Kíev. Va ser regent després del 945 i se la considera la primera governant coneguda de la Rus.", "gl": "Morre Olga de Kiev, gobernante da Rus de Kiev. Foi rexente tras 945 e considérana a primeira gobernante coñecida da Rus.", "eu": "Olga Kievekoa hil da, Kieveko Rus-eko agintaria. 945etik aurrera erregeorde izan zen, eta Rus-eko lehen emakume agintari ezaguntzat jotzen dute.", "oc": "Morís Olga de Kiev, governanta dera Rus de Kiev. Siguec regenta dempús de 945 e se la considère era prumèra governanta coneishuda dera Rus.", "en": "Olga of Kyiv dies, ruler of Kyivan Rus'. She was regent after 945 and is considered the first known ruler of the Rus'." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Olga (c. 890-969)", "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/olga-c-890-969" }
         ],
@@ -2612,7 +2612,7 @@
     "07-12": [
       {
         "principal": true, "tipo": "hito", "anio": 2013, "pais": "Pakistán (acto en la ONU, Nueva York)", "mujer": null, "tema": "educación", "region": "Asia", "viva": true,
-        "texto": { "es": "Malala Yousafzai habla ante la Asamblea de Jóvenes de la ONU y pide escuela gratuita y obligatoria para todos los niños.", "ca": "Malala Yousafzai parla davant l'Assemblea de Joves de l'ONU i demana escola gratuïta i obligatòria per a tots els infants.", "en": "Malala Yousafzai addresses the UN Youth Assembly and calls for free, compulsory schooling for all children." },
+        "texto": { "es": "Malala Yousafzai habla ante la Asamblea de Jóvenes de la ONU y pide escuela gratuita y obligatoria para todos los niños.", "ca": "Malala Yousafzai parla davant l'Assemblea de Joves de l'ONU i demana escola gratuïta i obligatòria per a tots els infants.", "gl": "Malala Yousafzai fala ante a Asemblea da Mocidade da ONU e pide escola gratuíta e obrigatoria para todos os nenos.", "eu": "Malala Yousafzaik NBEren Gazteen Batzarraren aurrean hitz egin eta haur guztientzako doako eta derrigorrezko eskola eskatu du.", "oc": "Malala Yousafzai parle dauant dera Assemblada de Joeni dera ONU e demane escòla gratuïta e obligatòria entà toti es mainatges.", "en": "Malala Yousafzai addresses the UN Youth Assembly and calls for free, compulsory schooling for all children." },
         "fuentes": [
           { "nombre": "ONU (UN Web TV): discurso de Malala", "url": "https://media.un.org/unifeed/en/asset/u130/u130712b" },
           { "nombre": "MPR News: discurso de Malala en la ONU", "url": "https://www.mprnews.org/story/2013/07/12/news/malala-yousafzai-un-address" }
@@ -2624,7 +2624,7 @@
     "07-13": [
       {
         "principal": true, "tipo": "muerte", "anio": 1954, "pais": "México", "mujer": "frida-kahlo", "tema": "arte y literatura", "region": "América Latina",
-        "texto": { "es": "Muere la pintora Frida Kahlo en la Casa Azul de Coyoacán (Ciudad de México), la misma casa en la que nació.", "ca": "Mor la pintora Frida Kahlo a la Casa Blava de Coyoacán (Ciutat de Mèxic), la mateixa casa on va néixer.", "en": "The painter Frida Kahlo dies at the Blue House in Coyoacán (Mexico City), the same house where she was born." },
+        "texto": { "es": "Muere la pintora Frida Kahlo en la Casa Azul de Coyoacán (Ciudad de México), la misma casa en la que nació.", "ca": "Mor la pintora Frida Kahlo a la Casa Blava de Coyoacán (Ciutat de Mèxic), la mateixa casa on va néixer.", "va": "Mor la pintora Frida Kahlo a la Casa Blava de Coyoacán (Ciutat de Mèxic), la mateixa casa on va nàixer.", "gl": "Morre a pintora Frida Kahlo na Casa Azul de Coyoacán (Cidade de México), a mesma casa na que naceu.", "eu": "Frida Kahlo margolaria Coyoacángo (Mexiko Hiria) Etxe Urdinean hil da, jaio zen etxe berean.", "oc": "Morís era pintora Frida Kahlo ena Casa Blua de Coyoacán (Ciutat de Mexic), era madeisha casa a on neishec.", "en": "The painter Frida Kahlo dies at the Blue House in Coyoacán (Mexico City), the same house where she was born." },
         "fuentes": [
           { "nombre": "México Desconocido: el día que murió Frida Kahlo", "url": "https://www.mexicodesconocido.com.mx/el-dia-que-murio-frida-kahlo.html" },
           { "nombre": "El Universal: el día que murió Frida Kahlo", "url": "https://www.eluniversal.com.mx/cultura/el-dia-que-murio-frida-kahlo/" },
@@ -2635,7 +2635,7 @@
       },
       {
         "principal": false, "tipo": "hito", "anio": 1976, "pais": "España", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Se presenta en Madrid «Vindicación Feminista», revista feminista que se publicó en Barcelona hasta 1979.", "ca": "Es presenta a Madrid «Vindicación Feminista», revista feminista que es va publicar a Barcelona fins al 1979.", "en": "“Vindicación Feminista” is launched in Madrid, a feminist magazine published in Barcelona until 1979." },
+        "texto": { "es": "Se presenta en Madrid «Vindicación Feminista», revista feminista que se publicó en Barcelona hasta 1979.", "ca": "Es presenta a Madrid «Vindicación Feminista», revista feminista que es va publicar a Barcelona fins al 1979.", "gl": "Preséntase en Madrid «Vindicación Feminista», revista feminista que se publicou en Barcelona ata 1979.", "eu": "«Vindicación Feminista» aurkeztu da Madrilen, 1979ra arte Bartzelonan argitaratu zen aldizkari feminista.", "oc": "Se presente en Madrid «Vindicación Feminista», revista feminista que se publiquèc en Barcelona enquia 1979.", "en": "“Vindicación Feminista” is launched in Madrid, a feminist magazine published in Barcelona until 1979." },
         "fuentes": [
           { "nombre": "Wikipedia en español: Vindicación Feminista", "url": "https://es.wikipedia.org/wiki/Vindicaci%C3%B3n_Feminista" },
           { "nombre": "People's Archive: Vindicación Feminista, n.º 1", "url": "https://peoplesgdarchive.org/item/18436/vindicacion-feminista-number-1" }
@@ -2647,7 +2647,7 @@
     "07-14": [
       {
         "principal": true, "tipo": "hito", "anio": 1960, "pais": "Tanzania (entonces Tanganica)", "mujer": null, "tema": "ciencia y tecnología", "region": "África",
-        "texto": { "es": "Jane Goodall llega a Gombe, en la actual Tanzania, para empezar el estudio de chimpancés salvajes más largo del mundo.", "ca": "Jane Goodall arriba a Gombe, a l'actual Tanzània, per començar l'estudi de ximpanzés salvatges més llarg del món.", "en": "Jane Goodall arrives at Gombe, in present-day Tanzania, to begin the longest-running study of wild chimpanzees in the world." },
+        "texto": { "es": "Jane Goodall llega a Gombe, en la actual Tanzania, para empezar el estudio de chimpancés salvajes más largo del mundo.", "ca": "Jane Goodall arriba a Gombe, a l'actual Tanzània, per començar l'estudi de ximpanzés salvatges més llarg del món.", "va": "Jane Goodall arriba a Gombe, a l'actual Tanzània, per a començar l'estudi de ximpanzés salvatges més llarg del món.", "gl": "Jane Goodall chega a Gombe, na actual Tanzania, para empezar o estudo de chimpancés salvaxes máis longo do mundo.", "eu": "Jane Goodall Gombera iritsi da, egungo Tanzanian, munduko txinpantze basatien azterketarik luzeena hasteko.", "oc": "Jane Goodall arribe a Gombe, ena actuau Tanzania, entà començar er estudi de chimpanzés sauvatges mès long deth mon.", "en": "Jane Goodall arrives at Gombe, in present-day Tanzania, to begin the longest-running study of wild chimpanzees in the world." },
         "fuentes": [
           { "nombre": "National Geographic (1963): la historia original de Goodall", "url": "https://www.nationalgeographic.com/magazine/1963/08/jane-goodall-original-story-chimpanzees-still-astonishes" },
           { "nombre": "Guinness World Records: Jane Goodall", "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/jane-goodall-longest-running-wild-primate-study" }
@@ -2659,7 +2659,7 @@
     "07-15": [
       {
         "principal": true, "tipo": "muerte", "anio": 1907, "pais": "China", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Asia", "ancla": true, "precision": "dia",
-        "texto": { "es": "Muere Qiu Jin, poeta y revolucionaria china, que defendió la educación y la igualdad de las mujeres.", "ca": "Mor Qiu Jin, poeta i revolucionària xinesa, que va defensar l'educació i la igualtat de les dones.", "en": "Death of Qiu Jin, Chinese poet and revolutionary, who championed women's education and equality." },
+        "texto": { "es": "Muere Qiu Jin, poeta y revolucionaria china, que defendió la educación y la igualdad de las mujeres.", "ca": "Mor Qiu Jin, poeta i revolucionària xinesa, que va defensar l'educació i la igualtat de les dones.", "gl": "Morre Qiu Jin, poeta e revolucionaria chinesa, que defendeu a educación e a igualdade das mulleres.", "eu": "Qiu Jin poeta eta iraultzaile txinatarra hil da; emakumeen hezkuntza eta berdintasuna defendatu zituen.", "oc": "Morís Qiu Jin, poètessa e revolucionària chinesa, que defenec era educacion e era egalitat des hemnes.", "en": "Death of Qiu Jin, Chinese poet and revolutionary, who championed women's education and equality." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Qiu Jin (c. 1875-1907)", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/qiu-jin-c-1875-1907" },
           { "nombre": "The China Project: Qiu Jin", "url": "https://thechinaproject.com/?p=192778" }
@@ -2669,7 +2669,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1858, "pais": "Reino Unido", "mujer": null, "tema": "voto y derechos políticos", "region": "Europa", "ancla": true, "precision": "dia",
-        "texto": { "es": "Nace Emmeline Pankhurst, sufragista británica.", "ca": "Neix Emmeline Pankhurst, sufragista britànica.", "en": "Birth of Emmeline Pankhurst, British suffragette." },
+        "texto": { "es": "Nace Emmeline Pankhurst, sufragista británica.", "ca": "Neix Emmeline Pankhurst, sufragista britànica.", "va": "Naix Emmeline Pankhurst, sufragista britànica.", "gl": "Nace Emmeline Pankhurst, sufraxista británica.", "eu": "Emmeline Pankhurst sufragista britainiarra jaio da.", "oc": "Nèish Emmeline Pankhurst, sufragista britanica.", "en": "Birth of Emmeline Pankhurst, British suffragette." },
         "fuentes": [
           { "nombre": "Oxford Dictionary of National Biography: Emmeline Pankhurst", "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/581565598" },
           { "nombre": "Store norske leksikon: Emmeline Pankhurst", "url": "https://snl.no/Emmeline_Pankhurst" }
@@ -2681,7 +2681,7 @@
     "07-16": [
       {
         "principal": true, "tipo": "muerte", "anio": 1546, "pais": "Inglaterra", "mujer": null, "tema": "justicia y violencia", "region": "Europa",
-        "texto": { "es": "Muere en la hoguera en Londres Anne Askew, escritora protestante condenada por herejía; no se retractó.", "ca": "Mor a la foguera a Londres Anne Askew, escriptora protestant condemnada per heretgia; no es va retractar.", "en": "Anne Askew, a Protestant writer condemned for heresy, is burned at the stake in London; she did not recant." },
+        "texto": { "es": "Muere en la hoguera en Londres Anne Askew, escritora protestante condenada por herejía; no se retractó.", "ca": "Mor a la foguera a Londres Anne Askew, escriptora protestant condemnada per heretgia; no es va retractar.", "gl": "Morre na fogueira en Londres Anne Askew, escritora protestante condenada por herexía; non se retractou.", "eu": "Anne Askew idazle protestantea sutan hil dute Londresen, heresiagatik kondenatuta; ez zuen atzera egin.", "oc": "Morís ena horiguèra en Londres Anne Askew, escrivana protestanta condemnada per eretgia; non se retractèc.", "en": "Anne Askew, a Protestant writer condemned for heresy, is burned at the stake in London; she did not recant." },
         "fuentes": [
           { "nombre": "Dictionary of National Biography (1885-1900), en Wikisource: Anne Askew", "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Askew,_Anne" },
           { "nombre": "Spartacus Educational: Anne Askew", "url": "https://spartacus-educational.com/TUDaskew.htm" }
@@ -2691,7 +2691,7 @@
       },
       {
         "principal": false, "tipo": "nacimiento", "anio": 1939, "pais": "Liberia", "mujer": null, "tema": "poder político", "region": "África",
-        "texto": { "es": "Nace Ruth Perry, política liberiana. En 1996 fue la primera mujer jefa de Estado en la África contemporánea.", "ca": "Neix Ruth Perry, política liberiana. El 1996 va ser la primera dona cap d'Estat a l'Àfrica contemporània.", "en": "Ruth Perry is born, a Liberian politician. In 1996 she became the first woman head of state in modern Africa." },
+        "texto": { "es": "Nace Ruth Perry, política liberiana. En 1996 fue la primera mujer jefa de Estado en la África contemporánea.", "ca": "Neix Ruth Perry, política liberiana. El 1996 va ser la primera dona cap d'Estat a l'Àfrica contemporània.", "va": "Naix Ruth Perry, política liberiana. El 1996 va ser la primera dona cap d'Estat a l'Àfrica contemporània.", "gl": "Nace Ruth Perry, política liberiana. En 1996 foi a primeira muller xefa de Estado na África contemporánea.", "eu": "Ruth Perry politikari liberiarra jaio da. 1996an Afrika garaikideko lehen emakume estatuburua izan zen.", "oc": "Nèish Ruth Perry, politica liberiana. En 1996 siguec era prumèra hemna cap d'Estat ena Africa contemporanèa.", "en": "Ruth Perry is born, a Liberian politician. In 1996 she became the first woman head of state in modern Africa." },
         "fuentes": [
           { "nombre": "Encyclopedia.com: Ruth Perry", "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/perry-ruth-1939" },
           { "nombre": "SAHO: Ruth Perry elegida jefa de Estado de Liberia", "url": "https://sahistory.org.za/dated-event/ruth-perry-elected-lead-liberia-thus-becoming-africas-first-female-head-state" }
@@ -2703,7 +2703,7 @@
     "07-17": [
       {
         "principal": true, "tipo": "curiosidad", "anio": 1959, "pais": "Tanzania", "mujer": null, "tema": "ciencia y tecnología", "region": "África",
-        "texto": { "es": "Mary Leakey descubre en Olduvai, en Tanzania, el cráneo fósil conocido como «Zinj».", "ca": "Mary Leakey descobreix a Olduvai, a Tanzània, el crani fòssil conegut com a «Zinj».", "en": "Mary Leakey discovers at Olduvai, in Tanzania, the fossil skull known as «Zinj»." },
+        "texto": { "es": "Mary Leakey descubre en Olduvai, en Tanzania, el cráneo fósil conocido como «Zinj».", "ca": "Mary Leakey descobreix a Olduvai, a Tanzània, el crani fòssil conegut com a «Zinj».", "gl": "Mary Leakey descobre en Olduvai, en Tanzania, o cranio fósil coñecido como «Zinj».", "eu": "Mary Leakeyk «Zinj» izenez ezagutzen den garezur fosila aurkitu du Olduvain, Tanzanian.", "oc": "Mary Leakey descurbís en Olduvai, en Tanzania, eth crani fossil coneishut coma «Zinj».", "en": "Mary Leakey discovers at Olduvai, in Tanzania, the fossil skull known as «Zinj»." },
         "fuentes": [
           { "nombre": "Fundación Leakey: el descubrimiento de Zinj", "url": "https://leakeyfoundation.org/the-discovery-of-zinj/" },
           { "nombre": "Biblioteca Linda Hall: Zinj, científica del día", "url": "https://www.lindahall.org/about/news/scientist-of-the-day/zinj/" }
@@ -2715,7 +2715,7 @@
     "07-18": [
       {
         "principal": true, "tipo": "hito", "anio": 1976, "pais": "Rumanía", "mujer": null, "tema": "deporte", "region": "Europa", "viva": true,
-        "texto": { "es": "Nadia Comăneci logra en los Juegos de Montreal el primer 10 perfecto de la historia de la gimnasia olímpica.", "ca": "Nadia Comăneci aconsegueix als Jocs de Mont-real el primer 10 perfecte de la història de la gimnàstica olímpica.", "en": "Nadia Comăneci scores the first perfect 10 in the history of Olympic gymnastics at the Montreal Games." },
+        "texto": { "es": "Nadia Comăneci logra en los Juegos de Montreal el primer 10 perfecto de la historia de la gimnasia olímpica.", "ca": "Nadia Comăneci aconsegueix als Jocs de Mont-real el primer 10 perfecte de la història de la gimnàstica olímpica.", "gl": "Nadia Comăneci logra nos Xogos de Montreal o primeiro 10 perfecto da historia da ximnasia olímpica.", "eu": "Nadia Comănecik gimnasia olinpikoaren historiako lehen 10 perfektua lortu du Montrealgo Jokoetan.", "oc": "Nadia Comăneci artenh enes Jòcs de Montreal eth prumèr 10 perfècte dera istòria dera gimnastica olimpica.", "en": "Nadia Comăneci scores the first perfect 10 in the history of Olympic gymnastics at the Montreal Games." },
         "fuentes": [
           { "nombre": "Guinness World Records: primer 10 en unos Juegos", "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1976-first-gymnast-to-score-a-perfect-10-at-an-olympics-games-392959" },
           { "nombre": "EBSCO Research Starters: Comăneci", "url": "https://ebsco.com/research-starters/sports-and-leisure/comaneci-receives-first-perfect-score-olympic-gymnastics" }
@@ -2727,7 +2727,7 @@
     "07-19": [
       {
         "principal": true, "tipo": "derecho", "anio": 1848, "pais": "EE. UU.", "mujer": null, "tema": "movimientos sociales y derechos", "region": "América del Norte", "ancla": true, "precision": "dia",
-        "texto": { "es": "Comienza en Seneca Falls (Nueva York) la primera convención de derechos de las mujeres de EE. UU.; 100 personas firman su Declaración de Sentimientos.", "ca": "Comença a Seneca Falls (Nova York) la primera convenció de drets de les dones dels EUA; 100 persones signen la seva Declaració de Sentiments.", "en": "The first women's rights convention in the US begins in Seneca Falls (New York); 100 people sign its Declaration of Sentiments." },
+        "texto": { "es": "Comienza en Seneca Falls (Nueva York) la primera convención de derechos de las mujeres de EE. UU.; 100 personas firman su Declaración de Sentimientos.", "ca": "Comença a Seneca Falls (Nova York) la primera convenció de drets de les dones dels EUA; 100 persones signen la seva Declaració de Sentiments.", "va": "Comença a Seneca Falls (Nova York) la primera convenció de drets de les dones dels EUA; 100 persones signen la seua Declaració de Sentiments.", "gl": "Comeza en Seneca Falls (Nova York) a primeira convención de dereitos das mulleres dos EUA; 100 persoas asinan a súa Declaración de Sentimentos.", "eu": "AEBko emakumeen eskubideei buruzko lehen konbentzioa hasi da Seneca Fallsen (New York); 100 lagunek sinatu dute Sentimenduen Adierazpena.", "oc": "Comence en Seneca Falls (Nòva York) era prumèra convencion de drets des hemnes des EE. UU.; 100 persones signen era sua Declaracion de Sentiments.", "en": "The first women's rights convention in the US begins in Seneca Falls (New York); 100 people sign its Declaration of Sentiments." },
         "fuentes": [
           { "nombre": "National Park Service: Declaración de Sentimientos y la primera convención", "url": "https://www.nps.gov/articles/declaration-of-sentiments-the-first-women-s-rights-convention.htm" },
           { "nombre": "Archivos Nacionales de EE. UU.: «A Declaration for the Rights of Women»", "url": "https://prologue.blogs.archives.gov/2019/07/08/a-declaration-for-the-rights-of-women/" }
@@ -2739,7 +2739,7 @@
     "07-21": [
       {
         "principal": true, "tipo": "hito", "anio": 1960, "pais": "Sri Lanka (Ceilán)", "mujer": null, "tema": "poder político", "region": "Asia", "ancla": true, "precision": "dia",
-        "texto": { "es": "Sirimavo Bandaranaike asume el cargo de primera ministra de Ceilán, hoy Sri Lanka, y es la primera mujer al frente de un gobierno.", "ca": "Sirimavo Bandaranaike assumeix el càrrec de primera ministra de Ceilan, avui Sri Lanka, i és la primera dona al capdavant d'un govern.", "en": "Sirimavo Bandaranaike takes office as Prime Minister of Ceylon, today Sri Lanka, and becomes the first woman to head a government." },
+        "texto": { "es": "Sirimavo Bandaranaike asume el cargo de primera ministra de Ceilán, hoy Sri Lanka, y es la primera mujer al frente de un gobierno.", "ca": "Sirimavo Bandaranaike assumeix el càrrec de primera ministra de Ceilan, avui Sri Lanka, i és la primera dona al capdavant d'un govern.", "va": "Sirimavo Bandaranaike assumeix el càrrec de primera ministra de Ceilan, hui Sri Lanka, i és la primera dona al capdavant d'un govern.", "gl": "Sirimavo Bandaranaike asume o cargo de primeira ministra de Ceilán, hoxe Sri Lanka, e é a primeira muller á fronte dun goberno.", "eu": "Sirimavo Bandaranaikek Ceilango (gaur egun Sri Lanka) lehen ministro kargua hartu du: gobernu baten buru den lehen emakumea da.", "oc": "Sirimavo Bandaranaike assumís eth cargue de prumèra ministra de Ceilan, uei Sri Lanka, e ei era prumèra hemna ath cap d'un govèrn.", "en": "Sirimavo Bandaranaike takes office as Prime Minister of Ceylon, today Sri Lanka, and becomes the first woman to head a government." },
         "fuentes": [
           { "nombre": "Parlamento de Sri Lanka: mujeres en el Parlamento", "url": "https://www.parliament.lk/en/learn/women-in-parliament/who-we-are" },
           { "nombre": "EBSCO Research Starters: Sirimavo Bandaranaike", "url": "https://www.ebsco.com/research-starters/history/sirimavo-bandaranaike-sri-lanka-becomes-worlds-first-female-prime" }
@@ -2751,7 +2751,7 @@
     "07-22": [
       {
         "principal": true, "tipo": "derecho", "anio": 1961, "pais": "España", "mujer": null, "tema": "trabajo y economía", "region": "Europa",
-        "texto": { "es": "Se aprueba en España la Ley 56/1961, sobre derechos políticos, profesionales y de trabajo de la mujer.", "ca": "S'aprova a Espanya la Llei 56/1961, sobre drets polítics, professionals i de treball de la dona.", "en": "Spain approves Law 56/1961, on the political, professional and labour rights of women." },
+        "texto": { "es": "Se aprueba en España la Ley 56/1961, sobre derechos políticos, profesionales y de trabajo de la mujer.", "ca": "S'aprova a Espanya la Llei 56/1961, sobre drets polítics, professionals i de treball de la dona.", "gl": "Apróbase en España a Lei 56/1961, sobre dereitos políticos, profesionais e de traballo da muller.", "eu": "Espainian 56/1961 Legea onartu da, emakumearen eskubide politiko, profesional eta lanekoei buruzkoa.", "oc": "S'apròve en Espanha era Lei 56/1961, sus drets politics, professionaus e de trabalh dera hemna.", "en": "Spain approves Law 56/1961, on the political, professional and labour rights of women." },
         "fuentes": [
           { "nombre": "BOE: Ley 56/1961, de 22 de julio", "url": "https://www.boe.es/boe/dias/1961/07/24/index.php?e=7723" },
           { "nombre": "BOE: Decreto 258/1962, de aplicación laboral", "url": "https://boe.es/buscar/doc.php?id=BOE-A-1962-3718" }
@@ -2763,7 +2763,7 @@
     "07-23": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1931, "pais": "Nueva Zelanda", "mujer": null, "tema": "movimientos sociales y derechos", "region": "Oceanía",
-        "texto": { "es": "Nace Te Atairangikaahu, reina māori. Lideró el movimiento Kīngitanga durante 40 años, desde 1966.", "ca": "Neix Te Atairangikaahu, reina maori. Va liderar el moviment Kīngitanga durant 40 anys, des del 1966.", "en": "Te Atairangikaahu is born, a Māori queen. She led the Kīngitanga movement for 40 years, from 1966." },
+        "texto": { "es": "Nace Te Atairangikaahu, reina māori. Lideró el movimiento Kīngitanga durante 40 años, desde 1966.", "ca": "Neix Te Atairangikaahu, reina maori. Va liderar el moviment Kīngitanga durant 40 anys, des del 1966.", "va": "Naix Te Atairangikaahu, reina maori. Va liderar el moviment Kīngitanga durant 40 anys, des del 1966.", "gl": "Nace Te Atairangikaahu, raíña maorí. Liderou o movemento Kīngitanga durante 40 anos, desde 1966.", "eu": "Te Atairangikaahu erregina maoria jaio da. Kīngitanga mugimenduaren buru izan zen 40 urtez, 1966tik.", "oc": "Nèish Te Atairangikaahu, reina maorí. Liderèc eth movement Kīngitanga pendent 40 ans, des de 1966.", "en": "Te Atairangikaahu is born, a Māori queen. She led the Kīngitanga movement for 40 years, from 1966." },
         "fuentes": [
           { "nombre": "New Zealand Herald: Te Atairangikaahu", "url": "https://nzherald.co.nz/kahu/modest-start-in-life-for-an-inspirational-leader/5VRBZYFTHF7JB76E5Z6MQBZKUE" }
         ],
@@ -2774,7 +2774,7 @@
     "07-24": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1944, "pais": "España", "mujer": null, "tema": "justicia y violencia", "region": "Europa", "viva": true,
-        "texto": { "es": "Nace en Badajoz Cristina Almeida, abogada laboralista que defendió en los tribunales los derechos de las mujeres; fue diputada y senadora.", "ca": "Neix a Badajoz Cristina Almeida, advocada laboralista que va defensar als tribunals els drets de les dones; va ser diputada i senadora.", "en": "Cristina Almeida, a labour lawyer who defended women's rights in the courts, is born in Badajoz; she served as a member of Congress and as a senator." },
+        "texto": { "es": "Nace en Badajoz Cristina Almeida, abogada laboralista que defendió en los tribunales los derechos de las mujeres; fue diputada y senadora.", "ca": "Neix a Badajoz Cristina Almeida, advocada laboralista que va defensar als tribunals els drets de les dones; va ser diputada i senadora.", "va": "Naix a Badajoz Cristina Almeida, advocada laboralista que va defensar als tribunals els drets de les dones; va ser diputada i senadora.", "gl": "Nace en Badaxoz Cristina Almeida, avogada laboralista que defendeu nos tribunais os dereitos das mulleres; foi deputada e senadora.", "eu": "Cristina Almeida Badajozen jaio da; lan-arloko abokatua da, emakumeen eskubideak auzitegietan defendatu zituena, eta diputatu eta senatari izan zen.", "oc": "Nèish en Badajoz Cristina Almeida, avocada laboralista que defenec enes tribunaus es drets des hemnes; siguec deputada e senadora.", "en": "Cristina Almeida, a labour lawyer who defended women's rights in the courts, is born in Badajoz; she served as a member of Congress and as a senator." },
         "fuentes": [
           { "nombre": "Congreso de los Diputados: ficha de Cristina Almeida (VI Legislatura)", "url": "https://www.congreso.es/es/busqueda-de-diputados?p_p_id=diputadomodule&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_diputadomodule_mostrarFicha=true&codParlamentario=315&idLegislatura=VI" },
           { "nombre": "Wikipedia: Cristina Almeida", "url": "https://es.wikipedia.org/wiki/Cristina_Almeida" }
@@ -2786,7 +2786,7 @@
     "07-25": [
       {
         "principal": true, "tipo": "hito", "anio": 1978, "pais": "Reino Unido", "mujer": null, "tema": "salud y derechos reproductivos", "region": "Europa",
-        "texto": { "es": "Nace en Oldham, en el Reino Unido, el primer bebé concebido por fecundación in vitro.", "ca": "Neix a Oldham, al Regne Unit, el primer nadó concebut per fecundació in vitro.", "en": "The first baby conceived through in vitro fertilisation is born in Oldham, in the United Kingdom." },
+        "texto": { "es": "Nace en Oldham, en el Reino Unido, el primer bebé concebido por fecundación in vitro.", "ca": "Neix a Oldham, al Regne Unit, el primer nadó concebut per fecundació in vitro.", "va": "Naix a Oldham, al Regne Unit, el primer nadó concebut per fecundació in vitro.", "gl": "Nace en Oldham, no Reino Unido, o primeiro bebé concibido por fecundación in vitro.", "eu": "In vitro ernalketaz sortutako lehen haurra Oldhamen (Erresuma Batua) jaio da.", "oc": "Nèish en Oldham, en Reiaume Unit, eth prumèr nenon concebut per fecondacion in vitro.", "en": "The first baby conceived through in vitro fertilisation is born in Oldham, in the United Kingdom." },
         "fuentes": [
           { "nombre": "NHS Torbay y South Devon: 25 de julio de 1978", "url": "https://www.torbayandsouthdevon.nhs.uk/about-us/news-and-publications/timeline-post/25-july-1978/" },
           { "nombre": "EBSCO Research Starters: primer «bebé probeta»", "url": "https://www.ebsco.com/research-starters/history/brown-gives-birth-first-test-tube-baby" }
@@ -2798,7 +2798,7 @@
     "07-26": [
       {
         "principal": true, "tipo": "hito", "anio": 1985, "pais": "Kenia", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Termina en Nairobi la III Conferencia Mundial sobre la Mujer, que adopta por consenso estrategias de igualdad hasta el año 2000.", "ca": "Acaba a Nairobi la III Conferència Mundial sobre la Dona, que adopta per consens estratègies d'igualtat fins a l'any 2000.", "en": "The Third World Conference on Women ends in Nairobi, adopting by consensus strategies for equality up to the year 2000." },
+        "texto": { "es": "Termina en Nairobi la III Conferencia Mundial sobre la Mujer, que adopta por consenso estrategias de igualdad hasta el año 2000.", "ca": "Acaba a Nairobi la III Conferència Mundial sobre la Dona, que adopta per consens estratègies d'igualtat fins a l'any 2000.", "gl": "Remata en Nairobi a III Conferencia Mundial sobre a Muller, que adopta por consenso estratexias de igualdade ata o ano 2000.", "eu": "Emakumeari buruzko III. Mundu Konferentzia amaitu da Nairobin; 2000. urtera arteko berdintasun-estrategiak onartu ditu adostasunez.", "oc": "Acabe en Nairobi era III Conferéncia Mondiau sus era Hemna, qu'adòpte per consens estrategies d'egalitat enquiar an 2000.", "en": "The Third World Conference on Women ends in Nairobi, adopting by consensus strategies for equality up to the year 2000." },
         "fuentes": [
           { "nombre": "Wikipedia: III Conferencia Mundial sobre la Mujer (Nairobi, 1985)", "url": "https://en.wikipedia.org/wiki/World_Conference_on_Women,_1985" }
         ],
@@ -2809,7 +2809,7 @@
     "07-27": [
       {
         "principal": true, "tipo": "hito", "anio": 2012, "pais": "Reino Unido", "mujer": null, "tema": "deporte", "region": "Europa",
-        "texto": { "es": "Se inauguran los Juegos de Londres 2012, los primeros en que todos los países participantes inscriben atletas mujeres.", "ca": "S'inauguren els Jocs de Londres 2012, els primers en què tots els països participants inscriuen atletes dones.", "en": "The London 2012 Games open, the first in which every participating country enters women athletes." },
+        "texto": { "es": "Se inauguran los Juegos de Londres 2012, los primeros en que todos los países participantes inscriben atletas mujeres.", "ca": "S'inauguren els Jocs de Londres 2012, els primers en què tots els països participants inscriuen atletes dones.", "gl": "Inaugúranse os Xogos de Londres 2012, os primeiros en que todos os países participantes inscriben atletas mulleres.", "eu": "Londres 2012 Jokoak inauguratu dira: parte hartzen duten herrialde guztiek emakume atletak izena ematen duten lehenak.", "oc": "S'inaugùren es Jòcs de Londres 2012, es prumèrs qu'en eri toti es païsi participants inscriuen atlètes hemnes.", "en": "The London 2012 Games open, the first in which every participating country enters women athletes." },
         "fuentes": [
           { "nombre": "Guinness World Records: primeros Juegos con atletas mujeres de todos los países", "url": "https://www.guinnessworldrecords.com/world-records/103769-first-olympic-games-to-feature-female-athletes-from-every-participating-nation" },
           { "nombre": "Human Rights Watch: Arabia Saudí y los Juegos de 2012", "url": "https://www.hrw.org/news/2012/05/23/ioc-olympic-hurdles-saudi-women-persist" }
@@ -2821,7 +2821,7 @@
     "07-28": [
       {
         "principal": true, "tipo": "nacimiento", "anio": 1866, "pais": "Reino Unido", "mujer": null, "tema": "arte y literatura", "region": "Europa",
-        "texto": { "es": "Nace Beatrix Potter, escritora e ilustradora británica; creó «Peter Rabbit» y legó sus tierras al National Trust.", "ca": "Neix Beatrix Potter, escriptora i il·lustradora britànica; va crear «Peter Rabbit» i va llegar les seves terres al National Trust.", "en": "Birth of Beatrix Potter, British writer and illustrator; she created «Peter Rabbit» and bequeathed her lands to the National Trust." },
+        "texto": { "es": "Nace Beatrix Potter, escritora e ilustradora británica; creó «Peter Rabbit» y legó sus tierras al National Trust.", "ca": "Neix Beatrix Potter, escriptora i il·lustradora britànica; va crear «Peter Rabbit» i va llegar les seves terres al National Trust.", "va": "Naix Beatrix Potter, escriptora i il·lustradora britànica; va crear «Peter Rabbit» i va llegar les seues terres al National Trust.", "gl": "Nace Beatrix Potter, escritora e ilustradora británica; creou «Peter Rabbit» e legou as súas terras ao National Trust.", "eu": "Beatrix Potter idazle eta ilustratzaile britainiarra jaio da; «Peter Rabbit» sortu zuen eta bere lurrak National Trust erakundeari utzi zizkion.", "oc": "Nèish Beatrix Potter, escrivana e illustradora britanica; creèc «Peter Rabbit» e deishèc es sues tèrres en National Trust.", "en": "Birth of Beatrix Potter, British writer and illustrator; she created «Peter Rabbit» and bequeathed her lands to the National Trust." },
         "fuentes": [
           { "nombre": "The Armitt: Beatrix Potter", "url": "https://www.armitt.com/beatrix-potter/" },
           { "nombre": "National Trust: Beatrix Potter", "url": "https://www.nationaltrust.org.uk/article-1356396009885" }
@@ -2833,7 +2833,7 @@
     "07-29": [
       {
         "principal": true, "tipo": "hito", "anio": 1566, "pais": "Inglaterra", "mujer": null, "tema": "justicia y violencia", "region": "Europa",
-        "texto": { "es": "Es ahorcada en Chelmsford (Inglaterra) Agnes Waterhouse, condenada por brujería en 1566.", "ca": "És penjada a Chelmsford (Anglaterra) Agnes Waterhouse, condemnada per bruixeria el 1566.", "en": "Agnes Waterhouse, convicted of witchcraft in 1566, is hanged in Chelmsford (England)." },
+        "texto": { "es": "Es ahorcada en Chelmsford (Inglaterra) Agnes Waterhouse, condenada por brujería en 1566.", "ca": "És penjada a Chelmsford (Anglaterra) Agnes Waterhouse, condemnada per bruixeria el 1566.", "gl": "É aforcada en Chelmsford (Inglaterra) Agnes Waterhouse, condenada por bruxería en 1566.", "eu": "Agnes Waterhouse urkatu dute Chelmsforden (Ingalaterra), 1566an sorginkeriagatik kondenatuta.", "oc": "Ei penjada en Chelmsford (Anglatèrra) Agnes Waterhouse, condemnada per bruisheria en 1566.", "en": "Agnes Waterhouse, convicted of witchcraft in 1566, is hanged in Chelmsford (England)." },
         "fuentes": [
           { "nombre": "Essex Record Office (blog): Agnes Waterhouse", "url": "https://www.essexrecordofficeblog.co.uk/2021/07" },
           { "nombre": "History.co.uk: los juicios de brujas de Chelmsford", "url": "https://www.history.co.uk/articles/chelmsford-witch-trials-hatfield-perevel-agnes-waterhouse" }
@@ -2845,7 +2845,7 @@
     "07-30": [
       {
         "principal": true, "tipo": "derecho", "anio": 1950, "pais": "Costa Rica", "mujer": null, "tema": "voto y derechos políticos", "region": "América Latina",
-        "texto": { "es": "Las mujeres costarricenses votan por primera vez, en un plebiscito local en La Tigra, que decidió su paso al cantón de San Carlos.", "ca": "Les dones costa-riquenyes voten per primera vegada, en un plebiscit local a La Tigra, que va decidir el seu pas al cantó de San Carlos.", "en": "Costa Rican women vote for the first time, in a local plebiscite in La Tigra, which decided its move to the canton of San Carlos." },
+        "texto": { "es": "Las mujeres costarricenses votan por primera vez, en un plebiscito local en La Tigra, que decidió su paso al cantón de San Carlos.", "ca": "Les dones costa-riquenyes voten per primera vegada, en un plebiscit local a La Tigra, que va decidir el seu pas al cantó de San Carlos.", "gl": "As mulleres costarriqueñas votan por primeira vez, nun plebiscito local en La Tigra, que decidiu o seu paso ao cantón de San Carlos.", "eu": "Costa Ricako emakumeek lehen aldiz bozkatu dute, La Tigrako tokiko plebiszitu batean; San Carlos kantonera pasatzea erabaki zen.", "oc": "Es hemnes costarriquenhes vòten per prumèr viatge, en un plebiscit locau en La Tigra, que decidic eth sòn passatge ath canton de San Carlos.", "en": "Costa Rican women vote for the first time, in a local plebiscite in La Tigra, which decided its move to the canton of San Carlos." },
         "fuentes": [
           { "nombre": "El Observador (Costa Rica): los primeros votos de las mujeres", "url": "https://observador.cr/los-primeros-votos-de-las-mujeres-en-costa-rica-cumplen-apenas-73-anos/" },
           { "nombre": "La Nación (Costa Rica): Bernarda Vásquez Méndez, la primera mujer tica en votar", "url": "https://www.nacion.com/archivo/bernarda-vasquez-mendez-la-primera-mujer-tica-en-votar/CQBWUM2DN5CWRJGDXBOFDFJOGI/story/" }
@@ -2857,7 +2857,7 @@
     "07-31": [
       {
         "principal": true, "tipo": "hito", "anio": 1962, "pais": "Tanzania", "mujer": null, "tema": "movimientos sociales y derechos", "region": "África",
-        "texto": { "es": "Se crea en Dar es Salaam la Unión de Mujeres Africanas, hoy Organización Panafricana de Mujeres.", "ca": "Es crea a Dar es Salaam la Unió de Dones Africanes, avui Organització Panafricana de Dones.", "en": "The African Women's Union is created in Dar es Salaam, today the Pan-African Women's Organisation." },
+        "texto": { "es": "Se crea en Dar es Salaam la Unión de Mujeres Africanas, hoy Organización Panafricana de Mujeres.", "ca": "Es crea a Dar es Salaam la Unió de Dones Africanes, avui Organització Panafricana de Dones.", "va": "Es crea a Dar es Salaam la Unió de Dones Africanes, hui Organització Panafricana de Dones.", "gl": "Créase en Dar es Salaam a Unión de Mulleres Africanas, hoxe Organización Panafricana de Mulleres.", "eu": "Afrikako Emakumeen Batasuna sortu da Dar es Salaamen, gaur egungo Emakumeen Erakunde Panafrikarra.", "oc": "Se cree en Dar es Salaam era Union de Hemnes Africanes, uei Organizacion Panafricana de Hemnes.", "en": "The African Women's Union is created in Dar es Salaam, today the Pan-African Women's Organisation." },
         "fuentes": [
           { "nombre": "Gobierno de Sudáfrica: 50.º aniversario de la Organización Panafricana de Mujeres", "url": "https://www.gov.za/news/media-statements/declaration-occassion-celebration-50th-anniversary-pan-african-womens" }
         ],
