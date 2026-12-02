@@ -1,0 +1,9 @@
+{
+  "aviso": "Palabras del círculo de la entrada de la portada (lista aprobada por Mireia, 02-12-2026). Cada una en su lengua: no se traducen según el idioma de la página.",
+  "palabras": [
+    { "texto": "Mujer", "lang": "es" }, { "texto": "Dona", "lang": "ca" }, { "texto": "Muller", "lang": "gl" },
+    { "texto": "Emakume", "lang": "eu" }, { "texto": "Hemna", "lang": "oc" }, { "texto": "Woman", "lang": "en" },
+    { "texto": "Femme", "lang": "fr" }, { "texto": "Donna", "lang": "it" }, { "texto": "Mulher", "lang": "pt" },
+    { "texto": "女性", "lang": "zh" }, { "texto": "امرأة", "lang": "ar" }, { "texto": "महिला", "lang": "hi" }
+  ]
+}

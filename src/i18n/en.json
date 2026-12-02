@@ -13,6 +13,8 @@
     "masIdiomas": "More languages"
   },
   "hero": {
+    "bienvenida2": "Choose where to start, play, read and keep whatever helps you look at the world more critically.",
+    "bienvenida1": "Welcome to Feminist! A website where you'll find inspiring women of yesterday and today, interactive activities to get you thinking about what we see every day, a mobile video game and a glossary to answer your questions about some words.",
     "titulo": "Women who made history",
     "tituloFuturo": "Women who will make history",
     "intro": "Many of history's great women remained hidden for fear of reprisals. On this website we will shine a light into the darkness. Move the mouse or drag your finger to discover the hidden names.",
@@ -40,7 +42,8 @@
     "carruselAria": "Carousel of women of today"
   },
   "juego": {
-    "titulo": "The Feminist game",
+    "protagonistaAlt": "The main character of the Feminist video game, wearing a polka-dot headscarf and flexing her arm as a sign of strength",
+    "titulo": "The Feminist video game",
     "parrafo1": "Besides all the activities on this website, you can also download <strong>FEMINIST</strong>, the video game, on your phone.",
     "parrafo2": "It's fun, it takes a stand and it's feminist, of course. In it you'll face the patriarchy, overcome obstacles loaded with inequality and reflect on our struggle.",
     "parrafo3": "But don't worry: when you run out of strength, the great women of history will give you their energy and wisdom. Visit them, discover their stories (scientists, artists and leaders who changed the world) and get back on the path stronger.",
@@ -67,6 +70,7 @@
     "parrafo2": "And you, have you ever thought about studying computer science?"
   },
   "pie": {
+    "contacto": "Contact",
     "firma": "Website designed and created by Mireia Gutiérrez Águila",
     "conoceSuHistoria": "Discover her story",
     "refAntes": "You can see all the website's references on",

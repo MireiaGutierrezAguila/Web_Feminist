@@ -12,6 +12,8 @@
     "masIdiomas": "Mès lengües"
   },
   "hero": {
+    "bienvenida2": "Alista per a on començar, jòga, liege e demora-te damb çò que te servisque entà guardar eth mon damb mès critèri.",
+    "bienvenida1": "Benvenguda a Feminist! Ua web a on te demoren hemnes referentes d'ager e d'aué, activitats interactives entà dar torns a çò que vedem cada dia, un videojòc entà mobil e un glossari a on resòlver es tòns dobtes sus quauques paraules.",
     "titulo": "Hemnes que heren istòria",
     "tituloFuturo": "Hemnes que haram istòria",
     "intro": "Fòrça grani hemnes dera istòria demorèren amagades per pòur as represalhes. En aguest web botaram lum ena escuretat. Bodja eth ratolin o arrossega eth dit entà descrubir es nòms amagadi.",
@@ -39,7 +41,8 @@
     "carruselAria": "Carrossèl d'hemnes de uei"
   },
   "juego": {
-    "titulo": "Eth jòc Feminist",
+    "protagonistaAlt": "Era protagonista deth videojòc Feminist, damb un mocador de punts, ensenhant eth braç en senhau de fòrça",
+    "titulo": "Eth videojòc Feminist",
     "parrafo1": "A mès de totes es activitats d'aguest web, tanben te pòs descargar en mobil <strong>FEMINIST</strong>, eth videojòc.",
     "parrafo2": "Ei divertit, reivindicatiu e feminista, de segur. En eth haràs cara ath patriarcat, superaràs obstacles cargadi de desigualtat e pensaràs sus era nòsta luta.",
     "parrafo3": "Mès non te hèsques mau: quan te demores sense fòrces, es grani hemnes dera istòria te balharàn era sua energia e saviesa. Visita-les, descrubís es sues istòries (scientifiques, artistes e líders que cambièren eth mon) e torna en camin mès fòrta.",
@@ -66,6 +69,7 @@
     "parrafo2": "E tu, t'as plantejat bèth còp d'estudiar informatica?"
   },
   "pie": {
+    "contacto": "Contacte",
     "firma": "Web dissenhat e creat per Mireia Gutiérrez Águila",
     "conoceSuHistoria": "Coneish era sua istòria",
     "refAntes": "Pòs veir totes es referéncies deth web en",

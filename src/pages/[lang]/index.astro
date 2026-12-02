@@ -4,6 +4,7 @@
 import Base from '../../layouts/Base.astro';
 import Cabecera from '../../components/portada/Cabecera.astro';
 import Hero from '../../components/portada/Hero.astro';
+import Entrada from '../../components/portada/Entrada.astro';
 import FondoBajo from '../../components/portada/FondoBajo.astro';
 import Mujeres from '../../components/portada/Mujeres.astro';
 import MujeresHoy from '../../components/portada/MujeresHoy.astro';
@@ -23,6 +24,11 @@ const t = usarTextos(lang);
 ---
 <Base title={t('meta.tituloPortada')} lang={lang}>
   <link slot="head" rel="stylesheet" href="/css/portada.css" />
+  <link slot="head" rel="stylesheet" href="/css/entrada.css" />
+  <!-- Sin defer a propósito: tapa la portada desde el primer momento -->
+  <script slot="head" is:inline src="/js/entrada.js"></script>
+
+  <Entrada />
 
   <Cabecera lang={lang} />
   <Hero lang={lang} />

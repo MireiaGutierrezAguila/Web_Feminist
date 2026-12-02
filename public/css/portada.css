@@ -60,6 +60,13 @@ body.fx .e4 { animation: gira2 40s linear infinite; }
 .hero h1 span.futuro { display: block; width: fit-content; margin-top: 12px; background: var(--morado); color: var(--blanco); padding: .32em .7em; font-size: .52em; line-height: 1.25; letter-spacing: .02em;
   box-shadow: 5px 5px 0 var(--blanco); transform: rotate(.8deg); }
 .hero-texto > p { font-size: 1.15rem; max-width: 32rem; margin: 22px 0 0; text-shadow: 0 1px 8px #000; }
+/* Bienvenida y línea fina dorada que la separa del texto siguiente. Letra y líneas más apretadas para que arriba
+   quepa todo y asomen los remolinos de abajo (Mireia, 02-12-2026) */
+.hero-texto > p { font-size: .98rem; line-height: 1.38; max-width: 36rem; margin-top: 12px; }
+.hero-texto > .bienvenida + .bienvenida { margin-top: 5px; }
+.linea-oro { max-width: 36rem; height: 1px; margin-top: 10px; background: linear-gradient(90deg, #c9a24b, #f0d58a 50%, rgba(201, 162, 75, 0)); }
+.hero-texto > .linea-oro + p { margin-top: 10px; }
+@media (min-width: 700px) { .hero-texto .poste-img { width: min(285px, 100%); margin-top: -4px; } }
 
 /* Carteles de indicaciones: dibujo de Mireia (img/opt/poste-carteles.webp, fondo transparente) con un enlace de texto sobre cada flecha.
    Las posiciones son % de la imagen, así que escalan con ella; el texto usa unidades del contenedor (cqw). */
@@ -178,7 +185,26 @@ body:not(.fx) .fondo-bajo .esp { animation: none; }
 #juego { overflow-x: clip; }
 /* texto a la izquierda y vídeo grande a la derecha (en móvil, uno debajo de otro) */
 .juego-texto p { margin: 0 0 14px; }
-@media (min-width: 800px) { #juego .juego-grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 40px; align-items: center; } }
+/* La protagonista, de pie sobre un resplandor violeta suave que la une con el fondo */
+.juego-chica { display: flex; justify-content: center; background: radial-gradient(closest-side, rgba(140, 80, 220, .38), rgba(140, 80, 220, 0)); }
+.juego-chica img { display: block; width: auto; height: 340px; max-width: 100%; object-fit: contain; filter: drop-shadow(0 14px 18px rgba(0, 0, 0, .6)); }
+/* Tableta: texto y chica arriba; vídeo y resto del texto debajo, a lo ancho */
+@media (min-width: 700px) {
+  #juego .juego-grid { grid-template-columns: minmax(0, 1fr) 190px; grid-template-areas: "inicio chica" "video video" "final final"; gap: 18px 24px; align-items: start; }
+  #juego .juego-inicio { grid-area: inicio; }
+  #juego .juego-chica { grid-area: chica; }
+  #juego .video-juego { grid-area: video; width: 100%; max-width: 620px; justify-self: center; }
+  #juego .juego-final { grid-area: final; }
+}
+/* Escritorio: tres columnas que empiezan a la misma altura (texto y vídeo · chica · resto del texto y botones) */
+@media (min-width: 1000px) {
+  #juego .juego-grid { grid-template-columns: minmax(0, 1.65fr) 200px minmax(0, 1fr); grid-template-areas: "inicio chica final" "video chica final"; grid-template-rows: auto 1fr; gap: 14px 26px; }
+  #juego .video-juego { max-width: none; }
+  #juego .juego-chica { align-self: center; }
+  #juego .juego-chica img { height: 460px; }
+  #juego .juego-final { align-self: end; }
+  #juego .juego-final .qr-juego img { width: 96px; }
+}
 /* QR del juego: tarjeta blanca (el QR necesita fondo claro alrededor) con una frase; solo con ratón y pantalla ancha */
 .qr-juego { display: none; align-items: center; gap: 16px; margin-top: 22px; max-width: 30rem; }
 .qr-juego a { flex: none; display: block; padding: 10px; background: #fff; border-radius: 14px; box-shadow: 0 6px 16px rgba(0,0,0,.5); line-height: 0; }

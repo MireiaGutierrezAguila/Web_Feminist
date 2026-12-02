@@ -12,6 +12,8 @@
     "masIdiomas": "Más idiomas"
   },
   "hero": {
+    "bienvenida2": "Elige por dónde empezar, juega, lee y quédate con lo que te sirva para mirar el mundo con más criterio.",
+    "bienvenida1": "¡Bienvenida a Feminist! Una web donde te esperan mujeres referentes de ayer y de hoy, actividades interactivas para darle vueltas a lo que vemos cada día, un videojuego para móvil y un glosario donde resolver tus dudas sobre algunas palabras.",
     "titulo": "Mujeres que hicieron historia",
     "tituloFuturo": "Mujeres que haremos historia",
     "intro": "Muchas de las grandes mujeres de la historia permanecieron ocultas por miedo a las represalias. En esta web pondremos luz a la oscuridad. Mueve el ratón o arrastra el dedo para descubrir los nombres escondidos.",
@@ -39,7 +41,8 @@
     "carruselAria": "Carrusel de mujeres de hoy"
   },
   "juego": {
-    "titulo": "El juego Feminist",
+    "protagonistaAlt": "La protagonista del videojuego Feminist, con un pañuelo de lunares, enseñando el brazo en señal de fuerza",
+    "titulo": "El videojuego Feminist",
     "parrafo1": "Además de todas las actividades de esta web, también puedes descargarte en el móvil <strong>FEMINIST</strong>, el videojuego.",
     "parrafo2": "Es divertido, reivindicativo y feminista, por supuesto. En él te enfrentarás al patriarcado, superarás obstáculos cargados de desigualdad y reflexionarás sobre nuestra lucha.",
     "parrafo3": "Pero no te preocupes: cuando te quedes sin fuerzas, las grandes mujeres de la historia te entregarán su energía y sabiduría. Visítalas, descubre sus historias (científicas, artistas y líderes que cambiaron el mundo) y vuelve al camino más fuerte.",
@@ -66,6 +69,7 @@
     "parrafo2": "Y tú, ¿alguna vez te has planteado estudiar informática?"
   },
   "pie": {
+    "contacto": "Contacto",
     "firma": "Web diseñada y creada por Mireia Gutiérrez Águila",
     "conoceSuHistoria": "Conoce su historia",
     "refAntes": "Puedes ver todas las referencias de la web en",

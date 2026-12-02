@@ -4,6 +4,7 @@
 // Cada página añade sus estilos (slot "head"), su cabecera (slot "cabecera"), su línea del pie (slot "pie") y sus scripts.
 import Firma from '../components/Firma.astro';
 import EnlaceAnuncios from '../components/EnlaceAnuncios.astro';
+import Contacto from '../components/Contacto.astro';
 import TextosScripts from '../components/TextosScripts.astro';
 import CaminoNeuronas from '../components/CaminoNeuronas.astro';
 import { etiquetaIdioma } from '../i18n';   // <html lang> con el código oficial (p. ej. valenciano = ca-valencia)
@@ -21,6 +22,10 @@ const { title, lang, secciones = [], description } = Astro.props;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Icono de la pestaña: la chica de Feminist (logo de Mireia) -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,8 +51,11 @@ const { title, lang, secciones = [], description } = Astro.props;
 
     <footer><div class="envoltorio">
       <Firma lang={lang} />
-      <slot name="pie" />
-      <EnlaceAnuncios lang={lang} />
+      <div class="pie-enlaces">
+        <slot name="pie" />
+        <EnlaceAnuncios lang={lang} />
+      </div>
+      <Contacto lang={lang} />
     </div></footer>
 
     <TextosScripts lang={lang} secciones={secciones} />
