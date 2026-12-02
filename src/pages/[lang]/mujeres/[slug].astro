@@ -4,7 +4,7 @@
 // en la página (no la pinta un script) para que los buscadores la lean, y con la imagen real dentro de la ficha.
 // Los textos de las fichas son de Mireia y NO se modifican: aquí solo se elige qué versión (es/ca/en) se enseña.
 import Subpagina from '../../../layouts/Subpagina.astro';
-import { idiomas, usarTextos, enIdioma } from '../../../i18n';
+import { idiomas, usarTextos, enIdioma, cadenaIdiomas } from '../../../i18n';
 import mujeres from '../../../../public/data/mujeres.json';
 // Mujeres de hoy (paso 6): también tienen página propia, para que funcione su botón «Compartir» (Mireia, 29-11-2026)
 import mujeresHoy from '../../../../public/data/mujeres-hoy.json';
@@ -27,11 +27,14 @@ const hoy = (mujeresHoy as Mujer[]).some((x) => x.slug === slug);
 const lista = (hoy ? mujeresHoy : mujeres) as Mujer[];
 const n = lista.findIndex((x) => x.slug === slug);
 
-// Ficha en el idioma de la página: la traducción (m.ca / m.en) sustituye los campos que tenga; si no, el castellano de Mireia
+// Ficha en el idioma de la página: cada traducción (m.ca, m.va, m.en…) sustituye los campos que tenga. Se aplican del
+// castellano hacia el idioma pedido, así en valenciano lo que falte sale en catalán. Sin traducción, el castellano de Mireia
 function enSuIdioma(m: Mujer): Mujer {
-  const tr = lang !== 'es' ? m[lang] : null;
   const r: Mujer = { ...m };
-  if (tr) for (const [k, v] of Object.entries(tr)) if (typeof v === 'string' && v) r[k] = v;
+  for (const l of cadenaIdiomas(lang).reverse()) {
+    const tr = l === 'es' ? null : m[l];
+    if (tr) for (const [k, v] of Object.entries(tr)) if (typeof v === 'string' && v) r[k] = v;
+  }
   return r;
 }
 const m = enSuIdioma(lista[n]);
