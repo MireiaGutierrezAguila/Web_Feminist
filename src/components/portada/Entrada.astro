@@ -1,0 +1,37 @@
+---
+// Entrada de la portada, como la del portfolio de Mireia (02-12-2026): se trazan los círculos, después aparece la chica de Feminist y las estrellas, se escribe «mujer» en varias lenguas siguiendo el círculo, se enciende el brillo violeta y se abre la portada.
+// El dibujo de la mujer es de Mireia (public/img/entrada/mujer.png); los círculos, estrellas y letras se pintan aquí.
+// Sin JavaScript no se ve. La dirige public/js/entrada.js y el estilo está en public/css/entrada.css.
+import datos from '../../data/entrada.json';
+// Camino del texto: una vuelta completa en el sentido del reloj, empezando abajo a la izquierda
+const R = 440;
+const x = (g: number) => (R * Math.cos((g * Math.PI) / 180)).toFixed(1);
+const y = (g: number) => (R * Math.sin((g * Math.PI) / 180)).toFixed(1);
+const camino = `M${x(130)} ${y(130)}A${R} ${R} 0 1 1 ${x(310)} ${y(310)}A${R} ${R} 0 1 1 ${x(130)} ${y(130)}`;
+---
+<div class="entrada" id="entrada" aria-hidden="true">
+  <div class="en-logo">
+  <img class="en-chica" src="/img/entrada/mujer.png" alt="" width="900" height="900" loading="lazy" />
+  <svg viewBox="-560 -560 1120 1120" focusable="false">
+    <defs>
+      <path id="entradaCamino" d={camino} />
+    </defs>
+    <g fill="none" stroke="currentColor" stroke-width="4">
+      <circle class="en-aro" r="520" pathLength="1" transform="rotate(-90)" />
+      <circle class="en-aro en-aro2" r="400" pathLength="1" transform="rotate(-90)" />
+    </g>
+    <g class="en-texto" fill="currentColor">
+      {datos.palabras.map((p) => (
+        <text><textPath href="#entradaCamino" lang={p.lang}>{p.texto}</textPath></text>
+      ))}
+      {datos.palabras.map(() => <text class="en-punto"><textPath href="#entradaCamino">✦</textPath></text>)}
+    </g>
+    <g class="en-estrellas" fill="currentColor">
+      <path d="M255 -258Q258 -224 292 -220Q258 -216 255 -182Q252 -216 218 -220Q252 -224 255 -258Z" />
+      <path d="M-322 -134Q-320 -112 -298 -110Q-320 -108 -322 -86Q-324 -108 -346 -110Q-324 -112 -322 -134Z" />
+      <path d="M-287 126Q-283 153 -256 157Q-283 161 -287 188Q-291 161 -318 157Q-291 153 -287 126Z" />
+      <path d="M332 -52Q335 -31 356 -28Q335 -25 332 -4Q329 -25 308 -28Q329 -31 332 -52Z" />
+    </g>
+  </svg>
+  </div>
+</div>
