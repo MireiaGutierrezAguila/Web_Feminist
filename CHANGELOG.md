@@ -3,6 +3,11 @@
 Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 
+## 2026-12-02
+
+- **Mapa «Mujeres al frente del país»: quitada una nota interna (decisión de Mireia).** Las fichas de Bélgica y Eslovaquia mostraban al público «Solo una fuente abierta.». Se elimina esa nota en todas las lenguas; las mandatarias y sus fechas no cambian. Queda apuntado aquí que, según esa nota, el dato de esos dos países se apoyaba en una sola fuente abierta: conviene buscar una segunda antes de publicar.
+- **Datos (bloque 1): tema «Mujeres al frente del país» del mapa.** `public/data/mapa-mujeres-gobierno.json`: 208 textos visibles (título, subtítulo, categorías, avisos, chip, juego, las líneas «nombre, cargo (fechas)» y las notas por país) ganan `gl`, `eu` y `oc`; `va` solo donde difiere del catalán (este, seua, hui, huit, «dos» en femenino, «triada»). Las líneas de mandatarias se generan con un script a partir de un diccionario de cargos y fechas; nombres y años no cambian. `criterio` y `detalleTitulo` no se muestran y no se traducen. Comprobado en las 4 lenguas a 390 y 1280 px y abriendo la ficha de Islandia: sin errores de página ni scroll lateral (el único aviso de consola es que falta el favicon).
+
 ## 2026-12-01
 
 - **Lenguas de España, datos (bloque 1, actividades): «¿Quién dijo qué?» traducida.** `public/data/frases.json`: los 27 textos (11 «quién fue», 14 frases y 2 notas) en gallego, euskera y aranés; en valenciano, solo los 12 que cambian respecto al catalán (seua, este, necessite, preferisc, pugues, per a…), el resto sale del catalán. Traducciones de Claude, **pendientes de revisión** (anotado en el «aviso» del archivo). Comprobado en va, gl, eu y oc a 390 y 1280 px: sin errores ni scroll lateral.
