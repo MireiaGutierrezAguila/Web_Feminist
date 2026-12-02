@@ -1,6 +1,8 @@
 {
   "_nota": "Textos de interfaz en valenciano (estándar de la AVL). Solo están los textos que cambian respecto al catalán (ca.json); el resto se toma del catalán (respaldo va → ca → es, ver src/i18n/index.ts). Adaptación de Claude (01-12-2026) a partir del catalán, pendiente de revisión: este/esta, seua, hui, eixir (ix, ixen), guardar, -ix (descobrix), subjuntivos en -e/-es, la web, camiseta, faena, un poc, pròxima…",
   "hero": {
+    "bienvenida2": "Tria per on començar, juga, llig i queda't amb allò que et servisca per a mirar el món amb més criteri.",
+    "bienvenida1": "Benvinguda a Feminist! Una web on t'esperen dones referents d'ahir i de hui, activitats interactives per a donar voltes al que veiem cada dia, un videojoc per a mòbil i un glossari on resoldre els teus dubtes sobre algunes paraules.",
     "intro": "Moltes de les grans dones de la història van romandre amagades per por de les represàlies. En esta web posarem llum a la foscor. Mou el ratolí o arrossega el dit per descobrir els noms amagats."
   },
   "calendario": {

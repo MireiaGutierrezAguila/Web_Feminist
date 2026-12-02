@@ -1,5 +1,5 @@
 ---
-// El juego Feminist: texto, botones, QR y vídeo.
+// El videojuego Feminist en tres columnas: texto y vídeo, la protagonista, y resto del texto con botones y QR.
 import { usarTextos } from '../../i18n';
 interface Props {
   lang?: string;
@@ -10,11 +10,23 @@ const nueva = t('comun.pestanaNueva');
 ---
 <section class="bloque" id="juego">
   <div class="juego-grid">
-    <div class="juego-texto">
+    <div class="juego-texto juego-inicio">
       <h2>{t('juego.titulo')}</h2>
       <!-- set:html porque el texto lleva <strong> (viene de nuestro propio archivo de idioma) -->
       <p set:html={t('juego.parrafo1')} />
       <p>{t('juego.parrafo2')}</p>
+    </div>
+    <!-- La protagonista del videojuego (imagen de Mireia) -->
+    <div class="juego-chica">
+      <img src="/img/opt/protagonista.webp" alt={t('juego.protagonistaAlt')} width="476" height="1100" loading="lazy" decoding="async">
+    </div>
+    <div class="video-juego">
+      <video id="videoJuego" muted loop playsinline preload="none" poster="/media/video-juego-poster.webp" disablepictureinpicture aria-label={t('juego.videoAria')}>
+        <source src="/media/video-juego.mp4" type="video/mp4">
+      </video>
+      <button class="btn-video" id="btnVideo" type="button" aria-pressed="false">{t('juego.reproducirVideo')}</button>
+    </div>
+    <div class="juego-texto juego-final">
       <p>{t('juego.parrafo3')}</p>
       <div class="botones">
         <a class="btn" href="https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/feminist.html" target="_blank" rel="noopener" aria-label={`${t('juego.verJuego')} ${nueva}`}>{t('juego.verJuego')}</a>
@@ -25,12 +37,6 @@ const nueva = t('comun.pestanaNueva');
         <a href="https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist&amp;utm_source=emea_Med" target="_blank" rel="noopener" aria-label={`${t('juego.qrAria')} ${nueva}`}><img src="/img/opt/qr-google-play.webp" alt={t('juego.qrAlt')} width="480" height="477" loading="lazy"></a>
         <p>{t('juego.qrTexto')}</p>
       </div>
-    </div>
-    <div class="video-juego">
-      <video id="videoJuego" muted loop playsinline preload="none" poster="/media/video-juego-poster.webp" disablepictureinpicture aria-label={t('juego.videoAria')}>
-        <source src="/media/video-juego.mp4" type="video/mp4">
-      </video>
-      <button class="btn-video" id="btnVideo" type="button" aria-pressed="false">{t('juego.reproducirVideo')}</button>
     </div>
   </div>
 </section>

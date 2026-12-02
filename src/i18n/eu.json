@@ -12,6 +12,8 @@
     "masIdiomas": "Hizkuntza gehiago"
   },
   "hero": {
+    "bienvenida2": "Aukeratu nondik hasi, jolastu, irakurri eta gorde mundua irizpide handiagoz begiratzeko balio dizuna.",
+    "bienvenida1": "Ongi etorri Feminist-era! Webgune honetan atzoko eta gaurko emakume erreferenteak, egunero ikusten dugunari buruz hausnartzeko jarduera interaktiboak, mugikorrerako bideojoko bat eta hitz batzuei buruzko zalantzak argitzeko glosario bat dituzu zain.",
     "titulo": "Historia egin zuten emakumeak",
     "tituloFuturo": "Historia egingo dugun emakumeok",
     "intro": "Historiako emakume handi asko ezkutuan egon ziren, errepresalien beldurrez. Webgune honetan argia ekarriko diogu iluntasunari. Mugitu sagua edo arrastatu hatza ezkutatutako izenak aurkitzeko.",
@@ -39,7 +41,8 @@
     "carruselAria": "Gaur egungo emakumeen karrusela"
   },
   "juego": {
-    "titulo": "Feminist jokoa",
+    "protagonistaAlt": "Feminist bideojokoaren protagonista, orbandun zapiarekin, besoa indar-keinuan erakusten",
+    "titulo": "Feminist bideojokoa",
     "parrafo1": "Webgune honetako jarduera guztiez gain, <strong>FEMINIST</strong> bideojokoa ere deskarga dezakezu mugikorrean.",
     "parrafo2": "Dibertigarria da, aldarrikatzailea eta feminista, noski. Bertan patriarkatuari aurre egingo diozu, desberdintasunez betetako oztopoak gaindituko dituzu eta gure borrokari buruz hausnartuko duzu.",
     "parrafo3": "Baina lasai: indarrik gabe geratzen zarenean, historiako emakume handiek beren energia eta jakinduria emango dizkizute. Bisitatu itzazu, ezagutu haien istorioak (mundua aldatu zuten zientzialariak, artistak eta liderrak) eta itzuli bidera indartsuago.",

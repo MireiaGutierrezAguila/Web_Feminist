@@ -13,6 +13,8 @@
     "masIdiomas": "Més idiomes"
   },
   "hero": {
+    "bienvenida2": "Tria per on començar, juga, llegeix i queda't amb allò que et serveixi per mirar el món amb més criteri.",
+    "bienvenida1": "Benvinguda a Feminist! Una web on t'esperen dones referents d'ahir i d'avui, activitats interactives per donar voltes al que veiem cada dia, un videojoc per a mòbil i un glossari on resoldre els teus dubtes sobre algunes paraules.",
     "titulo": "Dones que van fer història",
     "tituloFuturo": "Dones que farem història",
     "intro": "Moltes de les grans dones de la història van romandre amagades per por de les represàlies. En aquest web posarem llum a la foscor. Mou el ratolí o arrossega el dit per descobrir els noms amagats.",
@@ -40,7 +42,8 @@
     "carruselAria": "Carrusel de dones d'avui"
   },
   "juego": {
-    "titulo": "El joc Feminist",
+    "protagonistaAlt": "La protagonista del videojoc Feminist, amb un mocador de piques, ensenyant el braç en senyal de força",
+    "titulo": "El videojoc Feminist",
     "parrafo1": "A més de totes les activitats d'aquest web, també et pots descarregar al mòbil <strong>FEMINIST</strong>, el videojoc.",
     "parrafo2": "És divertit, reivindicatiu i feminista, és clar. Hi faràs front al patriarcat, superaràs obstacles carregats de desigualtat i reflexionaràs sobre la nostra lluita.",
     "parrafo3": "Però no pateixis: quan et quedis sense forces, les grans dones de la història et donaran la seva energia i saviesa. Visita-les, descobreix les seves històries (científiques, artistes i líders que van canviar el món) i torna al camí amb més força.",
