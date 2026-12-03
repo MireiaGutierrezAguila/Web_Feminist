@@ -114,6 +114,18 @@
     fondo.appendChild(F.imagen(F.RUTA + m.slug + '/completa.webp', F.t('dibujoDe', m.nombre)));
     marco.appendChild(fondo); marco.appendChild(F.imagen(RUTA_J + 'marcos/marco-retrato.webp', '', 'fa-borde'));
     fig.appendChild(marco);
+    var real = F.foto(m.slug);
+    if (real) { // con imagen real: el retrato pasa a ser un botón que gira (js/retrato-gira.js)
+      var giro = F.el('button', 'fa-giro'); giro.type = 'button';
+      giro.setAttribute('aria-pressed', 'false'); giro.setAttribute('aria-label', F.t('girarRetrato', m.nombre));
+      var gin = F.el('span', 'fa-giro-in'), delante = F.el('span', 'fa-cara'), detras = F.el('span', 'fa-cara fa-cara-foto');
+      while (marco.firstChild) { delante.appendChild(marco.firstChild); }
+      detras.appendChild(F.imagen(F.RUTA + m.slug + '/' + real.archivo, F.dato(real.alt), 'fa-foto-real'));
+      detras.appendChild(F.imagen(RUTA_J + 'marcos/marco-retrato.webp', '', 'fa-borde'));
+      gin.appendChild(delante); gin.appendChild(detras); giro.appendChild(gin); marco.appendChild(giro);
+      fig.appendChild(F.el('p', 'fa-giro-pista', F.t('pistaRetrato')));
+      window.retratoGira(giro);
+    }
     var cap = F.el('figcaption');
     cap.appendChild(F.el('div', 'fa-datos', m.profesionLugar)); cap.appendChild(F.el('div', 'fa-fechas', m.cabecera));
     fig.appendChild(cap); cont.appendChild(fig);
@@ -125,7 +137,10 @@
     q.appendChild(F.el('p', '', m.quien)); der.appendChild(q);
     var fu = F.el('p', 'fa-fuentes'); fu.appendChild(F.el('strong', '', F.t('fuentes')));
     var lista = fuentesFicha[m.slug]; // data/fuentes-fichas.json; sin ellas se muestra el texto de mujeres.json
-    if (lista && lista.fuentes && lista.fuentes.length) {
+    if (m.hoy && lista && lista.fuentes && lista.fuentes.length > 2) {
+      // Muchas fuentes (mujeres de hoy): solo una frase con enlace a la página de fuentes, ya filtrada por su nombre
+      fu.appendChild(enlace(F.t('fuentesTodas'), '/' + F.lang + '/fuentes/?tipo=ficha&q=' + encodeURIComponent(m.nombre)));
+    } else if (lista && lista.fuentes && lista.fuentes.length) {
       lista.fuentes.forEach(function (s, i) {
         if (i) { fu.appendChild(document.createTextNode(' · ')); }
         if (s.url) { fu.appendChild(enlace(s.nombre, s.url)); } else { fu.appendChild(document.createTextNode(s.nombre)); }

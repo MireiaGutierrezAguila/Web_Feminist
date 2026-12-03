@@ -1,5 +1,5 @@
 {
-  "aviso": "Fuentes de las fichas de las mujeres (sustituyen al [FUENTE PENDIENTE]). Solo incluyen páginas que se abrieron de verdad el 2026-11-13; los textos de las fichas (mujeres.json) son de Mireia y no se han tocado. «provisional»: fuentes solo divulgativas o de comunidades, sin una fuente institucional o académica que respalde lo principal. Las discrepancias entre estas fuentes y los textos de las fichas están anotadas en la lista de tareas y en referencias.md. Los nombres de las fuentes son de redacción propia. Mujeres de hoy (28-11-2026): enlaces de referencia de Mireia, marcados como provisionales hasta comprobarlos.",
+  "aviso": "Fuentes de las fichas de las mujeres (sustituyen al [FUENTE PENDIENTE]). Solo incluyen páginas que se abrieron de verdad el 2026-11-13; los textos de las fichas (mujeres.json) son de Mireia y no se han tocado. «provisional»: fuentes solo divulgativas o de comunidades, sin una fuente institucional o académica que respalde lo principal. Las discrepancias entre estas fuentes y los textos de las fichas están anotadas en la lista de tareas y en referencias.md. Los nombres de las fuentes son de redacción propia. Mujeres de hoy (28-11-2026): enlaces de referencia de Mireia, marcados como provisionales hasta comprobarlos. El 2026-12-03 se añadieron páginas abiertas y comprobadas por palabras clave; los enlaces de Mireia se conservan.",
   "fichas": {
     "frida-kahlo": {
       "provisional": false,
@@ -95,91 +95,130 @@
     },
     "henar-alvarez": {
       "provisional": true,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Planeta de Libros: Henar Álvarez", "url": "https://www.planetadelibros.com/autor/henar-alvarez/000054101" },
+        { "nombre": "FormulaTV: Henar Álvarez", "url": "https://www.formulatv.com/personas/henar-alvarez-diaz/" },
         { "nombre": "20minutos: reconocimiento feminista a Henar Álvarez", "url": "https://www.20minutos.es/gente/henar-alvarez-recibir-un-reconocimiento-feminista-ayer-no-hubo-prime-time-ni-una-mujer-frente-un-programa_7065842_0.html#:~:text=y%20a%20la%20humorista%20y%20presentadora%20Henar,promover%20la%20sensibilizaci%C3%B3n%20contra%20las%20violencias%20machistas." },
         { "nombre": "Wikipedia: Henar Álvarez", "url": "https://es.wikipedia.org/wiki/Henar_%C3%81lvarez" }
       ]
     },
     "eva-hache": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "OnCubaNews: entrevista a Eva Hache", "url": "https://oncubanews.com/cultura/cine/eva-hache-la-comedia-parece-mas-importante-en-cuba-ahora" },
+        { "nombre": "FormulaTV: especial sobre Eva Hache", "url": "https://www.formulatv.com/noticias/70469/especial-facetas-eva-hache-television-rostro-imprescindible/" },
         { "nombre": "Wikipedia: Eva Hache", "url": "https://es.wikipedia.org/wiki/Eva_Hache" },
         { "nombre": "IMDb: Eva Hache", "url": "https://www.imdb.com/name/nm1549940/" }
       ]
     },
     "leticia-dolera": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Planeta de Libros: Leticia Dolera", "url": "https://www.planetadelibros.com/autor/leticia-dolera/000048555" },
+        { "nombre": "Decine21: Leticia Dolera", "url": "https://decine21.com/biografias/5414" },
         { "nombre": "El Periódico: Leticia Dolera y la serie «Vida perfecta»", "url": "https://www.elperiodico.com/es/ocio-y-cultura/20191018/la-actriz-y-directora-leticia-dolera-nos-cuenta-las-anecdotas-de-la-serie-vida-perfecta-7676158" },
         { "nombre": "elDiario.es (Vertele): crítica de «Vida perfecta»", "url": "https://www.eldiario.es/vertele/noticias/critica-vida-perfecta-serie-leticia-dolera_1_7404608.html" }
       ]
     },
     "raquel-riba-rossy": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Planeta de Libros: Raquel Riba Rossy", "url": "https://www.planetadelibros.com/autor/raquel-riba-rossy/000054636" },
         { "nombre": "BdV: Raquel Riba Rossy", "url": "https://www.bdv.cat/es/raquel-riba-rossy#:~:text=A%20trav%C3%A9s%20de%20la%20s%C3%A1tira%20y%20la,y%20los%20hombres%20(2019)%20y%20Lola%20Vendetta." },
         { "nombre": "Wikipedia: Raquel Riba Rossy", "url": "https://es.wikipedia.org/wiki/Raquel_Riba_Rossy#:~:text=Obras%20*%20(2014)%20Ilustraci%C3%B3n%20del%20libro%20de,Vendetta.%20Katanazo%20al%20amor%20rom%C3%A1ntico.%20Parte%202." }
       ]
     },
     "julia-salander": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Casa del Libro: «Uñas sucias»", "url": "https://www.casadellibro.com/libro-unas-sucias/9791387724450/18283572" },
+        { "nombre": "Penguin Random House: «Fuego al machismo moderno»", "url": "https://www.penguinrandomhouse.com/books/800598/fuego-al-machismo-moderno--combating-modern-day-machismo-by-julia-salander" },
         { "nombre": "EDUCON: Júlia Salander (salander33)", "url": "https://www.edu-con.es/educadores-digitales/salander33" },
         { "nombre": "Casa del Libro: Júlia Salander", "url": "https://www.casadellibro.com/libros-ebooks/julia-salander/20119399" }
       ]
     },
     "sara-garcia-alonso": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "ESA: Sara García Alonso (España)", "url": "https://www.esa.int/Space_in_Member_States/Spain/Sara_Garcia_Alonso" },
+        { "nombre": "CNIO: Grupo de Oncología Experimental", "url": "https://www.cnio.es/en/research-innovation/scientific-programmes/molecular-oncology-programme/experimental-oncology-group/" },
+        { "nombre": "SRUK: Sara García Alonso", "url": "https://symposium.sruk.org.uk/event-2026/speakers/sara-garcia-alonso/" },
+        { "nombre": "Wikipedia (en inglés): Sara García Alonso", "url": "https://en.wikipedia.org/wiki/Sara_Garc%C3%ADa_Alonso" },
         { "nombre": "Wikipedia: Sara García Alonso", "url": "https://es.wikipedia.org/wiki/Sara_Garc%C3%ADa_Alonso" },
         { "nombre": "Agencia Espacial Europea (ESA): Sara García Alonso", "url": "https://www.esa.int/es/articles/about-us/who-we-are/member-states/spain/sara-garcia-alonso" }
       ]
     },
     "helena-sotoca": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Casa del Libro: «Ni musas ni sumisas»", "url": "https://latam.casadellibro.com/libro-ni-musas-ni-sumisas/9788402426567/12804267" },
+        { "nombre": "Patrimoni, Generalitat de Catalunya: Helena Sotoca", "url": "https://patrimoni.gencat.cat/en/node/24642" },
         { "nombre": "20minutos: «Ni musas ni sumisas», de Helena Sotoca", "url": "https://www.20minutos.es/noticia/5019339/0/ni-musas-ni-sumisas-helena-sotoca-propone-una-nueva-mirada-sobre-la-historia-del-arte/" },
         { "nombre": "Penguin Libros: «Ni musas ni sumisas»", "url": "https://www.penguinlibros.com/es/economia-politica-y-actualidad/290235-libro-ni-musas-ni-sumisas-9788402426567" }
       ]
     },
     "ines-hernand": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "El Debate: premios «8M. 8 Mujeres, 8 Motivos»", "url": "https://www.eldebate.com/espana/madrid/20250226/delegacion-gobierno-premia-8m-ines-hernand-presentadora-dijo-madrid-sumidero-horroroso_273947.html" },
+        { "nombre": "Castbox: pódcast «Saldremos Mejores»", "url": "https://castbox.fm/channel/4999937" },
         { "nombre": "Wikipedia: Inés Hernand", "url": "https://es.wikipedia.org/wiki/In%C3%A9s_Hernand" },
         { "nombre": "HuffPost: Inés Hernand y Nerea Pérez de las Heras", "url": "https://www.huffingtonpost.es/virales/ines-hernand-nerea-perez-heras-explican-que-muchas-mujeres-gimnasio-terreno-hostil.html" }
       ]
     },
     "raquel-corcoles": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Planeta de Libros: Raquel Córcoles", "url": "https://www.planetadelibros.com/autor/raquel-corcoles/000042786" },
+        { "nombre": "Planeta de Libros: Moderna de Pueblo", "url": "https://www.planetadelibros.com/autor/moderna-de-pueblo/000047858" },
         { "nombre": "Wikipedia: Raquel Córcoles", "url": "https://es.wikipedia.org/wiki/Raquel_C%C3%B3rcoles" },
         { "nombre": "Onda Cero: entrevista a Raquel Córcoles (Moderna de Pueblo)", "url": "https://www.ondacero.es/programas/julia-en-la-onda/audios-podcast/entrevistas/raquel-corcoles-moderna-pueblo-habido-despertar-general-feminista_20240416661eafb88e66020001678774.html" }
       ]
     },
     "victoria-martin": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "UOC: Victoria Martín y «Estirando el chicle»", "url": "https://www.uoc.edu/es/news/2022/022-victoria-martin-estirando-chicle" },
+        { "nombre": "Diez Minutos: «Se tiene que morir mucha gente»", "url": "https://www.diezminutos.es/estilo-de-vida/ocio/a71662866/victoria-martin-libro-se-tiene-que-morir-mucha-gente-serie-movistar/" },
         { "nombre": "IMDb: Victoria Martín", "url": "https://www.imdb.com/es-es/name/nm10750726/" },
         { "nombre": "Wikipedia: Victoria Martín", "url": "https://es.wikipedia.org/wiki/Victoria_Mart%C3%ADn" }
       ]
     },
     "cristina-fallaras": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Público: el movimiento #Cuéntalo", "url": "https://www.publico.es/sociedad/denuncia-movimiento-cuentalo.html" },
         { "nombre": "Wikipedia: Cristina Fallarás", "url": "https://es.wikipedia.org/wiki/Cristina_Fallar%C3%A1s" },
         { "nombre": "Público: artículos de Cristina Fallarás", "url": "https://www.publico.es/author/cristina-fallaras" }
       ]
     },
     "rigoberta-bandini": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Efeminista: Rigoberta Bandini publica «Vértigo»", "url": "https://efeminista.com/rigoberta-bandini-vertigo-libro/" },
+        { "nombre": "Txalaparta: «Vértigo»", "url": "https://www.txalaparta.eus/es/libros/vertigo" },
         { "nombre": "Wikipedia: Rigoberta Bandini", "url": "https://es.wikipedia.org/wiki/Rigoberta_Bandini" },
         { "nombre": "Web oficial de Rigoberta Bandini", "url": "https://rigobertabandini.es/" }
       ]
     },
     "rocio-vidal": {
-      "provisional": true,
+      "provisional": false,
+      "comprobado": "2026-12-03",
       "fuentes": [
+        { "nombre": "Educando en igualdad: La Gata de Schrödinger", "url": "https://educandoenigualdad.com/?p=7336" },
+        { "nombre": "Anika entre libros: reseña de «Eureka»", "url": "https://anikaentrelibros.com/resenas/resenas-adultos/el-n-resto/eureka/" },
         { "nombre": "Wikipedia: Rocío Vidal Menacho", "url": "https://es.wikipedia.org/wiki/Roc%C3%ADo_Vidal_Menacho" },
         { "nombre": "YouTube: La gata de Schrödinger", "url": "https://www.youtube.com/@LaGataDeSchr%C3%B6dinger" }
       ]
