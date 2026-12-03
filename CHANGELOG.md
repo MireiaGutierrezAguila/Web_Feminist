@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-03
 
+- **Permiso antes de conectar con Spotify** en «El Vinilo Crítico»: no se carga nada suyo hasta aceptar en una ventana al entrar («Activar la música» o «Jugar sin música»); con el dibujo de las cookies de Mireia (`public/img/opt/cookies.webp`); el sí se recuerda en el navegador y se puede desactivar. Textos en las 7 lenguas (traducciones pendientes de revisión).
 - **Dominio y correo propios:** comprado `feministweb.com` en Cloudflare; el contacto del pie pasa a `hola@feministweb.com`, que reenvía al Gmail de la web (`src/data/contacto.json`).
 
 ## 2026-12-02

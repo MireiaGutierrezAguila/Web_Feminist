@@ -239,3 +239,19 @@ body.sin-efectos .estela { display: none; }
   .disco.gira::before, .disco.arrastrando::before, .disco.flash-ok, .disco.flash-mal, .barras i, .estela, dialog.revelacion[open], .zonas.listas .zona { animation: none; }
   .disco, .zona { transition: none; } 
 }
+
+/* Ventana de permiso antes de conectar con Spotify: pequeña y con los dos botones iguales */
+.rev-contenido.permiso-musica { display: grid; gap: 18px; justify-items: center; text-align: center; padding-block: 44px; }
+.permiso-musica p { margin: 0; }
+.permiso-musica .acciones { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.permiso-musica .dibujo-cookies { height: min(230px, 32vh); width: auto; }
+/* Móvil en horizontal: el dibujo a un lado, para que quepan texto y botones sin bajar */
+@media (orientation: landscape) and (max-height: 560px) {
+  .rev-contenido.permiso-musica { grid-template-columns: auto minmax(0, 1fr); column-gap: 24px; align-items: center; }
+  .permiso-musica .dibujo-cookies { grid-row: span 2; height: min(230px, 60vh); }
+}
+/* Móviles bajos en vertical: dibujo y huecos menores, para que se vean los dos botones */
+@media (orientation: portrait) and (max-height: 640px) {
+  .rev-contenido.permiso-musica { gap: 10px; padding-block: 28px; }
+  .permiso-musica .dibujo-cookies { height: 21vh; }
+}
