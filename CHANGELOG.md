@@ -5,6 +5,9 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-03
 
+- **Ficha de Emma Goldman:** corregida una errata («y a los 16 años»), con el visto bueno de Mireia.
+- **Pancarta y camiseta:** la camiseta negra es ahora de un negro más intenso, para que destaquen los dibujos oscuros.
+- **Entrada animada:** el brillo violeta del logo es algo más suave.
 - **Mapa en móvil:** al elegir un tema, la página sube sola para que se vea el mapa con los países en azul encima de la pregunta.
 - **Botón «Más actividades»** al terminar cada juego, junto a «Jugar otra vez»: lleva a la sección de actividades de la portada.
 - **Pantalla completa en las actividades:** icono pequeño en móvil y tableta (no sale en iPhone, porque no lo permite).

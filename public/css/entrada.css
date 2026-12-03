@@ -16,7 +16,8 @@ html.entrada-activa .entrada, .entrada.en-saliendo { display: grid; position: fi
 /* La chica ocupa el interior del círculo pequeño (800 de las 1120 unidades del dibujo) y aparece suavemente, sin cambiar de tamaño (Mireia, 03-12-2026) */
 .en-chica { position: absolute; left: 14.286%; top: 14.286%; width: 71.428%; height: 71.428%; opacity: 0; }
 .en-dibujando .en-chica { animation: en-aparece 1.4s ease-in-out 2.4s forwards; }
-.entrada.en-brillo .en-logo { filter: drop-shadow(0 0 2px rgba(235, 220, 255, .9)) drop-shadow(0 0 9px rgba(176, 120, 255, .85)) drop-shadow(0 0 26px rgba(140, 80, 220, .65)); }
+/* brillo intermedio, para que las líneas del dibujo se vean limpias (Mireia, 03-12-2026) */
+.entrada.en-brillo .en-logo { filter: drop-shadow(0 0 2px rgba(205, 170, 255, .75)) drop-shadow(0 0 8px rgba(176, 120, 255, .65)) drop-shadow(0 0 20px rgba(140, 80, 220, .45)); }
 .entrada.en-saliendo .en-logo { scale: 1.06; }
 .en-texto text { font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif; font-size: 62px; }
 .en-texto .en-punto { font-size: 32px; }
