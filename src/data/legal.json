@@ -1,0 +1,98 @@
+{
+  "es": {
+    "aviso": {
+      "titulo": "Aviso legal",
+      "secciones": [
+        {
+          "titulo": "Titular",
+          "parrafos": [
+            "Mireia Gutiérrez Águila",
+            "Contacto: hola@feministweb.com",
+            "Web: feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Para qué es esta web",
+          "parrafos": [
+            "Es una web educativa sobre feminismo y mujeres de la historia, que continúa el videojuego Feminist."
+          ]
+        },
+        {
+          "titulo": "Autoría",
+          "parrafos": [
+            "La web está diseñada, programada y probada por Mireia Gutiérrez Águila. Sus textos, dibujos y diseño no pueden usarse sin su permiso.",
+            "Los materiales de otras personas o entidades conservan sus propias autorías y licencias, indicadas en la web."
+          ]
+        },
+        {
+          "titulo": "Fuentes y errores",
+          "parrafos": [
+            "La información se acompaña de sus fuentes. Si ves un error o crees que se está usando algo tuyo sin permiso, escríbenos y lo revisaremos."
+          ]
+        },
+        {
+          "titulo": "Enlaces externos",
+          "parrafos": [
+            "No nos hacemos responsables del contenido de las páginas ajenas enlazadas."
+          ]
+        }
+      ]
+    },
+    "privacidad": {
+      "titulo": "Privacidad y cookies",
+      "secciones": [
+        {
+          "titulo": "Responsable",
+          "parrafos": [
+            "Mireia Gutiérrez Águila, hola@feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Lo básico",
+          "parrafos": [
+            "Esta web no tiene cuentas ni formularios, no usa herramientas de estadísticas y, por ahora, no tiene publicidad."
+          ]
+        },
+        {
+          "titulo": "En tu dispositivo",
+          "parrafos": [
+            "El navegador guarda tus logros, tu avance en alguna actividad y preferencias como quitar los efectos o activar la música. Esa información no se nos envía y puedes borrarla desde tu navegador."
+          ]
+        },
+        {
+          "titulo": "Servicios de otras empresas",
+          "parrafos": [
+            "Pueden recibir datos técnicos, como tu dirección IP:"
+          ],
+          "lista": [
+            "Cloudflare, que aloja la web.",
+            "Google Fonts, que sirve los tipos de letra.",
+            "YouTube, solo si pulsas para ver un vídeo.",
+            "Spotify, solo si activas la música."
+          ],
+          "final": [
+            "YouTube y Spotify pueden usar cookies según sus propias políticas."
+          ]
+        },
+        {
+          "titulo": "Si nos escribes",
+          "parrafos": [
+            "Usaremos tu correo y tu mensaje solo para responderte. Llegan a través de Cloudflare y Gmail (Google)."
+          ]
+        },
+        {
+          "titulo": "Tus derechos",
+          "parrafos": [
+            "Puedes pedir ver, corregir o borrar tus datos, u oponerte a su uso, escribiendo a hola@feministweb.com. También puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es)."
+          ]
+        },
+        {
+          "titulo": "Menores",
+          "parrafos": [
+            "Si tienes menos de 14 años, pide ayuda a una persona adulta antes de escribirnos o de activar contenidos de otras empresas."
+          ]
+        }
+      ]
+    }
+  }
+}

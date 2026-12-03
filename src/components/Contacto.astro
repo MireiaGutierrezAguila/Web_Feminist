@@ -14,4 +14,7 @@ const { correo, instagram } = datos;
   <strong>{t('pie.contacto')}</strong>
   <a href={`mailto:${correo}`}>{correo}</a>
   <a class="contacto-ig" href={instagram.url} target="_blank" rel="noopener noreferrer" aria-label={`Instagram ${instagram.usuario} ${t('comun.pestanaNueva')}`}><span aria-hidden="true"></span>{instagram.usuario}</a>
+  <!-- Páginas legales, en la misma línea para que el pie no crezca -->
+  <a href={`/${lang}/aviso-legal/`} target="_blank" rel="noopener" aria-label={`${t('pie.avisoLegal')} ${t('comun.pestanaNueva')}`}>{t('pie.avisoLegal')}</a>
+  <a href={`/${lang}/privacidad/`} target="_blank" rel="noopener" aria-label={`${t('pie.privacidad')} ${t('comun.pestanaNueva')}`}>{t('pie.privacidad')}</a>
 </div>

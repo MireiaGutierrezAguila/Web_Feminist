@@ -1,0 +1,12 @@
+---
+// Página «Privacidad y cookies» en cada idioma. El contenido lo pinta components/PaginaLegal.astro.
+import PaginaLegal from '../../components/PaginaLegal.astro';
+import { idiomas } from '../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+---
+<PaginaLegal lang={lang as string} pagina="privacidad" />
