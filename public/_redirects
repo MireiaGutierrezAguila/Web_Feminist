@@ -1,0 +1,3 @@
+# Cloudflare: la dirección raíz va directa a la portada en castellano, sin la página intermedia de Astro
+# (que se veía en blanco 2 segundos e impedía la entrada animada). 302 = temporal, el navegador no la guarda para siempre.
+/ /es/ 302

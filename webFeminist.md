@@ -34,7 +34,7 @@
 
 ## 4. Entrada a la web
 *Hecha el 2026-12-02 (decisión de Mireia). Sustituye a las ideas anteriores: el logo dibujándose y el túnel con un personaje.*
-- **Qué se ve:** se trazan dos círculos, aparece «mujer» en 12 lenguas siguiendo el círculo, después la chica de Feminist (dibujo de Mireia) creciendo suavemente, cuatro estrellas, y todo se ilumina en violeta. A los 7,6 segundos se abre la portada. Estilo parecido a la entrada del portfolio de Mireia.
+- **Qué se ve:** se trazan dos círculos, aparece «mujer» en 12 lenguas siguiendo el círculo, después la chica de Feminist (dibujo de Mireia) apareciendo suavemente, sin cambiar de tamaño, cuatro estrellas, y todo se ilumina en violeta. A los 7,6 segundos se abre la portada. Estilo parecido a la entrada del portfolio de Mireia.
 - **Cuándo sale:** al abrir o recargar la portada. No sale al volver atrás, al llegar a una sección concreta, al venir de otra página de la web (logo «Feminist», cambio de idioma) ni con «reducir movimiento».
 - **Cómo se salta:** con un clic, un toque, una tecla o la rueda. Nunca bloquea la web: a los 15 segundos se quita pase lo que pase.
 - **Archivos:** `src/components/portada/Entrada.astro`, `public/js/entrada.js`, `public/css/entrada.css`, `public/img/entrada/mujer.png` y las palabras en `src/data/entrada.json`.
