@@ -326,6 +326,7 @@
       var resto = est.orden[est.orden.length - 1]; j.appendChild(el('p', '', L(J.finalFrase).replace('{texto}', L(categoriaDe(resto).texto))));
       if (est.ultimo) { j.appendChild(el('p', 'j-fb', TXT.resumenJuego(est.aciertos, nPreguntas()))); }
       var otra = el('button', 'btn', TXT.jugarOtra); otra.type = 'button'; otra.addEventListener('click', empezarJuego); ac.appendChild(otra);
+      ac.appendChild(document.getElementById('tMasActividades').content.cloneNode(true));
       // logros: basta con terminar el juego de un tema (Mireia); el viento dorado sale del resumen
       if (window.FeministLogros) { window.FeministLogros.marcar('mapa', { origen: j.lastChild }); }
     } else {   // se saltó el juego: el mapa completo y la opción de jugar
@@ -352,6 +353,12 @@
     est.orden = mezclar(tema.categorias.map(function (c) { return c.id; })); est.actual = est.orden[0];
     vista = { x: base.x, y: base.y, w: base.w, h: base.h }; limitar(); aplicarVista();   // mundo entero, para que se vean todos los países iluminados
     repintar(); pintarLeyenda(); pintarJuego(); pedirEtiquetas();
+    ensenarMapa();
+  }
+  // En móvil el panel de la pregunta va fijo abajo y taparía el mapa: se sube la página para dejar el mapa arriba, a la vista
+  function ensenarMapa() {
+    if (!window.matchMedia('(max-width: 700px)').matches) { return; }
+    setTimeout(function () { $('mapaCaja').scrollIntoView({ behavior: sinEf() ? 'auto' : 'smooth', block: 'start' }); }, 60);
   }
 
   /* aplica un tema al mapa (o lo quita con null) */

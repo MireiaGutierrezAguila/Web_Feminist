@@ -3,7 +3,8 @@
   "meta": {
     "tituloPortada": "Feminist · Hemnes que heren istòria"
   },
-  "comun": {
+  "comun": {"masActividades": "Mès activitats", 
+    "pantallaCompleta": "Pantalha completa", "pantallaSalir": "Gésser dera pantalha completa",
     "pestanaNueva": "(se daurís en un onglet nau)"
   },
   "cabecera": {
@@ -73,10 +74,10 @@
     "contacto": "Contacte",
     "firma": "Web dissenhat e creat per Mireia Gutiérrez Águila",
     "conoceSuHistoria": "Coneish era sua istòria",
-    "refAntes": "Pòs veir totes es referéncies deth web en",
-    "refEnlace": "aguesta pagina",
-    "refDespues": ", filtrant pera activitat.",
-    "anuncios": "Per qué i a anoncis en aguest web?",
+    "refAntes": "Veir referéncies per activitat",
+    "refEnlace": "aciu",
+    "refDespues": ".",
+    "anuncios": "Per qué i a anoncis?",
     "avisoLegal": "Avís legau",
     "privacidad": "Privadesa e cookies"
   },
@@ -264,7 +265,7 @@
     "siguiente": "Següent",
     "todas": "Totes es hemnes",
     "imagen": "Imatge: ",
-    "refFiltro": "filtrant per fiches."
+    "refFichas": "Veir referéncies des fiches"
   },
   "actividadFrases": {
     "tituloPagina": "Qui diguec qué? · Feminist",

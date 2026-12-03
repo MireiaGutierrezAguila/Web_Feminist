@@ -7,7 +7,7 @@ import EnlaceAnuncios from '../components/EnlaceAnuncios.astro';
 import Contacto from '../components/Contacto.astro';
 import TextosScripts from '../components/TextosScripts.astro';
 import CaminoNeuronas from '../components/CaminoNeuronas.astro';
-import { etiquetaIdioma } from '../i18n';   // <html lang> con el código oficial (p. ej. valenciano = ca-valencia)
+import { etiquetaIdioma, usarTextos } from '../i18n';   // <html lang> con el código oficial (p. ej. valenciano = ca-valencia)
 
 interface Props {
   title: string;
@@ -16,6 +16,9 @@ interface Props {
   description?: string; // resumen corto que enseñan los buscadores
 }
 const { title, lang, secciones = [], description } = Astro.props;
+const t = usarTextos(lang);
+// El botón de pantalla completa solo sale en las actividades: al cambiar de página el navegador la quita
+const esActividad = Astro.url.pathname.includes('/actividades/');
 ---
 <!doctype html>
 <html lang={etiquetaIdioma(lang)}>
@@ -43,6 +46,12 @@ const { title, lang, secciones = [], description } = Astro.props;
       <div class="cab-fila">
         <a class="logo" href={`/${lang}/`}>♀ Feminist</a>
         <CaminoNeuronas lang={lang} />
+        {esActividad && (
+          <button type="button" class="btn-pantalla" hidden aria-label={t('comun.pantallaCompleta')} data-entrar={t('comun.pantallaCompleta')} data-salir={t('comun.pantallaSalir')}>
+            <svg class="ico-entrar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg>
+            <svg class="ico-salir" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" /></svg>
+          </button>
+        )}
       </div>
       <slot name="cabecera" />
     </div></header>
@@ -60,6 +69,7 @@ const { title, lang, secciones = [], description } = Astro.props;
 
     <TextosScripts lang={lang} secciones={secciones} />
     <slot name="scripts" />
+    {esActividad && <script is:inline src="/js/pantalla-completa.js"></script>}
     <script is:inline src="/js/fondo-espirales.js"></script>
     <script is:inline src="/js/estela.js"></script>
   </body>

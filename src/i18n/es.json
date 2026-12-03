@@ -3,7 +3,8 @@
   "meta": {
     "tituloPortada": "Feminist · Mujeres que hicieron historia"
   },
-  "comun": {
+  "comun": {"masActividades": "Más actividades", 
+    "pantallaCompleta": "Pantalla completa", "pantallaSalir": "Salir de la pantalla completa",
     "pestanaNueva": "(se abre en una pestaña nueva)"
   },
   "cabecera": {
@@ -73,10 +74,10 @@
     "contacto": "Contacto",
     "firma": "Web diseñada y creada por Mireia Gutiérrez Águila",
     "conoceSuHistoria": "Conoce su historia",
-    "refAntes": "Puedes ver todas las referencias de la web en",
-    "refEnlace": "esta página",
-    "refDespues": ", filtrando por la actividad.",
-    "anuncios": "¿Por qué hay anuncios en esta web?",
+    "refAntes": "Ver referencias por actividad",
+    "refEnlace": "aquí",
+    "refDespues": ".",
+    "anuncios": "¿Por qué hay anuncios?",
     "avisoLegal": "Aviso legal",
     "privacidad": "Privacidad y cookies"
   },
@@ -240,7 +241,7 @@
     "siguiente": "Siguiente",
     "todas": "Todas las mujeres",
     "imagen": "Imagen: ",
-    "refFiltro": "filtrando por las fichas."
+    "refFichas": "Ver referencias de las fichas"
   },
   "actividadFrases": {
     "tituloPagina": "¿Quién dijo qué? · Feminist",

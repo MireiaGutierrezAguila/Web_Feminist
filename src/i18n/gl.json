@@ -3,7 +3,8 @@
   "meta": {
     "tituloPortada": "Feminist · Mulleres que fixeron historia"
   },
-  "comun": {
+  "comun": {"masActividades": "Máis actividades", 
+    "pantallaCompleta": "Pantalla completa", "pantallaSalir": "Saír da pantalla completa",
     "pestanaNueva": "(ábrese nunha pestana nova)"
   },
   "cabecera": {
@@ -73,10 +74,10 @@
     "contacto": "Contacto",
     "firma": "Web deseñada e creada por Mireia Gutiérrez Águila",
     "conoceSuHistoria": "Coñece a súa historia",
-    "refAntes": "Podes ver todas as referencias da web en",
-    "refEnlace": "esta páxina",
-    "refDespues": ", filtrando pola actividade.",
-    "anuncios": "Por que hai anuncios nesta web?",
+    "refAntes": "Ver referencias por actividade",
+    "refEnlace": "aquí",
+    "refDespues": ".",
+    "anuncios": "Por que hai anuncios?",
     "avisoLegal": "Aviso legal",
     "privacidad": "Privacidade e cookies"
   },
@@ -264,7 +265,7 @@
     "siguiente": "Seguinte",
     "todas": "Todas as mulleres",
     "imagen": "Imaxe: ",
-    "refFiltro": "filtrando polas fichas."
+    "refFichas": "Ver referencias das fichas"
   },
   "actividadFrases": {
     "tituloPagina": "Quen dixo que? · Feminist",

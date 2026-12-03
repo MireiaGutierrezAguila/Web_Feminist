@@ -139,7 +139,7 @@ const redes: { red: string; url: string }[] = hoy && Array.isArray(m.redes) ? m.
     </nav>
   </main>
 
-  <p slot="pie" class="fuente-pie ref-enlace">{t('pie.refAntes')} <a href={`/${lang}/fuentes/?tipo=ficha`} target="_blank" rel="noopener" aria-label={`${t('pie.refEnlace')} ${nueva}`}>{t('pie.refEnlace')}</a>, {t('fichaPagina.refFiltro')}</p>
+  <p slot="pie" class="fuente-pie ref-enlace">{t('fichaPagina.refFichas')} <a href={`/${lang}/fuentes/?tipo=ficha`} target="_blank" rel="noopener" aria-label={`${t('fichaPagina.refFichas')} ${t('pie.refEnlace')} ${nueva}`}>{t('pie.refEnlace')}</a>{t('pie.refDespues')}</p>
 
   <Fragment slot="scripts">
     <script is:inline src="/js/compartir.js"></script>

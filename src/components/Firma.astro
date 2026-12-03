@@ -8,4 +8,4 @@ interface Props {
 const { lang = 'es' } = Astro.props;
 const t = usarTextos(lang);
 ---
-<p class="firma">{t('pie.firma')}<span style="margin:0 8px;font-weight:400">–</span><a href="https://mireiagutierrezaguila.github.io/Portfolio_Mireia/" target="_blank" rel="noopener" style="font-family:var(--fuente-texto,system-ui,sans-serif);font-size:1rem;font-weight:400;letter-spacing:0;color:inherit;text-decoration:underline;opacity:.9">{t('pie.conoceSuHistoria')}</a></p>
+<p class="firma">{t('pie.firma')}<span style="margin:0 8px;font-weight:400">–</span><a href="https://mireiagutierrezaguila.github.io/Portfolio_Mireia/" target="_blank" rel="noopener" style="font-family:var(--fuente-texto,system-ui,sans-serif);font-size:var(--tam-historia,1rem);font-weight:400;letter-spacing:0;color:inherit;text-decoration:underline;opacity:.9">{t('pie.conoceSuHistoria')}</a></p>

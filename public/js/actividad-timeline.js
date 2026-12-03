@@ -504,6 +504,7 @@
     if (window.FeministLogros) { window.FeministLogros.marcar('linea-del-tiempo', { origen: cont.lastChild }); }   // logros: actividad hecha (avanza la neurona)
     var acc = $('acc'); acc.textContent = ''; var o = el('button', 'btn primario', TXT.jugarOtra); o.type = 'button';
     o.addEventListener('click', function () { puestos = []; ronda = 0; iniciarRonda(); dibujar(); }); acc.appendChild(o);
+    acc.appendChild($('tMasActividades').content.cloneNode(true));
   }
 
 

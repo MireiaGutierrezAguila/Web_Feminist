@@ -4,6 +4,7 @@
 // los estilos en public/css/actividad-vinilos.css y los datos en public/data/vinilos.json (fragmentos elegidos por Mireia).
 import Subpagina from '../../../layouts/Subpagina.astro';
 import RefPie from '../../../components/RefPie.astro';
+import MasActividades from '../../../components/MasActividades.astro';
 import { idiomas, usarTextos } from '../../../i18n';
 
 export function getStaticPaths() {
@@ -64,6 +65,7 @@ const a = (clave: string) => t(`actividadVinilos.${clave}`);
         <p class="puntos" id="puntos"></p>
         <div class="caja-aviso" id="cajaFinal"></div>
         <button type="button" class="btn primario" id="btnOtra"></button>
+        <MasActividades lang={lang} />
       </div>
     </section>
   </main>

@@ -4,7 +4,8 @@
   "meta": {
     "tituloPortada": "Feminist · Women who made history"
   },
-  "comun": {
+  "comun": {"masActividades": "More activities", 
+    "pantallaCompleta": "Full screen", "pantallaSalir": "Exit full screen",
     "pestanaNueva": "(opens in a new tab)"
   },
   "cabecera": {
@@ -74,10 +75,10 @@
     "contacto": "Contact",
     "firma": "Website designed and created by Mireia Gutiérrez Águila",
     "conoceSuHistoria": "Discover her story",
-    "refAntes": "You can see all the website's references on",
-    "refEnlace": "this page",
-    "refDespues": ", filtered by activity.",
-    "anuncios": "Why are there ads on this website?",
+    "refAntes": "See references by activity",
+    "refEnlace": "here",
+    "refDespues": ".",
+    "anuncios": "Why are there ads?",
     "avisoLegal": "Legal notice",
     "privacidad": "Privacy and cookies"
   },
@@ -242,7 +243,7 @@
     "siguiente": "Next",
     "todas": "All the women",
     "imagen": "Image: ",
-    "refFiltro": "filtered by profiles."
+    "refFichas": "See references for the profiles"
   },
   "actividadFrases": {
     "tituloPagina": "Who said what? · Feminist",
