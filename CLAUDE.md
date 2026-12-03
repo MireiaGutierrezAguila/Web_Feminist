@@ -30,7 +30,7 @@
   - Pancarta 8M: Konva.js o Fabric.js.
   - Antes de añadir cualquier otra librería, pregúntame.
 - **Herramientas conectadas:** GitHub, Canva, Confluence (notas del proyecto).
-- **Hosting:** [POR DECIDIR — Netlify o Cloudflare Pages; GitHub Pages no, porque la web llevará publicidad]
+- **Hosting:** Cloudflare (Workers, solo archivos estáticos; proyecto `feministweb`, configuración en `wrangler.jsonc`). Dominio https://feministweb.com, publicada el 2026-12-03: **cada cambio que llega a `main` se publica solo**. GitHub Pages no, porque la web llevará publicidad.
 - **Versiones importantes:** Node 24.22.1, npm 11.19.1, Astro 7.4.12 (versión fija, instalada el 2026-11-27).
 
 ## Estructura de carpetas (propuesta)
