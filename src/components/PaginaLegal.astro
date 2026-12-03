@@ -1,0 +1,44 @@
+---
+// Aviso legal y privacidad: mismo molde para las dos. Los textos están en src/data/legal.json.
+// Las 7 lenguas (traducciones de Claude pendientes de revisión). Si faltara alguna, se usa su respaldo y, al final,
+// el castellano, marcado con su idioma para que el lector de pantalla lo lea bien.
+import Subpagina from '../layouts/Subpagina.astro';
+import datos from '../data/legal.json';
+import { cadenaIdiomas, etiquetaIdioma } from '../i18n';
+
+interface Props {
+  lang: string;
+  pagina: 'aviso' | 'privacidad';
+}
+const { lang, pagina } = Astro.props;
+type Seccion = { titulo: string; parrafos: string[]; lista?: string[]; final?: string[] };
+type Pagina = { titulo: string; secciones: Seccion[] };
+const porIdioma = datos as unknown as Record<string, Record<string, Pagina>>;
+const idiomaTexto = cadenaIdiomas(lang).find((l) => porIdioma[l]) ?? 'es';
+const { titulo, secciones } = porIdioma[idiomaTexto][pagina];
+
+// El correo y la web de la agencia se convierten en enlaces
+const patron = /(hola@feministweb\.com|www\.aepd\.es)/;
+const trozos = (texto: string) => texto.split(patron);
+const destino = (s: string) => (s.includes('@') ? `mailto:${s}` : `https://${s}`);
+---
+<Subpagina title={`${titulo} · Feminist`} lang={lang}>
+  <link slot="head" rel="stylesheet" href="/css/legal.css" />
+
+  <Fragment slot="cabecera">
+    <h1 lang={etiquetaIdioma(idiomaTexto)}>{titulo}</h1>
+  </Fragment>
+
+  <main class="envoltorio texto-legal" lang={etiquetaIdioma(idiomaTexto)}>
+    {secciones.map((s) => (
+      <section>
+        <h2>{s.titulo}</h2>
+        {s.parrafos.map((p) => (
+          <p>{trozos(p).map((x) => patron.test(x) ? <a href={destino(x)} target={x.includes('@') ? undefined : '_blank'} rel="noopener noreferrer">{x}</a> : x)}</p>
+        ))}
+        {s.lista && <ul>{s.lista.map((x) => <li>{x}</li>)}</ul>}
+        {s.final?.map((p) => <p>{p}</p>)}
+      </section>
+    ))}
+  </main>
+</Subpagina>

@@ -23,6 +23,7 @@
   "informatica": {
     "parrafo1": "Esta web i este joc els ha creat una dona, en un sector amb una clara majoria masculina. La Mireia va treballar anys com a mestra abans de passar-se a la programació. Quan va triar carrera, mai no va contemplar esta opció —ni ella ni les seues amigues—. Per què creus que ni tan sols se li va acudir?"
   },
+  "pagina404": {"titulo": "Pàgina no trobada", "texto": "Esta pàgina no existix o ha canviat de lloc.", "volver": "Anar a la portada", "revisada": "no"},
   "pie": {
     "conoceSuHistoria": "Coneix la seua història",
     "refAntes": "Pots veure totes les referències de la web en",

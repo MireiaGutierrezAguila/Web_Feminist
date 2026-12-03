@@ -69,6 +69,7 @@
     "parrafo1": "Aquest web i aquest joc els ha creat una dona, en un sector amb una clara majoria masculina. La Mireia va treballar anys com a mestra abans de passar-se a la programació. Quan va triar carrera, mai no va contemplar aquesta opció —ni ella ni les seves amigues—. Per què creus que ni tan sols se li va acudir?",
     "parrafo2": "I tu, alguna vegada t'has plantejat estudiar informàtica?"
   },
+  "pagina404": {"titulo": "Pàgina no trobada", "texto": "Aquesta pàgina no existeix o ha canviat de lloc.", "volver": "Anar a la portada", "revisada": "no"},
   "pie": {
     "contacto": "Contacte",
     "firma": "Web dissenyat i creat per Mireia Gutiérrez Águila",
@@ -76,7 +77,9 @@
     "refAntes": "Pots veure totes les referències del web en",
     "refEnlace": "aquesta pàgina",
     "refDespues": ", filtrant per l'activitat.",
-    "anuncios": "Per què hi ha anuncis en aquest web?"
+    "anuncios": "Per què hi ha anuncis en aquest web?",
+    "avisoLegal": "Avís legal",
+    "privacidad": "Privacitat i galetes"
   },
   "scripts": {
     "fecha": "ca-ES",
@@ -422,6 +425,10 @@
     "fragmento": "▶ Escoltar el fragment",
     "audioPend": "Àudio pendent d'afegir.",
     "audioTit": "Reproductor de Spotify",
+    "musicaAviso": "Per escoltar la cançó cal connectar amb Spotify, que pot utilitzar galetes.",
+    "musicaSi": "Activar la música",
+    "musicaNo": "Jugar sense música",
+    "musicaQuitar": "Desactivar Spotify",
     "aciertosTemas": "{a} de {n} temes identificats",
     "discoN": "Disc {i}",
     "correcto": "Correcte!",

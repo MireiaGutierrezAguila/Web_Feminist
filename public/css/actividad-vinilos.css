@@ -222,9 +222,11 @@ main { padding-bottom: 36px; }
 footer { margin-top: auto; background: #000; border-top: 2px solid rgba(185, 177, 201, .35); }
 footer .envoltorio { padding: 22px 0 28px; } .firma { margin: 0; font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.05rem; color: var(--oro-claro); }
 
-/* auriculares de Mireia: la imagen tiene fondo negro, con «screen» se funde con la página */
+/* auriculares de Mireia (sin fondo). En pantallas anchas la cabecera va por encima del contenido, para que los
+   auriculares se superpongan al cartel de «Cómo se juega» sin tapar letras (Mireia, 03-12-2026) */
 header.cab .envoltorio { position: relative; }
-.auris { position: absolute; right: 0; top: 60px; width: clamp(130px, 20vw, 210px); mix-blend-mode: screen; pointer-events: none; opacity: .95; }
+.auris { position: absolute; right: 0; top: 60px; width: clamp(130px, 20vw, 210px); pointer-events: none; }
+@media (min-width: 641px) { html header.cab { z-index: 2; } }
 .fuente-pie { margin: 10px 0 0; font-size: .85rem; color: var(--suave); }
 .ref-enlace a { color: var(--oro-claro); }
 @media (max-width: 640px) { .auris { top: 96px; width: 110px; opacity: .3; } }
@@ -238,4 +240,20 @@ body.sin-efectos .estela { display: none; }
   .esp { animation: none; }
   .disco.gira::before, .disco.arrastrando::before, .disco.flash-ok, .disco.flash-mal, .barras i, .estela, dialog.revelacion[open], .zonas.listas .zona { animation: none; }
   .disco, .zona { transition: none; } 
+}
+
+/* Ventana de permiso antes de conectar con Spotify: pequeña y con los dos botones iguales */
+.rev-contenido.permiso-musica { display: grid; gap: 18px; justify-items: center; text-align: center; padding-block: 44px; }
+.permiso-musica p { margin: 0; }
+.permiso-musica .acciones { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.permiso-musica .dibujo-cookies { height: min(230px, 32vh); width: auto; }
+/* Móvil en horizontal: el dibujo a un lado, para que quepan texto y botones sin bajar */
+@media (orientation: landscape) and (max-height: 560px) {
+  .rev-contenido.permiso-musica { grid-template-columns: auto minmax(0, 1fr); column-gap: 24px; align-items: center; }
+  .permiso-musica .dibujo-cookies { grid-row: span 2; height: min(230px, 60vh); }
+}
+/* Móviles bajos en vertical: dibujo y huecos menores, para que se vean los dos botones */
+@media (orientation: portrait) and (max-height: 640px) {
+  .rev-contenido.permiso-musica { gap: 10px; padding-block: 28px; }
+  .permiso-musica .dibujo-cookies { height: 21vh; }
 }

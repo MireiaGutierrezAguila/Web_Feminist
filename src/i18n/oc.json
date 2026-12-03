@@ -68,6 +68,7 @@
     "parrafo1": "Aguest web e aguest jòc les a creat ua hemna, en un sector damb ua clara majoria masculina. Mireia trebalhèc ans coma mèstra abans de passar ara programacion. En causir carrèra, jamès considerèc aguesta opcion —ni era ni es sues amigues—. Per qué creds que ne li passèc peth cap?",
     "parrafo2": "E tu, t'as plantejat bèth còp d'estudiar informatica?"
   },
+  "pagina404": {"titulo": "Pagina non trobada", "texto": "Aguesta pagina non existís o a cambiat de lòc.", "volver": "Anar ara portada", "revisada": "no"},
   "pie": {
     "contacto": "Contacte",
     "firma": "Web dissenhat e creat per Mireia Gutiérrez Águila",
@@ -75,7 +76,9 @@
     "refAntes": "Pòs veir totes es referéncies deth web en",
     "refEnlace": "aguesta pagina",
     "refDespues": ", filtrant pera activitat.",
-    "anuncios": "Per qué i a anoncis en aguest web?"
+    "anuncios": "Per qué i a anoncis en aguest web?",
+    "avisoLegal": "Avís legau",
+    "privacidad": "Privadesa e cookies"
   },
   "scripts": {
     "fecha": "oc-ES",
@@ -445,6 +448,10 @@
     "fragmento": "▶ Escotar eth tròç",
     "audioPend": "Àudio pendent d'apondre.",
     "audioTit": "Lector de Spotify",
+    "musicaAviso": "Entà escotar era cançon cau connectar damb Spotify, que pòt utilizar cookies.",
+    "musicaSi": "Activar era musica",
+    "musicaNo": "Jogar sense musica",
+    "musicaQuitar": "Desactivar Spotify",
     "aciertosTemas": "{a} de {n} tèmes identificats",
     "discoN": "Disc {i}",
     "correcto": "Corrècte!",

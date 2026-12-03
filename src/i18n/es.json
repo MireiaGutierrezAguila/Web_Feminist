@@ -68,6 +68,7 @@
     "parrafo1": "Esta web y este juego los ha creado una mujer, en un sector con clara mayoría masculina. Mireia trabajó años como maestra antes de pasarse a la programación. Al elegir carrera, nunca contempló esta opción —ni ella ni sus amigas—. ¿Por qué crees que ni se le ocurrió?",
     "parrafo2": "Y tú, ¿alguna vez te has planteado estudiar informática?"
   },
+  "pagina404": {"titulo": "Página no encontrada", "texto": "Esta página no existe o ha cambiado de sitio.", "volver": "Ir a la portada", "revisada": "si"},
   "pie": {
     "contacto": "Contacto",
     "firma": "Web diseñada y creada por Mireia Gutiérrez Águila",
@@ -75,7 +76,9 @@
     "refAntes": "Puedes ver todas las referencias de la web en",
     "refEnlace": "esta página",
     "refDespues": ", filtrando por la actividad.",
-    "anuncios": "¿Por qué hay anuncios en esta web?"
+    "anuncios": "¿Por qué hay anuncios en esta web?",
+    "avisoLegal": "Aviso legal",
+    "privacidad": "Privacidad y cookies"
   },
   "scripts": {
     "fecha": "es-ES",
@@ -421,6 +424,10 @@
     "fragmento": "▶ Escuchar fragmento",
     "audioPend": "Audio pendiente de añadir.",
     "audioTit": "Reproductor de Spotify",
+    "musicaAviso": "Para escuchar la canción hay que conectar con Spotify, que puede usar cookies.",
+    "musicaSi": "Activar la música",
+    "musicaNo": "Jugar sin música",
+    "musicaQuitar": "Desactivar Spotify",
     "aciertosTemas": "{a} de {n} temas identificados",
     "discoN": "Disco {i}",
     "correcto": "¡Correcto!",

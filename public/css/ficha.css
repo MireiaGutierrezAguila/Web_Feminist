@@ -26,15 +26,15 @@
 .fa-ficha :focus-visible { outline: none; }   /* el brillo dorado lo pone css/comun.css */
 
 .fa-cerrar { position: absolute; top: 8px; right: 8px; width: 46px; height: 46px; border: 0; padding: 0; cursor: pointer; border-radius: 50%; z-index: 3;
-  background: url("/images/juego/ui/boton-cerrar.png") center / contain no-repeat; }
-.fa-cerrar:hover, .fa-cerrar:focus-visible { background-image: url("/images/juego/ui/boton-cerrar-luz.png"); }
+  background: url("/images/juego/ui/boton-cerrar.webp") center / contain no-repeat; }
+.fa-cerrar:hover, .fa-cerrar:focus-visible { background-image: url("/images/juego/ui/boton-cerrar-luz.webp"); }
 
 /* Cabecera: objeto relacionado (izquierda) + cartel con el nombre */
 .fa-cab { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 0 auto 14px; padding-right: 44px; }
 /* El tamaño se limita por ancho y por alto, para que objetos anchos (autobús) y altos (astrolabio) pesen parecido */
 .fa-objeto { flex: 0 0 auto; width: auto; height: auto; max-width: clamp(70px, 16vw, 150px); max-height: clamp(58px, 13vw, 118px); transform: rotate(-8deg); filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .55)); }
 .fa-cartel { position: relative; flex: 0 1 auto; width: min(100%, 560px); aspect-ratio: 1432 / 391;
-  background: url("/images/juego/carteles/cartel-nombre-2.png") center / 100% 100% no-repeat; }
+  background: url("/images/juego/carteles/cartel-nombre-2.webp") center / 100% 100% no-repeat; }
 /* El nombre se centra en el panel liso del cartel (a la derecha de la medalla y sobre las cuerdas) */
 .fa-cartel h3 { position: absolute; left: 20%; right: 20%; top: 24%; bottom: 26%; margin: 0; display: flex; align-items: center; justify-content: center;
   text-align: center; white-space: nowrap; font-family: var(--fa-fuente-titulos); font-weight: 700; font-size: 2.1rem; line-height: 1.1; color: #f3e9fb; text-shadow: 0 2px 4px rgba(0, 0, 0, .6); }
@@ -57,7 +57,7 @@
 
 /* Pergamino con el logro */
 .fa-perg { margin: 0 0 18px; padding: 8% 11%; text-align: center; font-family: var(--fa-fuente-pergamino); font-weight: 400; font-size: clamp(1.1rem, 4.2vw, 1.35rem); line-height: 1.35; color: var(--fa-tinta);
-  background: url("/images/juego/carteles/pergamino.png") center / 100% 100% no-repeat; }
+  background: url("/images/juego/carteles/pergamino.webp") center / 100% 100% no-repeat; }
 .fa-quien h4 { font-family: var(--fa-fuente-nombres); font-weight: 800; font-size: 1.25rem; margin: 0 0 8px; color: var(--fa-oro-claro); }
 .fa-quien p { margin: 0 0 14px; font-size: 1.02rem; max-width: 62ch; white-space: pre-line; } /* pre-line respeta los saltos de línea del texto de Mireia */
 /* Franja de abajo, a todo el ancho de la ficha: fuentes y crédito de la imagen, con letra pequeña (decisión de Mireia, 28-11-2026) */

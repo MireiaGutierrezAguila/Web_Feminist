@@ -1,0 +1,28 @@
+---
+// Página «no encontrada», una sola para toda la web (Cloudflare sirve dist/404.html). Lleva el texto en las 7 lenguas
+// y el script enseña el de la dirección visitada (/ca/…, /eu/…); si no se reconoce, el castellano.
+import Subpagina from '../layouts/Subpagina.astro';
+import { idiomas, usarTextos, etiquetaIdioma } from '../i18n';
+---
+<Subpagina title={`${usarTextos('es')('pagina404.titulo')} · Feminist`} lang="es">
+  <link slot="head" rel="stylesheet" href="/css/legal.css" />
+
+  <main class="envoltorio texto-legal">
+    {idiomas.map((l) => (
+      <section data-idioma={l} lang={etiquetaIdioma(l)} hidden={l !== 'es'}>
+        <h1>{usarTextos(l)('pagina404.titulo')}</h1>
+        <p>{usarTextos(l)('pagina404.texto')}</p>
+        <p><a href={`/${l}/`}>{usarTextos(l)('pagina404.volver')}</a></p>
+      </section>
+    ))}
+  </main>
+
+  <script slot="scripts" is:inline>
+    (function () {
+      var idioma = location.pathname.split('/')[1];
+      var bloque = document.querySelector('[data-idioma="' + idioma + '"]');
+      if (!bloque) { return; }
+      document.querySelectorAll('[data-idioma]').forEach(function (s) { s.hidden = s !== bloque; });
+    })();
+  </script>
+</Subpagina>

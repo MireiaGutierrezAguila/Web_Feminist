@@ -68,6 +68,7 @@
     "parrafo1": "Webgune hau eta joko hau emakume batek sortu ditu, gizonak argi eta garbi nagusi diren sektore batean. Mireiak urte batzuk eman zituen irakasle lanetan programaziora pasatu aurretik. Ikasketak aukeratzean, ez zuen inoiz aukera hori kontuan hartu —ez berak, ez bere lagunek—. Zergatik uste duzu ez zitzaiola bururatu ere egin?",
     "parrafo2": "Eta zuk, inoiz pentsatu duzu informatika ikastea?"
   },
+  "pagina404": {"titulo": "Ez da orria aurkitu", "texto": "Orri hau ez da existitzen edo lekuz aldatu da.", "volver": "Joan hasierako orrira", "revisada": "no"},
   "pie": {
     "contacto": "Harremana",
     "firma": "Mireia Gutiérrez Águilak diseinatu eta sortutako webgunea",
@@ -75,7 +76,9 @@
     "refAntes": "Webguneko erreferentzia guztiak ikus ditzakezu",
     "refEnlace": "orri honetan",
     "refDespues": ", jardueraren arabera iragazita.",
-    "anuncios": "Zergatik dago iragarkirik webgune honetan?"
+    "anuncios": "Zergatik dago iragarkirik webgune honetan?",
+    "avisoLegal": "Lege-oharra",
+    "privacidad": "Pribatutasuna eta cookieak"
   },
   "scripts": {
     "fecha": "eu-ES",
@@ -445,6 +448,10 @@
     "fragmento": "▶ Entzun zatia",
     "audioPend": "Audioa gehitzeke dago.",
     "audioTit": "Spotify erreproduzigailua",
+    "musicaAviso": "Abestia entzuteko Spotifyrekin konektatu behar da, eta Spotifyk cookieak erabil ditzake.",
+    "musicaSi": "Aktibatu musika",
+    "musicaNo": "Jolastu musikarik gabe",
+    "musicaQuitar": "Desaktibatu Spotify",
     "aciertosTemas": "{a}/{n} gai identifikatuta",
     "discoN": "{i}. diskoa",
     "correcto": "Zuzena!",

@@ -3,6 +3,16 @@
 Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 
+## 2026-12-03
+
+- **Imágenes más ligeras:** las de `public/images/` pasan a WebP (calidad 85, mismo tamaño en píxeles) y las referencias se actualizan. Los PNG/JPG originales y las carpetas que la web no usaba (`mujeres_hoy`, `dibujosMujeresHistoria`) están en `docs/originales/`.
+- **Auriculares de «El Vinilo Crítico»:** sin fondo negro y, en pantallas anchas, superpuestos al cartel de «Cómo se juega».
+- **Archivos de trabajo fuera de la web:** tres CSV y el informe del calendario pasan de `public/data/` a `docs/datos-trabajo/` para que no se publiquen (las entradas antiguas de este registro los citan en su sitio anterior).
+- **Preparación para publicar:** dirección `https://feministweb.com`, mapa del sitio (`scripts/sitemap.mjs`), `robots.txt`, página 404 en las 7 lenguas (traducciones pendientes de revisión), versión de Node (`.nvmrc`) y `wrangler.jsonc` para Cloudflare.
+- **Aviso legal y privacidad y cookies:** páginas nuevas (`/aviso-legal/`, `/privacidad/`), textos en `src/data/legal.json` y enlaces en el pie junto al contacto. En las 7 lenguas, con las traducciones pendientes de revisión (borrador pendiente de revisión profesional).
+- **Permiso antes de conectar con Spotify** en «El Vinilo Crítico»: no se carga nada suyo hasta aceptar en una ventana al entrar («Activar la música» o «Jugar sin música»); con el dibujo de las cookies de Mireia (`public/img/opt/cookies.webp`); el sí se recuerda en el navegador y se puede desactivar. Textos en las 7 lenguas (traducciones pendientes de revisión).
+- **Dominio y correo propios:** comprado `feministweb.com` en Cloudflare; el contacto del pie pasa a `hola@feministweb.com`, que reenvía al Gmail de la web (`src/data/contacto.json`).
+
 ## 2026-12-02
 
 - **Contacto en el pie** de todas las páginas: correo e Instagram, sin formulario (`Contacto.astro`, `src/data/contacto.json`), en las 7 lenguas.

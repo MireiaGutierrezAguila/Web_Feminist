@@ -81,11 +81,11 @@
   /* ---------- Figura de la mujer: imagen completa + capas (cuerpo y cabeza) ---------- */
   F.figura = function (m, n) {
     var fig = F.el('span', 'figura');
-    fig.appendChild(F.imagen(RUTA + m.slug + '/completa.png', F.t('dibujoDe', m.nombre), 'completa'));
+    fig.appendChild(F.imagen(RUTA + m.slug + '/completa.webp', F.t('dibujoDe', m.nombre), 'completa'));
     if (!m.capas) { return fig; }   // sin medidas de las capas (cabeza y cuerpo), se queda la imagen completa, quieta
     var capas = F.el('span', 'capas');
-    var cu = F.imagen(RUTA + m.slug + '/cuerpo.png', '', 'cuerpo'); colocar(cu, m.capas.cuerpo);
-    var ca = F.imagen(RUTA + m.slug + '/cabeza.png', '', 'cabeza'); colocar(ca, m.capas.cabeza);
+    var cu = F.imagen(RUTA + m.slug + '/cuerpo.webp', '', 'cuerpo'); colocar(cu, m.capas.cuerpo);
+    var ca = F.imagen(RUTA + m.slug + '/cabeza.webp', '', 'cabeza'); colocar(ca, m.capas.cabeza);
     ca.style.setProperty('--retardo', (-(n || 0) * 0.6) + 's'); // cada una se mueve a su ritmo
     capas.appendChild(cu); capas.appendChild(ca);
     fig.appendChild(capas);

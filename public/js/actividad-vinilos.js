@@ -1,7 +1,7 @@
 /* Actividad «El Vinilo Crítico» (copiada de design-ejemplos/actividad-vinilos-boceto.html para Astro).
    Cambios respecto al boceto: textos desde src/i18n/ (window.TXT), explicaciones y temas en el idioma de la página (L()), rutas desde la raíz;
    el título, el pie con las referencias y las espirales de fondo los pone la página. Las letras se muestran en su idioma original.
-   Datos en /data/vinilos.json; el audio es el reproductor de Spotify (se carga al abrir la ficha de un disco). */
+   Datos en /data/vinilos.json; el audio es el reproductor de Spotify (solo se carga si se acepta; después, al abrir cada disco). */
 (function () {
   /* Idioma y textos: los pone la página (src/pages/[lang]/actividades/vinilos.astro) en window.IDIOMA y window.TXT
      (sección «actividadVinilos» de src/i18n/). Aquí se envuelven en funciones con la misma forma que tenían en el boceto. */
@@ -22,6 +22,7 @@
     temaAyuda: tt('temaAyuda'), queTema: tt('queTema'), temasValidos: tt('temasValidos'),
     parar: tt('parar'), sonando: tt('sonando'),
     fragmento: function () { return tt('fragmento'); }, /* sin minutos ni segundos, a petición de Mireia */ audioPend: tt('audioPend'), audioTit: tt('audioTit'),
+    musicaAviso: tt('musicaAviso'), musicaSi: tt('musicaSi'), musicaNo: tt('musicaNo'), musicaQuitar: tt('musicaQuitar'),
     aciertosTemas: function (a, n) { return tt('aciertosTemas', { a: a, n: n }); },
     discoN: function (i) { return tt('discoN', { i: i }); },
     correcto: tt('correcto'), matiz: tt('matiz'),
@@ -261,7 +262,33 @@
   function detenerAudio() { if (ctrlAudio) { try { ctrlAudio.destroy(); } catch (e) { /* ya cerrado */ } ctrlAudio = null; } } // al cerrar la ficha deja de sonar
   function mmss(seg) { return Math.floor(seg / 60) + ':' + (seg % 60 < 10 ? '0' : '') + (seg % 60); }
 
-  // cabecera de la ficha: primero, bien visible, quién canta y qué canción es; debajo, el reproductor de Spotify (con su portada) que se carga al abrir la ficha
+  /* Permiso para conectar con Spotify (puede usar cookies): sin él no se carga nada suyo. Se pregunta con una ventana al entrar
+     en la actividad. El «sí» se recuerda en el navegador; el «sin música» no se guarda, así se vuelve a preguntar otro día. */
+  var CLAVE_MUSICA = 'feminist-spotify', musica = false;
+  try { musica = localStorage.getItem(CLAVE_MUSICA) === '1'; } catch (e) { /* sin almacenamiento: se pregunta */ }
+  function guardarMusica(si) {
+    musica = si;
+    try { if (si) { localStorage.setItem(CLAVE_MUSICA, '1'); } else { localStorage.removeItem(CLAVE_MUSICA); } } catch (e) { /* sin guardar: vale para esta visita */ }
+  }
+  function preguntarMusica() {
+    if (musica) { return; }
+    // ventana propia colgada de la página: la de las fichas está dentro de la pantalla del juego, oculta al entrar
+    var r = el('dialog', 'revelacion permiso'), c = el('div', 'rev-contenido permiso-musica'), botones = el('div', 'acciones');
+    r.setAttribute('aria-label', TXT.musicaAviso);
+    var dibujo = el('img', 'dibujo-cookies'); dibujo.src = '/img/opt/cookies.webp'; dibujo.alt = ''; dibujo.width = 288; dibujo.height = 520; // adorno: el texto ya lo explica
+    c.appendChild(dibujo);
+    c.appendChild(el('p', 'grande', TXT.musicaAviso));
+    [[TXT.musicaSi, true], [TXT.musicaNo, false]].forEach(function (o) {
+      var b = el('button', 'btn', o[0]); b.type = 'button';
+      b.addEventListener('click', function () { guardarMusica(o[1]); r.close(); });
+      botones.appendChild(b);
+    });
+    c.appendChild(botones); r.appendChild(c); document.body.appendChild(r);
+    r.addEventListener('close', function () { r.remove(); }); // cerrar con Escape = sin música
+    r.showModal();
+  }
+
+  // cabecera de la ficha: primero, bien visible, quién canta y qué canción es; debajo, el reproductor de Spotify (con su portada), que se carga al abrir la ficha si hay permiso
   // (decisión de Mireia, 14-11-2026). Con segundos de inicio y fin, un botón hace sonar solo el fragmento. Sin enlace, solo el bloque de texto.
   function cabeceraCancion(d) {
     var caja = el('div', 'cab-cancion'), t = el('div', 'tarjeta-cancion');
@@ -271,6 +298,7 @@
     function reproductorSimple() { // si la API de Spotify no carga, el reproductor normal (sin recorte del fragmento)
       var m = el('iframe'); m.src = 'https://open.spotify.com/embed/track/' + encodeURIComponent(d.audio.id) + '?theme=0'; m.title = TXT.audioTit; m.allow = 'encrypted-media'; m.setAttribute('loading', 'lazy'); host.replaceWith(m);
     }
+    function cargar() {
     cargarApiSpotify().then(function (api) {
       api.createController(host, { uri: uri, width: '100%', height: 152 }, function (ctrl) {
         if (!caja.isConnected) { try { ctrl.destroy(); } catch (e) { /* ficha cerrada antes de cargar */ } return; }
@@ -293,6 +321,15 @@
         });
       });
     }).catch(reproductorSimple);
+    var quitar = el('button', 'btn-texto', TXT.musicaQuitar); quitar.type = 'button'; caja.appendChild(quitar);
+    quitar.addEventListener('click', function () { guardarMusica(false); detenerAudio(); caja.replaceWith(cabeceraCancion(d)); });
+    }
+    function ofrecerMusica() { // quien juega sin música puede cambiar de idea desde la ficha
+      var si = el('button', 'btn peq', TXT.musicaSi); si.type = 'button';
+      si.addEventListener('click', function () { guardarMusica(true); si.remove(); cargar(); });
+      caja.appendChild(si);
+    }
+    if (musica) { cargar(); } else { ofrecerMusica(); }
     return caja;
   }
 
@@ -350,6 +387,6 @@
   }
 
   /* ---------- Carga de datos ---------- */
-  fetch('/data/vinilos.json').then(function (r) { return r.json(); }).then(function (j) { todos = j.discos || []; TEMAS = j.temas || {}; mostrarAviso(); })
+  fetch('/data/vinilos.json').then(function (r) { return r.json(); }).then(function (j) { todos = j.discos || []; TEMAS = j.temas || {}; mostrarAviso(); preguntarMusica(); })
     .catch(function () { var e = $('msgError'); e.textContent = tt('errorCarga'); e.hidden = false; });
 })();

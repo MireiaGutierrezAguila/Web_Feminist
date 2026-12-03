@@ -1,0 +1,10 @@
+// Configuración para publicar en Cloudflare: la web es estática, solo se sirven los archivos de dist/.
+// «name» tiene que coincidir con el nombre del proyecto que se cree en Cloudflare.
+{
+  "name": "feministweb",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
