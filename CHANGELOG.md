@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-03
 
+- **Portada:** letra más grande en la bienvenida y en el texto de «Muchas de las grandes mujeres…».
 - **Entrada a `feministweb.com`:** redirección directa de `/` a `/es/` (`public/_redirects`), sin pantalla blanca, para que salga la entrada animada. La chica aparece suavemente, sin crecer.
 - **🎉 La web está publicada en https://feministweb.com** (Cloudflare, con `www` y redirección a `https`). Se desactivan la dirección `workers.dev` y las vistas previas (`wrangler.jsonc`). Documentos actualizados con el hosting y el dominio.
 - **Música de «El Vinilo Crítico» en móvil y tableta:** sin reproducción automática; se escucha con los controles de Spotify y «Parar» recarga el reproductor para cortar el sonido seguro. En ordenador no cambia.

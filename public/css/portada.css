@@ -62,9 +62,9 @@ body.fx .e4 { animation: gira2 40s linear infinite; }
 .hero-texto > p { font-size: 1.15rem; max-width: 32rem; margin: 22px 0 0; text-shadow: 0 1px 8px #000; }
 /* Bienvenida y línea fina dorada que la separa del texto siguiente. Letra y líneas más apretadas para que arriba
    quepa todo y asomen los remolinos de abajo (Mireia, 02-12-2026) */
-.hero-texto > p { font-size: .98rem; line-height: 1.38; max-width: 36rem; margin-top: 12px; }
+.hero-texto > p { font-size: 1.18rem; line-height: 1.45; max-width: 42rem; margin-top: 12px; }   /* letra grande, aunque las espirales de abajo asomen solo a medias (Mireia, 03-12-2026) */
 .hero-texto > .bienvenida + .bienvenida { margin-top: 5px; }
-.linea-oro { max-width: 36rem; height: 1px; margin-top: 10px; background: linear-gradient(90deg, #c9a24b, #f0d58a 50%, rgba(201, 162, 75, 0)); }
+.linea-oro { max-width: 42rem; height: 1px; margin-top: 10px; background: linear-gradient(90deg, #c9a24b, #f0d58a 50%, rgba(201, 162, 75, 0)); }
 .hero-texto > .linea-oro + p { margin-top: 10px; }
 @media (min-width: 700px) { .hero-texto .poste-img { width: min(285px, 100%); margin-top: -4px; } }
 
