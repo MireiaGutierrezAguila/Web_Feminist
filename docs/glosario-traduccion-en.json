@@ -1,0 +1,549 @@
+{
+ "aviso": "Traducción al inglés de Claude (25-11-2026) de las definiciones del Ayuntamiento de Barcelona. FUERA de la web hasta tener su permiso (Mireia, 03-12-2026).",
+ "terminos": {
+  "accion-positiva": {
+   "termino": "Positive action",
+   "definicion": "Specific measures in favour of women to correct clear situations of de facto inequality with respect to men. These measures, which must be applied for as long as these situations persist, must be reasonable and proportionate to the objective pursued in each case."
+  },
+  "acoso": {
+   "termino": "Harassment",
+   "definicion": "Unwanted behaviour related to a person's sex or gender that has the purpose or effect of violating the person's dignity and creating an intimidating, hostile, degrading, humiliating or offensive environment for them."
+  },
+  "acoso-sexual": {
+   "termino": "Sexual harassment",
+   "definicion": "Any unwanted verbal, non-verbal or physical behaviour of a sexual nature that has the aim or effect of violating a woman's dignity or creating an intimidating, hostile, degrading, humiliating, offensive or uncomfortable environment for her."
+  },
+  "afeminado": {
+   "termino": "Effeminate",
+   "definicion": "Showing a character, appearance or behaviour generally attributed to women."
+  },
+  "aliados-as": {
+   "termino": "Allies",
+   "definicion": "People who do not identify as LGBTI but who support equality for LGBTI people."
+  },
+  "amor-liquido": {
+   "termino": "Liquid love",
+   "definicion": "A phenomenon linked to the cultural values of capitalism (individualism and consumerism) that have made relationships fragile, fleeting and ethereal. Liquid love becomes a consumer good."
+  },
+  "amor-romantico": {
+   "termino": "Romantic love",
+   "definicion": "A social or culturally constructed phenomenon based on shared beliefs about the supposed true nature of romantic love, which are often irrational and impossible to fulfil and which can generate relationships of dependence, inequality and tolerance of abusive behaviour that are the basis of sexist violence."
+  },
+  "androcentrismo": {
+   "termino": "Androcentrism",
+   "definicion": "A view that places men at the centre of everything. Androcentrism implies that what is good for men is good for humanity. It is a discriminatory view towards women and trans people because it relegates them to second place, always subordinate."
+  },
+  "androginia": {
+   "termino": "Androgyny",
+   "definicion": "A combination of masculine and feminine characteristics in the same person, beyond the binary model (see binarism). Nowadays, it is a form of gender expression that defends the potential for dynamism or fluidity of genders."
+  },
+  "arcoiris": {
+   "termino": "Rainbow",
+   "definicion": "In Spanish, arcoíris. An emblem of LGBTI pride. Its most common form of expression is a flag, which is sometimes called the freedom flag or the pride flag."
+  },
+  "armario-estar-dentro-del-armario": {
+   "termino": "Closet (being in the closet)",
+   "definicion": "An expression that describes lesbians, gay men and bisexuals who do not openly declare their sexual orientation. It can be total or partial, depending on the environments in which one's sexual orientation is or is not openly lived."
+  },
+  "asexual": {
+   "termino": "Asexual",
+   "definicion": "A person who does not feel sexual attraction to anyone."
+  },
+  "bandera-del-orgullo": {
+   "termino": "Pride flag",
+   "definicion": "See rainbow."
+  },
+  "barreras-invisibles": {
+   "termino": "Invisible barriers",
+   "definicion": "Barriers faced by people with disabilities, especially women and girls and boys with disabilities."
+  },
+  "bifobia": {
+   "termino": "Biphobia",
+   "definicion": "Discrimination and censure towards bisexuality and its practices; it asserts the need to belong to either homosexuality or heterosexuality (monosexuality) and regards bisexuality as an undefined, in-between position."
+  },
+  "binarismo-modelo-binario": {
+   "termino": "Binarism (binary model)",
+   "definicion": "A model that establishes only two genders, masculine and feminine, and attributes them to only two possible sexes: the female sex is linked to the gender woman, and the male sex to the gender man. This system excludes people with diverse gender identities or expressions and people with bodies that are non-normative according to the model (such as intersex people)."
+  },
+  "bisexualidad": {
+   "termino": "Bisexuality",
+   "definicion": "A sexual orientation in which a person is attracted to both sexes, women and men."
+  },
+  "body-positivity": {
+   "termino": "Body Positivity",
+   "definicion": "A movement for people to feel proud of their bodies, escaping the complexes promoted by patriarchy, racism or the fashion and beauty industry."
+  },
+  "bollera": {
+   "termino": "Bollera",
+   "definicion": "A derogatory term for lesbian (in Spanish). It has been recovered by some lesbians, who have reclaimed it to reaffirm themselves. See also marimacho."
+  },
+  "brecha-de-genero": {
+   "termino": "Gender gap",
+   "definicion": "Different positions, resources and power between men and women. It is calculated by subtracting the female rate from the male rate. The smaller the gap, the closer we are to equality."
+  },
+  "brecha-digital-de-genero": {
+   "termino": "Digital gender gap",
+   "definicion": "It analyses the inequalities between women and men in training and in the use of new technologies."
+  },
+  "brecha-salarial-de-genero": {
+   "termino": "Gender pay gap",
+   "definicion": "Differences in pay between women and men. Technically, it is defined as the difference in average remuneration (base salary plus supplements) between employed women and men."
+  },
+  "bullying": {
+   "termino": "Bullying",
+   "definicion": "An English term for harassment."
+  },
+  "ciberacoso": {
+   "termino": "Cyberharassment",
+   "definicion": "Harassment carried out through virtual platforms in the environment of cyberspace. It includes digital aggressions such as defamation, monitoring, identity theft, password theft or revenge porn, among others."
+  },
+  "cisgenero": {
+   "termino": "Cisgender",
+   "definicion": "A person whose sex at birth matches their sexual identity exactly."
+  },
+  "coeducacion": {
+   "termino": "Coeducation",
+   "definicion": "An educational method based on educating for equality from difference, making possible the freedom to express oneself without the mediation of gender stereotypes and supporting students with non-normative gender behaviours."
+  },
+  "conciliacion": {
+   "termino": "Work-life balance",
+   "definicion": "A balance between personal, family and work responsibilities. Special attention must be paid to men's rights in this area, and women must not be the only beneficiaries of the rights relating to the care of children and other dependants, since that conflicts with their professional growth."
+  },
+  "corresponsabilidad": {
+   "termino": "Shared responsibility",
+   "definicion": "A term that goes beyond work-life balance and breaks the stereotype that domestic and care tasks are “women's work”. Being co-responsible means sharing the responsibility for family attention and care and having the same rights and duties regardless of gender."
+  },
+  "cosificacion-del-cuerpo-femenino": {
+   "termino": "Objectification of the female body",
+   "definicion": "Representing or treating a woman as a sexual object, ignoring her intellectual and personal qualities and abilities and reducing them to a mere instrument or consumer good. It is symbolic violence."
+  },
+  "cultura-de-la-violacion": {
+   "termino": "Rape culture",
+   "definicion": "A social construction that blames the victims of a sexual assault; it represents the female body as a body available to be sexually assaulted and trivialises sexual violence against women, presenting it as romantic and aesthetic."
+  },
+  "cuotas": {
+   "termino": "Quotas",
+   "definicion": "A positive action that seeks parity between women and men in positions of political, economic, cultural and social power."
+  },
+  "delito-de-discriminacion": {
+   "termino": "Discrimination offence",
+   "definicion": "A crime motivated by prejudice towards people considered different. In most European states, homophobia and transphobia, as behaviours expressing hatred towards LGBTI people, can constitute this kind of crime."
+  },
+  "democracia-paritaria": {
+   "termino": "Parity democracy",
+   "definicion": "A system of social and political organisation in which men and women must participate equally in decision-making and in all spheres of society, in decision-making and governing bodies."
+  },
+  "derechos-humanos": {
+   "termino": "Human rights",
+   "definicion": "Criteria commonly agreed in the Universal Declaration of Human Rights. Respect for them must be recognised in all spheres, for example justice, freedom of expression and movement, equal treatment, life, physical and moral integrity, dignity, privacy, etcetera."
+  },
+  "derechos-sexuales-y-reproductivos": {
+   "termino": "Sexual and reproductive rights",
+   "definicion": "They are human rights so that all people can live free from discrimination, risks, threats, coercion and violence in the field of sexuality and reproduction."
+  },
+  "desigualdad-interseccional": {
+   "termino": "Intersectional inequality",
+   "definicion": "Inequality that arises from the interaction of several axes of inequality and oppression such as age, class, sex, sexual diversity, religious beliefs or national or ethnic origin, among others."
+  },
+  "despatarre-masculino-manspreading": {
+   "termino": "Male sprawling (manspreading)",
+   "definicion": "An action carried out by a man when he sits on a public seat with his legs apart and takes up the space of more than one person. It shows the tendency to enlarge male space and reduce female space."
+  },
+  "despatologizacion-de-la-transexualidad": {
+   "termino": "Depathologisation of transsexuality",
+   "definicion": "Transsexuality is a medical category that has psychiatrically classified the diversity of gender identities as a disorder. Currently, groups defending the rights of trans people consider that being trans is not a mental disorder and fight for its depathologisation."
+  },
+  "discriminacion-directa-en-razon-de-sexo": {
+   "termino": "Direct discrimination on grounds of sex",
+   "definicion": "A situation in which a person is treated unfavourably on grounds of their sex."
+  },
+  "discriminacion-indirecta": {
+   "termino": "Indirect discrimination",
+   "definicion": "A situation in which an apparently neutral provision, criterion or practice puts people of one sex at a disadvantage compared with people of another sex."
+  },
+  "discriminacion-multiple": {
+   "termino": "Multiple discrimination",
+   "definicion": "Discrimination that arises from the interaction of several axes of inequality such as age, class, sex, sexual diversity, religious beliefs, national or ethnic origin, among others."
+  },
+  "disforia-de-genero": {
+   "termino": "Gender dysphoria",
+   "definicion": "The feeling of belonging to a gender different from the sex assigned at birth. Thanks to the struggle of LGBTI associations, gender dysphoria is no longer considered an illness by the World Health Organization. It is considered “gender incongruence” so that it can appear in the manuals and so that anyone who wants to receive medical treatment can receive it."
+  },
+  "diversidad-funcional": {
+   "termino": "Functional diversity",
+   "definicion": "A term that is an alternative to disability and handicap, intended to be less negative."
+  },
+  "doble-discriminacion": {
+   "termino": "Double discrimination",
+   "definicion": "Discrimination that arises from two axes of inequality at the same time, for example on grounds of gender and disability."
+  },
+  "doble-jornada": {
+   "termino": "Double shift",
+   "definicion": "An expression that denounces the time many women find themselves obliged to devote both to domestic tasks and the care of people and relatives and to paid work in the formal or informal market."
+  },
+  "drag": {
+   "termino": "Drag",
+   "definicion": "A man dressed as a woman; a woman dressed as a man; normally for entertainment purposes. The drag queen is the queen of the party, and the drag king, the king."
+  },
+  "dsm": {
+   "termino": "DSM",
+   "definicion": "Diagnostic and Statistical Manual of Mental Disorders."
+  },
+  "ecofeminismo": {
+   "termino": "Ecofeminism",
+   "definicion": "Ecofeminism is the current of feminism that defines an ecological, decentralised, non-hierarchical and non-militarised society, with internal democracy and in which women live without oppression."
+  },
+  "educacion-afectivo-sexual": {
+   "termino": "Affective-sexual education",
+   "definicion": "A process of constant acquisition of information and formation of attitudes, beliefs and values about sexuality, including the skills to communicate effectively and make responsible decisions."
+  },
+  "empoderamiento": {
+   "termino": "Empowerment",
+   "definicion": "An increase in women's participation in decision-making processes and access to power. It is also becoming aware of women's individual and collective power."
+  },
+  "estereotipo": {
+   "termino": "Stereotype",
+   "definicion": "A fixed notion or image held of a person or group based on an excessive simplification of some behaviours or traits observed in these people. Stereotypes are generally negative. Boys and girls are normally expected to behave according to gender stereotypes."
+  },
+  "estereotipos-de-genero": {
+   "termino": "Gender stereotypes",
+   "definicion": "Gender stereotypes condition us from childhood to fit the patterns of behaviour associated with the gender we are perceived to have."
+  },
+  "estudios-de-genero": {
+   "termino": "Gender studies",
+   "definicion": "Training in the sciences and humanities that approaches its thematic content from a gender perspective, paying attention to the impact of gender hierarchies and the social and cultural constructions on which they are based."
+  },
+  "expresion-de-genero": {
+   "termino": "Gender expression",
+   "definicion": "The form and manner of expressing oneself, the tastes and the behaviours expected of a given gender, which are imposed. There is masculine gender expression, feminine gender expression and, in androgynous people, gender expression is a mixture of the two, which may vary."
+  },
+  "falocentrismo": {
+   "termino": "Phallocentrism",
+   "definicion": "An attitude based on the belief that the male penis is the centre of sexual relations."
+  },
+  "falso-aliado": {
+   "termino": "False ally",
+   "definicion": "A man who calls himself a feminist but does not behave like one."
+  },
+  "familia": {
+   "termino": "Family",
+   "definicion": "A nucleus of people united by kinship or by bonds of affection. At present, in Western society, families with parents of the same sex have increased, and boys and girls declare themselves LGTBI at younger ages, breaking the model of the heteronormative nuclear family. This should be reflected in school content and resources."
+  },
+  "feminazi": {
+   "termino": "Feminazi",
+   "definicion": "An insult used to refer to people who defend feminism."
+  },
+  "feminicidio": {
+   "termino": "Femicide",
+   "definicion": "The murder of a woman for being a woman."
+  },
+  "feminismo": {
+   "termino": "Feminism",
+   "definicion": "A political and social position that defends the rights and freedoms of men and women alike."
+  },
+  "gay": {
+   "termino": "Gay",
+   "definicion": "A man who is emotionally or physically attracted to other men."
+  },
+  "genderqueer": {
+   "termino": "Genderqueer",
+   "definicion": "An alternative term for a person who rejects the binary model of presumed gender prevailing in society (see androgyny)."
+  },
+  "genero": {
+   "termino": "Gender",
+   "definicion": "The set of social, cultural, political, psychological, legal and economic characteristics, socioculturally constructed, that society assigns to people in a differentiated way as proper to men and women."
+  },
+  "genero-fluido": {
+   "termino": "Gender fluid",
+   "definicion": "A transgender identity in which a person may not identify with a single sexual identity but moves between masculine, feminine or other genders."
+  },
+  "ginopia": {
+   "termino": "Gynopia",
+   "definicion": "The omission of the woman's point of view in cases of sexist violence."
+  },
+  "hembrismo": {
+   "termino": "Hembrismo",
+   "definicion": "A pejorative name for the ideology that supposedly seeks the superiority of women over men."
+  },
+  "hetero": {
+   "termino": "Hetero",
+   "definicion": "A colloquial term, straight in English, that designates heterosexual people (see heterosexual)."
+  },
+  "heteronorma": {
+   "termino": "Heteronorm",
+   "definicion": "A social, political and economic regime that imposes heterosexual sexual practices through various medical, artistic, educational, religious and legal mechanisms, etcetera, and through various institutions that present heterosexuality as necessary for the proper functioning of society and as the only valid model of sexual-affective relationship and kinship."
+  },
+  "heterosexismo": {
+   "termino": "Heterosexism",
+   "definicion": "The assumption that everyone is heterosexual and that heterosexuality is the norm and what is desirable. Institutionalised heterosexism makes LGTBI people feel invisible or isolated."
+  },
+  "heterosexual": {
+   "termino": "Heterosexual",
+   "definicion": "A person who is emotionally or physically attracted to people of the opposite sex."
+  },
+  "homofobia": {
+   "termino": "Homophobia",
+   "definicion": "Irrational fear, hatred, intolerance, prejudice or discrimination against LGTBI people."
+  },
+  "homosexual": {
+   "termino": "Homosexual",
+   "definicion": "A person who is emotionally or physically attracted to people of their own sex."
+  },
+  "identidad-de-genero": {
+   "termino": "Gender identity",
+   "definicion": "What we feel we are, that is: man, woman or another option."
+  },
+  "identidad-sexual": {
+   "termino": "Sexual identity",
+   "definicion": "The sex or gender with which a person identifies (man, woman, masculine or feminine). It is not the same as sexual orientation: a person who is assigned the sex of man at birth may feel like a woman and have relationships with men or with women."
+  },
+  "igualdad": {
+   "termino": "Equality",
+   "definicion": "A concept according to which all people must be treated equally and receive the same political, economic, social and civil rights, regardless of their sex, gender, national or ethnic origin, disability, age, sexual orientation, religion, ideology, etcetera."
+  },
+  "igualdad-de-oportunidades": {
+   "termino": "Equal opportunities",
+   "definicion": "A concept according to which all people must have the same opportunities in access to employment, social services, housing, health care, etcetera, regardless of their sex, gender, national or ethnic origin, disability, age, sexual orientation, religion, ideology, etcetera."
+  },
+  "interseccionalidad": {
+   "termino": "Intersectionality",
+   "definicion": "An analytical and political perspective that makes it possible to understand and respond to the ways in which gender intersects with other axes of inequality, and how these intersections contribute to unique experiences of oppression and privilege."
+  },
+  "intersexual": {
+   "termino": "Intersex",
+   "definicion": "A person who is born with both male and female genital characteristics. Their chromosomes do not fit the XY or XX binary model. Also commonly known as hermaphrodites. Normally, the sex at birth of many children who are born intersex is defined by surgery. This often leads to gender dysphoria later (see gender dysphoria)."
+  },
+  "lavado-violeta-purplewashing": {
+   "termino": "Purplewashing",
+   "definicion": "Political and marketing strategies that bet on a supposed commitment to gender equality. It often refers to the image-laundering of Western countries that, without having achieved real equality between men and women, criticise this deficit in other countries or cultures, frequently those with a Muslim majority."
+  },
+  "lenguaje-inclusivo": {
+   "termino": "Inclusive language",
+   "definicion": "A language that avoids bias towards a particular sex or social gender. Non-sexist language aims to avoid a use of language that tends to make the presence or actions of women invisible or hidden. For example, by including the feminine in language (“los y las estudiantes”, for example), or by seeking the use of neutral words (“el alumnado”)."
+  },
+  "lesbiana": {
+   "termino": "Lesbian",
+   "definicion": "A woman who is emotionally or physically attracted to other women."
+  },
+  "lesbofobia": {
+   "termino": "Lesbophobia",
+   "definicion": "Fear, hatred, intolerance, prejudice or discrimination against lesbians. As with homophobia, one can speak of internalised lesbophobia and institutionalised lesbophobia (see homophobia)."
+  },
+  "lgtbi": {
+   "termino": "LGTBI",
+   "definicion": "Abbreviation of lesbians (L), gays (G), transsexuals (T), bisexuals (B) and intersex people (I)."
+  },
+  "luz-de-gas": {
+   "termino": "Gaslighting",
+   "definicion": "Subtle, manipulative abuse to reduce a woman's self-esteem and confidence. It is considered one of the most common behaviours of abusers."
+  },
+  "machismo": {
+   "termino": "Machismo",
+   "definicion": "Ideas, attitudes and practices based on a learned cultural attribution of superiority of the man, as male, over the woman. Some examples would be more or less obvious or socially accepted contempt towards women, valuing women through their physical appearance or through their relationship with some man, or through the use of language, etcetera."
+  },
+  "manterruption": {
+   "termino": "Manterruption",
+   "definicion": "Unnecessary interruptions by a man of a woman in the middle of an explanation or speech."
+  },
+  "marimacho": {
+   "termino": "Marimacho",
+   "definicion": "A derogatory term for lesbian. Some lesbians have reclaimed the English term, dyke, and use it to assert themselves (see also bollera)."
+  },
+  "mariquita": {
+   "termino": "Mariquita",
+   "definicion": "A derogatory term for a gay or bisexual man. The English term means ‘bundle of sticks’. It is thought to be related to a medieval tradition of throwing sodomites onto the fire while convicted criminals were executed at the stake."
+  },
+  "matrimonio-forzado": {
+   "termino": "Forced marriage",
+   "definicion": "A marriage that takes place without the valid consent of at least one of the spouses, through the intervention of third parties from the family environment (often the parents), who grant themselves the power of decision and press for this practice to take place, contravening the requirements of the institution of marriage which, according to our legislation, does not exist without consent, nor can it be celebrated subject to a condition, term or mode. Consent is considered to be vitiated when it is not given freely and voluntarily. Often this marriage aims to carry out other types of exploitation."
+  },
+  "microviolencias-machistas": {
+   "termino": "Sexist microviolence",
+   "definicion": "Patriarchal measures of control, domination and subjugation that act in the symbolic and psychological sphere, and exert violence towards the dominated people."
+  },
+  "misandria": {
+   "termino": "Misandry",
+   "definicion": "Hatred or aversion towards men."
+  },
+  "misoginia": {
+   "termino": "Misogyny",
+   "definicion": "Hatred or aversion towards women. It is manifested in sexist discrimination and violence, as well as in the sexual objectification of women."
+  },
+  "modelo-o-concepcion-medica-o-de-patologizacion": {
+   "termino": "Medical or pathologising model or conception",
+   "definicion": "A model that considers sexual orientation or the discordance between sex and gender to be a medical, pathological matter."
+  },
+  "modelo-o-concepcion-social": {
+   "termino": "Social model or conception",
+   "definicion": "A model that considers sexual orientation or gender discordance to be part of the diversity of the human race and not an illness."
+  },
+  "obesofobia": {
+   "termino": "Obesophobia",
+   "definicion": "Systematic and structural oppression of fat people, the result of the mythification of the thin bodies omnipresent in today's society (television adverts, fashion sizes, the size of cinema or metro seats...)."
+  },
+  "orientacion-sexual-o-sexualidad": {
+   "termino": "Sexual orientation or sexuality",
+   "definicion": "Emotional, romantic or sexual attraction to people of the same sex or the opposite sex. To a large extent, our tastes are directed by the education we have received, which steers us towards heterosexuality."
+  },
+  "outing-a-alguien": {
+   "termino": "Outing (someone)",
+   "definicion": "A verb used in English meaning ‘taking someone out of the closet’, that is, revealing that a person is LGTBI against their will (see closet)."
+  },
+  "paginas-pro-ana-y-pro-mia": {
+   "termino": "Pro-Ana and pro-Mia websites",
+   "definicion": "Websites that glorify anorexic and bulimic behaviours, respectively. They are often written by girls and aimed at other girls."
+  },
+  "pansexual-u-omnisexual": {
+   "termino": "Pansexual or omnisexual",
+   "definicion": "A person who is attracted to other people regardless of their gender."
+  },
+  "paridad": {
+   "termino": "Parity",
+   "definicion": "A situation of balance in the participation of women and men in political, economic and social decision-making spaces."
+  },
+  "patriarcado": {
+   "termino": "Patriarchy",
+   "definicion": "A form of social, political and economic organisation in which women are confined to the private space and the reproductive function, while men reserve the public space for themselves."
+  },
+  "pedanteria-masculina-mansplaining": {
+   "termino": "Male pedantry (mansplaining)",
+   "definicion": "A paternalistic and overbearing attitude on the part of a man when he explains something to a woman."
+  },
+  "pornografia-de-revancha": {
+   "termino": "Revenge porn",
+   "definicion": "A phenomenon that occurs when a person (normally a boy) sends recorded sexual images of their partner or ex-partner (normally a girl) to a pornographic website."
+  },
+  "prejuicio": {
+   "termino": "Prejudice",
+   "definicion": "A preconceived belief, opinion or judgement about a group of people."
+  },
+  "prevencion-del-sexismo": {
+   "termino": "Prevention of sexism",
+   "definicion": "Awareness-raising actions to reduce the incidence of sexism and not to normalise it, to avoid its most extreme consequences (see sexism)."
+  },
+  "prostitucion-forzada": {
+   "termino": "Forced prostitution",
+   "definicion": "A term used to refer to what is legally known as trafficking in human beings for the purpose of sexual exploitation (see “trafficking in human beings for the purpose of exploitation”)."
+  },
+  "putofobia": {
+   "termino": "Putophobia",
+   "definicion": "Hatred or aversion towards people who work in prostitution."
+  },
+  "queer": {
+   "termino": "Queer",
+   "definicion": "A social current that rejects static binary identities, since it understands that people move between genders. It also considers that race, social class, place of birth and gender generate social hierarchies."
+  },
+  "questioning": {
+   "termino": "Questioning",
+   "definicion": "A person who is questioning their sexual orientation."
+  },
+  "reasignacion-de-sexo-cirugia": {
+   "termino": "Sex reassignment (surgery)",
+   "definicion": "A medical intervention to change the physical sex, including the genitals. It is also called sex reaffirmation."
+  },
+  "relaciones-abusivas": {
+   "termino": "Abusive relationships",
+   "definicion": "Relationships of domination of one person over another. The abuse is usually progressive and is always accompanied by a loss of self-esteem and autonomy on the part of the person who suffers the abuse."
+  },
+  "salir-del-armario": {
+   "termino": "Coming out of the closet",
+   "definicion": "The step taken by people with a non-normative sexual orientation to declare it openly (see closet)."
+  },
+  "segregacion-horizontal": {
+   "termino": "Horizontal segregation",
+   "definicion": "The concentration of women or men in specific grades and levels of responsibility, jobs, or academic or training options. The choice is influenced more by gender role than by free personal choice."
+  },
+  "segregacion-vertical": {
+   "termino": "Vertical segregation",
+   "definicion": "The exclusion of women from management positions and their concentration in lower-prestige activities."
+  },
+  "serofobia": {
+   "termino": "Serophobia",
+   "definicion": "The stigma surrounding issues related to HIV/AIDS and, especially, people who are HIV-positive."
+  },
+  "sexismo": {
+   "termino": "Sexism",
+   "definicion": "A system that defines people according to their sex, ranks them hierarchically and maintains norms of behaviour that correspond to these two only possible identities. This structure subordinates women and excludes people with bodies, identities, expressions and desires that fall outside the gender norm."
+  },
+  "sexo": {
+   "termino": "Sex",
+   "definicion": "The set of physical, biological and anatomical characteristics of people who are born as men or women."
+  },
+  "sexo-biologico": {
+   "termino": "Biological sex",
+   "definicion": "Until the seventh week of gestation there is no differentiation of sex. In most cases, a vagina-uterus or penis-testicles develops. But some people develop characteristics of both biological sexes."
+  },
+  "sexpreading": {
+   "termino": "Sexpreading",
+   "definicion": "Spreading photos with sexual content of other people without their consent. It is a violent act and can be reported."
+  },
+  "sexting": {
+   "termino": "Sexting",
+   "definicion": "A sexual practice that consists of sending, consensually, photos or videos with sexual content of oneself to another person."
+  },
+  "sextorsion": {
+   "termino": "Sextortion",
+   "definicion": "A form of sexual extortion in which a person is blackmailed or threatened into sending a photo of themselves with sexual content."
+  },
+  "sororidad": {
+   "termino": "Sorority",
+   "definicion": "The concept derives from sisterhood, solidarity among women. It differs from solidarity in that it implies that relationships between women are modified, with the idea that they feel as equals."
+  },
+  "straight": {
+   "termino": "Straight",
+   "definicion": "Hetero. A colloquial term in English that designates heterosexual people."
+  },
+  "straight-acting": {
+   "termino": "Straight acting",
+   "definicion": "Literally, people who want to appear heterosexual. It designates LGTBI people who do not show the attitudes or behaviours that society assigns to them."
+  },
+  "techo-de-cristal": {
+   "termino": "Glass ceiling",
+   "definicion": "A metaphor for the transparent barriers that prevent many highly qualified women from accessing and progressing in the spheres of economic, political and cultural power."
+  },
+  "trabajadora-rosa-pink-collar-worker": {
+   "termino": "Pink-collar worker",
+   "definicion": "A worker in a field traditionally associated with women, for example nurses, secretaries or receptionists."
+  },
+  "trabajo-sexual": {
+   "termino": "Sex work",
+   "definicion": "An activity that includes an economic transaction in exchange for sexual relations. Sex work is a voluntary activity that can be carried out by men as well as by women and trans people."
+  },
+  "trafico-de-seres-humanos-con-fines-de-explotacion": {
+   "termino": "Trafficking in human beings for the purpose of exploitation",
+   "definicion": "A crime against human rights, defined by the recruitment, transport, transfer, harbouring or receipt of people (without the need to cross borders) by means of threat, the use of force or other forms of coercion for the purpose of exploitation for forced labour or services, servitude, organ removal, carrying out criminal acts, slavery or similar practices, or forced prostitution."
+  },
+  "trans": {
+   "termino": "Trans",
+   "definicion": "A term less restrictive and more neutral than transsexuality, which aims to offer a broader and depathologising field than the word transsexual, and includes other identities that are not polarised between man and woman."
+  },
+  "transexualidad": {
+   "termino": "Transsexuality",
+   "definicion": "A medical category that has been used to classify the diversity of gender identities psychiatrically as a disorder. There are various gender identities that do not correspond to the need for hormonal intervention and surgery and that feel excluded from the term transsexual."
+  },
+  "transfobia": {
+   "termino": "Transphobia",
+   "definicion": "Hatred, fear, intolerance, discrimination or irrational prejudice against trans people. It can manifest as verbal, emotional, physical and sexual abuse against trans people."
+  },
+  "transversalidad-de-genero": {
+   "termino": "Gender mainstreaming",
+   "definicion": "The integration of the gender perspective in all areas of policy and society, paying attention to the differentiated reality of women and men and designing actions that adapt to or respond to it."
+  },
+  "travestido-da": {
+   "termino": "Cross-dresser",
+   "definicion": "A person who dresses in clothes associated with the sex opposite to the one they were born with. It can happen in public or in private, occasionally or continuously. It has nothing to do with sexual orientation."
+  },
+  "victimizacion-secundaria-o-revictimizacion": {
+   "termino": "Secondary victimisation or revictimisation",
+   "definicion": "The additional mistreatment inflicted on women who find themselves in situations of sexist violence as a direct or indirect consequence of the quantitative and qualitative shortcomings of the interventions carried out by the responsible bodies, and also by the ill-advised actions of other agents involved."
+  },
+  "violencia-machista": {
+   "termino": "Sexist violence",
+   "definicion": "Violence exercised against women as a manifestation of discrimination and of the situation of inequality within a system of power relations of men over women, which results in physical, sexual or psychological harm or suffering, whether it occurs in the public or the private sphere."
+  },
+  "violencia-simbolica": {
+   "termino": "Symbolic violence",
+   "definicion": "Violence exercised through the set of cultural and social structures of thought of a given group at a given time. Symbolic violence against women oppresses them and makes them invisible."
+  }
+ }
+}
