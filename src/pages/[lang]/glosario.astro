@@ -11,9 +11,9 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const t = usarTextos(lang);
-// Gallego, euskera y aranés: las definiciones salen en castellano hasta que el Ayuntamiento de Barcelona dé permiso
+// Gallego, euskera, aranés e inglés: las definiciones salen en castellano hasta que el Ayuntamiento de Barcelona dé permiso
 // para traducirlas (decisión de Mireia, 02-12-2026). El valenciano toma el catalán original.
-const sinTraduccion = ['gl', 'eu', 'oc'].includes(lang as string);
+const sinTraduccion = ['gl', 'eu', 'oc', 'en'].includes(lang as string);
 ---
 <Subpagina title={t('glosarioPagina.tituloPagina')} lang={lang} secciones={['glosarioPagina']}>
   <link slot="head" rel="stylesheet" href="/css/glosario.css" />
