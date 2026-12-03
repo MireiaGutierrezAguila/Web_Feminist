@@ -81,8 +81,8 @@
       var m = enIdioma(m0), f = (fuentes.fichas || {})[m.slug];
       return {
         donde: { tipo: 'ficha', etiqueta: tipo('ficha') + ' · ' + m.nombre, detalle: '', mes: null, orden: 2000 + i },
-        dato: m.nombre + ', ' + m.profesionLugar.replace(/\s+/g, ' ').trim() + ' (' + m.cabecera.replace(/^.*\(/, '').replace(/\)$/, '') + ')',
-        sub: '', region: '', fuentes: f ? f.fuentes : [], comprobado: '2026-11-13', provisional: !!(f && f.provisional),
+        dato: m.nombre + ', ' + m.profesionLugar.replace(/\s+/g, ' ').trim() + (/\(/.test(m.cabecera) ? ' (' + m.cabecera.replace(/^.*\(/, '').replace(/\)$/, '') + ')' : ''),
+        sub: '', region: '', fuentes: f ? f.fuentes : [], comprobado: (f && f.comprobado) || '2026-11-13', provisional: !!(f && f.provisional),
         interno: { estado: f ? (f.provisional ? 'parcial' : 'verificada') : 'revisar', nota: f ? '' : 'Sin fuentes' }
       };
     });
@@ -303,16 +303,18 @@
 
   /* ---------- Carga ---------- */
   $('cuenta').textContent = t('cargando');
-  Promise.all([json('/data/calendario.json'), json('/data/mujeres.json'), json('/data/fuentes-fichas.json'), json('/data/fotos.json'), json('/data/fuentes-actividades.json', true), json('/data/timeline.json', true), json('/data/vinilos.json', true), json('/data/porcentajes.json', true), json('/data/calendario-etiquetas.json', true)])
+  Promise.all([json('/data/calendario.json'), json('/data/mujeres.json'), json('/data/fuentes-fichas.json'), json('/data/fotos.json'), json('/data/fuentes-actividades.json', true), json('/data/timeline.json', true), json('/data/vinilos.json', true), json('/data/porcentajes.json', true), json('/data/calendario-etiquetas.json', true), json('/data/mujeres-hoy.json', true)])
     .then(function (r) {
       ETQ = r[8];
-      filas = deCalendario(r[0]).concat(deFichas(r[1], r[2]), deImagenes(r[3], r[1]), deActividades(r[4]), deLineaTiempo(r[5]), deVinilos(r[6]), dePorcentajes(r[7]))
+      filas = deCalendario(r[0]).concat(deFichas(r[1].concat(r[9] || []), r[2]), deImagenes(r[3], r[1].concat(r[9] || [])), deActividades(r[4]), deLineaTiempo(r[5]), deVinilos(r[6]), dePorcentajes(r[7]))
         .sort(function (a, b) { return a.donde.orden - b.donde.orden; });
       rellenarFiltros();
       /* ?tipo=actividad (o calendario, ficha, imagen) en la dirección llega con el filtro ya puesto */
       var tipoUrl = params.get('tipo');
       if (tipoUrl && filas.some(function (f) { return f.donde.tipo === tipoUrl; })) { filtros.tipo = tipoUrl; $('fTipo').value = tipoUrl; }
       var actUrl = params.get('actividad'); if (actUrl && filtros.tipo === 'actividad') { filtros.actividad = actUrl; }
+      /* ?q=nombre llega con la búsqueda escrita (enlace de las fichas con muchas fuentes) */
+      var qUrl = params.get('q'); if (qUrl) { $('fBuscar').value = qUrl; filtros.q = plano(qUrl.trim()); }
       actualizarMes(); pintar();
     })
     .catch(function () { $('cuenta').textContent = t('error'); });

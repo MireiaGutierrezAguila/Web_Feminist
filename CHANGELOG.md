@@ -5,6 +5,8 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-03
 
+- **Fichas:** el retrato de la ficha gira y enseña la foto real (solo una vez al abrirla y después al tocarlo), y el logro tiene menos interlineado y más margen dentro del pergamino.
+- **Fuentes de «Mujeres de hoy»:** añadidas páginas comprobadas, conservando las de Mireia. Las cartas con más de dos fuentes muestran un enlace a la página de fuentes, que ahora incluye a estas 13 mujeres. Siguen como provisionales las de Henar Álvarez (traducciones de la frase nueva pendientes de revisión).
 - **Ficha de Emma Goldman:** corregida una errata («y a los 16 años»), con el visto bueno de Mireia.
 - **Pancarta y camiseta:** la camiseta negra es ahora de un negro más intenso, para que destaquen los dibujos oscuros.
 - **Entrada animada:** el brillo violeta del logo es algo más suave.

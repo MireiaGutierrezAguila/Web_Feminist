@@ -30,6 +30,8 @@
     "refEnlace": "ací"
   },
   "scripts": {
+    "pistaRetrato": "Toca el retrat per a girar-lo",
+    "fuentesTodas": "vegeu-les totes en la pàgina de fonts",
     "sinEfemeride": "Hui no tenim efemèride. Torna demà!",
     "copiaEnlace": "Copia este enllaç: ",
     "susRedes": "Les seues xarxes",
