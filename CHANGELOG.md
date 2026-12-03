@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-03
 
+- **Música de «El Vinilo Crítico» en móvil y tableta:** sin reproducción automática; se escucha con los controles de Spotify y «Parar» recarga el reproductor para cortar el sonido seguro. En ordenador no cambia.
 - **Glosario en inglés:** muestra las definiciones en castellano con la nota de permiso pendiente. La traducción sale de la web y se guarda en `docs/glosario-traduccion-en.json`.
 - **Imágenes más ligeras:** las de `public/images/` pasan a WebP (calidad 85, mismo tamaño en píxeles) y las referencias se actualizan. Los PNG/JPG originales y las carpetas que la web no usaba (`mujeres_hoy`, `dibujosMujeresHistoria`) están en `docs/originales/`.
 - **Auriculares de «El Vinilo Crítico»:** sin fondo negro y, en pantallas anchas, superpuestos al cartel de «Cómo se juega».

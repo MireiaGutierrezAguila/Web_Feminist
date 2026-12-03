@@ -288,6 +288,8 @@
     r.showModal();
   }
 
+  var tactil = window.matchMedia('(pointer: coarse)').matches; // se maneja con el dedo
+
   // cabecera de la ficha: primero, bien visible, quién canta y qué canción es; debajo, el reproductor de Spotify (con su portada), que se carga al abrir la ficha si hay permiso
   // (decisión de Mireia, 14-11-2026). Con segundos de inicio y fin, un botón hace sonar solo el fragmento. Sin enlace, solo el bloque de texto.
   function cabeceraCancion(d) {
@@ -298,11 +300,23 @@
     function reproductorSimple() { // si la API de Spotify no carga, el reproductor normal (sin recorte del fragmento)
       var m = el('iframe'); m.src = 'https://open.spotify.com/embed/track/' + encodeURIComponent(d.audio.id) + '?theme=0'; m.title = TXT.audioTit; m.allow = 'encrypted-media'; m.setAttribute('loading', 'lazy'); host.replaceWith(m);
     }
+    /* Móvil y tableta: allí la reproducción automática falla a veces y Spotify no siempre obedece «pausa» (Mireia, 03-12-2026).
+       Se escucha con el ▶ del propio reproductor; se intenta dejar colocado en el fragmento, y «Parar» quita el reproductor
+       y pone otro nuevo, parado: así el sonido se corta seguro. */
+    function controlesMovil(ctrl) {
+      var colocado = false;
+      function colocar() { if (!colocado && ini > 0) { colocado = true; ctrl.loadUri(uri, false, ini); } }
+      ctrl.addListener('ready', colocar);
+      var b = el('button', 'btn peq', TXT.parar); b.type = 'button';
+      b.addEventListener('click', function () { detenerAudio(); var nueva = cabeceraCancion(d); caja.replaceWith(nueva); });
+      var fila = el('div', 'acciones'); fila.appendChild(b); caja.insertBefore(fila, caja.querySelector(':scope > .btn-texto')); // junto al reproductor
+    }
     function cargar() {
     cargarApiSpotify().then(function (api) {
       api.createController(host, { uri: uri, width: '100%', height: 152 }, function (ctrl) {
         if (!caja.isConnected) { try { ctrl.destroy(); } catch (e) { /* ficha cerrada antes de cargar */ } return; }
         detenerAudio(); ctrlAudio = ctrl;
+        if (tactil) { controlesMovil(ctrl); return; }
         if (fin <= ini) { return; }
         // el fragmento se intenta reproducir solo al abrir la ficha (la apertura sigue a un toque de quien juega, así que muchos navegadores lo permiten);
         // si el navegador lo bloquea, el botón sirve de respaldo. Las barras de «suena» salen solo cuando el reproductor dice que de verdad suena.
