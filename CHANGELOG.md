@@ -3,6 +3,10 @@
 Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 
+## 2026-12-03
+
+- **Dominio y correo propios:** comprado `feministweb.com` en Cloudflare; el contacto del pie pasa a `hola@feministweb.com`, que reenvía al Gmail de la web (`src/data/contacto.json`).
+
 ## 2026-12-02
 
 - **Contacto en el pie** de todas las páginas: correo e Instagram, sin formulario (`Contacto.astro`, `src/data/contacto.json`), en las 7 lenguas.
