@@ -76,7 +76,9 @@
     "refAntes": "Pots veure totes les referències del web en",
     "refEnlace": "aquesta pàgina",
     "refDespues": ", filtrant per l'activitat.",
-    "anuncios": "Per què hi ha anuncis en aquest web?"
+    "anuncios": "Per què hi ha anuncis en aquest web?",
+    "avisoLegal": "Avís legal",
+    "privacidad": "Privacitat i galetes"
   },
   "scripts": {
     "fecha": "ca-ES",

@@ -94,5 +94,587 @@
         }
       ]
     }
+  },
+  "ca": {
+    "revisada": false,
+    "aviso": {
+      "titulo": "Avís legal",
+      "secciones": [
+        {
+          "titulo": "Titular",
+          "parrafos": [
+            "Mireia Gutiérrez Águila",
+            "Contacte: hola@feministweb.com",
+            "Web: feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Per a què és aquesta web",
+          "parrafos": [
+            "És una web educativa sobre feminisme i dones de la història, que continua el videojoc Feminist."
+          ]
+        },
+        {
+          "titulo": "Autoria",
+          "parrafos": [
+            "La web està dissenyada, programada i provada per Mireia Gutiérrez Águila. Els seus textos, dibuixos i disseny no es poden fer servir sense el seu permís.",
+            "Els materials d'altres persones o entitats conserven les seves autories i llicències, indicades a la web."
+          ]
+        },
+        {
+          "titulo": "Fonts i errors",
+          "parrafos": [
+            "La informació va acompanyada de les seves fonts. Si veus un error o creus que s'està fent servir alguna cosa teva sense permís, escriu-nos i ho revisarem."
+          ]
+        },
+        {
+          "titulo": "Enllaços externs",
+          "parrafos": [
+            "No ens fem responsables del contingut de les pàgines alienes enllaçades."
+          ]
+        }
+      ]
+    },
+    "privacidad": {
+      "titulo": "Privacitat i galetes",
+      "secciones": [
+        {
+          "titulo": "Responsable",
+          "parrafos": [
+            "Mireia Gutiérrez Águila, hola@feministweb.com"
+          ]
+        },
+        {
+          "titulo": "El més bàsic",
+          "parrafos": [
+            "Aquesta web no té comptes ni formularis, no fa servir eines d'estadístiques i, de moment, no té publicitat."
+          ]
+        },
+        {
+          "titulo": "Al teu dispositiu",
+          "parrafos": [
+            "El navegador desa els teus assoliments, el teu avanç en alguna activitat i preferències com treure els efectes o activar la música. Aquesta informació no se'ns envia i la pots esborrar des del navegador."
+          ]
+        },
+        {
+          "titulo": "Serveis d'altres empreses",
+          "parrafos": [
+            "Poden rebre dades tècniques, com la teva adreça IP:"
+          ],
+          "lista": [
+            "Cloudflare, que allotja la web.",
+            "Google Fonts, que serveix els tipus de lletra.",
+            "YouTube, només si prems per veure un vídeo.",
+            "Spotify, només si actives la música."
+          ],
+          "final": [
+            "YouTube i Spotify poden fer servir galetes segons les seves polítiques."
+          ]
+        },
+        {
+          "titulo": "Si ens escrius",
+          "parrafos": [
+            "Farem servir el teu correu i el teu missatge només per respondre't. Arriben a través de Cloudflare i Gmail (Google)."
+          ]
+        },
+        {
+          "titulo": "Els teus drets",
+          "parrafos": [
+            "Pots demanar veure, corregir o esborrar les teves dades, o oposar-te al seu ús, escrivint a hola@feministweb.com. També pots reclamar davant l'Agència Espanyola de Protecció de Dades (www.aepd.es)."
+          ]
+        },
+        {
+          "titulo": "Menors",
+          "parrafos": [
+            "Si tens menys de 14 anys, demana ajuda a una persona adulta abans d'escriure'ns o d'activar continguts d'altres empreses."
+          ]
+        }
+      ]
+    }
+  },
+  "va": {
+    "revisada": false,
+    "aviso": {
+      "titulo": "Avís legal",
+      "secciones": [
+        {
+          "titulo": "Titular",
+          "parrafos": [
+            "Mireia Gutiérrez Águila",
+            "Contacte: hola@feministweb.com",
+            "Web: feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Per a què és esta web",
+          "parrafos": [
+            "És una web educativa sobre feminisme i dones de la història, que continua el videojoc Feminist."
+          ]
+        },
+        {
+          "titulo": "Autoria",
+          "parrafos": [
+            "La web està dissenyada, programada i provada per Mireia Gutiérrez Águila. Els seus textos, dibuixos i disseny no es poden utilitzar sense el seu permís.",
+            "Els materials d'altres persones o entitats conserven les seues autories i llicències, indicades en la web."
+          ]
+        },
+        {
+          "titulo": "Fonts i errors",
+          "parrafos": [
+            "La informació va acompanyada de les seues fonts. Si veus un error o creus que s'està utilitzant alguna cosa teua sense permís, escriu-nos i ho revisarem."
+          ]
+        },
+        {
+          "titulo": "Enllaços externs",
+          "parrafos": [
+            "No ens fem responsables del contingut de les pàgines alienes enllaçades."
+          ]
+        }
+      ]
+    },
+    "privacidad": {
+      "titulo": "Privacitat i galetes",
+      "secciones": [
+        {
+          "titulo": "Responsable",
+          "parrafos": [
+            "Mireia Gutiérrez Águila, hola@feministweb.com"
+          ]
+        },
+        {
+          "titulo": "El més bàsic",
+          "parrafos": [
+            "Esta web no té comptes ni formularis, no utilitza ferramentes d'estadístiques i, de moment, no té publicitat."
+          ]
+        },
+        {
+          "titulo": "En el teu dispositiu",
+          "parrafos": [
+            "El navegador guarda els teus assoliments, el teu avanç en alguna activitat i preferències com llevar els efectes o activar la música. Esta informació no se'ns envia i la pots esborrar des del navegador."
+          ]
+        },
+        {
+          "titulo": "Servicis d'altres empreses",
+          "parrafos": [
+            "Poden rebre dades tècniques, com la teua adreça IP:"
+          ],
+          "lista": [
+            "Cloudflare, que allotja la web.",
+            "Google Fonts, que servix els tipus de lletra.",
+            "YouTube, només si polses per a vore un vídeo.",
+            "Spotify, només si actives la música."
+          ],
+          "final": [
+            "YouTube i Spotify poden utilitzar galetes segons les seues polítiques."
+          ]
+        },
+        {
+          "titulo": "Si ens escrius",
+          "parrafos": [
+            "Utilitzarem el teu correu i el teu missatge només per a respondre't. Arriben a través de Cloudflare i Gmail (Google)."
+          ]
+        },
+        {
+          "titulo": "Els teus drets",
+          "parrafos": [
+            "Pots demanar vore, corregir o esborrar les teues dades, o oposar-te al seu ús, escrivint a hola@feministweb.com. També pots reclamar davant de l'Agència Espanyola de Protecció de Dades (www.aepd.es)."
+          ]
+        },
+        {
+          "titulo": "Menors",
+          "parrafos": [
+            "Si tens menys de 14 anys, demana ajuda a una persona adulta abans d'escriure'ns o d'activar continguts d'altres empreses."
+          ]
+        }
+      ]
+    }
+  },
+  "gl": {
+    "revisada": false,
+    "aviso": {
+      "titulo": "Aviso legal",
+      "secciones": [
+        {
+          "titulo": "Titular",
+          "parrafos": [
+            "Mireia Gutiérrez Águila",
+            "Contacto: hola@feministweb.com",
+            "Web: feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Para que é esta web",
+          "parrafos": [
+            "É unha web educativa sobre feminismo e mulleres da historia, que continúa o videoxogo Feminist."
+          ]
+        },
+        {
+          "titulo": "Autoría",
+          "parrafos": [
+            "A web está deseñada, programada e probada por Mireia Gutiérrez Águila. Os seus textos, debuxos e deseño non se poden usar sen o seu permiso.",
+            "Os materiais doutras persoas ou entidades conservan as súas autorías e licenzas, indicadas na web."
+          ]
+        },
+        {
+          "titulo": "Fontes e erros",
+          "parrafos": [
+            "A información acompáñase das súas fontes. Se ves un erro ou cres que se está a usar algo teu sen permiso, escríbenos e revisarémolo."
+          ]
+        },
+        {
+          "titulo": "Ligazóns externas",
+          "parrafos": [
+            "Non nos facemos responsables do contido das páxinas alleas ligadas."
+          ]
+        }
+      ]
+    },
+    "privacidad": {
+      "titulo": "Privacidade e cookies",
+      "secciones": [
+        {
+          "titulo": "Responsable",
+          "parrafos": [
+            "Mireia Gutiérrez Águila, hola@feministweb.com"
+          ]
+        },
+        {
+          "titulo": "O básico",
+          "parrafos": [
+            "Esta web non ten contas nin formularios, non usa ferramentas de estatísticas e, polo de agora, non ten publicidade."
+          ]
+        },
+        {
+          "titulo": "No teu dispositivo",
+          "parrafos": [
+            "O navegador garda os teus logros, o teu avance nalgunha actividade e preferencias como quitar os efectos ou activar a música. Esa información non se nos envía e podes borrala desde o navegador."
+          ]
+        },
+        {
+          "titulo": "Servizos doutras empresas",
+          "parrafos": [
+            "Poden recibir datos técnicos, como o teu enderezo IP:"
+          ],
+          "lista": [
+            "Cloudflare, que aloxa a web.",
+            "Google Fonts, que serve os tipos de letra.",
+            "YouTube, só se premes para ver un vídeo.",
+            "Spotify, só se activas a música."
+          ],
+          "final": [
+            "YouTube e Spotify poden usar cookies segundo as súas propias políticas."
+          ]
+        },
+        {
+          "titulo": "Se nos escribes",
+          "parrafos": [
+            "Usaremos o teu correo e a túa mensaxe só para responderche. Chegan a través de Cloudflare e Gmail (Google)."
+          ]
+        },
+        {
+          "titulo": "Os teus dereitos",
+          "parrafos": [
+            "Podes pedir ver, corrixir ou borrar os teus datos, ou opoñerte ao seu uso, escribindo a hola@feministweb.com. Tamén podes reclamar ante a Axencia Española de Protección de Datos (www.aepd.es)."
+          ]
+        },
+        {
+          "titulo": "Menores",
+          "parrafos": [
+            "Se tes menos de 14 anos, pide axuda a unha persoa adulta antes de escribirnos ou de activar contidos doutras empresas."
+          ]
+        }
+      ]
+    }
+  },
+  "eu": {
+    "revisada": false,
+    "aviso": {
+      "titulo": "Lege-oharra",
+      "secciones": [
+        {
+          "titulo": "Titularra",
+          "parrafos": [
+            "Mireia Gutiérrez Águila",
+            "Harremana: hola@feministweb.com",
+            "Web: feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Zertarako den webgune hau",
+          "parrafos": [
+            "Feminismoari eta historiako emakumeei buruzko hezkuntza-webgunea da, Feminist bideo-jokoaren jarraipena."
+          ]
+        },
+        {
+          "titulo": "Egiletza",
+          "parrafos": [
+            "Mireia Gutiérrez Águila(e)k diseinatu, programatu eta probatu du webgunea. Bere testuak, marrazkiak eta diseinua ezin dira bere baimenik gabe erabili.",
+            "Beste pertsona edo erakunde batzuen materialek beren egiletza eta lizentziak dituzte, webgunean adierazita."
+          ]
+        },
+        {
+          "titulo": "Iturriak eta akatsak",
+          "parrafos": [
+            "Informazioak bere iturriak ditu. Akatsen bat ikusten baduzu edo zureren bat baimenik gabe erabiltzen ari dela uste baduzu, idatzi eta berrikusiko dugu."
+          ]
+        },
+        {
+          "titulo": "Kanpoko estekak",
+          "parrafos": [
+            "Ez gara estekatutako beste orri batzuen edukiaren erantzule."
+          ]
+        }
+      ]
+    },
+    "privacidad": {
+      "titulo": "Pribatutasuna eta cookieak",
+      "secciones": [
+        {
+          "titulo": "Arduraduna",
+          "parrafos": [
+            "Mireia Gutiérrez Águila, hola@feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Oinarrizkoa",
+          "parrafos": [
+            "Webgune honek ez du ez konturik ez formulariorik, ez du estatistika-tresnarik erabiltzen eta, oraingoz, ez du publizitaterik."
+          ]
+        },
+        {
+          "titulo": "Zure gailuan",
+          "parrafos": [
+            "Nabigatzaileak zure lorpenak, jarduera batzuetako aurrerapena eta hobespenak gordetzen ditu, hala nola efektuak kentzea edo musika aktibatzea. Informazio hori ez zaigu bidaltzen, eta nabigatzailetik ezaba dezakezu."
+          ]
+        },
+        {
+          "titulo": "Beste enpresa batzuen zerbitzuak",
+          "parrafos": [
+            "Datu teknikoak jaso ditzakete, zure IP helbidea adibidez:"
+          ],
+          "lista": [
+            "Cloudflare, webgunea ostatatzen duena.",
+            "Google Fonts, letra-tipoak ematen dituena.",
+            "YouTube, bideo bat ikusteko sakatzen baduzu soilik.",
+            "Spotify, musika aktibatzen baduzu soilik."
+          ],
+          "final": [
+            "YouTubek eta Spotifyk cookieak erabil ditzakete, beren politiken arabera."
+          ]
+        },
+        {
+          "titulo": "Idazten badiguzu",
+          "parrafos": [
+            "Zure helbide elektronikoa eta mezua zuri erantzuteko baino ez ditugu erabiliko. Cloudflare eta Gmail (Google) bidez iristen dira."
+          ]
+        },
+        {
+          "titulo": "Zure eskubideak",
+          "parrafos": [
+            "Zure datuak ikusteko, zuzentzeko edo ezabatzeko eska dezakezu, edo haien erabileraren aurka egin, hola@feministweb.com helbidera idatzita. Datuak Babesteko Espainiako Agentzian ere erreklamazioa jar dezakezu (www.aepd.es)."
+          ]
+        },
+        {
+          "titulo": "Adingabeak",
+          "parrafos": [
+            "14 urte baino gutxiago badituzu, eskatu laguntza heldu bati guri idatzi edo beste enpresa batzuen edukiak aktibatu aurretik."
+          ]
+        }
+      ]
+    }
+  },
+  "oc": {
+    "revisada": false,
+    "aviso": {
+      "titulo": "Avís legau",
+      "secciones": [
+        {
+          "titulo": "Titular",
+          "parrafos": [
+            "Mireia Gutiérrez Águila",
+            "Contacte: hola@feministweb.com",
+            "Web: feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Entà qué ei aguesta web",
+          "parrafos": [
+            "Ei ua web educativa sus feminisme e hemnes dera istòria, que contunhe eth videojòc Feminist."
+          ]
+        },
+        {
+          "titulo": "Autoria",
+          "parrafos": [
+            "Era web a estat dessenhada, programada e provada per Mireia Gutiérrez Águila. Es sòns tèxtes, dibuishi e dessenh non se pòden utilizar sense eth sòn permís.",
+            "Es materiaus d'autes persones o entitats consèrven es sues autories e licéncies, indicades ena web."
+          ]
+        },
+        {
+          "titulo": "Hònts e errors",
+          "parrafos": [
+            "Era informacion s'acompanhe des sues hònts. Se ves ua error o creses que s'utilize quauquarren tòn sense permís, escriu-mos e ac revisaram."
+          ]
+        },
+        {
+          "titulo": "Ligams extèrns",
+          "parrafos": [
+            "Non mos hèm responsables deth contengut des pagines alheres ligades."
+          ]
+        }
+      ]
+    },
+    "privacidad": {
+      "titulo": "Privadesa e cookies",
+      "secciones": [
+        {
+          "titulo": "Responsable",
+          "parrafos": [
+            "Mireia Gutiérrez Águila, hola@feministweb.com"
+          ]
+        },
+        {
+          "titulo": "Çò de basic",
+          "parrafos": [
+            "Aguesta web non a compdes ne formularis, non utilize aisines d'estadistiques e, de moment, non a publicitat."
+          ]
+        },
+        {
+          "titulo": "En tòn dispositiu",
+          "parrafos": [
+            "Eth navegador sauve es tòns assoliments, eth tòn auanç en quauqua activitat e preferéncies coma trèir es efèctes o activar era musica. Aguesta informacion non se mos envie e la pòs esfaçar deth navegador."
+          ]
+        },
+        {
+          "titulo": "Servicis d'autes enterpreses",
+          "parrafos": [
+            "Pòden recéber donades tecniques, coma era tua adreça IP:"
+          ],
+          "lista": [
+            "Cloudflare, qu'aubèrge era web.",
+            "Google Fonts, que servís es tipes de letra.",
+            "YouTube, sonque se clicques entà veir un vidèo.",
+            "Spotify, sonque se actives era musica."
+          ],
+          "final": [
+            "YouTube e Spotify pòden utilizar cookies segontes es sues politiques."
+          ]
+        },
+        {
+          "titulo": "Se mos escrius",
+          "parrafos": [
+            "Utilizaram eth tòn corrèu e eth tòn messatge sonque entà responer-te. Arriben a trauès de Cloudflare e Gmail (Google)."
+          ]
+        },
+        {
+          "titulo": "Es tòns drets",
+          "parrafos": [
+            "Pòs demanar veir, corregir o esfaçar es tues donades, o opausar-te ath sòn emplec, en tot escríuer a hola@feministweb.com. Tanben pòs reclamar dauant era Agéncia Espanhòla de Proteccion de Donades (www.aepd.es)."
+          ]
+        },
+        {
+          "titulo": "Mendres",
+          "parrafos": [
+            "S'as mens de 14 ans, demana ajuda a ua persona adulta abans d'escríuer-mos o d'activar contenguts d'autes enterpreses."
+          ]
+        }
+      ]
+    }
+  },
+  "en": {
+    "revisada": false,
+    "aviso": {
+      "titulo": "Legal notice",
+      "secciones": [
+        {
+          "titulo": "Owner",
+          "parrafos": [
+            "Mireia Gutiérrez Águila",
+            "Contact: hola@feministweb.com",
+            "Web: feministweb.com"
+          ]
+        },
+        {
+          "titulo": "What this website is for",
+          "parrafos": [
+            "It is an educational website about feminism and women in history, which continues the Feminist video game."
+          ]
+        },
+        {
+          "titulo": "Authorship",
+          "parrafos": [
+            "The website is designed, programmed and tested by Mireia Gutiérrez Águila. Its texts, drawings and design may not be used without the author's permission.",
+            "Materials by other people or organisations keep their own authorship and licences, as stated on the website."
+          ]
+        },
+        {
+          "titulo": "Sources and errors",
+          "parrafos": [
+            "Information comes with its sources. If you spot a mistake or think something of yours is being used without permission, write to us and we will check it."
+          ]
+        },
+        {
+          "titulo": "External links",
+          "parrafos": [
+            "We are not responsible for the content of other websites we link to."
+          ]
+        }
+      ]
+    },
+    "privacidad": {
+      "titulo": "Privacy and cookies",
+      "secciones": [
+        {
+          "titulo": "Data controller",
+          "parrafos": [
+            "Mireia Gutiérrez Águila, hola@feministweb.com"
+          ]
+        },
+        {
+          "titulo": "The basics",
+          "parrafos": [
+            "This website has no accounts or forms, uses no statistics tools and, for now, has no advertising."
+          ]
+        },
+        {
+          "titulo": "On your device",
+          "parrafos": [
+            "Your browser saves your achievements, your progress in some activities and preferences such as turning off effects or turning on music. This information is not sent to us and you can delete it from your browser."
+          ]
+        },
+        {
+          "titulo": "Services from other companies",
+          "parrafos": [
+            "They may receive technical data, such as your IP address:"
+          ],
+          "lista": [
+            "Cloudflare, which hosts the website.",
+            "Google Fonts, which provides the typefaces.",
+            "YouTube, only if you press to watch a video.",
+            "Spotify, only if you turn on the music."
+          ],
+          "final": [
+            "YouTube and Spotify may use cookies according to their own policies."
+          ]
+        },
+        {
+          "titulo": "If you write to us",
+          "parrafos": [
+            "We will use your email address and message only to reply to you. They reach us through Cloudflare and Gmail (Google)."
+          ]
+        },
+        {
+          "titulo": "Your rights",
+          "parrafos": [
+            "You can ask to see, correct or delete your data, or object to its use, by writing to hola@feministweb.com. You can also complain to the Spanish Data Protection Agency (www.aepd.es)."
+          ]
+        },
+        {
+          "titulo": "Children",
+          "parrafos": [
+            "If you are under 14, ask an adult for help before writing to us or turning on content from other companies."
+          ]
+        }
+      ]
+    }
   }
 }

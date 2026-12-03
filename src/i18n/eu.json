@@ -75,7 +75,9 @@
     "refAntes": "Webguneko erreferentzia guztiak ikus ditzakezu",
     "refEnlace": "orri honetan",
     "refDespues": ", jardueraren arabera iragazita.",
-    "anuncios": "Zergatik dago iragarkirik webgune honetan?"
+    "anuncios": "Zergatik dago iragarkirik webgune honetan?",
+    "avisoLegal": "Lege-oharra",
+    "privacidad": "Pribatutasuna eta cookieak"
   },
   "scripts": {
     "fecha": "eu-ES",

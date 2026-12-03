@@ -1,9 +1,10 @@
 ---
 // Aviso legal y privacidad: mismo molde para las dos. Los textos están en src/data/legal.json.
-// De momento solo en castellano: en los demás idiomas se muestra el castellano, marcado con lang="es"
-// para que el lector de pantalla lo lea bien. Faltan las traducciones.
+// Las 7 lenguas (traducciones de Claude pendientes de revisión). Si faltara alguna, se usa su respaldo y, al final,
+// el castellano, marcado con su idioma para que el lector de pantalla lo lea bien.
 import Subpagina from '../layouts/Subpagina.astro';
 import datos from '../data/legal.json';
+import { cadenaIdiomas, etiquetaIdioma } from '../i18n';
 
 interface Props {
   lang: string;
@@ -12,8 +13,8 @@ interface Props {
 const { lang, pagina } = Astro.props;
 type Seccion = { titulo: string; parrafos: string[]; lista?: string[]; final?: string[] };
 type Pagina = { titulo: string; secciones: Seccion[] };
-const porIdioma = datos as Record<string, Record<string, Pagina>>;
-const idiomaTexto = porIdioma[lang] ? lang : 'es';
+const porIdioma = datos as unknown as Record<string, Record<string, Pagina>>;
+const idiomaTexto = cadenaIdiomas(lang).find((l) => porIdioma[l]) ?? 'es';
 const { titulo, secciones } = porIdioma[idiomaTexto][pagina];
 
 // El correo y la web de la agencia se convierten en enlaces
@@ -25,10 +26,10 @@ const destino = (s: string) => (s.includes('@') ? `mailto:${s}` : `https://${s}`
   <link slot="head" rel="stylesheet" href="/css/legal.css" />
 
   <Fragment slot="cabecera">
-    <h1 lang={idiomaTexto}>{titulo}</h1>
+    <h1 lang={etiquetaIdioma(idiomaTexto)}>{titulo}</h1>
   </Fragment>
 
-  <main class="envoltorio texto-legal" lang={idiomaTexto}>
+  <main class="envoltorio texto-legal" lang={etiquetaIdioma(idiomaTexto)}>
     {secciones.map((s) => (
       <section>
         <h2>{s.titulo}</h2>

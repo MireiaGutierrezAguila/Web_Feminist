@@ -76,7 +76,9 @@
     "refAntes": "You can see all the website's references on",
     "refEnlace": "this page",
     "refDespues": ", filtered by activity.",
-    "anuncios": "Why are there ads on this website?"
+    "anuncios": "Why are there ads on this website?",
+    "avisoLegal": "Legal notice",
+    "privacidad": "Privacy and cookies"
   },
   "scripts": {
     "fecha": "en-GB",

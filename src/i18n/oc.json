@@ -75,7 +75,9 @@
     "refAntes": "Pòs veir totes es referéncies deth web en",
     "refEnlace": "aguesta pagina",
     "refDespues": ", filtrant pera activitat.",
-    "anuncios": "Per qué i a anoncis en aguest web?"
+    "anuncios": "Per qué i a anoncis en aguest web?",
+    "avisoLegal": "Avís legau",
+    "privacidad": "Privadesa e cookies"
   },
   "scripts": {
     "fecha": "oc-ES",
