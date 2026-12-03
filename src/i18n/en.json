@@ -69,6 +69,7 @@
     "parrafo1": "This website and this game were created by a woman, in a field where men are a clear majority. Mireia worked for years as a teacher before switching to programming. When choosing what to study, she never considered this option — nor did her friends. Why do you think it never even crossed her mind?",
     "parrafo2": "And you, have you ever thought about studying computer science?"
   },
+  "pagina404": {"titulo": "Page not found", "texto": "This page does not exist or has moved.", "volver": "Go to the home page", "revisada": "no"},
   "pie": {
     "contacto": "Contact",
     "firma": "Website designed and created by Mireia Gutiérrez Águila",

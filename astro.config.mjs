@@ -4,6 +4,8 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
+  // Dirección definitiva de la web (dominio comprado el 03-12-2026)
+  site: 'https://feministweb.com',
   i18n: {
     locales: ['es', 'ca', 'va', 'gl', 'eu', 'oc', 'en'],
     defaultLocale: 'es',

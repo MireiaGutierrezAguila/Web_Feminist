@@ -68,6 +68,7 @@
     "parrafo1": "Webgune hau eta joko hau emakume batek sortu ditu, gizonak argi eta garbi nagusi diren sektore batean. Mireiak urte batzuk eman zituen irakasle lanetan programaziora pasatu aurretik. Ikasketak aukeratzean, ez zuen inoiz aukera hori kontuan hartu —ez berak, ez bere lagunek—. Zergatik uste duzu ez zitzaiola bururatu ere egin?",
     "parrafo2": "Eta zuk, inoiz pentsatu duzu informatika ikastea?"
   },
+  "pagina404": {"titulo": "Ez da orria aurkitu", "texto": "Orri hau ez da existitzen edo lekuz aldatu da.", "volver": "Joan hasierako orrira", "revisada": "no"},
   "pie": {
     "contacto": "Harremana",
     "firma": "Mireia Gutiérrez Águilak diseinatu eta sortutako webgunea",

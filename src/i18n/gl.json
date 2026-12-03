@@ -68,6 +68,7 @@
     "parrafo1": "Esta web e este xogo creounos unha muller, nun sector cunha clara maioría masculina. Mireia traballou anos como mestra antes de pasarse á programación. Ao escoller carreira, nunca contemplou esta opción —nin ela nin as súas amigas—. Por que cres que nin se lle ocorreu?",
     "parrafo2": "E ti, algunha vez pensaches en estudar informática?"
   },
+  "pagina404": {"titulo": "Páxina non atopada", "texto": "Esta páxina non existe ou cambiou de sitio.", "volver": "Ir á portada", "revisada": "no"},
   "pie": {
     "contacto": "Contacto",
     "firma": "Web deseñada e creada por Mireia Gutiérrez Águila",

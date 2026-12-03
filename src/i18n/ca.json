@@ -69,6 +69,7 @@
     "parrafo1": "Aquest web i aquest joc els ha creat una dona, en un sector amb una clara majoria masculina. La Mireia va treballar anys com a mestra abans de passar-se a la programació. Quan va triar carrera, mai no va contemplar aquesta opció —ni ella ni les seves amigues—. Per què creus que ni tan sols se li va acudir?",
     "parrafo2": "I tu, alguna vegada t'has plantejat estudiar informàtica?"
   },
+  "pagina404": {"titulo": "Pàgina no trobada", "texto": "Aquesta pàgina no existeix o ha canviat de lloc.", "volver": "Anar a la portada", "revisada": "no"},
   "pie": {
     "contacto": "Contacte",
     "firma": "Web dissenyat i creat per Mireia Gutiérrez Águila",
