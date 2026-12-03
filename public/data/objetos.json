@@ -2,7 +2,7 @@
   "aviso": "Objeto relacionado con cada mujer (idea de Mireia, 2026-11-11). Las descripciones (alt) son de redacción propia y están pendientes de revisión de Mireia. Traducciones gl, eu, oc y va (Claude, 02-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "objetos": {
     "ada-lovelace": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Esfera cubierta de ceros y unos verdes, el código binario",
         "ca": "Esfera coberta de zeros i uns verds, el codi binari",
@@ -13,7 +13,7 @@
       }
     },
     "aglaonice-de-tesalia": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "La Luna, gris y con cráteres",
         "ca": "La Lluna, grisa i amb cràters",
@@ -24,7 +24,7 @@
       }
     },
     "emma-goldman": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Símbolo de la anarquía: una A dentro de un círculo, en tres dimensiones",
         "ca": "Símbol de l'anarquia: una A dins d'un cercle, en tres dimensions",
@@ -35,7 +35,7 @@
       }
     },
     "frida-kahlo": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Pincel de pintar con el mango granate",
         "ca": "Pinzell de pintar amb el mànec granat",
@@ -46,7 +46,7 @@
       }
     },
     "hedy-lamarr": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Símbolo del Wi-Fi en tres dimensiones, en tonos azules y verdes",
         "ca": "Símbol del Wi-Fi en tres dimensions, en tons blaus i verds",
@@ -57,7 +57,7 @@
       }
     },
     "hipatia-de-alejandria": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Astrolabio antiguo, un instrumento para observar los astros",
         "ca": "Astrolabi antic, un instrument per observar els astres",
@@ -68,7 +68,7 @@
       }
     },
     "julia-hermosilla": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Gorra militar verde con una estrella roja y una borla granate",
         "ca": "Gorra militar verda amb una estrella vermella i una borla granat",
@@ -79,7 +79,7 @@
       }
     },
     "lynn-margulis": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Corte de una célula con su núcleo morado y sus orgánulos",
         "ca": "Tall d'una cèl·lula amb el nucli morat i els seus orgànuls",
@@ -90,7 +90,7 @@
       }
     },
     "olimpia-de-gouges": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Pergamino con una pluma y un tintero",
         "ca": "Pergamí amb una ploma i un tinter",
@@ -101,7 +101,7 @@
       }
     },
     "rosa-parks": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Autobús urbano verde y crema de los años cincuenta",
         "ca": "Autobús urbà verd i crema dels anys cinquanta",
@@ -112,7 +112,7 @@
       }
     },
     "zheng-shi": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Catalejo de latón con el cuerpo de madera tallada",
         "ca": "Catalejo de llautó amb el cos de fusta tallada",
@@ -123,7 +123,7 @@
       }
     },
     "henar-alvarez": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Sillón rojo de terciopelo con el marco dorado, como el del programa «Al cielo con ella»",
         "ca": "Butaca vermella de vellut amb el marc daurat, com la del programa «Al cielo con ella»",
@@ -134,7 +134,7 @@
       }
     },
     "sara-garcia-alonso": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Casco de astronauta dibujado, con la Tierra reflejada en el visor",
         "ca": "Casc d'astronauta dibuixat, amb la Terra reflectida a la visera",
@@ -145,7 +145,7 @@
       }
     },
     "eva-hache": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Micrófono de mano gris y negro",
         "ca": "Micròfon de mà gris i negre",
@@ -156,7 +156,7 @@
       }
     },
     "raquel-riba-rossy": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Libro rojo cerrado con un punto de libro amarillo",
         "ca": "Llibre vermell tancat amb un punt de llibre groc",
@@ -167,7 +167,7 @@
       }
     },
     "julia-salander": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Gráficos de barras, líneas y quesitos de cristal sobre una bandeja",
         "ca": "Gràfics de barres, línies i formatgets de vidre sobre una safata",
@@ -178,7 +178,7 @@
       }
     },
     "helena-sotoca": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Libro morado cerrado con un punto de libro amarillo",
         "ca": "Llibre lila tancat amb un punt de llibre groc",
@@ -189,7 +189,7 @@
       }
     },
     "raquel-corcoles": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Libro naranja cerrado con un punto de libro amarillo",
         "ca": "Llibre taronja tancat amb un punt de llibre groc",
@@ -200,7 +200,7 @@
       }
     },
     "victoria-martin": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Libro azul cerrado con un punto de libro amarillo",
         "ca": "Llibre blau tancat amb un punt de llibre groc",
@@ -211,7 +211,7 @@
       }
     },
     "cristina-fallaras": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Megáfono gris",
         "ca": "Megàfon gris",
@@ -222,7 +222,7 @@
       }
     },
     "leticia-dolera": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Claqueta de cine negra con rayas blancas",
         "ca": "Claqueta de cinema negra amb ratlles blanques",
@@ -233,7 +233,7 @@
       }
     },
     "ines-hernand": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Micrófono de mano gris y negro",
         "ca": "Micròfon de mà gris i negre",
@@ -244,7 +244,7 @@
       }
     },
     "rigoberta-bandini": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "alt": {
         "es": "Micrófono de mano gris y negro",
         "ca": "Micròfon de mà gris i negre",
@@ -255,7 +255,7 @@
       }
     },
     "rocio-vidal": {
-      "imagen": "objeto.png",
+      "imagen": "objeto.webp",
       "grande": true,
       "alt": {
         "es": "Doble hélice de ADN de colores",

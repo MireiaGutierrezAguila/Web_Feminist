@@ -5,6 +5,8 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-03
 
+- **Imágenes más ligeras:** las de `public/images/` pasan a WebP (calidad 85, mismo tamaño en píxeles) y las referencias se actualizan. Los PNG/JPG originales y las carpetas que la web no usaba (`mujeres_hoy`, `dibujosMujeresHistoria`) están en `docs/originales/`.
+- **Auriculares de «El Vinilo Crítico»:** sin fondo negro y, en pantallas anchas, superpuestos al cartel de «Cómo se juega».
 - **Archivos de trabajo fuera de la web:** tres CSV y el informe del calendario pasan de `public/data/` a `docs/datos-trabajo/` para que no se publiquen (las entradas antiguas de este registro los citan en su sitio anterior).
 - **Preparación para publicar:** dirección `https://feministweb.com`, mapa del sitio (`scripts/sitemap.mjs`), `robots.txt`, página 404 en las 7 lenguas (traducciones pendientes de revisión), versión de Node (`.nvmrc`) y `wrangler.jsonc` para Cloudflare.
 - **Aviso legal y privacidad y cookies:** páginas nuevas (`/aviso-legal/`, `/privacidad/`), textos en `src/data/legal.json` y enlaces en el pie junto al contacto. En las 7 lenguas, con las traducciones pendientes de revisión (borrador pendiente de revisión profesional).

@@ -111,8 +111,8 @@
 
     var cont = F.el('div', 'fa-cont');
     var fig = F.el('figure', 'fa-retrato'), marco = F.el('div', 'fa-marco'), fondo = F.el('div', 'fa-fondo');
-    fondo.appendChild(F.imagen(F.RUTA + m.slug + '/completa.png', F.t('dibujoDe', m.nombre)));
-    marco.appendChild(fondo); marco.appendChild(F.imagen(RUTA_J + 'marcos/marco-retrato.png', '', 'fa-borde'));
+    fondo.appendChild(F.imagen(F.RUTA + m.slug + '/completa.webp', F.t('dibujoDe', m.nombre)));
+    marco.appendChild(fondo); marco.appendChild(F.imagen(RUTA_J + 'marcos/marco-retrato.webp', '', 'fa-borde'));
     fig.appendChild(marco);
     var cap = F.el('figcaption');
     cap.appendChild(F.el('div', 'fa-datos', m.profesionLugar)); cap.appendChild(F.el('div', 'fa-fechas', m.cabecera));
@@ -171,7 +171,7 @@
       rs.appendChild(F.el('p', 'fa-redes-aviso', F.t('salirWeb')));
       der.appendChild(rs);
     }
-    der.appendChild(F.imagen(RUTA_J + 'adornos/separador-rayas.png', '', 'fa-rayas'));
+    der.appendChild(F.imagen(RUTA_J + 'adornos/separador-rayas.webp', '', 'fa-rayas'));
     cont.appendChild(der); f.appendChild(cont); f.appendChild(pie);
     li.appendChild(f);
     return f;
