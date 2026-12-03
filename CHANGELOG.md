@@ -5,6 +5,11 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-03
 
+- **Mapa en móvil:** al elegir un tema, la página sube sola para que se vea el mapa con los países en azul encima de la pregunta.
+- **Botón «Más actividades»** al terminar cada juego, junto a «Jugar otra vez»: lleva a la sección de actividades de la portada.
+- **Pantalla completa en las actividades:** icono pequeño en móvil y tableta (no sale en iPhone, porque no lo permite).
+- **Pie de página:** frases más cortas en todos los tamaños (traducciones pendientes de revisión) y, en móvil, letra más pequeña y líneas más juntas.
+- **Portada en móvil:** el texto de «Muchas de las grandes mujeres…» pasa debajo del calendario, encima de los nombres escondidos.
 - **Portada:** letra más grande en la bienvenida y en el texto de «Muchas de las grandes mujeres…».
 - **Entrada a `feministweb.com`:** redirección directa de `/` a `/es/` (`public/_redirects`), sin pantalla blanca, para que salga la entrada animada. La chica aparece suavemente, sin crecer.
 - **🎉 La web está publicada en https://feministweb.com** (Cloudflare, con `www` y redirección a `https`). Se desactivan la dirección `workers.dev` y las vistas previas (`wrangler.jsonc`). Documentos actualizados con el hosting y el dominio.

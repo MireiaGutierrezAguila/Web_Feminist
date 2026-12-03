@@ -66,6 +66,10 @@ body.fx .e4 { animation: gira2 40s linear infinite; }
 .hero-texto > .bienvenida + .bienvenida { margin-top: 5px; }
 .linea-oro { max-width: 42rem; height: 1px; margin-top: 10px; background: linear-gradient(90deg, #c9a24b, #f0d58a 50%, rgba(201, 162, 75, 0)); }
 .hero-texto > .linea-oro + p { margin-top: 10px; }
+/* La introducción de los nombres escondidos: en móvil debajo del calendario, en ancho junto a la bienvenida (Mireia, 03-12-2026) */
+.intro-movil { position: relative; z-index: 3; order: 1; align-self: stretch; margin: 0; padding: 0 18px; font-size: 1.1rem; line-height: 1.45; text-shadow: 0 1px 8px #000; }
+@media (max-width: 799px) { .hero-texto > .intro-ancha { display: none; } }
+@media (min-width: 800px) { .intro-movil { display: none; } }
 @media (min-width: 700px) { .hero-texto .poste-img { width: min(285px, 100%); margin-top: -4px; } }
 
 /* Carteles de indicaciones: dibujo de Mireia (img/opt/poste-carteles.webp, fondo transparente) con un enlace de texto sobre cada flecha.

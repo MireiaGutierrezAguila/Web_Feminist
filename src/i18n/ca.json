@@ -4,7 +4,8 @@
   "meta": {
     "tituloPortada": "Feminist · Dones que van fer història"
   },
-  "comun": {
+  "comun": {"masActividades": "Més activitats", 
+    "pantallaCompleta": "Pantalla completa", "pantallaSalir": "Sortir de la pantalla completa",
     "pestanaNueva": "(s'obre en una pestanya nova)"
   },
   "cabecera": {
@@ -74,10 +75,10 @@
     "contacto": "Contacte",
     "firma": "Web dissenyat i creat per Mireia Gutiérrez Águila",
     "conoceSuHistoria": "Coneix la seva història",
-    "refAntes": "Pots veure totes les referències del web en",
-    "refEnlace": "aquesta pàgina",
-    "refDespues": ", filtrant per l'activitat.",
-    "anuncios": "Per què hi ha anuncis en aquest web?",
+    "refAntes": "Veure referències per activitat",
+    "refEnlace": "aquí",
+    "refDespues": ".",
+    "anuncios": "Per què hi ha anuncis?",
     "avisoLegal": "Avís legal",
     "privacidad": "Privacitat i galetes"
   },
@@ -241,7 +242,7 @@
     "siguiente": "Següent",
     "todas": "Totes les dones",
     "imagen": "Imatge: ",
-    "refFiltro": "filtrant per les fitxes."
+    "refFichas": "Veure referències de les fitxes"
   },
   "actividadFrases": {
     "tituloPagina": "Qui va dir què? · Feminist",

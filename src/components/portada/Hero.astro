@@ -19,7 +19,7 @@ const t = usarTextos(lang);
       <p class="bienvenida">{t('hero.bienvenida1')}</p>
       <p class="bienvenida">{t('hero.bienvenida2')}</p>
       <div class="linea-oro" aria-hidden="true"></div>
-      <p>{t('hero.intro')}</p>
+      <p class="intro-ancha">{t('hero.intro')}</p>
       <nav class="poste" aria-label={t('hero.secciones')}>
         <div class="poste-img">
           <img src="/img/opt/poste-carteles.webp" alt="" width="760" height="1167">
@@ -35,6 +35,8 @@ const t = usarTextos(lang);
     </div>
   </div>
   <Calendario lang={lang} />
+  <!-- En móvil la introducción va aquí, justo encima de los nombres; el CSS muestra solo una de las dos -->
+  <p class="intro-movil">{t('hero.intro')}</p>
   <nav class="nombres" id="nombres" aria-label={t('hero.nombresAria')}></nav>
   <div class="oscuridad" aria-hidden="true"></div>
   <div class="remolinos" id="remolinos" aria-hidden="true"><div class="base"></div></div>

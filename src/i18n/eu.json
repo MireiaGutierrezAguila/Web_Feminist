@@ -3,7 +3,8 @@
   "meta": {
     "tituloPortada": "Feminist · Historia egin zuten emakumeak"
   },
-  "comun": {
+  "comun": {"masActividades": "Jarduera gehiago", 
+    "pantallaCompleta": "Pantaila osoa", "pantallaSalir": "Irten pantaila osotik",
     "pestanaNueva": "(fitxa berri batean irekiko da)"
   },
   "cabecera": {
@@ -73,10 +74,10 @@
     "contacto": "Harremana",
     "firma": "Mireia Gutiérrez Águilak diseinatu eta sortutako webgunea",
     "conoceSuHistoria": "Ezagutu bere istorioa",
-    "refAntes": "Webguneko erreferentzia guztiak ikus ditzakezu",
-    "refEnlace": "orri honetan",
-    "refDespues": ", jardueraren arabera iragazita.",
-    "anuncios": "Zergatik dago iragarkirik webgune honetan?",
+    "refAntes": "Ikusi erreferentziak jardueraka",
+    "refEnlace": "hemen",
+    "refDespues": ".",
+    "anuncios": "Zergatik daude iragarkiak?",
     "avisoLegal": "Lege-oharra",
     "privacidad": "Pribatutasuna eta cookieak"
   },
@@ -264,7 +265,7 @@
     "siguiente": "Hurrengoa",
     "todas": "Emakume guztiak",
     "imagen": "Irudia: ",
-    "refFiltro": "fitxen arabera iragazita."
+    "refFichas": "Ikusi fitxen erreferentziak"
   },
   "actividadFrases": {
     "tituloPagina": "Nork esan zuen zer? · Feminist",

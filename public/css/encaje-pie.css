@@ -20,3 +20,13 @@ footer .pie-enlaces p + .enlace-anuncios::before { content: " – "; }
 html footer .contacto-pie { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; margin: 2px 0 0; }
 .contacto-pie a { display: inline-flex; align-items: center; gap: 5px; min-height: 30px; overflow-wrap: anywhere; }
 .contacto-ig span { width: 18px; height: 18px; background: currentColor; -webkit-mask: url(/img/redes/instagram.svg) center / contain no-repeat; mask: url(/img/redes/instagram.svg) center / contain no-repeat; }
+
+/* Móvil: pie compacto, con letra más pequeña y líneas más juntas (Mireia, 03-12-2026) */
+@media (max-width: 799px) {
+  html footer .firma { font-size: .88rem; line-height: 1.35; --tam-historia: .8rem; }
+  html footer .fuente-pie { font-size: .76rem; line-height: 1.4; }
+  footer .pie-enlaces { line-height: 1.5; font-size: .76rem; }
+  .contacto-pie a { min-height: 26px; }
+  html footer .envoltorio, html footer .wrap { padding-bottom: 12px; }
+  html footer { padding-bottom: 8px; }
+}

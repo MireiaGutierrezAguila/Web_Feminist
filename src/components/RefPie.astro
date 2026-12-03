@@ -10,4 +10,4 @@ interface Props {
 const { lang, actividad } = Astro.props;
 const t = usarTextos(lang);
 ---
-<p class="fuente-pie ref-enlace" id="refEnlace">{t('pie.refAntes')} <a href={`/${lang}/fuentes/?tipo=actividad&actividad=${actividad}`} target="_blank" rel="noopener" aria-label={`${t('pie.refEnlace')} ${t('comun.pestanaNueva')}`}>{t('pie.refEnlace')}</a>{t('pie.refDespues')}</p>
+<p class="fuente-pie ref-enlace" id="refEnlace">{t('pie.refAntes')} <a href={`/${lang}/fuentes/?tipo=actividad&actividad=${actividad}`} target="_blank" rel="noopener" aria-label={`${t('pie.refAntes')} ${t('pie.refEnlace')} ${t('comun.pestanaNueva')}`}>{t('pie.refEnlace')}</a>{t('pie.refDespues')}</p>

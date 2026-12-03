@@ -6,6 +6,7 @@
 // No se envía nada: lo apuntado solo se queda en el navegador.
 import Subpagina from '../../../layouts/Subpagina.astro';
 import RefPie from '../../../components/RefPie.astro';
+import MasActividades from '../../../components/MasActividades.astro';
 import { idiomas, usarTextos } from '../../../i18n';
 
 export function getStaticPaths() {
@@ -172,6 +173,7 @@ const moviles = [
       <div class="res-botones">
         <button class="btn" id="btnVolver" type="button">{a('volver')}</button>
         <button class="btn primario" id="btnDeNuevo" type="button">{a('deNuevo')}</button>
+        <MasActividades lang={lang} />
       </div>
       <p class="res-nota">{a('resGuardado')}</p>
     </section>

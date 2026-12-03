@@ -320,3 +320,17 @@ F.cargar().then(function () { return F.cargarObjetos(); }).then(function () { re
   new MutationObserver(ajustar).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   pintar();
 })();
+
+// Al llegar con una sección en la dirección (por ejemplo «Más actividades» → #actividades), el navegador salta antes de que
+// las secciones de arriba terminen de pintarse y se queda corto. Se recoloca mientras la página crece, salvo que la persona
+// ya esté moviéndose por ella.
+(function () {
+  var destino = location.hash && document.getElementById(location.hash.slice(1));
+  if (!destino || !window.ResizeObserver) return;
+  var vigia = new ResizeObserver(function () { destino.scrollIntoView({ behavior: 'instant' }); });
+  var gestos = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+  function soltar() { vigia.disconnect(); gestos.forEach(function (g) { window.removeEventListener(g, soltar); }); }
+  gestos.forEach(function (g) { window.addEventListener(g, soltar, { passive: true }); });
+  vigia.observe(document.body);
+  setTimeout(soltar, 4000);
+})();

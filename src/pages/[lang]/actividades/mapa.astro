@@ -5,6 +5,7 @@
 // El mapa y sus datos solo se cargan en esta página.
 import Subpagina from '../../../layouts/Subpagina.astro';
 import RefPie from '../../../components/RefPie.astro';
+import MasActividades from '../../../components/MasActividades.astro';
 import { idiomas, usarTextos } from '../../../i18n';
 
 export function getStaticPaths() {
@@ -55,6 +56,8 @@ const a = (clave: string) => t(`actividadMapa.${clave}`);
         <p class="ayuda-mapa" id="ayudaMapa"></p>
       </div>
     </div>
+    <!-- Lo copia el script al terminar el juego -->
+    <template id="tMasActividades"><MasActividades lang={lang} /></template>
   </main>
 
   <dialog class="intro" id="intro" aria-labelledby="introTitulo">

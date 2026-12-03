@@ -4,6 +4,7 @@
 // los estilos en public/css/actividad-porcentajes.css y los datos en public/data/porcentajes.json («Mujeres en cifras», Instituto de las Mujeres).
 import Subpagina from '../../../layouts/Subpagina.astro';
 import RefPie from '../../../components/RefPie.astro';
+import MasActividades from '../../../components/MasActividades.astro';
 import { idiomas, usarTextos } from '../../../i18n';
 
 export function getStaticPaths() {
@@ -63,6 +64,7 @@ const a = (clave: string) => t(`actividadPorcentajes.${clave}`);
         <p id="fMensaje"></p>
         <details id="fFuentes"><summary>{a('fuentesResumen')}</summary><ul id="fLista"></ul></details>
         <button class="btn primario" id="btnOtra" type="button">{a('otra')}</button>
+        <MasActividades lang={lang} />
       </div>
     </section>
   </main>
