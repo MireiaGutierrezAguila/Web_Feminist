@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-03
 
+- **🎉 La web está publicada en https://feministweb.com** (Cloudflare, con `www` y redirección a `https`). Se desactivan la dirección `workers.dev` y las vistas previas (`wrangler.jsonc`). Documentos actualizados con el hosting y el dominio.
 - **Música de «El Vinilo Crítico» en móvil y tableta:** sin reproducción automática; se escucha con los controles de Spotify y «Parar» recarga el reproductor para cortar el sonido seguro. En ordenador no cambia.
 - **Glosario en inglés:** muestra las definiciones en castellano con la nota de permiso pendiente. La traducción sale de la web y se guarda en `docs/glosario-traduccion-en.json`.
 - **Imágenes más ligeras:** las de `public/images/` pasan a WebP (calidad 85, mismo tamaño en píxeles) y las referencias se actualizan. Los PNG/JPG originales y las carpetas que la web no usaba (`mujeres_hoy`, `dibujosMujeresHistoria`) están en `docs/originales/`.

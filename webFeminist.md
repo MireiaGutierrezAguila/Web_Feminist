@@ -152,8 +152,8 @@
 ---
 
 ## 7. Decisiones pendientes
-- [ ] Nombre definitivo y dominio de la web.
-- [ ] Framework (propuesta: Astro) y hosting (con publicidad: Netlify o Cloudflare Pages, no GitHub Pages).
+- [x] Nombre definitivo y dominio de la web: **Feminist**, https://feministweb.com (comprado el 2026-12-03; correo de contacto hola@feministweb.com).
+- [x] Framework y hosting: **Astro** y **Cloudflare**. Publicada el 2026-12-03, todavía sin publicidad; cada cambio en `main` se publica solo.
 - [ ] Publicidad: confirmar la red (AdSense u otra), si permite banners cerrables y dónde van en móvil.
 - [ ] Actividades en sección propia o en la portada.
 - [ ] Formato de la animación de la cabeza de cada mujer.

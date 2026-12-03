@@ -2,6 +2,10 @@
 // «name» tiene que coincidir con el nombre del proyecto que se cree en Cloudflare.
 {
   "name": "feministweb",
+  // La web solo se sirve en feministweb.com (dominios añadidos en el panel de Cloudflare):
+  // sin dirección workers.dev ni vistas previas, para no tenerla duplicada ni publicar ramas a medias.
+  "workers_dev": false,
+  "preview_urls": false,
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
