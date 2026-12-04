@@ -30,3 +30,7 @@ html footer .contacto-pie { display: flex; flex-wrap: wrap; align-items: center;
   html footer .envoltorio, html footer .wrap { padding-bottom: 12px; }
   html footer { padding-bottom: 8px; }
 }
+
+/* Títulos sin ajuste automático entre parejas de letras (kerning): en Cinzel Decorative monta una «o» sobre otra («Cookies»)
+   y se lee mal (Mireia, 04-12-2026). Va aquí porque este archivo lo cargan todas las páginas */
+h1, h2, h3 { font-kerning: none; }
