@@ -1,4 +1,5 @@
 {
+  "meta": {"descripcion": "Dones d'ahir i de hui, activitats interactives, glossari i videojoc."},
   "comun": {"pantallaSalir": "Eixir de la pantalla completa"},
   "_nota": "Textos de interfaz en valenciano (estándar de la AVL). Solo están los textos que cambian respecto al catalán (ca.json); el resto se toma del catalán (respaldo va → ca → es, ver src/i18n/index.ts). Adaptación de Claude (01-12-2026) a partir del catalán, pendiente de revisión: este/esta, seua, hui, eixir (ix, ixen), guardar, -ix (descobrix), subjuntivos en -e/-es, la web, camiseta, faena, un poc, pròxima…",
   "hero": {

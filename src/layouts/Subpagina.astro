@@ -8,6 +8,7 @@ import Contacto from '../components/Contacto.astro';
 import TextosScripts from '../components/TextosScripts.astro';
 import CaminoNeuronas from '../components/CaminoNeuronas.astro';
 import { etiquetaIdioma, usarTextos } from '../i18n';   // <html lang> con el código oficial (p. ej. valenciano = ca-valencia)
+import MetaCompartir from '../components/MetaCompartir.astro';
 import anuncios from '../data/anuncios.json';
 
 interface Props {
@@ -33,7 +34,7 @@ const esActividad = Astro.url.pathname.includes('/actividades/');
     <title>{title}</title>
     {/* Verificación de AdSense: solo identifica la web, no carga nada */}
     <meta name="google-adsense-account" content={anuncios.editor} />
-    {description && <meta name="description" content={description} />}
+    <MetaCompartir title={title} lang={lang} description={description} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@600;700&family=Cinzel+Decorative:wght@700;900&display=swap" rel="stylesheet" />
