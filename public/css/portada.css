@@ -287,3 +287,19 @@ body.fx .calendario:hover .cal-frente { transform: translateY(-2.2%) rotate(1.5d
 }
 @media (max-width: 1499px) { .nombres .zona { display: contents; } }
 @media (prefers-reduced-motion: reduce) { body.fx .e1, body.fx .e2, body.fx .e3, body.fx .e4, body.fx .pista-discos, body.fx .disco i { animation: none; } }
+
+/* Huecos de publicidad (HuecoAnuncio.astro). Entre secciones, con margen amplio para que nadie pulse un anuncio sin querer */
+.hueco-anuncio { width: 300px; max-width: 100%; margin: 48px auto; text-align: center; }
+.hueco-rotulo { margin: 0 0 6px; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; opacity: .75; }
+.hueco-caja { display: grid; place-items: center; height: 250px; border: 1px dashed currentColor; border-radius: 8px; opacity: .6; }
+.carril-anuncio { display: none; }
+/* Pantallas anchas: laterales en vez de entre secciones. 1500px es lo mínimo para que quepan sin tocar la columna central
+   (1100px) ni los carruseles; con poca altura no cabría un banner de 600px, así que se quedan entre secciones */
+@media (min-width: 1500px) and (min-height: 700px) {
+  .hueco-anuncio { display: none; }
+  .carril-anuncio { display: block; position: absolute; top: 0; bottom: 0; width: 160px; }
+  .carril-anuncio.izquierda { left: 10px; }
+  .carril-anuncio.derecha { right: 10px; }
+  .hueco-lateral { position: sticky; top: 80px; padding-block: 24px; text-align: center; }
+  .hueco-lateral .hueco-caja { height: 600px; }
+}

@@ -3,6 +3,13 @@
 Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 
+## 2026-12-04
+
+- **Publicidad (preparación):** huecos en la portada, **apagados**: en móvil y pantallas medianas, antes de «El juego» y del glosario; en pantallas anchas (desde 1500 px), a los lados (`src/data/anuncios.json`). No cargan nada ni usan cookies.
+- **«Adivina el porcentaje»:** al pintar figuras, cuentan como buenas las que has pintado tú, empieces por donde empieces (antes se marcaban siempre las primeras de arriba).
+- **Mapa, matrimonio infantil:** quitado el detalle de preguntas por país, porque en algunos parecía decir lo contrario que su categoría.
+- **Mapa, aborto:** la primera categoría pasa a ser «Prohibido, o permitido solo en casos muy concretos», y corregida la explicación de la de salud (traducciones pendientes de revisión).
+
 ## 2026-12-03
 
 - **Fichas:** el retrato de la ficha gira y enseña la foto real (solo una vez al abrirla y después al tocarlo), y el logro tiene menos interlineado y más margen dentro del pergamino.

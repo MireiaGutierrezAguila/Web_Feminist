@@ -214,7 +214,8 @@
     else if (tema) {   // lo que dice el tema activo sobre este país: su categoría y, si la hay, el detalle
       var d = tema.paises[selId], cat = d ? categoriaDe(d.cat) : null, r = cat ? etiquetaCat('p', 'res-tema', cat) : el('p', 'res-tema', TXT.sinDatosFicha);
       r.style.borderLeftColor = cat ? cat.color : tema.sinDatos.color; f.appendChild(r);
-      var hayDetalle = d && (tema.detalleModo !== 'mujeres' || (d.mujeres && d.mujeres.length) || d.nota);
+      var hayDetalle = d && !tema.sinDetalle && (   // un tema puede ir sin detalle por país (matrimonio infantil)
+        tema.detalleModo !== 'mujeres' || (d.mujeres && d.mujeres.length) || d.nota);
       if (hayDetalle) {
         var det = el('details'), sm = el('summary', '', TXT.saberMas), ul = el('ul', 'detalle'); det.appendChild(sm);
         if (tema.detalleModo === 'mujeres') {   // tema «mujeres al frente del país»: quién mandó y una nota, sin sí/no
