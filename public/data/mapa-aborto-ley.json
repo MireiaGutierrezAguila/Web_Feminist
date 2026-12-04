@@ -24,13 +24,13 @@
       "id": "R",
       "color": "#8A0030",
       "texto": {
-        "es": "Prohibido, o solo si su vida corre peligro",
-        "ca": "Prohibit, o només si la seva vida corre perill",
-        "va": "Prohibit, o només si la seua vida corre perill",
-        "gl": "Prohibido, ou só se a súa vida corre perigo",
-        "eu": "Debekatuta, edo bere bizia arriskuan badago soilik",
-        "oc": "Prohibit, o sonque se era sua vida corre perilh",
-        "en": "Banned, or only if her life is in danger"
+        "es": "Prohibido, o permitido solo en casos muy concretos",
+        "ca": "Prohibit, o permès només en casos molt concrets",
+        "va": "Prohibit, o permés només en casos molt concrets",
+        "gl": "Prohibido, ou permitido só en casos moi concretos",
+        "eu": "Debekatuta, edo oso kasu zehatzetan soilik baimenduta",
+        "oc": "Prohibit, o permetut sonque en casi plan concrets",
+        "en": "Banned, or allowed only in very specific cases"
       },
       "orden": 1
     },
@@ -263,13 +263,13 @@
         "en": "In these countries the law bans abortion, or only allows it if the woman's life is in danger. Some add other exceptions, such as rape: each country's card explains this."
       },
       "S": {
-        "es": "En estos países la ley lo permite si la salud de la mujer corre peligro, pero no por otras razones.",
-        "ca": "En aquests països la llei ho permet si la salut de la dona corre perill, però no per altres raons.",
-        "va": "En estos països la llei ho permet si la salut de la dona corre perill, però no per altres raons.",
-        "gl": "Nestes países a lei permíteo se a saúde da muller corre perigo, pero non por outras razóns.",
-        "eu": "Herrialde hauetan legeak baimentzen du emakumearen osasuna arriskuan badago, baina ez beste arrazoi batzuengatik.",
-        "oc": "En aguesti païsi era lei ac permet se era salut dera hemna corre perilh, mès non per d'autes rasons.",
-        "en": "In these countries the law allows it if the woman's health is in danger, but not for other reasons."
+        "es": "En estos países la ley lo permite si la salud de la mujer corre peligro, pero no por motivos económicos o sociales. Algunos añaden otras excepciones, como la violación: la ficha de cada país lo cuenta.",
+        "ca": "En aquests països la llei ho permet si la salut de la dona corre perill, però no per motius econòmics o socials. Alguns afegeixen altres excepcions, com la violació: la fitxa de cada país ho explica.",
+        "va": "En estos països la llei ho permet si la salut de la dona corre perill, però no per motius econòmics o socials. Alguns afegeixen altres excepcions, com la violació: la fitxa de cada país ho explica.",
+        "gl": "Nestes países a lei permíteo se a saúde da muller corre perigo, pero non por motivos económicos ou sociais. Algúns engaden outras excepcións, como a violación: a ficha de cada país cóntao.",
+        "eu": "Herrialde hauetan legeak baimentzen du emakumearen osasuna arriskuan badago, baina ez arrazoi ekonomiko edo sozialengatik. Batzuek beste salbuespen batzuk gehitzen dituzte, adibidez bortxaketa: herrialde bakoitzaren fitxak kontatzen du.",
+        "oc": "En aguesti païsi era lei ac permet se era salut dera hemna corre perilh, mès non per motius economics o sociaus. Qualqu'un hè afegir d'auti excepcions, coma era violacion: era fitxa de cada país ac conde.",
+        "en": "In these countries the law allows it if the woman's health is in danger, but not for economic or social reasons. Some add other exceptions, such as rape: each country's card explains this."
       },
       "E": {
         "es": "En estos países la ley lo permite si hay problemas económicos o sociales.",

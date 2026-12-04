@@ -2,6 +2,7 @@
   "id": "matrimonio-ley",
   "aviso": "Tema del mapa «La mujer en el mundo»: leyes sobre el matrimonio infantil. Datos del Banco Mundial (Women, Business and the Law 2026). Categorías simplificadas por Mireia (2026-11-20): se juntan las antiguas C y D en una sola. Textos redactados por Claude, pendientes de revisión de Mireia. Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
   "tipo": "categorias",
+ "sinDetalle": true,
   "titulo": {
     "es": "¿En qué países es legal el matrimonio infantil?",
     "ca": "En quins països és legal el matrimoni infantil?",

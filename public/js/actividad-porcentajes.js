@@ -279,7 +279,11 @@
     bo.addEventListener('click', function () { celdas.forEach(function (c) { pon(c, false); }); });
     ok.addEventListener('click', function () {
       if (hecho) return; var pintadas = n; hecho = true; ok.disabled = bo.disabled = true;
-      celdas.forEach(function (c, i) { if (i < real) c.classList.add('real'); else if (c.classList.contains('on')) c.classList.add('sobra'); });
+      /* Cuentan como buenas las que has pintado tú, estén donde estén (hasta llegar a la cifra real); las demás pintadas sobran.
+         Si te faltan, se completan con figuras sin pintar, que salen atenuadas */
+      var faltan = real;
+      celdas.forEach(function (c) { if (!c.classList.contains('on')) return; if (faltan > 0) { c.classList.add('real'); faltan--; } else c.classList.add('sobra'); });
+      celdas.forEach(function (c) { if (faltan > 0 && !c.classList.contains('on')) { c.classList.add('real'); faltan--; } });
       resolverNumerico(t, pintadas, de, TXT.nDe(pintadas, de));
     });
     cuenta.textContent = TXT.pintaAyuda(de); esc.appendChild(cuenta); esc.appendChild(cuadro); ac.appendChild(ok); ac.appendChild(bo); esc.appendChild(ac);
