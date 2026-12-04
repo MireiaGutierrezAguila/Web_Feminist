@@ -2,7 +2,8 @@
   "_nota": "Textos de interfaz en inglés. Traducción de Claude (28-11-2026). Mireia no revisa el inglés: lo deja en manos de Claude (28-11-2026).",
   "_revisada": false,
   "meta": {
-    "tituloPortada": "Feminist · Women who made history"
+    "tituloPortada": "Feminist · Women who made history",
+    "descripcion": "Women past and present, interactive activities, a glossary and a video game."
   },
   "comun": {"masActividades": "More activities", "publicidad": "Advertising", 
     "pantallaCompleta": "Full screen", "pantallaSalir": "Exit full screen",

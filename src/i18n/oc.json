@@ -1,7 +1,8 @@
 {
   "_nota": "Textos de interfaz en aranés (occitano de Arán). Traducción de Claude (01-12-2026), PENDIENTE DE REVISIÓN por una persona que hable aranés (imprescindible antes de publicar la web: es la lengua con menos recursos y la traducción más insegura). Femenino genérico, como en toda la web. «mesesLargos» y «diasSemana» (scripts) son propios del aranés: los navegadores solo traen el occitano general.",
   "meta": {
-    "tituloPortada": "Feminist · Hemnes que heren istòria"
+    "tituloPortada": "Feminist · Hemnes que heren istòria",
+    "descripcion": "Hemnes d’ager e de uei, activitats interactives, glossari e videojòc."
   },
   "comun": {"masActividades": "Mès activitats", "publicidad": "Publicitat", 
     "pantallaCompleta": "Pantalha completa", "pantallaSalir": "Gésser dera pantalha completa",
