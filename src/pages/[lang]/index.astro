@@ -12,6 +12,7 @@ import Juego from '../../components/portada/Juego.astro';
 import Actividades from '../../components/portada/Actividades.astro';
 import Glosario from '../../components/portada/Glosario.astro';
 import Informatica from '../../components/portada/Informatica.astro';
+import HuecoAnuncio from '../../components/HuecoAnuncio.astro';
 import { idiomas, usarTextos } from '../../i18n';
 
 // Una página por idioma de la lista (añadir un idioma allí crea su portada)
@@ -35,11 +36,15 @@ const t = usarTextos(lang);
 
   <main>
     <FondoBajo />
+    <HuecoAnuncio lang={lang} lateral="izquierda" />
+    <HuecoAnuncio lang={lang} lateral="derecha" />
     <div class="wrap">
       <Mujeres lang={lang} />
       <MujeresHoy lang={lang} />
+      <HuecoAnuncio lang={lang} />
       <Juego lang={lang} />
       <Actividades lang={lang} />
+      <HuecoAnuncio lang={lang} />
       <Glosario lang={lang} />
       <Informatica lang={lang} />
     </div>

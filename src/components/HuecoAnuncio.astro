@@ -1,0 +1,29 @@
+---
+// Hueco de publicidad. Solo se pinta si src/data/anuncios.json lo tiene encendido; hoy está apagado.
+// Dos formas: entre secciones (300 × 250, móvil y pantallas medianas) y lateral (160 × 600, pantallas anchas);
+// el CSS de public/css/portada.css enseña unas u otras, nunca las dos.
+// Reserva el tamaño desde el principio para que la página no pegue saltos cuando cargue el anuncio.
+// Todavía no carga nada de ninguna red: dentro solo hay un recuadro de prueba con las medidas.
+// Al poner anuncios de verdad: pedir solo los que se vean (no los ocultos por el CSS).
+import datos from '../data/anuncios.json';
+import { usarTextos } from '../i18n';
+interface Props {
+  lang?: string;
+  lateral?: 'izquierda' | 'derecha';
+}
+const { lang = 'es', lateral } = Astro.props;
+const t = usarTextos(lang);
+---
+{datos.activo && (lateral ? (
+  <div class:list={['carril-anuncio', lateral]}>
+    <aside class="hueco-lateral" aria-label={t('comun.publicidad')}>
+      <p class="hueco-rotulo">{t('comun.publicidad')}</p>
+      <div class="hueco-caja">160 × 600</div>
+    </aside>
+  </div>
+) : (
+  <aside class="hueco-anuncio" aria-label={t('comun.publicidad')}>
+    <p class="hueco-rotulo">{t('comun.publicidad')}</p>
+    <div class="hueco-caja">300 × 250</div>
+  </aside>
+))}
