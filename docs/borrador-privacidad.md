@@ -11,11 +11,11 @@ Mireia Gutiérrez Águila, hola@feministweb.com
 Feminist es una web gratuita. No tiene cuentas ni formularios y no usa herramientas de estadísticas. Muestra publicidad para ayudar a mantenerla.
 
 ## Publicidad [NUEVO]
-Los anuncios los pone Google AdSense. Google y otras empresas de publicidad usan cookies o identificadores para mostrar anuncios, controlar cuántas veces se repiten, medir su funcionamiento y evitar fraudes. Según lo que elijas en el aviso de cookies, también pueden usar tus visitas a esta y a otras webs para elegir qué anuncios enseñarte. Al cargarse un anuncio, reciben datos técnicos como tu dirección IP y la página que estás viendo.
+Los anuncios los pone Google AdSense. Como a esta web también entran niñas y niños, son anuncios no personalizados: no se eligen según lo que hayas visto antes en internet. Aun así, Google y otras empresas de publicidad pueden usar cookies o identificadores para mostrar los anuncios, controlar cuántas veces se repiten, medir su funcionamiento y evitar fraudes. Si no consientes las cookies, puede que veas anuncios limitados o ninguno. Al cargarse un anuncio, reciben datos técnicos como tu dirección IP y la página que estás viendo.
 
 - Cómo usa Google estos datos: https://policies.google.com/technologies/partner-sites
-- Ajustar o desactivar los anuncios personalizados de Google: https://adssettings.google.com
-- Desactivarlos en otras empresas: https://www.aboutads.info/choices/
+- Tus ajustes de anuncios en Google: https://adssettings.google.com
+- Ajustes de otras empresas de publicidad: https://www.aboutads.info/choices/
 
 ## Tu decisión sobre las cookies [NUEVO]
 La primera vez que entras puedes consentir, no consentir o elegir opciones. Puedes cambiar tu decisión cuando quieras con este botón:
@@ -48,7 +48,7 @@ Si tienes menos de 14 años, pide ayuda a una persona adulta antes de responder 
 ---
 
 ## Por decidir antes de publicar
-1. **Anuncios personalizados o no.** La decisión del 27-11-2026 fue «público infantil, no personalizados». Si se configura así, el apartado «Publicidad» debe decirlo y quitar la frase sobre tus visitas a otras webs. Hoy **no está configurado**.
+1. **Anuncios no personalizados: decidido** (Mireia, 04-12-2026). El texto ya lo dice, pero **todavía no está configurado**: hay que configurarlo antes de publicarlo.
 2. **Empresas de publicidad:** revisar la lista de «partners» del mensaje de cookies.
 3. **Botón «Cambiar las cookies»** dentro de esta página (no en el pie, decisión de Mireia, 04-12-2026): hay que programarlo, todavía no existe. Comprobar que reabre el aviso y que Google no añade además un enlace suyo.
 4. **Datos de la titular** (NIF, domicilio) en el aviso legal: según lo que digan en emprendimiento.
