@@ -5,6 +5,7 @@
 import Pie from '../components/Pie.astro';
 import TextosScripts from '../components/TextosScripts.astro';
 import { etiquetaIdioma } from '../i18n';   // <html lang> con el código oficial (p. ej. valenciano = ca-valencia)
+import anuncios from '../data/anuncios.json';
 
 interface Props {
   title: string;
@@ -22,6 +23,8 @@ const { title, lang = 'es' } = Astro.props;
     <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>{title}</title>
+    {/* Verificación de AdSense: solo identifica la web, no carga nada */}
+    <meta name="google-adsense-account" content={anuncios.editor} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Almendra+Display&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@800&family=Cinzel+Decorative:wght@700;900&family=Pirata+One&family=Quintessential&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
