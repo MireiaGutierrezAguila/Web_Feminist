@@ -131,15 +131,10 @@ const redes: { red: string; url: string }[] = hoy && Array.isArray(m.redes) ? m.
       {/* Fuentes abajo, a todo el ancho de la ficha y con letra pequeña (decisión de Mireia, 28-11-2026) */}
       <div class="fa-pie">
         <p class="fa-fuentes"><strong>{t('scripts.fuentes')}</strong>
-          {/* Muchas fuentes (mujeres de hoy): solo una frase con enlace a la página de fuentes, filtrada por su nombre */}
-          {hoy && conFuentes && fuentes.fuentes.length > 2
+          {/* Todas las fichas igual: las fuentes se ven en su página, filtradas por el nombre (decisión de Mireia) */}
+          {conFuentes
             ? <a href={`/${lang}/fuentes/?tipo=ficha&q=${encodeURIComponent(m.nombre)}`} target="_blank" rel="noopener">{t('scripts.fuentesTodas')}</a>
-            : conFuentes
-            ? fuentes.fuentes.map((s: { nombre: string; url?: string }, i: number) => (
-                <>{i > 0 && ' · '}{s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer">{s.nombre}</a> : s.nombre}</>
-              ))
             : <span class={/PENDIENTE/.test(m.fuentes) ? 'fa-pend' : ''}>{m.fuentes}</span>}
-          {conFuentes && fuentes.provisional && <span class="fa-prov"> {t('scripts.provisional')}</span>}
         </p>
         {/* Autor y licencia de la imagen que sale al girar el retrato (la licencia obliga a citarlos donde se enseña) */}
         {foto && <p class="fa-credito"><strong>{t('scripts.imagenDorso')}</strong>{enIdioma(foto.credito, lang)} <a href={foto.fuenteUrl} target="_blank" rel="noopener noreferrer">{t('scripts.origen')}</a> · <a href={foto.licenciaUrl} target="_blank" rel="noopener noreferrer">{t('scripts.licencia')}</a></p>}

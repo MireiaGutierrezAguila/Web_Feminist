@@ -150,6 +150,8 @@ body.arrastrando { cursor: grabbing; }
 @media (max-width: 899px) { .contexto.rincon { transform: scale(.46); } }
 @media (hover: hover) { .contexto.rincon:hover { transform: scale(1); z-index: 70; } }
 body.sin-efectos .contexto { transition: none !important; }
+/* con los resultados y la explicación en pantalla la imagen se esconde: tapaba el texto (en la pareja siguiente vuelve a salir) */
+body[data-fase="listo"] .contexto, body[data-fase="explicado"] .contexto { display: none; }
 /* recorrido que se ilumina entre los dos puntos de la pareja, con los años de diferencia */
 .camino .ruta { fill: none; stroke: var(--oro-claro); stroke-width: 8; stroke-linecap: round; filter: drop-shadow(0 0 8px rgba(232, 206, 134, .95)); transition: opacity .7s; }
 .camino .ruta.apaga { opacity: 0; }
@@ -259,3 +261,7 @@ body.sin-efectos .esp, body.sin-efectos .isla img, body.sin-efectos .isla .play 
 .isla.serp .leyenda { position: absolute; left: 0; right: 0; bottom: 0; padding-top: 16px; background: linear-gradient(180deg, transparent, rgba(8, 5, 12, .72) 55%); border-radius: 0 0 14px 14px; }
 .isla.serp .nombre { margin: 0; font-size: .74rem; line-height: 1.15; } .isla.serp .anios { font-size: .72rem; line-height: 1.2; }
 @media (min-width: 1500px) { .isla.serp .nombre { font-size: .86rem; } .isla.serp .anios { font-size: .8rem; } }
+
+/* móvil: la imagen del rincón baja para no tapar el título, y «Pareja 1 de 6» se separa de la pregunta */
+@media (max-width: 899px) and (min-height: 600px) { html .contexto.rincon { top: 200px; } }
+@media (max-width: 899px) { html body .bandeja .zona-acc { margin-top: 10px; } }

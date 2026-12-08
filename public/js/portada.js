@@ -105,6 +105,14 @@ fondo('esp4', 7, 6.6, 5.3);
       li.appendChild(document.createTextNode(F.t('sinEfemeride')));
     }
     ul.appendChild(li);
+    ajustar(ul, li);
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(function () { ajustar(ul, li); }); }   // la letra definitiva puede ocupar más
+  }
+  /* Si la frase del día es larga, se reduce un poco la letra para que no quede cortada en la hoja del calendario */
+  function ajustar(ul, li) {
+    if (li.className) { return; }   // lemas y «sin efeméride» son cortos
+    li.style.fontSize = '';
+    for (var t = 4.4; t >= 3.4 && ul.scrollHeight > ul.clientHeight + 1; t -= 0.2) { li.style.fontSize = t.toFixed(1) + 'cqw'; }
   }
   window.pintarCalendario = pintar; /* solo para probar otras fechas en la maqueta */
   pintar(fechaInicial());

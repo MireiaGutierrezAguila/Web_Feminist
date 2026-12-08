@@ -201,20 +201,54 @@
     return { x: r.left + r.width * .2, y: r.top + r.height * .35 };
   }
 
-  /* Sube al principio de la página (donde está la neurona) y después sopla; los vientos van de uno en uno */
+  /* ===== Pantalla quieta mientras dura la animación (Mireia): si no, se puede seguir bajando y la neurona no se ve ===== */
+  var bloqueo = false, ancla = null, seguro = null, enSinapsis = false;
+  var TECLAS = [' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown'];
+  function frenar(e) { e.preventDefault(); }
+  function frenarTecla(e) { if (TECLAS.indexOf(e.key) >= 0) { e.preventDefault(); } }
+  // si algo mueve la página (barra lateral o la propia actividad), vuelve donde está la neurona
+  function volver() { if (ancla !== null && Math.abs(window.scrollY - ancla) > 2) { window.scrollTo({ top: ancla, behavior: 'instant' }); } }
+  function bloquear() {
+    clearTimeout(seguro); seguro = setTimeout(liberar, 12000);   // por si algo fallara: nunca se queda bloqueada
+    if (bloqueo) { return; }
+    bloqueo = true;
+    window.addEventListener('wheel', frenar, { passive: false });
+    window.addEventListener('touchmove', frenar, { passive: false });
+    window.addEventListener('keydown', frenarTecla);
+    window.addEventListener('scroll', volver);
+  }
+  function liberar() {
+    clearTimeout(seguro); bloqueo = false; ancla = null;
+    window.removeEventListener('wheel', frenar, { passive: false });
+    window.removeEventListener('touchmove', frenar, { passive: false });
+    window.removeEventListener('keydown', frenarTecla);
+    window.removeEventListener('scroll', volver);
+  }
+  /* Altura a la que hay que dejar la página para ver el camino de neuronas */
+  function alturaCamino() {
+    var c = document.querySelector('.logros-camino');
+    if (!c) { return 0; }
+    var r = c.getBoundingClientRect(), max = document.documentElement.scrollHeight - innerHeight;
+    var y = r.bottom + window.scrollY < innerHeight * .8 ? 0 : r.top + window.scrollY - 90;
+    return Math.max(0, Math.min(max, y));
+  }
+
+  /* Sube hasta la neurona, deja la pantalla quieta y después sopla; los vientos van de uno en uno */
   function viento(origenEl, alLlegar) {
     cola.push({ origenEl: origenEl, alLlegar: alLlegar });
     if (!soplando) { siguienteViento(); }
   }
   function siguienteViento() {
     var v = cola.shift();
-    if (!v) { soplando = false; return; }
+    if (!v) { soplando = false; if (!enSinapsis) { liberar(); } return; }
     soplando = true;
-    var inicio = performance.now();
-    if (window.scrollY > 2) { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    bloquear(); ancla = null;
+    var inicio = performance.now(), destinoY = alturaCamino();
+    if (Math.abs(window.scrollY - destinoY) > 2) { window.scrollTo({ top: destinoY, behavior: 'smooth' }); }
     (function esperar() {
-      // espera a estar arriba (o como mucho 1,2 s) para que se vea la neurona
-      if (window.scrollY > 2 && performance.now() - inicio < 1200) { requestAnimationFrame(esperar); return; }
+      // espera a llegar (o como mucho 1,2 s) para que se vea la neurona
+      if (Math.abs(window.scrollY - destinoY) > 2 && performance.now() - inicio < 1200) { requestAnimationFrame(esperar); return; }
+      ancla = destinoY; volver();
       var f = cabezaNeurona();
       if (!f) { v.alLlegar(); siguienteViento(); return; }
       soplar(centro(v.origenEl), f, v.alLlegar);
@@ -228,13 +262,13 @@
     var d = leer();
     if (d.sinapsis || !caminoCompleto()) { return; }
     d.sinapsis = true; guardar(d);
-    if (sinEfectos()) { cartel(); } else { setTimeout(sinapsis, 1700); }   // espera a que la neurona acabe de avanzar
+    if (sinEfectos()) { cartel(); } else { enSinapsis = true; bloquear(); setTimeout(sinapsis, 1700); }   // espera a que la neurona acabe de avanzar
   }
 
   /* Chispazo dorado en el punto donde la cola de la primera toca las ramitas de la segunda, y las dos laten de luz */
   function sinapsis() {
     var c = document.querySelector('.logros-camino'), f = document.querySelector('.neurona-final');
-    if (!c || !f) { cartel(); return; }
+    if (!c || !f) { enSinapsis = false; liberar(); cartel(); return; }
     var r = f.getBoundingClientRect(), p = { x: r.left + r.width * .12, y: r.top + r.height * .62 };
     c.classList.add('sinapsis');
     var L = crearLienzo(), parts = [], antes = performance.now(), t0 = antes;
@@ -253,7 +287,7 @@
       }
       if (parts.length || t < 1) { requestAnimationFrame(paso); } else { L.lienzo.remove(); }
     })(antes);
-    setTimeout(function () { c.classList.remove('sinapsis'); cartel(); }, 2300);
+    setTimeout(function () { c.classList.remove('sinapsis'); enSinapsis = false; liberar(); cartel(); }, 2300);
   }
 
   /* Cartel final, con las dos neuronas unidas (textos de Mireia en logros.fin*) */

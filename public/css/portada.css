@@ -303,3 +303,6 @@ body.fx .calendario:hover .cal-frente { transform: translateY(-2.2%) rotate(1.5d
   .hueco-lateral { position: sticky; top: 80px; padding-block: 24px; text-align: center; }
   .hueco-lateral .hueco-caja { height: 600px; }
 }
+
+/* En pantallas anchas el título de la portada quedaba casi pegado a la barra de arriba */
+@media (min-width: 900px) { html body h1 { margin-top: 22px; } }

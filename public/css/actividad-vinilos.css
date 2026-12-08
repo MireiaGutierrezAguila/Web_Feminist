@@ -227,6 +227,10 @@ footer .envoltorio { padding: 22px 0 28px; } .firma { margin: 0; font-family: va
 header.cab .envoltorio { position: relative; }
 .auris { position: absolute; right: 0; top: 60px; width: clamp(130px, 20vw, 210px); pointer-events: none; }
 @media (min-width: 641px) { html header.cab { z-index: 2; } }
+/* mientras se arrastra un vinilo, el contenido sube por encima de la cabecera: así el disco no pasa por debajo de los auriculares */
+html main:has(.disco.arrastrando) { z-index: 4; }
+/* jugando, los auriculares se hacen más pequeños para no tapar el texto de las zonas */
+@media (min-width: 641px) { body:has(#pJuego:not([hidden])) .auris { top: 64px; width: clamp(110px, 13vw, 160px); } }
 .fuente-pie { margin: 10px 0 0; font-size: .85rem; color: var(--suave); }
 .ref-enlace a { color: var(--oro-claro); }
 @media (max-width: 640px) { .auris { top: 96px; width: 110px; opacity: .3; } }

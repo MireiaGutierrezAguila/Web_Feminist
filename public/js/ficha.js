@@ -137,15 +137,9 @@
     q.appendChild(F.el('p', '', m.quien)); der.appendChild(q);
     var fu = F.el('p', 'fa-fuentes'); fu.appendChild(F.el('strong', '', F.t('fuentes')));
     var lista = fuentesFicha[m.slug]; // data/fuentes-fichas.json; sin ellas se muestra el texto de mujeres.json
-    if (m.hoy && lista && lista.fuentes && lista.fuentes.length > 2) {
-      // Muchas fuentes (mujeres de hoy): solo una frase con enlace a la página de fuentes, ya filtrada por su nombre
+    if (lista && lista.fuentes && lista.fuentes.length) {
+      // Todas las fichas igual: una frase con enlace a la página de fuentes, ya filtrada por su nombre
       fu.appendChild(enlace(F.t('fuentesTodas'), '/' + F.lang + '/fuentes/?tipo=ficha&q=' + encodeURIComponent(m.nombre)));
-    } else if (lista && lista.fuentes && lista.fuentes.length) {
-      lista.fuentes.forEach(function (s, i) {
-        if (i) { fu.appendChild(document.createTextNode(' · ')); }
-        if (s.url) { fu.appendChild(enlace(s.nombre, s.url)); } else { fu.appendChild(document.createTextNode(s.nombre)); }
-      });
-      if (lista.provisional) { fu.appendChild(F.el('span', 'fa-prov', ' ' + F.t('provisional'))); }
     } else {
       fu.appendChild(F.el('span', /PENDIENTE/.test(m.fuentes) ? 'fa-pend' : '', m.fuentes));
     }
