@@ -6,6 +6,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 ## 2026-12-04
 
 - **«Adivina el porcentaje» (08-12-2026):** en móvil, el botón «Siguiente» queda fijo en la parte baja de la pantalla; antes había que bajar a buscarlo.
+- **Vinilos (08-12-2026):** al arrastrar, las zonas detectan el disco en cuanto su borde de arriba entra en ellas; ya no hace falta llevar el dedo hasta la zona.
 - **AdMob (08-12-2026):** añadido `public/app-ads.txt`, que autoriza los anuncios del juego con la misma cuenta que la web.
 - **Línea del tiempo (08-12-2026):** la imagen de esquina se esconde mientras se ven los resultados y la explicación, porque tapaba el texto. En móvil, además, se desvanece al llegar a la esquina, para no tapar punteros ni islas.
 - **Repaso (08-12-2026):** en vinilos el disco ya no pasa por debajo de los auriculares; la pantalla se queda quieta mientras dura la animación de la neurona; todas las fichas enlazan a la página de fuentes y solo muestran el crédito de la imagen. Además: tarjetas de «Adivina el porcentaje» en móvil, imagen flotante y «Pareja 1 de 6» en la línea del tiempo, auriculares sobre las zonas de vinilos, texto del calendario cortado y título de la portada pegado a la barra.
