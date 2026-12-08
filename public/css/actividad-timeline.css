@@ -150,6 +150,8 @@ body.arrastrando { cursor: grabbing; }
 @media (max-width: 899px) { .contexto.rincon { transform: scale(.46); } }
 @media (hover: hover) { .contexto.rincon:hover { transform: scale(1); z-index: 70; } }
 body.sin-efectos .contexto { transition: none !important; }
+/* con los resultados y la explicación en pantalla la imagen se esconde: tapaba el texto (en la pareja siguiente vuelve a salir) */
+body[data-fase="listo"] .contexto, body[data-fase="explicado"] .contexto { display: none; }
 /* recorrido que se ilumina entre los dos puntos de la pareja, con los años de diferencia */
 .camino .ruta { fill: none; stroke: var(--oro-claro); stroke-width: 8; stroke-linecap: round; filter: drop-shadow(0 0 8px rgba(232, 206, 134, .95)); transition: opacity .7s; }
 .camino .ruta.apaga { opacity: 0; }
