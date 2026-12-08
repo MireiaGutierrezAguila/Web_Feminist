@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-04
 
+- **Promoción (08-12-2026):** imágenes de correo en los 7 idiomas (nueva la del juego, con QR; traducciones pendientes de revisión), borrador en catalán para los puntos de información a la mujer y el juego añadido a los borradores.
 - **«Adivina el porcentaje» (08-12-2026):** en móvil, el botón «Siguiente» queda fijo en la parte baja de la pantalla; antes había que bajar a buscarlo.
 - **Mujeres de hoy (08-12-2026):** las cartas sin foto dicen «Foto próximamente» en todos los idiomas (traducciones pendientes de revisión).
 - **Vinilos (08-12-2026):** al arrastrar, las zonas detectan el disco en cuanto su borde de arriba entra en ellas; ya no hace falta llevar el dedo hasta la zona.

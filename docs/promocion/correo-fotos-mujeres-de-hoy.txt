@@ -5,7 +5,7 @@ Apareces en Feminist: ¿me dejas una foto tuya? 📷
 
 ¡Hola, [nombre]!
 
-Soy Mireia. Fui maestra durante más de 15 años, ahora soy informática y he creado Feminist, una web educativa y gratuita sobre las mujeres y su historia.
+Soy Mireia. Fui maestra durante años, ahora soy informática y he creado Feminist, una web educativa y gratuita sobre las mujeres y su historia.
 
 👉 https://feministweb.com
 
@@ -14,6 +14,11 @@ Apareces en la sección «Mujeres de hoy», con una carta que al girarla muestra
 ¿Me envías una foto y me confirmas estas dos cosas?
 1. Que me das permiso para publicarla en la web.
 2. El nombre de quien hizo la foto, para ponerlo junto a ella, y que esa persona también está de acuerdo.
+
+También he creado Feminist, el videojuego para móvil: divertido, reivindicativo y feminista. Está en Google Play (Android):
+🎮 https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist
+
+(Insertar aquí la imagen juego-correo-es.jpg)
 
 Por transparencia: la web es gratuita y tendrá publicidad no personalizada para ayudar a mantenerla.
 
