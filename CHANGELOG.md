@@ -6,6 +6,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 ## 2026-12-04
 
 - **«Adivina el porcentaje» (08-12-2026):** en móvil, el botón «Siguiente» queda fijo en la parte baja de la pantalla; antes había que bajar a buscarlo.
+- **Mujeres de hoy (08-12-2026):** las cartas sin foto dicen «Foto próximamente» en todos los idiomas (traducciones pendientes de revisión).
 - **Vinilos (08-12-2026):** al arrastrar, las zonas detectan el disco en cuanto su borde de arriba entra en ellas; ya no hace falta llevar el dedo hasta la zona.
 - **AdMob (08-12-2026):** añadido `public/app-ads.txt`, que autoriza los anuncios del juego con la misma cuenta que la web.
 - **Línea del tiempo (08-12-2026):** la imagen de esquina se esconde mientras se ven los resultados y la explicación, porque tapaba el texto. En móvil, además, se desvanece al llegar a la esquina, para no tapar punteros ni islas.

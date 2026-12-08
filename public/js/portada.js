@@ -288,8 +288,6 @@ F.cargar().then(function () { return F.cargarObjetos(); }).then(function () { re
             a.appendChild(document.createTextNode(F.dato(sin)));
           } else {
             a.appendChild(document.createTextNode(F.t('fotoPendiente')));
-            a.appendChild(document.createElement('br'));
-            a.appendChild(document.createTextNode(F.t('autorPendiente')));
           }
         }
         cara.appendChild(a);
