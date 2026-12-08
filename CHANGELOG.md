@@ -5,6 +5,7 @@ Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 ## 2026-12-04
 
+- **Repaso (08-12-2026):** en vinilos el disco ya no pasa por debajo de los auriculares; la pantalla se queda quieta mientras dura la animación de la neurona; todas las fichas enlazan a la página de fuentes y solo muestran el crédito de la imagen. Además: tarjetas de «Adivina el porcentaje» en móvil, imagen flotante y «Pareja 1 de 6» en la línea del tiempo, auriculares sobre las zonas de vinilos, texto del calendario cortado y título de la portada pegado a la barra.
 - **Compartir enlaces:** imagen (`public/img/compartir.jpg`), título y resumen en cada página; resumen general en los 7 idiomas, pendiente de revisión.
 - **Entrada animada:** nuevo dibujo de la chica, hecho por Mireia (el anterior queda en `docs/originales/`).
 - **Títulos:** las dos «o» de «Cookies» ya no salen montadas (se quita el ajuste automático entre letras en los títulos).

@@ -259,3 +259,7 @@ body.sin-efectos .esp, body.sin-efectos .isla img, body.sin-efectos .isla .play 
 .isla.serp .leyenda { position: absolute; left: 0; right: 0; bottom: 0; padding-top: 16px; background: linear-gradient(180deg, transparent, rgba(8, 5, 12, .72) 55%); border-radius: 0 0 14px 14px; }
 .isla.serp .nombre { margin: 0; font-size: .74rem; line-height: 1.15; } .isla.serp .anios { font-size: .72rem; line-height: 1.2; }
 @media (min-width: 1500px) { .isla.serp .nombre { font-size: .86rem; } .isla.serp .anios { font-size: .8rem; } }
+
+/* móvil: la imagen del rincón baja para no tapar el título, y «Pareja 1 de 6» se separa de la pregunta */
+@media (max-width: 899px) and (min-height: 600px) { html .contexto.rincon { top: 200px; } }
+@media (max-width: 899px) { html body .bandeja .zona-acc { margin-top: 10px; } }

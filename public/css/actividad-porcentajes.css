@@ -234,3 +234,11 @@ header.cab .envoltorio { position: relative; }
 .btn-efectos { position: absolute; right: 0; top: 18px; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; min-height: 40px; font: inherit; font-size: .9rem; font-weight: 700; color: var(--blanco); background: rgba(23, 18, 31, .85); border: 1px solid rgba(185, 177, 201, .5); border-radius: 99px; cursor: pointer; }
 .btn-efectos:hover { border-color: var(--oro-claro); color: var(--oro-claro); }
 body.sin-efectos .esp, body.sin-efectos .ruleta .aguja, body.sin-efectos .ruleta .play, body.sin-efectos .pulsador .luz, body.sin-efectos .tablero, body.sin-efectos .confeti { animation: none !important; }
+
+/* En móviles estrechos las tarjetas de «cómo se juega» se salían por la derecha (los títulos largos las ensanchaban) */
+@media (max-width: 430px) {
+  html .guia { grid-template-columns: minmax(0, 1fr); }
+  html .guia li { padding: 16px 14px; column-gap: 12px; grid-template-columns: 64px minmax(0, 1fr); }
+  html .guia li .ico, html .guia li .ico img { max-width: 64px; }
+  html .guia li strong { overflow-wrap: anywhere; font-size: 1.05rem; }
+}
