@@ -1,0 +1,53 @@
+NOTAS PARA MIREIA (borrar antes de enviar; no forman parte del correo)
+Para las 10 mujeres de hoy que ya tienen foto. Rellena [autoría y licencia] y [enlace a tu ficha] con esta tabla (datos de public/data/fotos.json):
+
+- Henar Álvarez      · HenarAlvarez2023 (Wikimedia Commons) · CC BY-SA 4.0   · https://feministweb.com/es/mujeres/henar-alvarez/
+- Eva Hache          · Carlos Delgado · CC BY-SA 3.0                        · https://feministweb.com/es/mujeres/eva-hache/
+- Leticia Dolera     · Mario A. P. · CC BY-SA 2.0                           · https://feministweb.com/es/mujeres/leticia-dolera/
+- Raquel Riba Rossy  · Raquel Riba Rossy · CC0 1.0 (dominio público)        · https://feministweb.com/es/mujeres/raquel-riba-rossy/
+- Sara García Alonso · Sebastiaan ter Burg · CC BY 2.0                      · https://feministweb.com/es/mujeres/sara-garcia-alonso/
+- Inés Hernand       · PatriHorrillo (Wikimedia Commons) · CC BY-SA 4.0     · https://feministweb.com/es/mujeres/ines-hernand/
+- Raquel Córcoles    · Raquel Córcoles · CC0 1.0 (dominio público)          · https://feministweb.com/es/mujeres/raquel-corcoles/
+- Cristina Fallarás  · Universitat de Girona (Flickr) · CC BY-SA 2.0        · https://feministweb.com/es/mujeres/cristina-fallaras/
+- Rigoberta Bandini  · Pedro J. Pacheco · CC BY-SA 4.0                      · https://feministweb.com/es/mujeres/rigoberta-bandini/
+- Rocío Vidal        · infoLibre · CC BY 3.0                                · https://feministweb.com/es/mujeres/rocio-vidal/
+
+Comprueba que cada enlace de ficha abre antes de enviarlo (no los he abierto uno a uno).
+
+----------------------------------------------------------------------
+
+ASUNTO
+Apareces en Feminist: ¿quieres cambiar algo de tu carta? 💜
+
+(Insertar aquí la imagen cabecera-correo.jpg)
+
+¡Hola, [nombre]!
+
+Soy Mireia. Fui maestra durante años, ahora soy informática y he creado Feminist, una web educativa y gratuita sobre las mujeres y su historia.
+
+👉 https://feministweb.com
+
+Apareces en la sección «Mujeres de hoy», con una carta que al girarla muestra tu foto y una ficha con tu trayectoria:
+👉 [enlace a tu ficha]
+
+La foto que uso ahora es de [autoría y licencia]. Si prefieres que aparezca otra, me encantará poner la que elijas tú. Solo necesito que me envíes la foto y me confirmes:
+1. Que me das permiso para publicarla en la web.
+2. El nombre de quien hizo la foto, para ponerlo junto a ella, y que esa persona también está de acuerdo.
+
+Y si hay algo de lo que cuento sobre ti que quieras corregir, matizar o añadir, dímelo y lo cambio.
+
+También he creado Feminist, el videojuego para móvil: divertido, reivindicativo y feminista. Está en Google Play (Android):
+🎮 https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist
+
+(Insertar aquí la imagen promo-correo-es.jpg)
+
+Por transparencia: la web es gratuita y tendrá publicidad no personalizada para ayudar a mantenerla.
+
+Si prefieres no aparecer, dímelo sin problema y te quito.
+
+¡Gracias por todo lo que haces!
+
+Mireia Gutiérrez Águila
+Feminist · https://feministweb.com
+Conóceme · https://mireiagutierrezaguila.github.io/Portfolio_Mireia/
+hola@feministweb.com · Instagram @feminist_web

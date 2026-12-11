@@ -150,6 +150,10 @@ body.arrastrando { cursor: grabbing; }
 @media (max-width: 899px) { .contexto.rincon { transform: scale(.46); } }
 @media (hover: hover) { .contexto.rincon:hover { transform: scale(1); z-index: 70; } }
 body.sin-efectos .contexto { transition: none !important; }
+/* en móvil (vertical y apaisado) no cabe en la esquina sin tapar punteros o islas: viaja hasta allí y se desvanece */
+@media (max-width: 899px), (max-height: 500px) {
+  .contexto.rincon { opacity: 0; visibility: hidden; transition: transform .9s cubic-bezier(.3, 1.1, .5, 1), opacity .5s .4s, visibility 0s .9s; }
+}
 /* con los resultados y la explicación en pantalla la imagen se esconde: tapaba el texto (en la pareja siguiente vuelve a salir) */
 body[data-fase="listo"] .contexto, body[data-fase="explicado"] .contexto { display: none; }
 /* recorrido que se ilumina entre los dos puntos de la pareja, con los años de diferencia */

@@ -188,6 +188,14 @@
   (function () {
     var stage = $('carrusel');
     function zonaBajo(x, y) { var z = null; document.querySelectorAll('.zona').forEach(function (b) { var r = b.getBoundingClientRect(); if (x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) { z = b; } }); return z; }
+    /* zona a la que va el disco: la que está bajo el dedo o, si no, la que toca el borde de arriba del vinilo (la más cercana a su centro).
+       Así no hace falta subir el dedo hasta la zona: el disco es grande y basta con que asome dentro */
+    function zonaDestino(x, y) {
+      var z = zonaBajo(x, y); if (z) { return z; }
+      var cx = g.rect.left + g.rect.width / 2 + x - g.x0, arriba = g.rect.top + y - g.y0, cerca = Infinity;
+      document.querySelectorAll('.zona').forEach(function (b) { var r = b.getBoundingClientRect(), d = Math.abs(cx - (r.left + r.right) / 2); if (arriba <= r.bottom - 12 && d < cerca) { cerca = d; z = b; } });
+      return z;
+    }
     function marcar(z) { document.querySelectorAll('.zona').forEach(function (b) { b.classList.toggle('encima', b === z); }); }
     function devolver(d) { d.classList.remove('arrastrando'); ['position', 'left', 'top', 'width', 'height', 'transform'].forEach(function (p) { d.style[p] = ''; }); }
     stage.addEventListener('pointerdown', function (e) {
@@ -207,15 +215,15 @@
       }
       if (g.modo === 'carrusel') { pos = g.pos0 - dx / (medidas().d * 1.15); colocar(); }
       else if (g.modo === 'disco') {
-        discos[g.i].style.transform = 'translate(' + dx + 'px,' + dy + 'px) rotate(' + (dx * 0.05) + 'deg)'; marcar(zonaBajo(e.clientX, e.clientY));
+        discos[g.i].style.transform = 'translate(' + dx + 'px,' + dy + 'px) rotate(' + (dx * 0.05) + 'deg)'; marcar(zonaDestino(e.clientX, e.clientY));
         var t = Date.now();
         if (!reduce && t - g.ult > 45) { g.ult = t; var s = el('i', 'estela'); s.style.left = e.clientX + 'px'; s.style.top = e.clientY + 'px'; document.body.appendChild(s); setTimeout(function () { s.remove(); }, 650); }
       }
     });
     function fin(e) {
       if (!g || e.pointerId !== g.id) { return; }
-      var gg = g; g = null; marcar(null);
-      if (gg.modo === 'disco') { var z = e.type === 'pointerup' ? zonaBajo(e.clientX, e.clientY) : null; devolver(discos[gg.i]); if (z) { clasificar(gg.i, z.dataset.zona); } }
+      var z = g.modo === 'disco' && e.type === 'pointerup' ? zonaDestino(e.clientX, e.clientY) : null, gg = g; g = null; marcar(null);   // la zona se calcula antes de olvidar el gesto
+      if (gg.modo === 'disco') { devolver(discos[gg.i]); if (z) { clasificar(gg.i, z.dataset.zona); } }
       else if (gg.modo === 'carrusel') { animarA(Math.round(pos)); }
       else if (e.type === 'pointerup' && gg.i >= 0) { seleccionar(gg.i); } // un toque sin mover: elegir ese disco
     }

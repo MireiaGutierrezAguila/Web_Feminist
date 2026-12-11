@@ -10,7 +10,7 @@
 
 1. **Dar continuidad al videojuego *Feminist*** (juego móvil hecho en Unreal Engine, publicado en itch.io y próximamente en Google Play). El juego enlazará a esta web y la web servirá también para dar a conocer el juego.
 2. **Concienciar sobre la importancia del feminismo**, llegando al máximo de personas: mujeres y hombres, jóvenes, niñas y niños. Que conozcan su historia y reflexionen sobre ella.
-3. **Educar.** Mireia fue maestra durante más de 15 años y le apasiona educar. La web debe tener un enfoque didáctico, adaptado a distintas edades.
+3. **Educar.** Mireia fue maestra durante años y le apasiona educar. La web debe tener un enfoque didáctico, adaptado a distintas edades.
 4. **Ser un ejemplo de que las mujeres podemos ser lo que queramos.** Debe quedar claro que toda la web la ha hecho una mujer, en un sector (la informática) donde las mujeres son una clara minoría. Mireia pasó de la educación a la informática, un trabajo que en su momento ni se había planteado.
 5. **Ser una web fiable.** Todo, absolutamente todo, debe tener referencias visibles de dónde sale la información.
 
