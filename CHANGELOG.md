@@ -3,6 +3,10 @@
 Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
 
+## 2026-12-12
+
+- **Mapa, aborto:** revisados los cambios de ley posteriores a los datos de la ONU. Cambian de categoría Nueva Zelanda, Tailandia, Finlandia, San Marino y Corea del Sur (permitido), Benín (económicos o sociales) y Angola (salud, corrección); se actualiza la ficha de Polonia, Malta, Emiratos Árabes, Estados Unidos e Irán. Fuentes en la página de referencias (notas y traducciones pendientes de revisión).
+
 ## 2026-12-04
 
 - **Promoción (08-12-2026):** imágenes de correo en los 7 idiomas (nueva la del juego, con QR; traducciones pendientes de revisión), borrador en catalán para los puntos de información a la mujer y el juego añadido a los borradores.
