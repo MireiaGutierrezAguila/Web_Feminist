@@ -75,6 +75,14 @@ const a = (clave: string) => t(`actividadPancarta.${clave}`);
     </div>
     <p class="oculto" id="anuncio" aria-live="polite"></p>
   </main>
+  {/* Texto fijo bajo la actividad: explica con palabras sencillas de qué va (se ve sin JavaScript y lo leen los buscadores). Estilos en subpagina.css */}
+  <section class="acerca" aria-labelledby="acercaTitulo">
+    <div class="acerca-txt">
+      <h2 id="acercaTitulo">{a('acercaTitulo')}</h2>
+      <p>{a('acercaP1')}</p>
+      <p>{a('acercaP2')}</p>
+    </div>
+  </section>
 
   <dialog class="intro" id="intro" aria-labelledby="introTitulo">
     <h2 id="introTitulo"></h2>

@@ -24,6 +24,7 @@ const sinTraduccion = ['gl', 'eu', 'oc', 'en'].includes(lang as string);
   </Fragment>
 
   <main class="envoltorio">
+    <p class="intro-glosario">{t('glosarioPagina.intro')}</p>
     {sinTraduccion && <p class="aviso-permiso">{t('glosarioPagina.avisoPermiso')}</p>}
     <div class="buscar">
       <label for="q" id="lBuscar">{t('glosarioPagina.buscar')}</label>

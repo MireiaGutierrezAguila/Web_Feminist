@@ -18,6 +18,9 @@ header.top { padding-block: 14px 0; position: relative; z-index: 5; }
 .logo { font-family: var(--logo); font-size: 2rem; text-decoration: none; display: flex; align-items: center; gap: 8px; letter-spacing: .04em; }
 .venus { width: 22px; height: 30px; flex: none; }
 .controles { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+/* Aviso «traducido con IA» bajo el selector de idioma (solo gl, eu y oc); a la derecha, como los botones */
+.aviso-ia-cab { margin: 8px 0 0; max-width: 360px; margin-left: auto; text-align: right; font-size: .8rem; line-height: 1.35; opacity: .85; }
+.aviso-ia-cab a { color: var(--oro-claro); }
 .idiomas { display: flex; gap: 6px; }
 .idiomas button, .idiomas a, .fx-btn { font: 700 .85rem var(--fuente-texto); min-width: 44px; min-height: 44px; border-radius: 10px; border: 2px solid var(--borde); color: var(--boton-texto); background: transparent; cursor: pointer; padding-inline: 12px; }
 .idiomas button[aria-pressed="true"], .idiomas a[aria-current="page"] { background: var(--borde); color: var(--boton-activo-texto); }

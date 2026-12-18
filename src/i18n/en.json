@@ -123,6 +123,7 @@
     "tituloPagina": "Feminist glossary · Feminist",
     "titulo": "Feminist glossary",
     "subtitulo": "Words worth knowing, explained by professionals.",
+    "intro": "Here is a dictionary of words you hear a lot when people talk about feminism and equality: some very well known, like “sisterhood” (sororidad), “patriarchy” or “gender pay gap”, and others you may never have heard. Tap a letter to see the words that start with it, or type the one you are looking for in the search box. The definitions are not ours: they were written by professionals at the Ajuntament de Barcelona and we reproduce them as they are, so some of them deal with difficult subjects.",
     "buscar": "Search for a word",
     "buscarPh": "Type a word or part of it…",
     "limpiar": "Clear",
@@ -249,6 +250,9 @@
     "refFichas": "See references for the profiles"
   },
   "actividadFrases": {
+    "acercaTitulo": "What's this about?",
+    "acercaP1": "We show you a quote and three women from history. Your mission is to tap the one you think said it.",
+    "acercaP2": "Then we tell you who really said it and who that woman was. The quotes come from very different times and countries: one of them is bound to surprise you, and you'll get to know women you may not have heard of.",
     "tituloPagina": "Who said what? · Feminist",
     "titulo": "Who said what?",
     "subtitulo": "Read the quote and guess which woman from history said it.",
@@ -284,6 +288,9 @@
     "alt": "Portrait of {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "What's this about?",
+    "acercaP1": "Picture a huge timeline and two feminist news items with no date: the same right in two different countries, like when women could first vote. Your mission is to place each one in the year you think it happened.",
+    "acercaP2": "You'll probably get some wrong, and that's the fun part: when you see the real year, you find out how long it took for something that feels normal today to arrive, and that it didn't reach every place at once. The islands mark the big moments in history to help you find your way, and they come with videos. You don't need to know anything beforehand: you learn by playing.",
     "tituloPagina": "The timeline · Feminist",
     "titulo": "The timeline",
     "hIntro": "How to play",
@@ -319,6 +326,9 @@
     "videoTit": "Memorias de Pez video: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "What's this about?",
+    "acercaP1": "Each round you get a question with a real fact about topics like work and money, sport or music, and you have to guess the number.",
+    "acercaP2": "But before you answer, you have to spin the wheel, which decides how you answer: with a crazy counter, with a speedometer, by colouring in people, or by choosing between two cards. At the end you see the real number, and the closer you are, the more points you get. Most of the time you won't get it right first try, and that's exactly where it gets interesting.",
     "tituloPagina": "Guess the percentage · Feminist",
     "titulo": "Guess the percentage",
     "subtitulo": "Will you get it right or be surprised?",
@@ -389,6 +399,9 @@
     "fuentePie": "Activity “Guess the percentage”: data taken from the Instituto de las Mujeres (Government of Spain), “Mujeres en cifras” (Women in figures)."
   },
   "actividadVinilos": {
+    "acercaTitulo": "What's this about?",
+    "acercaP1": "Here the challenge is to stop and read a piece of the lyrics and decide what message it sends: whether it supports women, whether it keeps stereotypes going, or whether it's neutral (although I'll tell you now that no song is).",
+    "acercaP2": "If you get it right, you pick what the song is about and the song's card opens, with an explanation and the clip to listen to. Some songs have swear words: they're covered by default, and you decide if you want to see them as they are. It's not about judging your taste, but about listening with different ears.",
     "tituloPagina": "The Critical Vinyl · Feminist",
     "titulo": "The Critical Vinyl",
     "subtitulo": "What do these lyrics tell you?",
@@ -456,6 +469,9 @@
     "resultadoAria": "Record result"
   },
   "actividadMapa": {
+    "acercaTitulo": "What's this about?",
+    "acercaP1": "This is a world map to see at a glance how women's rights are doing in each country. You pick a topic (what the law says about abortion, where child marriage is legal, or where a woman has been in charge) and the map is coloured according to what happens in each place.",
+    "acercaP2": "Tap a country, or find it in the list, and it gives you the details. If you fancy a challenge, there's a game where you guess what each country's law says before you see it. You'll probably get a surprise: rights aren't the same everywhere, and they didn't arrive everywhere at the same time.",
     "tituloPagina": "Women around the world · Feminist",
     "titulo": "Women around the world",
     "subtitulo": "A global view",
@@ -518,6 +534,9 @@
     "fuentePie": "Map made with Natural Earth and the Equal Earth projection."
   },
   "actividadPancarta": {
+    "acercaTitulo": "What's this about?",
+    "acercaP1": "Here you're the designer. Create your own protest banner or feminist T-shirt: pick the model and the colour, and add the images and phrases you like most, in whatever order you want.",
+    "acercaP2": "You can change the font, size, colour and even the curve of the text until it looks the way you imagined. When you're done, you download the design as an image to print it and take it to a march, to school, or wear it whenever you like. Your design isn't saved on the website: it's yours alone.",
     "tituloPagina": "Make your banner or T-shirt · Feminist",
     "titulo": "Make your banner or T-shirt",
     "subtitulo": "Design your own message.",

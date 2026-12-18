@@ -4,7 +4,7 @@
     "tituloPortada": "Feminist · Mulleres que fixeron historia",
     "descripcion": "Mulleres de onte e de hoxe, actividades interactivas, glosario e videoxogo."
   },
-  "comun": {"masActividades": "Máis actividades", "publicidad": "Publicidade", 
+  "comun": {"avisoTraduccionIA": "Esta tradución está feita con IA. Se ves algún erro, escríbenos:", "masActividades": "Máis actividades", "publicidad": "Publicidade", 
     "pantallaCompleta": "Pantalla completa", "pantallaSalir": "Saír da pantalla completa",
     "pestanaNueva": "(ábrese nunha pestana nova)"
   },
@@ -145,6 +145,7 @@
     "tituloPagina": "Glosario feminista · Feminist",
     "titulo": "Glosario feminista",
     "subtitulo": "Palabras que convén coñecer, explicadas por profesionais.",
+    "intro": "Aquí tes un dicionario de palabras que se escoitan moito cando se fala de feminismo e igualdade: algunhas moi coñecidas, como «sororidade», «patriarcado» ou «fenda salarial de xénero», e outras que quizais nunca escoitaras. Preme unha letra para ver as palabras que comezan por ela, ou escribe no buscador a que che interese. As definicións non son nosas: escribíronas profesionais do Ajuntament de Barcelona e reproducímolas tal cal, así que algunhas falan de temas duros.",
     "buscar": "Buscar unha palabra",
     "buscarPh": "Escribe unha palabra ou parte dela…",
     "limpiar": "Borrar",
@@ -271,6 +272,9 @@
     "refFichas": "Ver referencias das fichas"
   },
   "actividadFrases": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Ensinámosche unha frase e tres mulleres da historia. A túa misión é tocar a que cres que a dixo.",
+    "acercaP2": "Despois contámosche quen a dixo de verdade e quen foi esa muller. Hai frases de épocas e países moi distintos: seguro que algunha te sorprende, e de paso descobres mulleres que quizais non coñecías.",
     "tituloPagina": "Quen dixo que? · Feminist",
     "titulo": "Quen dixo que?",
     "subtitulo": "Le a frase e adiviña que muller da historia a dixo.",
@@ -306,6 +310,9 @@
     "alt": "Retrato de {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Imaxina unha liña do tempo enorme e dúas noticias feministas sen data: o mesmo dereito en dous países distintos, como cando puideron votar as mulleres. A túa misión é colocar cada unha no ano en que cres que pasou.",
+    "acercaP2": "Seguro que te equivocas nalgunha, e aí está a graza: ao ver o ano real descobres canto tardou en chegar algo que hoxe parece normal, e que non chegou a todos os sitios á vez. As illas márcanche os grandes momentos da historia para que te orientes, e teñen vídeo. Non fai falta saber nada antes: apréndese xogando.",
     "tituloPagina": "A liña do tempo · Feminist",
     "titulo": "A liña do tempo",
     "hIntro": "Como se xoga",
@@ -341,6 +348,9 @@
     "videoTit": "Vídeo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Cada rolda sae unha pregunta cun dato real sobre temas como o traballo e o diñeiro, o deporte ou a música, e tes que adiviñar a cifra.",
+    "acercaP2": "Pero antes de contestar tes que xirar a ruleta, que decide como respondes: cun contador tolo, cun contaquilómetros, pintando persoas ou escollendo entre dúas cartas. Ao final ves a cifra real, e canto máis preto esteas, máis puntos te levas. O normal é non acertar á primeira, e xusto aí está o interesante.",
     "tituloPagina": "Adiviña a porcentaxe · Feminist",
     "titulo": "Adiviña a porcentaxe",
     "subtitulo": "Acertarás ou levarás unha sorpresa?",
@@ -411,6 +421,9 @@
     "fuentePie": "Actividade «Adiviña a porcentaxe»: datos extraídos do Instituto de las Mujeres (Goberno de España), «Mujeres en cifras»."
   },
   "actividadVinilos": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Aquí o reto é parar a ler un anaco da letra e decidir que mensaxe transmite: se apoia as mulleres, se perpetúa estereotipos ou se é neutra (aínda que xa che adianto que ningunha canción o é).",
+    "acercaP2": "Se acertas, escolles de que tema fala e ábrese a ficha da canción, cunha explicación e o fragmento para escoitalo. Algunhas cancións levan palabrotas: por defecto saen tapadas, e ti decides se queres velas tal cual. Non se trata de xulgar os teus gustos, senón de escoitar con outros oídos.",
     "tituloPagina": "O Vinilo Crítico · Feminist",
     "titulo": "O Vinilo Crítico",
     "subtitulo": "Que che transmiten estas letras?",
@@ -478,6 +491,9 @@
     "resultadoAria": "Resultado do disco"
   },
   "actividadMapa": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Isto é un mapa do mundo para ver dunha ollada como están os dereitos das mulleres en cada país. Escolles un tema (que di a lei sobre o aborto, onde é legal o matrimonio infantil ou onde mandou unha muller) e o mapa píntase de cores segundo o que pasa en cada sitio.",
+    "acercaP2": "Toca un país, ou búscao na lista, e cóntache os detalles. Se che apetece un reto, hai un xogo para adiviñar que di a lei de cada país antes de velo. Seguro que te levas algunha sorpresa: os dereitos non son iguais en todas partes nin chegaron á vez.",
     "tituloPagina": "A muller no mundo · Feminist",
     "titulo": "A muller no mundo",
     "subtitulo": "Unha mirada global",
@@ -540,6 +556,9 @@
     "fuentePie": "Mapa feito con Natural Earth e proxección Equal Earth."
   },
   "actividadPancarta": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Aquí es ti quen deseña. Crea a túa propia pancarta de protesta ou a túa camiseta feminista: escolles o modelo e a cor, e engades as imaxes e frases que máis che gusten, na orde que queiras.",
+    "acercaP2": "Podes cambiar a letra, o tamaño, a cor e ata a curvatura do texto, ata que quede como o imaxinas. Cando remates, descargas o deseño como imaxe para imprimilo e levalo a unha manifestación, ao cole ou levalo posto cando queiras. O teu deseño non se garda na web: é só teu.",
     "tituloPagina": "Crea a túa pancarta ou camiseta · Feminist",
     "titulo": "Crea a túa pancarta ou camiseta",
     "subtitulo": "Deseña a túa propia mensaxe.",

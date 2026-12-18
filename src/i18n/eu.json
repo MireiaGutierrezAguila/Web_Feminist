@@ -4,7 +4,7 @@
     "tituloPortada": "Feminist · Historia egin zuten emakumeak",
     "descripcion": "Atzoko eta gaurko emakumeak, jarduera interaktiboak, glosarioa eta bideo-jokoa."
   },
-  "comun": {"masActividades": "Jarduera gehiago", "publicidad": "Publizitatea", 
+  "comun": {"avisoTraduccionIA": "Itzulpen hau AA bidez egin da. Akatsen bat ikusten baduzu, idatzi iezaguzu:", "masActividades": "Jarduera gehiago", "publicidad": "Publizitatea", 
     "pantallaCompleta": "Pantaila osoa", "pantallaSalir": "Irten pantaila osotik",
     "pestanaNueva": "(fitxa berri batean irekiko da)"
   },
@@ -145,6 +145,7 @@
     "tituloPagina": "Glosario feminista · Feminist",
     "titulo": "Glosario feminista",
     "subtitulo": "Ezagutzea komeni diren hitzak, profesionalek azalduak.",
+    "intro": "Hona hemen feminismoaz eta berdintasunaz hitz egitean askotan entzuten diren hitzen hiztegi bat: batzuk oso ezagunak, hala nola «sororitatea», «patriarkatua» edo «genero-soldata arrakala», eta beste batzuk agian inoiz entzun ez dituzunak. Sakatu letra bat harekin hasten diren hitzak ikusteko, edo idatzi bilatzailean interesatzen zaizun hitza. Definizioak ez dira gureak: Ajuntament de Barcelonako profesionalek idatzi dituzte eta dauden bezala erreproduzitzen ditugu; beraz, batzuek gai gogorrak jorratzen dituzte.",
     "buscar": "Bilatu hitz bat",
     "buscarPh": "Idatzi hitz bat edo haren zati bat…",
     "limpiar": "Ezabatu",
@@ -271,6 +272,9 @@
     "refFichas": "Ikusi fitxen erreferentziak"
   },
   "actividadFrases": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Esaldi bat eta historiako hiru emakume erakusten dizkizugu. Zure egitekoa da esaldia esan zuela uste duzuna ukitzea.",
+    "acercaP2": "Gero kontatuko dizugu benetan nork esan zuen eta nor izan zen emakume hori. Aro eta herrialde oso desberdinetako esaldiak daude: ziur zenbait harrigarri egingo zaizula, eta, bide batez, ezagutzen ez zenituen emakumeak ezagutuko dituzu.",
     "tituloPagina": "Nork esan zuen zer? · Feminist",
     "titulo": "Nork esan zuen zer?",
     "subtitulo": "Irakurri esaldia eta asmatu historiako zein emakumek esan zuen.",
@@ -306,6 +310,9 @@
     "alt": "Erretratua: {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Imajinatu denbora-lerro erraldoi bat eta data gabeko bi albiste feminista: eskubide bera bi herrialde desberdinetan, esate baterako, emakumeek noiz izan zuten botoa emateko aukera. Zure egitekoa da bakoitza gertatu zela uste duzun urtean jartzea.",
+    "acercaP2": "Ziurrenik oker ibiliko zara batean baino gehiagotan, eta hor dago grazia: benetako urtea ikusita, gaur normala dirudien zerbait iristeko zenbat denbora behar izan zuen jakingo duzu, eta ez zela toki guztietara batera iritsi. Uharteek historiako une handiak markatzen dizkizute orientatzeko, eta bideoa dute. Ez da ezer jakin beharrik aurretik: jolastuz ikasten da.",
     "tituloPagina": "Denbora-lerroa · Feminist",
     "titulo": "Denbora-lerroa",
     "hIntro": "Nola jokatzen da",
@@ -341,6 +348,9 @@
     "videoTit": "Memorias de Pez-en bideoa: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Txanda bakoitzean galdera bat ateratzen da, benetako datu batekin, lanaren eta diruaren, kirolaren edo musikaren gisako gaiei buruz, eta zifra asmatu behar duzu.",
+    "acercaP2": "Baina erantzun aurretik erruleta biratu behar duzu, eta hark erabakitzen du nola erantzun: kontagailu zoro batekin, kilometro-kontagailu batekin, jendea margotuz edo bi kartaren artean aukeratuz. Amaieran benetako zifra ikusten duzu, eta zenbat eta hurbilago egon, orduan eta puntu gehiago. Normalena lehen aldian ez asmatzea da, eta hor dago, hain zuzen, interesgarriena.",
     "tituloPagina": "Asmatu ehunekoa · Feminist",
     "titulo": "Asmatu ehunekoa",
     "subtitulo": "Asmatuko duzu ala ezustekoa hartuko duzu?",
@@ -411,6 +421,9 @@
     "fuentePie": "«Asmatu ehunekoa» jarduera: datuak Instituto de las Mujeres-etik (Espainiako Gobernua) aterata, «Mujeres en cifras»."
   },
   "actividadVinilos": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Hemen erronka da letraren zati bat irakurtzeko gelditzea eta zer mezu helarazten duen erabakitzea: emakumeei laguntzen dien, estereotipoak mantentzen dituen edo neutroa den (aurreratzen dizut, ordea, ezein abesti ez dela neutroa).",
+    "acercaP2": "Asmatzen baduzu, zein gairi buruz ari den aukeratzen duzu, eta abestiaren fitxa irekitzen da, azalpen batekin eta zatia entzuteko aukerarekin. Abesti batzuek hitz lotsagarriak dituzte: lehenespenez estalita ateratzen dira, eta zuk erabakitzen duzu hala ikusi nahi dituzun ala ez. Ez da zure gustuak epaitzea, beste belarri batzuekin entzutea baizik.",
     "tituloPagina": "Binilo Kritikoa · Feminist",
     "titulo": "Binilo Kritikoa",
     "subtitulo": "Zer transmititzen dizute letra hauek?",
@@ -478,6 +491,9 @@
     "resultadoAria": "Diskoaren emaitza"
   },
   "actividadMapa": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Hau munduko mapa bat da, emakumeen eskubideak herrialde bakoitzean nolakoak diren begirada batean ikusteko. Gai bat aukeratzen duzu (legeak abortuari buruz zer dioen, haurren ezkontza non den legezkoa edo non agindu duen emakume batek) eta mapa kolorez margotzen da, toki bakoitzean gertatzen denaren arabera.",
+    "acercaP2": "Sakatu herrialde bat, edo bilatu zerrendan, eta xehetasunak kontatuko dizkizu. Erronka bat nahi baduzu, jolas bat dago herrialde bakoitzaren legeak zer dioen ikusi aurretik asmatzeko. Ziur sorpresaren bat hartuko duzula: eskubideak ez dira toki guztietan berdinak, eta ez dira batera iritsi.",
     "tituloPagina": "Emakumea munduan · Feminist",
     "titulo": "Emakumea munduan",
     "subtitulo": "Begirada global bat",
@@ -540,6 +556,9 @@
     "fuentePie": "Natural Earth-ekin eta Equal Earth proiekzioarekin egindako mapa."
   },
   "actividadPancarta": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Hemen zu zara diseinatzen duena. Sortu zure protesta-pankarta edo zure kamiseta feminista: eredua eta kolorea aukeratzen dituzu, eta gehien gustatzen zaizkizun irudiak eta esaldiak gehitzen dituzu, nahi duzun ordenan.",
+    "acercaP2": "Letra, tamaina, kolorea eta testuaren kurbadura bera ere alda ditzakezu, irudikatzen duzun bezala geratu arte. Amaitzen duzunean, diseinua irudi gisa deskargatzen duzu inprimatzeko eta manifestazio batera, eskolara edo nahi duzunean jantzita eramateko. Zure diseinua ez da webgunean gordetzen: zurea soilik da.",
     "tituloPagina": "Sortu zure pankarta edo kamiseta · Feminist",
     "titulo": "Sortu zure pankarta edo kamiseta",
     "subtitulo": "Diseinatu zure mezu propioa.",

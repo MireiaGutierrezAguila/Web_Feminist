@@ -121,6 +121,7 @@
     "tituloPagina": "Glosario feminista · Feminist",
     "titulo": "Glosario feminista",
     "subtitulo": "Palabras que conviene conocer, explicadas por profesionales.",
+    "intro": "Aquí tienes un diccionario de palabras que se oyen mucho cuando se habla de feminismo e igualdad: algunas muy conocidas, como «sororidad», «patriarcado» o «brecha salarial de género», y otras que quizá nunca habías oído. Pulsa una letra para ver las palabras que empiezan por ella, o escribe en el buscador la que te interese. Las definiciones no son nuestras: las han escrito profesionales del Ajuntament de Barcelona y las reproducimos tal cual, así que algunas hablan de temas duros.",
     "buscar": "Buscar una palabra",
     "buscarPh": "Escribe una palabra o parte de ella…",
     "limpiar": "Borrar",
@@ -247,6 +248,9 @@
     "refFichas": "Ver referencias de las fichas"
   },
   "actividadFrases": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Te enseñamos una frase y tres mujeres de la historia. Tu misión es tocar la que crees que la dijo.",
+    "acercaP2": "Después te contamos quién la dijo de verdad y quién fue esa mujer. Hay frases de épocas y países muy distintos: seguro que alguna te sorprende, y de paso descubres a mujeres que quizá no conocías.",
     "tituloPagina": "¿Quién dijo qué? · Feminist",
     "titulo": "¿Quién dijo qué?",
     "subtitulo": "Lee la frase y adivina qué mujer de la historia la dijo.",
@@ -282,6 +286,9 @@
     "alt": "Retrato de {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Imagina una línea del tiempo enorme y dos noticias feministas sin fecha: el mismo derecho en dos países distintos, como cuándo pudieron votar las mujeres. Tu misión es colocar cada una en el año que crees que ocurrió.",
+    "acercaP2": "Seguro que te equivocas en alguna, y ahí está la gracia: al ver el año real descubres cuánto tardó en llegar algo que hoy parece normal, y que no llegó a todos los sitios a la vez. Las islas te marcan los grandes momentos de la historia para que te orientes, y tienen vídeo. No hace falta saber nada antes: se aprende jugando.",
     "tituloPagina": "La línea del tiempo · Feminist",
     "titulo": "La línea del tiempo",
     "hIntro": "Cómo se juega",
@@ -317,6 +324,9 @@
     "videoTit": "Vídeo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Cada ronda sale una pregunta con un dato real sobre temas como el trabajo y el dinero, el deporte o la música, y tienes que adivinar la cifra.",
+    "acercaP2": "Pero antes de contestar tienes que girar la ruleta, que decide cómo respondes: con un contador loco, con un cuentakilómetros, pintando a personas o eligiendo entre dos cartas. Al final ves la cifra real, y cuanto más cerca estés, más puntos te llevas. Lo normal es no acertar a la primera, y justo ahí está lo interesante.",
     "tituloPagina": "Adivina el porcentaje · Feminist",
     "titulo": "Adivina el porcentaje",
     "subtitulo": "¿Acertarás o te llevarás una sorpresa?",
@@ -387,6 +397,9 @@
     "fuentePie": "Actividad «Adivina el porcentaje»: datos extraídos de Instituto de las Mujeres (Gobierno de España), «Mujeres en cifras»."
   },
   "actividadVinilos": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Aquí el reto es parar a leer un trozo de la letra y decidir qué mensaje transmite: si apoya a las mujeres, si perpetúa estereotipos o si es neutra (aunque ya te adelanto que ninguna canción lo es).",
+    "acercaP2": "Si aciertas, eliges de qué tema habla y se abre la ficha de la canción, con una explicación y el fragmento para escucharlo. Algunas canciones llevan palabrotas: por defecto salen tapadas, y tú decides si quieres verlas tal cual. No se trata de juzgar tus gustos, sino de escuchar con otros oídos.",
     "tituloPagina": "El Vinilo Crítico · Feminist",
     "titulo": "El Vinilo Crítico",
     "subtitulo": "¿Qué te transmiten estas letras?",
@@ -454,6 +467,9 @@
     "resultadoAria": "Resultado del disco"
   },
   "actividadMapa": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Esto es un mapa del mundo para ver de un vistazo cómo están los derechos de las mujeres en cada país. Eliges un tema (qué dice la ley sobre el aborto, dónde es legal el matrimonio infantil o dónde ha mandado una mujer) y el mapa se pinta de colores según lo que pasa en cada sitio.",
+    "acercaP2": "Toca un país, o búscalo en la lista, y te cuenta los detalles. Si te apetece un reto, hay un juego para adivinar qué dice la ley de cada país antes de verlo. Seguro que te llevas alguna sorpresa: los derechos no son iguales en todas partes ni han llegado a la vez.",
     "tituloPagina": "La mujer en el mundo · Feminist",
     "titulo": "La mujer en el mundo",
     "subtitulo": "Una mirada global",
@@ -516,6 +532,9 @@
     "fuentePie": "Mapa hecho con Natural Earth y proyección Equal Earth."
   },
   "actividadPancarta": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Aquí eres tú quien diseña. Crea tu propia pancarta de protesta o tu camiseta feminista: eliges el modelo y el color, y añades las imágenes y frases que más te gusten, en el orden que quieras.",
+    "acercaP2": "Puedes cambiar la letra, el tamaño, el color y hasta la curvatura del texto, hasta que quede como lo imaginas. Cuando termines, descargas el diseño como imagen para imprimirlo y llevarlo a una manifestación, al cole o ponértelo cuando quieras. Tu diseño no se guarda en la web: es solo tuyo.",
     "tituloPagina": "Crea tu pancarta o camiseta · Feminist",
     "titulo": "Crea tu pancarta o camiseta",
     "subtitulo": "Diseña tu propio mensaje.",

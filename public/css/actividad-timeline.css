@@ -230,7 +230,7 @@ dialog.info.con-video .foto { display: none; }   /* mientras se ve el vídeo, la
 dialog.info .btn { min-height: 56px; }
 
 footer { position: relative; z-index: 1; background: #000; border-top: 2px solid rgba(185, 177, 201, .35); }
-footer .envoltorio { padding: 22px 0 28px; } .firma { margin: 0; font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.05rem; color: var(--oro-claro); }
+footer .envoltorio { padding: 22px 0 28px; width: min(1040px, 100% - 48px); }   /* pie centrado en columna, como en las demás páginas (el juego sí usa todo el ancho) */ .firma { margin: 0; font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.05rem; color: var(--oro-claro); }
 
 /* fondo de espirales irregulares, muy suaves, y botón «Parar efectos» (iguales que en las otras actividades) */
 .fondo-esp { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }

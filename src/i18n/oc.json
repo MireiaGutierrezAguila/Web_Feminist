@@ -4,7 +4,7 @@
     "tituloPortada": "Feminist · Hemnes que heren istòria",
     "descripcion": "Hemnes d’ager e de uei, activitats interactives, glossari e videojòc."
   },
-  "comun": {"masActividades": "Mès activitats", "publicidad": "Publicitat", 
+  "comun": {"avisoTraduccionIA": "Aguesta traduccion ei hèta damb IA. S'i veges quauque error, escriu-mos:", "masActividades": "Mès activitats", "publicidad": "Publicitat", 
     "pantallaCompleta": "Pantalha completa", "pantallaSalir": "Gésser dera pantalha completa",
     "pestanaNueva": "(se daurís en un onglet nau)"
   },
@@ -145,6 +145,7 @@
     "tituloPagina": "Glossari feminista · Feminist",
     "titulo": "Glossari feminista",
     "subtitulo": "Paraules que convien conéisher, explicades per professionaus.",
+    "intro": "Ací as un diccionari de paraulas que s'ausissen guaire quan se parle de feminisme e d'egalitat: qualques-unes plan conegudes, coma «sororitat», «patriarcat» o «bretxa salariau de gènere», e d'autes que benlèu non auss ausit jamès. Quilha ua letra entà veir es paraulas que comencen per era, o escriu eth cercaire era que t'interèsse. Es definicions non son nostes: les an escrit professionaus der Ajuntament de Barcelona e les reproduïm tau coma son, ensús qualques parlen de temes duris.",
     "buscar": "Cercar ua paraula",
     "buscarPh": "Escriu ua paraula o un tròç…",
     "limpiar": "Esborrar",
@@ -271,6 +272,9 @@
     "refFichas": "Veir referéncies des fiches"
   },
   "actividadFrases": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Te mostram ua frasa e tres hemnes dera istòria. Era tua mission ei tocar era que creds que la diguec.",
+    "acercaP2": "Dempús te condam qui la diguec de vertat e qui siguec aguesta hemna. I a frases d'epòques e païsi hèra diferents: segur que quauqua te sorprenerà, e de passada descuebrisses hemnes que benlèu ne conegues.",
     "tituloPagina": "Qui diguec qué? · Feminist",
     "titulo": "Qui diguec qué?",
     "subtitulo": "Lieg era frasa e devina quina hemna dera istòria la diguec.",
@@ -306,6 +310,9 @@
     "alt": "Retrat de {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Imagina ua linha deth temps enòrma e dues noticies feministes sense data: eth madeish dret en dus païsi diferents, coma quan pogueren votar es hemnes. Era tua mission ei plaçar cada ua en er an que cròs que succedic.",
+    "acercaP2": "Segur que te trompes en ua, e aquiu ei era gràcia: en véder er an vertadèr descuebrissi quant trigèc a arribar quauquarren que uei sembla normau, e que non arribèc ath còp en tot lòc. Es isles te marquen es grans moments dera istòria entà qu'te orientes, e an vidèo. Non cau saber arren abans: s'aprén jogant.",
     "tituloPagina": "Era linha deth temps · Feminist",
     "titulo": "Era linha deth temps",
     "hIntro": "Com se jògue",
@@ -341,6 +348,9 @@
     "videoTit": "Vidèo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "A cada ronda gessís ua question damb ua donada reau sus tèmes coma eth trabalh e es sòs, er espòrt o era musica, e te cau devinar era chifra.",
+    "acercaP2": "Mès abans de respóner te cau virar era rodeta, que decidís com respones: damb un comptador hòl, damb un comptaquilomètres, pintant gent o causint entre dues cartes. Ara fin vedes era chifra reau, e mès a prèp siguis, mès punts te'n pòrtes. Çò normau ei non encertar ara purmèra, e just aquiu ei çò interessant.",
     "tituloPagina": "Devina eth percentatge · Feminist",
     "titulo": "Devina eth percentatge",
     "subtitulo": "Encertaràs o auràs ua suspresa?",
@@ -411,6 +421,9 @@
     "fuentePie": "Activitat «Devina eth percentatge»: donades extretes der Instituto de las Mujeres (Govèrn d'Espanha), «Mujeres en cifras»."
   },
   "actividadVinilos": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Ací eth repte ei aturar-se a liéger un tròç dera letra e decidir quin messatge transmet: se sosten as hemnes, se perpetue estereotips o s'ei neutra (encara qu'ja t'avance que cap cançon ac ei).",
+    "acercaP2": "S'ac encertes, causisses de quin tèma parle e s'oubrís era fitxa dera cançon, damb ua explicacion e eth fragment entà escotar-lo. Qualques cançons an paraulòtes: per defècte surten tapades, e tu decidisses se les vòs véder tau com son. Non se tracte de jutjar es tòns gosts, senon d'escotar damb autes aurelhes.",
     "tituloPagina": "Eth Vinil Critic · Feminist",
     "titulo": "Eth Vinil Critic",
     "subtitulo": "Qué te transmeten aguestes letres?",
@@ -478,6 +491,9 @@
     "resultadoAria": "Resultat deth disc"
   },
   "actividadMapa": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Aquerò ei un mapa deth mon entà véder d'ua ullada com èstan es dreths des hemnes en cada païs. Tries un tèma (qué ditz era lei sus er avortament, en quins païsi ei legau eth maridatge infantil o a on a manat ua hemna) e eth mapa se pinta de colors segontes çò qu'arribe en cada lòc.",
+    "acercaP2": "Toca un païs, o cèrque'c ena lista, e te condarà es detalhs. S'ac vòs coma un repte, i a un jòc entà devinar çò que ditz era lei de cada païs abans de véder-ac. Segur que t'enduerràs quauqua sorpresa: es dreths non son parelhs pertot ni an arribat ath còp.",
     "tituloPagina": "Era hemna en mon · Feminist",
     "titulo": "Era hemna en mon",
     "subtitulo": "Ua mirada globau",
@@ -540,6 +556,9 @@
     "fuentePie": "Mapa hèt damb Natural Earth e projeccion Equal Earth."
   },
   "actividadPancarta": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Ací ès tu eth que dissenhes. Cree era tua pròpia pancarta de protèsta o era tua samarreta feminista: causisses eth modèl e eth color, e apondes es imatges e frases que mès te agraden, en er orde que vulgues.",
+    "acercaP2": "Pòs cambiar era letra, eth tamanh, eth color e enquias era corbadura deth tèxte, enquia que quede com t'ac imagines. Quan acabes, descargues eth dissenh coma imatge entà imprimir-lo e portar-lo a ua manifestacion, ara escòla o botar-te'c quan vòlgues. Eth tòn dissenh non se garde ena web: ei sonque tòn.",
     "tituloPagina": "Crea era tua pancarta o samarreta · Feminist",
     "titulo": "Crea era tua pancarta o samarreta",
     "subtitulo": "Dissenha eth tòn pròpi messatge.",
