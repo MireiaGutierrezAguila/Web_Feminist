@@ -22,7 +22,7 @@ header.cab { padding: 18px 0 4px; }
 .logo { display: block; width: fit-content; font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.4rem; color: var(--blanco); text-decoration: none; }
 h1 { display: inline-block; margin: 22px 0 8px; padding: .25em .7em; background: var(--morado); color: var(--blanco); transform: rotate(-1.2deg); box-shadow: 5px 5px 0 var(--blanco);
   font-family: var(--fuente-titulos); font-weight: 700; font-size: clamp(1.4rem, 5vw, 2.2rem); line-height: 1.25; }
-.sub { max-width: 62ch; color: #e6e0f0; margin: 6px 0 0; }
+.sub { max-width: none; color: #e6e0f0; margin: 6px 0 0; }
 
 .pantalla { padding: 22px 0 8px; }
 .pantalla[hidden], .fin[hidden] { display: none; }
@@ -216,7 +216,7 @@ dialog.revelacion::backdrop { background: rgba(0, 0, 0, .75); }
 .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
 .acciones .btn + .btn { margin-left: 0; }
 
-.final { max-width: 60ch; }
+.final { max-width: none; }
 .final .puntos { font-family: var(--fuente-titulos); font-size: 2rem; color: var(--oro-claro); margin: 0 0 8px; }
 main { padding-bottom: 36px; }
 footer { margin-top: auto; background: #000; border-top: 2px solid rgba(185, 177, 201, .35); }

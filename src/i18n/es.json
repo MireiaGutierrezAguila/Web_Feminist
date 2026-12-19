@@ -68,7 +68,9 @@
   "informatica": {
     "titulo": "Hecha por una mujer informática",
     "parrafo1": "Esta web y este juego los ha creado una mujer, en un sector con clara mayoría masculina. Mireia trabajó años como maestra antes de pasarse a la programación. Al elegir carrera, nunca contempló esta opción —ni ella ni sus amigas—. ¿Por qué crees que ni se le ocurrió?",
-    "parrafo2": "Y tú, ¿alguna vez te has planteado estudiar informática?"
+    "parrafo2": "Y tú, ¿alguna vez te has planteado estudiar informática?",
+    "parrafo3": "¿Quieres saber cómo la he hecho?",
+    "enlaceComoSeHizo": "Descubre cómo se hizo"
   },
   "pagina404": {"titulo": "Página no encontrada", "texto": "Esta página no existe o ha cambiado de sitio.", "volver": "Ir a la portada", "revisada": "si"},
   "pie": {
@@ -117,10 +119,135 @@
     "redDe": "{red} de {nombre} (se abre en una pestaña nueva)",
     "salirWeb": "Enlaces a sus perfiles oficiales: se abren fuera de esta web."
   },
+  "comoSeHizo": {
+    "tituloPagina": "Cómo se hizo · Feminist",
+    "titulo": "Cómo se hizo",
+    "introTitulo": "La web y el juego",
+  "intro": "Esta web y el juego los he hecho yo sola, usando la IA de dos maneras muy distintas. Te lo cuento sin trucos: qué hizo la IA, qué hice yo y con qué problemas me encontré por el camino, por si te da curiosidad o por si te animas a hacer algo parecido.",
+    "equipoAlt": "La protagonista de Feminist choca el puño con un robot naranja sonriente, delante de una pantalla con una página web.",
+    "juego": {
+      "titulo": "El juego",
+      "p1": "Feminist está hecho con Unreal Engine, un programa para crear videojuegos, y ya puedes descargarlo en <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist&utm_source=emea_Med\" target=\"_blank\" rel=\"noopener\">Google Play</a>. Lo he programado yo al 100 %: la IA no ha escrito el código del juego. La he usado como una profesora. Cuando algo no me salía, se lo preguntaba, me guiaba y lo resolvía yo.",
+      "p2": "Los dibujos y las imágenes sí están generados con IA. Para que no salgan esos dibujos de IA que ya conoces, la clave es ser muy concreta: explicarle todo con detalle y enseñarle ejemplos de lo que quieres. Cuanto más le cuentas, menos se parece a todo lo demás.",
+      "herrTitulo": "Cada herramienta hizo una parte",
+      "herr": {
+      "h1": {"n": "Gemini", "d": "Las imágenes de los personajes"},
+      "h2": {"n": "Meshy", "d": "Convertir esos personajes en 3D"},
+      "h3": {"n": "Blender", "d": "Retocar los modelos en 3D"},
+      "h4": {"n": "Unreal Engine", "d": "Montar y programar el juego"},
+      "h5": {"n": "Claude", "d": "Mi profesora: me explica y resuelve mis dudas (el código lo escribo yo)"},
+      "h6": {"n": "GitHub", "d": "Guarda mi código de forma segura en la nube"}
+    },
+      "escritorioAlt": "La protagonista de Feminist sentada ante un escritorio con varias pantallas, como el escritorio real de Mireia, con un cartel de SEGA en la pared."
+    },
+    "web": {
+      "titulo": "La web",
+      "p1": "La web la he construido con Claude Code, una IA que escribe código. Yo dirijo y decido; ella construye. Es un trabajo en equipo con un reparto claro. Te enseño cómo lo hice:",
+      "yo": "Lo hago yo",
+      "ia": "Lo hace la IA",
+      "juntas": "Lo comprobamos juntas",
+      "fase1": "Fase 1 · Preparar",
+      "fase2": "Fase 2 · Construir, paso a paso",
+      "fase3": "Fase 3 · Revisar y aprobar",
+      "normasAlt": "La protagonista de Feminist sostiene una hoja titulada «Normas Proyecto», con una lista de cosas que sí (tics verdes) y que no (cruces rojas).",
+      "bucle": "Nueva idea o sección",
+    "megusta": "¿Me gusta?",
+    "si": "Sí: sigo adelante",
+    "no": "No: pido cambios",
+    "bucleMovil": "Y vuelta a empezar: con una nueva idea o sección, regreso a la fase 2.",
+    "skillsAlt": "La protagonista de Feminist rodeada de tres burbujas con las habilidades que le da a la IA: programadora web, diseñadora web y testing y control de calidad.",
+    "pensarAlt": "La protagonista de Feminist sentada y pensativa, con una cruz roja en una burbuja y un tic verde en la otra.",
+    "aprobadoAlt": "La protagonista de Feminist con el pulgar hacia arriba y un sello verde de aprobado.",
+    "robotAlt": "El robot naranja rodeado de pantallas con gráficos y datos mientras comprueba información.",
+    "bugAlt": "Un escarabajo verde y dorado, símbolo de los bugs (errores) que se buscan al probar.",
+    "elegirAlt": "La protagonista de Feminist, pensativa, entre dos burbujas con dos diseños distintos de la web.",
+      "pasos": {
+        "p1": {
+          "q": "yo",
+          "t": "Pensar",
+          "d": "Antes de empezar a crear nada, escribí un documento con los objetivos, el público al que va dirigido y las secciones de la web. Solo son las primeras ideas, y siempre pueden cambiar. Por ejemplo, descartamos un mural colaborativo de frases porque habría que moderarlo todos los días, o actividades que requerían datos de usuarias."
+        },
+        "p2": {
+          "q": "yo",
+          "t": "Poner las normas",
+          "d": "Antes de programar, dejé por escrito las reglas para la IA. Entran desde temas de seguridad, para que no tenga acceso ni permisos de edición en partes de mi ordenador, hasta normas de trabajo: cómo quiero que me hable a mí y qué tipo de lenguaje debe usar en las actividades. Y otras más concretas: que cada dato lleve su fuente o fuentes, que no puede inventar nada (sí, amiga, eso lo hacen) o que no puede instalar nada sin preguntarme."
+        },
+        "p3": {
+          "q": "yo",
+          "t": "Dar herramientas y habilidades",
+          "d": "Por una parte la llené de sabiduría instalando varias skills, que son una serie de indicaciones que ayudan a la IA a especializarse en algo. Por ejemplo, una puede enseñarle a trabajar como una programadora web profesional. También puedes crear las tuyas propias si quieres que tenga clara una función concreta que va a repetir. Además, le di conexiones reales con permisos (MCP) para gestionar, por ejemplo, mi Gmail o mi Drive. Esto me ayudó mucho con la organización."
+        },
+        "p4": {
+          "q": "juntas",
+          "t": "Diseñar",
+          "d": "La IA me propone varias maquetas y yo elijo. Por ejemplo, la portada salió de mezclar partes de varias propuestas."
+        },
+        "p5": {
+          "q": "ia",
+          "t": "Construir con plan aprobado",
+          "d": "Cada actividad empieza con un plan. Yo lo apruebo o lo cambio, y solo entonces la IA programa. Antes de ejecutar cualquier comando me explica qué va a hacer y me pide permiso."
+        },
+        "p6": {
+          "q": "juntas",
+          "t": "Buscar datos con fuentes",
+          "d": "Siempre buscamos primero en páginas oficiales o de organismos públicos, como pasó con el mapa y con el glosario. Si no está ahí, usamos otras páginas, pero solo si podemos confirmar cada dato con dos fuentes fiables. Lo dudoso no se publica. Un ejemplo real: Olimpia de Gouges aparecía nacida en Londres y nació en Montauban. Lo detectamos y lo corregimos."
+        },
+        "p7": {
+          "q": "juntas",
+          "t": "Probar",
+          "d": "Probamos en el móvil, en el ordenador y sin JavaScript. Un ejemplo: un texto aparecía pegado a la decoración y lo arreglamos."
+        },
+        "p8": {
+          "q": "yo",
+          "t": "Revisar y aprobar",
+          "d": "Lo miro todo en mi navegador y decido si me gusta. Si no, pido cambios y volvemos a construir. Nada avanza hasta que me convence."
+        },
+        "p9": {
+          "q": "yo",
+          "t": "Publicar",
+          "d": "El paso final lo doy yo: decido qué código sube a la nube con Git, la herramienta que guarda cada versión del trabajo. Cuando lo apruebo, se publica solo en internet."
+        }
+      }
+    },
+    "pat": {
+      "titulo": "La IA y el patriarcado",
+      "intro": "Trabajar con IA me ha enseñado algo que ya sospechaba: efectivamente, vivimos en un mundo machista y la IA se nutre de él, por lo tanto copia las mismas actitudes machistas. Te cuento tres casos que me pasaron de verdad. No fueron los únicos: son los más significativos, pero este tipo de cosas ocurrían constantemente.",
+      "c1": {
+        "t": "Sexualización · La Molsosa",
+        "p1": "Para <a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>, mi juego anterior, basado en la mitología catalana, creé un personaje femenino: La Molsosa. La IA la dibujó con mucho escote. Le pedí varias veces que lo tapara. Le dije incluso que le pusiera una camiseta de cuello alto, y aun así dibujó un agujero para enseñar el escote. Y cada vez que volvía a crearla, el pecho le salía más grande.",
+        "p2": "Lo máximo que conseguí fue un collar, y el pecho seguía descubierto. Llegué a pintar esa parte a mano, pero al crear el modelo en 3D la IA volvió a ponerle el escote. Por eso la imagen lleva una banda de censura.",
+        "pie": "La Molsosa, con una banda de censura que he puesto yo. En la imagen original llevaba un escote muy marcado.",
+        "alt": "La Molsosa, una arquera del bosque vestida de hojas y con un sombrero de seta. Una banda negra le tapa el pecho y el carcaj aparece pixelado."
+      },
+      "c2": {
+        "t": "Estereotipos · La protagonista de Feminist",
+        "p1": "Algo parecido me pasó con la protagonista de Feminist. En el diseño original tenía las caderas más anchas, pero en cada versión nueva la IA la hacía más delgada, incluso cuando le especificaba que no lo hiciera. Y también le aumentaba el pecho. Me costó mucho volver a conseguirla como yo quería.",
+        "p2": "Hubo muchísimas versiones antes del resultado final. Estas dos formaron parte de ese proceso.",
+        "pie1": "Una de las muchas versiones del proceso.",
+      "pie1b": "Otra versión del proceso.",
+        "pie2": "El resultado final.",
+        "alt1": "Una versión intermedia de la protagonista de Feminist, con el pelo rizado y rojo, camiseta negra y riñonera morada.",
+        "alt2": "Otra versión intermedia de la protagonista, con camiseta azul, pantalón corto negro y riñonera de leopardo, en posición de modelo 3D.",
+        "alt3": "La protagonista de Feminist en su versión final."
+      },
+      "c3": {
+        "t": "Lenguaje sexista · Claude Code",
+        "p1": "Y la IA con la que he hecho esta web, Claude Code, también. Durante casi todo el proceso me habló en masculino, como si yo fuera un hombre. Cuando dejé por escrito en las normas que quería el femenino genérico y se lo fui recordando, cambió. Empezó a hablarme en femenino y, hacia el final, incluso se incluía a ella misma diciendo «a nosotras».",
+        "p2": "Me da esperanza, y me confirma algo: con la IA hay que dejarlo todo por escrito."
+      },
+      "porque": "¿Por qué pasa? No lo sé con seguridad. Una posible explicación es que estos programas aprenden de millones de imágenes y textos hechos en una sociedad machista, y repiten lo que han visto. Lo que sí sé es lo que me ha servido: ser muy concreta, repetirlo y revisar siempre lo que hace la IA, también en esto."
+    },
+    "trad": {
+      "titulo": "Las traducciones",
+      "p1": "La web está en siete lenguas. Algunas traducciones las ha hecho la IA y por eso hay un aviso en gallego, euskera y aranés. Si ves algún error, escríbeme y lo arreglo."
+    },
+    "cierre": "Si has llegado hasta aquí, gracias por leerlo. Y si algo de esto te llama la atención, anímate a estudiar informática o a especializarte en desarrollo con inteligencia artificial. Es un mundo apasionante donde dar alas a tu imaginación."
+  },
   "glosarioPagina": {
     "tituloPagina": "Glosario feminista · Feminist",
     "titulo": "Glosario feminista",
     "subtitulo": "Palabras que conviene conocer, explicadas por profesionales.",
+    "intro": "Aquí tienes un diccionario de palabras que se oyen mucho cuando se habla de feminismo e igualdad: algunas muy conocidas, como «sororidad», «patriarcado» o «brecha salarial de género», y otras que quizá nunca habías oído. Pulsa una letra para ver las palabras que empiezan por ella, o escribe en el buscador la que te interese. Las definiciones no son nuestras: las han escrito profesionales del Ajuntament de Barcelona y las reproducimos tal cual, así que algunas hablan de temas duros.",
     "buscar": "Buscar una palabra",
     "buscarPh": "Escribe una palabra o parte de ella…",
     "limpiar": "Borrar",
@@ -247,6 +374,9 @@
     "refFichas": "Ver referencias de las fichas"
   },
   "actividadFrases": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Te enseñamos una frase y tres mujeres de la historia. Tu misión es tocar la que crees que la dijo.",
+    "acercaP2": "Después te contamos quién la dijo de verdad y quién fue esa mujer. Hay frases de épocas y países muy distintos: seguro que alguna te sorprende, y de paso descubres a mujeres que quizá no conocías.",
     "tituloPagina": "¿Quién dijo qué? · Feminist",
     "titulo": "¿Quién dijo qué?",
     "subtitulo": "Lee la frase y adivina qué mujer de la historia la dijo.",
@@ -282,6 +412,9 @@
     "alt": "Retrato de {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Imagina una línea del tiempo enorme y dos noticias feministas sin fecha: el mismo derecho en dos países distintos, como cuándo pudieron votar las mujeres. Tu misión es colocar cada una en el año que crees que ocurrió.",
+    "acercaP2": "Seguro que te equivocas en alguna, y ahí está la gracia: al ver el año real descubres cuánto tardó en llegar algo que hoy parece normal, y que no llegó a todos los sitios a la vez. Las islas te marcan los grandes momentos de la historia para que te orientes, y tienen vídeo. No hace falta saber nada antes: se aprende jugando.",
     "tituloPagina": "La línea del tiempo · Feminist",
     "titulo": "La línea del tiempo",
     "hIntro": "Cómo se juega",
@@ -317,6 +450,9 @@
     "videoTit": "Vídeo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Cada ronda sale una pregunta con un dato real sobre temas como el trabajo y el dinero, el deporte o la música, y tienes que adivinar la cifra.",
+    "acercaP2": "Pero antes de contestar tienes que girar la ruleta, que decide cómo respondes: con un contador loco, con un cuentakilómetros, pintando a personas o eligiendo entre dos cartas. Al final ves la cifra real, y cuanto más cerca estés, más puntos te llevas. Lo normal es no acertar a la primera, y justo ahí está lo interesante.",
     "tituloPagina": "Adivina el porcentaje · Feminist",
     "titulo": "Adivina el porcentaje",
     "subtitulo": "¿Acertarás o te llevarás una sorpresa?",
@@ -387,6 +523,9 @@
     "fuentePie": "Actividad «Adivina el porcentaje»: datos extraídos de Instituto de las Mujeres (Gobierno de España), «Mujeres en cifras»."
   },
   "actividadVinilos": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Aquí el reto es parar a leer un trozo de la letra y decidir qué mensaje transmite: si apoya a las mujeres, si perpetúa estereotipos o si es neutra (aunque ya te adelanto que ninguna canción lo es).",
+    "acercaP2": "Si aciertas, eliges de qué tema habla y se abre la ficha de la canción, con una explicación y el fragmento para escucharlo. Algunas canciones llevan palabrotas: por defecto salen tapadas, y tú decides si quieres verlas tal cual. No se trata de juzgar tus gustos, sino de escuchar con otros oídos.",
     "tituloPagina": "El Vinilo Crítico · Feminist",
     "titulo": "El Vinilo Crítico",
     "subtitulo": "¿Qué te transmiten estas letras?",
@@ -454,6 +593,9 @@
     "resultadoAria": "Resultado del disco"
   },
   "actividadMapa": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Esto es un mapa del mundo para ver de un vistazo cómo están los derechos de las mujeres en cada país. Eliges un tema (qué dice la ley sobre el aborto, dónde es legal el matrimonio infantil o dónde ha mandado una mujer) y el mapa se pinta de colores según lo que pasa en cada sitio.",
+    "acercaP2": "Toca un país, o búscalo en la lista, y te cuenta los detalles. Si te apetece un reto, hay un juego para adivinar qué dice la ley de cada país antes de verlo. Seguro que te llevas alguna sorpresa: los derechos no son iguales en todas partes ni han llegado a la vez.",
     "tituloPagina": "La mujer en el mundo · Feminist",
     "titulo": "La mujer en el mundo",
     "subtitulo": "Una mirada global",
@@ -516,6 +658,9 @@
     "fuentePie": "Mapa hecho con Natural Earth y proyección Equal Earth."
   },
   "actividadPancarta": {
+    "acercaTitulo": "¿De qué va esto?",
+    "acercaP1": "Aquí eres tú quien diseña. Crea tu propia pancarta de protesta o tu camiseta feminista: eliges el modelo y el color, y añades las imágenes y frases que más te gusten, en el orden que quieras.",
+    "acercaP2": "Puedes cambiar la letra, el tamaño, el color y hasta la curvatura del texto, hasta que quede como lo imaginas. Cuando termines, descargas el diseño como imagen para imprimirlo y llevarlo a una manifestación, al cole o ponértelo cuando quieras. Tu diseño no se guarda en la web: es solo tuyo.",
     "tituloPagina": "Crea tu pancarta o camiseta · Feminist",
     "titulo": "Crea tu pancarta o camiseta",
     "subtitulo": "Diseña tu propio mensaje.",

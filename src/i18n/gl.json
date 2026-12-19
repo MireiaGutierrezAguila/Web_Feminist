@@ -4,7 +4,7 @@
     "tituloPortada": "Feminist · Mulleres que fixeron historia",
     "descripcion": "Mulleres de onte e de hoxe, actividades interactivas, glosario e videoxogo."
   },
-  "comun": {"masActividades": "Máis actividades", "publicidad": "Publicidade", 
+  "comun": {"avisoTraduccionIA": "Esta tradución está feita con IA. Se ves algún erro, escríbenos:", "masActividades": "Máis actividades", "publicidad": "Publicidade", 
     "pantallaCompleta": "Pantalla completa", "pantallaSalir": "Saír da pantalla completa",
     "pestanaNueva": "(ábrese nunha pestana nova)"
   },
@@ -68,7 +68,9 @@
   "informatica": {
     "titulo": "Feita por unha muller informática",
     "parrafo1": "Esta web e este xogo creounos unha muller, nun sector cunha clara maioría masculina. Mireia traballou anos como mestra antes de pasarse á programación. Ao escoller carreira, nunca contemplou esta opción —nin ela nin as súas amigas—. Por que cres que nin se lle ocorreu?",
-    "parrafo2": "E ti, algunha vez pensaches en estudar informática?"
+    "parrafo2": "E ti, algunha vez pensaches en estudar informática?",
+    "parrafo3": "Queres saber como a fixen?",
+    "enlaceComoSeHizo": "Descobre como se fixo"
   },
   "pagina404": {"titulo": "Páxina non atopada", "texto": "Esta páxina non existe ou cambiou de sitio.", "volver": "Ir á portada", "revisada": "no"},
   "pie": {
@@ -140,11 +142,154 @@
     "redDe": "{red} de {nombre} (ábrese nunha pestana nova)",
     "salirWeb": "Ligazóns aos seus perfís oficiais: ábrense fóra desta web."
   },
+  "comoSeHizo": {
+    "tituloPagina": "Como se fixo · Feminist",
+    "titulo": "Como se fixo",
+    "introTitulo": "A web e o xogo",
+    "intro": "Esta web e o xogo fíxeinos eu soa, usando a IA de dúas maneiras moi distintas. Cóntocho sen trucos: que fixo a IA, que fixen eu e con que problemas me atopei polo camiño, por se che dá curiosidade ou por se te animas a facer algo parecido.",
+    "equipoAlt": "A protagonista de Feminist choca o puño cun robot laranxa sorrinte, diante dunha pantalla cunha páxina web.",
+    "juego": {
+      "titulo": "O xogo",
+      "p1": "Feminist está feito con Unreal Engine, un programa para crear videoxogos, e xa o podes descargar en <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist&utm_source=emea_Med\" target=\"_blank\" rel=\"noopener\">Google Play</a>. Programeino eu ao 100 %: a IA non escribiu o código do xogo. Usueina como unha profesora. Cando algo non me saía, preguntáballo, guiábame e resolvíao eu.",
+      "p2": "Os debuxos e as imaxes si están xerados con IA. Para que non saian eses debuxos de IA que xa coñeces, a clave é ser moi concreta: explicarlle todo con detalle e ensinarlle exemplos do que queres. Canto máis lle contas, menos se parece a todo o demais.",
+      "herrTitulo": "Cada ferramenta fixo unha parte",
+      "herr": {
+        "h1": {
+          "n": "Gemini",
+          "d": "As imaxes dos personaxes"
+        },
+        "h2": {
+          "n": "Meshy",
+          "d": "Converter eses personaxes en 3D"
+        },
+        "h3": {
+          "n": "Blender",
+          "d": "Retocar os modelos en 3D"
+        },
+        "h4": {
+          "n": "Unreal Engine",
+          "d": "Montar e programar o xogo"
+        },
+        "h5": {
+          "n": "Claude",
+          "d": "A miña profesora: explícame e resolve as miñas dúbidas (o código escríboo eu)"
+        },
+        "h6": {
+          "n": "GitHub",
+          "d": "Garda o meu código de forma segura na nube"
+        }
+      },
+      "escritorioAlt": "A protagonista de Feminist sentada diante dun escritorio con varias pantallas, como o escritorio real de Mireia, cun cartel de SEGA na parede."
+    },
+    "web": {
+      "titulo": "A web",
+      "p1": "A web construína con Claude Code, unha IA que escribe código. Eu dirixo e decido; ela constrúe. É un traballo en equipo cun reparto claro. Ensínoche como o fixen:",
+      "yo": "Fágoo eu",
+      "ia": "Faino a IA",
+      "juntas": "Comprobámolo xuntas",
+      "fase1": "Fase 1 · Preparar",
+      "fase2": "Fase 2 · Construír, paso a paso",
+      "fase3": "Fase 3 · Revisar e aprobar",
+      "normasAlt": "A protagonista de Feminist sostén unha folla titulada «Normas Proxecto», cunha lista de cousas que si (ticks verdes) e que non (cruces vermellas).",
+      "bucle": "Nova idea ou sección",
+      "megusta": "Gústame?",
+      "si": "Si: sigo adiante",
+      "no": "Non: pido cambios",
+      "bucleMovil": "E volta a empezar: cunha nova idea ou sección, regreso á fase 2.",
+      "skillsAlt": "A protagonista de Feminist rodeada de tres bólas coas habilidades que lle dá á IA: programadora web, deseñadora web e testing e control de calidade.",
+      "pensarAlt": "A protagonista de Feminist sentada e pensativa, cunha cruz vermella nunha bóla e un tick verde na outra.",
+      "aprobadoAlt": "A protagonista de Feminist co polgar cara arriba e un selo verde de aprobado.",
+      "robotAlt": "O robot laranxa rodeado de pantallas con gráficos e datos mentres comproba información.",
+      "bugAlt": "Un escaravello verde e dourado, símbolo dos bugs (erros) que se buscan ao probar.",
+      "elegirAlt": "A protagonista de Feminist, pensativa, entre dúas bólas con dous deseños distintos da web.",
+      "pasos": {
+        "p1": {
+          "q": "yo",
+          "t": "Pensar",
+          "d": "Antes de empezar a crear nada, escribín un documento cos obxectivos, o público ao que se dirixe e as seccións da web. Só son as primeiras ideas, e sempre poden cambiar. Por exemplo, descartamos un mural colaborativo de frases porque había que moderalo todos os días, ou actividades que requirían datos de usuarias."
+        },
+        "p2": {
+          "q": "yo",
+          "t": "Pór as normas",
+          "d": "Antes de programar, deixei por escrito as regras para a IA. Van desde temas de seguridade, para que non teña acceso nin permisos de edición en partes do meu ordenador, ata normas de traballo: como quero que me fale a min e que tipo de linguaxe debe usar nas actividades. E outras máis concretas: que cada dato leve a súa fonte ou fontes, que non pode inventar nada (si, amiga, iso fano) ou que non pode instalar nada sen preguntarme."
+        },
+        "p3": {
+          "q": "yo",
+          "t": "Dar ferramentas e habilidades",
+          "d": "Por unha parte, enchina de sabedoría instalando varias skills, que son unha serie de indicacións que axudan a IA a especializarse en algo. Por exemplo, unha pode ensinarlle a traballar como unha programadora web profesional. Tamén podes crear as túas propias se queres que teña clara unha función concreta que vai repetir. Ademais, déille conexións reais con permisos (MCP) para xestionar, por exemplo, o meu Gmail ou o meu Drive. Isto axudoume moito coa organización."
+        },
+        "p4": {
+          "q": "juntas",
+          "t": "Deseñar",
+          "d": "A IA proponme varias maquetas e eu escollo. Por exemplo, a portada saíu de mesturar partes de varias propostas."
+        },
+        "p5": {
+          "q": "ia",
+          "t": "Construír cun plan aprobado",
+          "d": "Cada actividade empeza cun plan. Eu aprobo ou cambio, e só entón a IA programa. Antes de executar calquera comando explícame que vai facer e pídeme permiso."
+        },
+        "p6": {
+          "q": "juntas",
+          "t": "Buscar datos con fontes",
+          "d": "Sempre buscamos primeiro en páxinas oficiais ou de organismos públicos, como pasou co mapa e co glosario. Se non está aí, usamos outras páxinas, pero só se podemos confirmar cada dato con dúas fontes fiables. O dubidoso non se publica. Un exemplo real: Olympe de Gouges aparecía nacida en Londres e naceu en Montauban. Detectámolo e correximos."
+        },
+        "p7": {
+          "q": "juntas",
+          "t": "Probar",
+          "d": "Probamos no móbil, no ordenador e sen JavaScript. Un exemplo: un texto aparecía pegado á decoración e arranxámolo."
+        },
+        "p8": {
+          "q": "yo",
+          "t": "Revisar e aprobar",
+          "d": "Móstroo todo no meu navegador e decido se me gusta. Se non, pido cambios e volvemos construír. Nada avanza ata que me convence."
+        },
+        "p9": {
+          "q": "yo",
+          "t": "Publicar",
+          "d": "O paso final dóuno eu: decido que código sobe á nube con Git, a ferramenta que garda cada versión do traballo. Cando o aprobo, publícase soa en internet."
+        }
+      }
+    },
+    "pat": {
+      "titulo": "A IA e o patriarcado",
+      "intro": "Traballar con IA ensinoume algo que xa sospeitaba: efectivamente, vivimos nun mundo machista e a IA aliméntase del, polo tanto copia as mesmas actitudes machistas. Cóntoche tres casos que me pasaron de verdade. Non foron os únicos: son os máis significativos, pero este tipo de cousas ocorrían constantemente.",
+      "c1": {
+        "t": "Sexualización · A Molsosa",
+        "p1": "Para <a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>, o meu xogo anterior, baseado na mitoloxía catalá, crei unha personaxe feminina: A Molsosa. A IA debuxouna con moito escote. Pedinlle varias veces que o tapase. Díxenlle incluso que lle puxese unha camiseta de colo alto, e aínda así debuxou un burato para ensinar o escote. E cada vez que a volvía crear, o peito saíalle máis grande.",
+        "p2": "O máximo que conseguín foi un colar, e o peito seguía descuberto. Cheguei a pintar esa parte a man, pero ao crear o modelo en 3D a IA volveu poñerlle o escote. Por iso a imaxe leva unha banda de censura.",
+        "pie": "A Molsosa, cunha banda de censura que puxen eu. Na imaxe orixinal levaba un escote moi marcado.",
+        "alt": "A Molsosa, unha arqueira do bosque vestida de follas e cun sombreiro de cogomelo. Unha banda negra tápalle o peito e a aljaba aparece pixelada."
+      },
+      "c2": {
+        "t": "Estereotipos · A protagonista de Feminist",
+        "p1": "Algo parecido me pasou coa protagonista de Feminist. No deseño orixinal tiña as cadeiras máis anchas, pero en cada versión nova a IA facíaa máis delgada, mesmo cando lle especificaba que non o fixese. E tamén lle aumentaba o peito. Costoume moito volver conseguila como eu quería.",
+        "p2": "Houbo moitísimas versións antes do resultado final. Estas dúas formaron parte dese proceso.",
+        "pie1": "Unha das moitas versións do proceso.",
+        "pie1b": "Outra versión do proceso.",
+        "pie2": "O resultado final.",
+        "alt1": "Unha versión intermedia da protagonista de Feminist, co pelo rizado e vermello, camiseta negra e riñoneira morada.",
+        "alt2": "Outra versión intermedia da protagonista, con camiseta azul, pantalón curto negro e riñoneira de leopardo, en posición de modelo 3D.",
+        "alt3": "A protagonista de Feminist na súa versión final."
+      },
+      "c3": {
+        "t": "Linguaxe sexista · Claude Code",
+        "p1": "E a IA coa que fixen esta web, Claude Code, tamén. Durante case todo o proceso faloume en masculino, coma se eu fose un home. Cando deixei por escrito nas normas que quería o feminino xenérico e llo fun lembrando, cambiou. Empezou a falarme en feminino e, cara ao final, mesmo se incluía a si mesma dicindo «a nós».",
+        "p2": "Dáme esperanza, e confírmame algo: coa IA hai que deixalo todo por escrito."
+      },
+      "porque": "Por que pasa? Non o sei con seguridade. Unha posible explicación é que estes programas aprenden de millóns de imaxes e textos feitos nunha sociedade machista, e repiten o que viron. O que si sei é o que me serviu: ser moi concreta, repetilo e revisar sempre o que fai a IA, tamén niso."
+    },
+    "trad": {
+      "titulo": "As traducións",
+      "p1": "A web está en sete linguas. Algunhas traducións fíxoas a IA e por iso hai un aviso en galego, éuscaro e aranés. Se ves algún erro, escríbeme e arránxoo."
+    },
+    "cierre": "Se chegaches ata aquí, grazas por lelo. E se algo disto che chama a atención, anímate a estudar informática ou a especializarte en desenvolvemento con intelixencia artificial. É un mundo apaixonante onde dar ás á túa imaxinación."
+  },
   "glosarioPagina": {
     "avisoPermiso": "As definicións aparecen en castelán: a súa tradución está pendente do permiso do Ajuntament de Barcelona, autor do glosario.",
     "tituloPagina": "Glosario feminista · Feminist",
     "titulo": "Glosario feminista",
     "subtitulo": "Palabras que convén coñecer, explicadas por profesionais.",
+    "intro": "Aquí tes un dicionario de palabras que se escoitan moito cando se fala de feminismo e igualdade: algunhas moi coñecidas, como «sororidade», «patriarcado» ou «fenda salarial de xénero», e outras que quizais nunca escoitaras. Preme unha letra para ver as palabras que comezan por ela, ou escribe no buscador a que che interese. As definicións non son nosas: escribíronas profesionais do Ajuntament de Barcelona e reproducímolas tal cal, así que algunhas falan de temas duros.",
     "buscar": "Buscar unha palabra",
     "buscarPh": "Escribe unha palabra ou parte dela…",
     "limpiar": "Borrar",
@@ -271,6 +416,9 @@
     "refFichas": "Ver referencias das fichas"
   },
   "actividadFrases": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Ensinámosche unha frase e tres mulleres da historia. A túa misión é tocar a que cres que a dixo.",
+    "acercaP2": "Despois contámosche quen a dixo de verdade e quen foi esa muller. Hai frases de épocas e países moi distintos: seguro que algunha te sorprende, e de paso descobres mulleres que quizais non coñecías.",
     "tituloPagina": "Quen dixo que? · Feminist",
     "titulo": "Quen dixo que?",
     "subtitulo": "Le a frase e adiviña que muller da historia a dixo.",
@@ -306,6 +454,9 @@
     "alt": "Retrato de {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Imaxina unha liña do tempo enorme e dúas noticias feministas sen data: o mesmo dereito en dous países distintos, como cando puideron votar as mulleres. A túa misión é colocar cada unha no ano en que cres que pasou.",
+    "acercaP2": "Seguro que te equivocas nalgunha, e aí está a graza: ao ver o ano real descobres canto tardou en chegar algo que hoxe parece normal, e que non chegou a todos os sitios á vez. As illas márcanche os grandes momentos da historia para que te orientes, e teñen vídeo. Non fai falta saber nada antes: apréndese xogando.",
     "tituloPagina": "A liña do tempo · Feminist",
     "titulo": "A liña do tempo",
     "hIntro": "Como se xoga",
@@ -341,6 +492,9 @@
     "videoTit": "Vídeo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Cada rolda sae unha pregunta cun dato real sobre temas como o traballo e o diñeiro, o deporte ou a música, e tes que adiviñar a cifra.",
+    "acercaP2": "Pero antes de contestar tes que xirar a ruleta, que decide como respondes: cun contador tolo, cun contaquilómetros, pintando persoas ou escollendo entre dúas cartas. Ao final ves a cifra real, e canto máis preto esteas, máis puntos te levas. O normal é non acertar á primeira, e xusto aí está o interesante.",
     "tituloPagina": "Adiviña a porcentaxe · Feminist",
     "titulo": "Adiviña a porcentaxe",
     "subtitulo": "Acertarás ou levarás unha sorpresa?",
@@ -411,6 +565,9 @@
     "fuentePie": "Actividade «Adiviña a porcentaxe»: datos extraídos do Instituto de las Mujeres (Goberno de España), «Mujeres en cifras»."
   },
   "actividadVinilos": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Aquí o reto é parar a ler un anaco da letra e decidir que mensaxe transmite: se apoia as mulleres, se perpetúa estereotipos ou se é neutra (aínda que xa che adianto que ningunha canción o é).",
+    "acercaP2": "Se acertas, escolles de que tema fala e ábrese a ficha da canción, cunha explicación e o fragmento para escoitalo. Algunhas cancións levan palabrotas: por defecto saen tapadas, e ti decides se queres velas tal cual. Non se trata de xulgar os teus gustos, senón de escoitar con outros oídos.",
     "tituloPagina": "O Vinilo Crítico · Feminist",
     "titulo": "O Vinilo Crítico",
     "subtitulo": "Que che transmiten estas letras?",
@@ -478,6 +635,9 @@
     "resultadoAria": "Resultado do disco"
   },
   "actividadMapa": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Isto é un mapa do mundo para ver dunha ollada como están os dereitos das mulleres en cada país. Escolles un tema (que di a lei sobre o aborto, onde é legal o matrimonio infantil ou onde mandou unha muller) e o mapa píntase de cores segundo o que pasa en cada sitio.",
+    "acercaP2": "Toca un país, ou búscao na lista, e cóntache os detalles. Se che apetece un reto, hai un xogo para adiviñar que di a lei de cada país antes de velo. Seguro que te levas algunha sorpresa: os dereitos non son iguais en todas partes nin chegaron á vez.",
     "tituloPagina": "A muller no mundo · Feminist",
     "titulo": "A muller no mundo",
     "subtitulo": "Unha mirada global",
@@ -540,6 +700,9 @@
     "fuentePie": "Mapa feito con Natural Earth e proxección Equal Earth."
   },
   "actividadPancarta": {
+    "acercaTitulo": "De que vai isto?",
+    "acercaP1": "Aquí es ti quen deseña. Crea a túa propia pancarta de protesta ou a túa camiseta feminista: escolles o modelo e a cor, e engades as imaxes e frases que máis che gusten, na orde que queiras.",
+    "acercaP2": "Podes cambiar a letra, o tamaño, a cor e ata a curvatura do texto, ata que quede como o imaxinas. Cando remates, descargas o deseño como imaxe para imprimilo e levalo a unha manifestación, ao cole ou levalo posto cando queiras. O teu deseño non se garda na web: é só teu.",
     "tituloPagina": "Crea a túa pancarta ou camiseta · Feminist",
     "titulo": "Crea a túa pancarta ou camiseta",
     "subtitulo": "Deseña a túa propia mensaxe.",

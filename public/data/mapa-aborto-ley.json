@@ -1,7 +1,7 @@
 {
   "id": "aborto-ley",
   "tipo": "categorias",
-  "aviso": "Tema del mapa «La mujer en el mundo»: leyes sobre el aborto según la ONU (World Population Policies 2017, UN DESA, CC BY 3.0 IGO). Datos de 2017 por decisión de Mireia (2026-11-22). Categorías simplificadas por Claude a partir de la tabla de la ONU; textos redactados por Claude, pendientes de revisión de Mireia. Decisión de Mireia (2026-11-22): el tema se muestra a todas las edades y sin aviso aparte. Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia).",
+  "aviso": "Tema del mapa «La mujer en el mundo»: leyes sobre el aborto según la ONU (World Population Policies 2017, UN DESA, CC BY 3.0 IGO). Datos de 2017 por decisión de Mireia (2026-11-22). Categorías simplificadas por Claude a partir de la tabla de la ONU; textos redactados por Claude, pendientes de revisión de Mireia. Decisión de Mireia (2026-11-22): el tema se muestra a todas las edades y sin aviso aparte. Traducciones gl, eu, oc y va (Claude, 01-12-2026): pendientes de revisión por personas que hablen cada lengua (el valenciano, por Mireia). Revisión de cambios de ley (Claude, 12-12-2026, aprobada por Mireia): ver docs/mapa-aborto-cambios.md; notas nuevas y traducciones pendientes de revisión.",
   "titulo": {
     "es": "¿Qué dice la ley sobre el aborto?",
     "ca": "Què diu la llei sobre l'avortament?",
@@ -11,13 +11,13 @@
     "en": "What does the law say about abortion?"
   },
   "subtitulo": {
-    "es": "Estos datos muestran en qué casos permite la ley interrumpir un embarazo en cada país. Son datos de 2017 y las leyes pueden haber cambiado desde entonces.",
-    "ca": "Aquestes dades mostren en quins casos permet la llei interrompre un embaràs a cada país. Són dades del 2017 i les lleis poden haver canviat des d'aleshores.",
-    "va": "Estes dades mostren en quins casos permet la llei interrompre un embaràs a cada país. Són dades del 2017 i les lleis poden haver canviat des d'aleshores.",
-    "gl": "Estes datos mostran en que casos permite a lei interromper un embarazo en cada país. Son datos de 2017 e as leis poden ter cambiado desde entón.",
-    "eu": "Datu hauek erakusten dute herrialde bakoitzean legeak zein kasutan uzten duen haurdunaldi bat eteten. 2017ko datuak dira, eta ordutik legeak aldatuta egon daitezke.",
-    "oc": "Aguestes donades mòstren en quins cas permet era lei interrómper un embaràs en cada país. Son donades der 2017 e es leis pòden auer cambiat dempús.",
-    "en": "This data shows in which cases the law allows ending a pregnancy in each country. It is data from 2017 and laws may have changed since then."
+    "es": "Estos datos muestran en qué casos permite la ley interrumpir un embarazo en cada país. Son datos de 2017, con cambios revisados en diciembre de 2026.",
+    "ca": "Aquestes dades mostren en quins casos permet la llei interrompre un embaràs a cada país. Són dades del 2017, amb canvis revisats el desembre del 2026.",
+    "va": "Estes dades mostren en quins casos permet la llei interrompre un embaràs a cada país. Són dades del 2017, amb canvis revisats el desembre del 2026.",
+    "gl": "Estes datos mostran en que casos permite a lei interromper un embarazo en cada país. Son datos de 2017, con cambios revisados en decembro de 2026.",
+    "eu": "Datu hauek erakusten dute herrialde bakoitzean legeak zein kasutan baimentzen duen haurdunaldia etetea. 2017ko datuak dira, 2026ko abenduan berrikusitako aldaketekin.",
+    "oc": "Aguestes donades mòstren en quini casi permet era lei interrómper un embaràs en cada país. Son donades de 2017, damb cambis revisats en deseme de 2026.",
+    "en": "This data shows in which cases the law allows ending a pregnancy in each country. It is data from 2017, with changes reviewed in December 2026."
   },
   "categorias": [
     {
@@ -88,13 +88,13 @@
     }
   },
   "avisoLeyes": {
-    "es": "Este mapa muestra lo que dice la ley escrita, según datos de la ONU de 2017, actualizados a mano en Colombia y Argentina. En otros países las leyes pueden haber cambiado desde entonces.",
-    "ca": "Aquest mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017, actualitzades a mà a Colòmbia i l'Argentina. En altres països les lleis poden haver canviat des d'aleshores.",
-    "va": "Este mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017, actualitzades a mà a Colòmbia i l'Argentina. En altres països les lleis poden haver canviat des d'aleshores.",
-    "gl": "Este mapa mostra o que di a lei escrita, segundo datos da ONU de 2017, actualizados a man en Colombia e Arxentina. Noutros países as leis poden ter cambiado desde entón.",
-    "eu": "Mapa honek lege idatziak dioena erakusten du, NBEren 2017ko datuen arabera, Kolonbian eta Argentinan eskuz eguneratuak. Beste herrialde batzuetan legeak ordutik aldatuta egon daitezke.",
-    "oc": "Aguest mapa mòstre çò qu'ditz era lei escrita, segontes donades der ONU der 2017, actualizades a man en Colómbia e Argentina. En d'auti països es leis pòden auer cambiat dempús.",
-    "en": "This map shows what the written law says, according to UN data from 2017, updated by hand for Colombia and Argentina. In other countries laws may have changed since then."
+    "es": "Este mapa muestra lo que dice la ley escrita, según datos de la ONU de 2017, con cambios de ley revisados en diciembre de 2026 (lo indica la ficha del país). La revisión puede no estar completa.",
+    "ca": "Aquest mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017, amb canvis de llei revisats el desembre del 2026 (ho indica la fitxa del país). La revisió pot no ser completa.",
+    "va": "Este mapa mostra el que diu la llei escrita, segons dades de l'ONU del 2017, amb canvis de llei revisats el desembre del 2026 (ho indica la fitxa del país). La revisió pot no ser completa.",
+    "gl": "Este mapa mostra o que di a lei escrita, segundo datos da ONU de 2017, con cambios de lei revisados en decembro de 2026 (indícao a ficha do país). A revisión pode non estar completa.",
+    "eu": "Mapa honek lege idatziak dioena erakusten du, NBEren 2017ko datuen arabera, 2026ko abenduan berrikusitako lege-aldaketekin (herrialdearen fitxan adierazten da). Baliteke berrikuspena osoa ez izatea.",
+    "oc": "Aguest mapa mòstre çò qu'ditz era lei escrita, segontes donades der ONU der 2017, damb cambis de lei revisats en deseme de 2026 (ac indique era fitxa deth país). Era revision pòt non èster completa.",
+    "en": "This map shows what the written law says, according to UN data from 2017, with changes in law reviewed in December 2026 (noted on the country's card). The review may not be complete."
   },
   "avisoRegiones": {
     "es": "Cada categoría muestra lo máximo que permite la ley. La ficha de cada país cuenta en qué casos se permite, y si la ley cambia según la región.",
@@ -206,15 +206,15 @@
     "licencia": "CC BY 3.0 IGO (texto literal del propio fichero). Hay que citar la fuente e indicar los cambios: los datos se han agrupado en cuatro categorías y se han traducido.",
     "comprobado": "2026-11-22",
     "anio": 2017,
-    "nota": "La ONU etiqueta estos datos como 2017, pero el fichero es de 2019 y alguna fila parece reflejar cambios posteriores (p. ej. Irlanda, que permitió el aborto a petición en 2019). Mireia decidió usarlos y ponerlos como datos de 2017 (2026-11-22). Han cambiado leyes importantes desde entonces. Actualizados a mano el 2026-12-01 (Mireia lo aprobó): Colombia (sentencia C-055/2022) y Argentina (ley 27.610, 2021). Siguen sin revisar México, Estados Unidos y otros países."
+    "nota": "La ONU etiqueta estos datos como 2017, pero el fichero es de 2019 y alguna fila parece reflejar cambios posteriores (p. ej. Irlanda, que permitió el aborto a petición en 2019). Mireia decidió usarlos y ponerlos como datos de 2017 (2026-11-22). Han cambiado leyes importantes desde entonces. Actualizados a mano el 2026-12-01 (Mireia lo aprobó): Colombia (sentencia C-055/2022) y Argentina (ley 27.610, 2021). Siguen sin revisar México, Estados Unidos y otros países. Revisión del 12-12-2026 (aprobada por Mireia): Nueva Zelanda, Tailandia, Finlandia, San Marino, Corea del Sur, Benín, Angola, Polonia, Malta, Emiratos Árabes Unidos, Estados Unidos e Irán. México y el resto de países no se han revisado a fondo; dudosos sin tocar: R. D. del Congo y Gabón."
   },
   "fuenteCorta": {
-    "es": "ONU, datos de 2017; Colombia y Argentina actualizados (ver fuentes)",
-    "ca": "ONU, dades del 2017; Colòmbia i l'Argentina actualitzades (vegeu fonts)",
-    "gl": "ONU, datos de 2017; Colombia e Arxentina actualizadas (ver fontes)",
-    "eu": "NBE, 2017ko datuak; Kolonbia eta Argentina eguneratuak (ikus iturriak)",
-    "oc": "ONU, donades der 2017; Colómbia e Argentina actualizades (veir fonts)",
-    "en": "UN, 2017 data; Colombia and Argentina updated (see sources)"
+    "es": "ONU, datos de 2017; cambios revisados en diciembre de 2026 (ver fuentes)",
+    "ca": "ONU, dades del 2017; canvis revisats el desembre del 2026 (vegeu fonts)",
+    "gl": "ONU, datos de 2017; cambios revisados en decembro de 2026 (ver fontes)",
+    "eu": "NBE, 2017ko datuak; 2026ko abenduan berrikusitako aldaketak (ikus iturriak)",
+    "oc": "ONU, donades der 2017; cambis revisats en deseme de 2026 (veir fonts)",
+    "en": "UN, 2017 data; changes reviewed in December 2026 (see sources)"
   },
   "chip": {
     "es": "Aborto: ¿Qué dice la ley?",
@@ -568,25 +568,24 @@
       "nombreONU": "Zimbabwe"
     },
     "AGO": {
-      "cat": "P",
+      "cat": "S",
       "vida": true,
       "salud": true,
       "violacion": true,
-      "incesto": true,
-      "malformacion": true,
-      "economicas": true,
-      "peticion": true,
-      "padres": true,
-      "marido": true,
+      "incesto": null,
+      "malformacion": null,
+      "economicas": false,
+      "peticion": false,
+      "padres": null,
+      "marido": null,
       "nombreONU": "Angola",
       "nota": {
-        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
-        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
-        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
-        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
-        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
-        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
-        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+        "es": "Dato corregido: aquí figuraba como permitido a petición, pero el Código Penal, en vigor desde 2021, solo lo permite en casos concretos, como riesgo para la vida o la salud o violación.",
+        "ca": "Dada corregida: aquí constava com a permès a petició, però el Codi Penal, en vigor des del 2021, només el permet en casos concrets, com risc per a la vida o la salut o violació.",
+        "gl": "Dato corrixido: aquí figuraba como permitido a petición, pero o Código Penal, en vigor desde 2021, só o permite en casos concretos, como risco para a vida ou a saúde ou violación.",
+        "eu": "Datu zuzendua: hemen eskatuta baimenduta agertzen zen, baina Zigor Kodeak (2021etik indarrean) kasu zehatzetan soilik baimentzen du, hala nola bizia edo osasuna arriskuan dagoenean edo bortxaketa kasuan.",
+        "oc": "Dada corregida: aciu figuraue coma permetut a peticion, mès eth Còdi Penau, en vigor dempús der 2021, sonque ac permet en casi concrets, coma risc entara vida o era salut o violacion.",
+        "en": "Corrected data: this was listed here as allowed on request, but the Penal Code, in force since 2021, only allows it in specific cases, such as a risk to life or health, or rape."
       }
     },
     "CMR": {
@@ -904,17 +903,26 @@
       }
     },
     "BEN": {
-      "cat": "S",
+      "cat": "E",
       "vida": true,
       "salud": true,
       "violacion": true,
       "incesto": true,
       "malformacion": true,
-      "economicas": false,
+      "economicas": true,
       "peticion": false,
       "padres": true,
       "marido": false,
-      "nombreONU": "Benin"
+      "nombreONU": "Benin",
+      "nota": {
+        "es": "Dato actualizado: desde 2021 se permite en los tres primeros meses de embarazo si este causa o agrava dificultades materiales, educativas, laborales o morales.",
+        "ca": "Dada actualitzada: des del 2021 es permet durant els tres primers mesos d'embaràs si aquest causa o agreuja dificultats materials, educatives, laborals o morals.",
+        "va": "Dada actualitzada: des del 2021 es permet durant els tres primers mesos d'embaràs si este causa o agreuja dificultats materials, educatives, laborals o morals.",
+        "gl": "Dato actualizado: desde 2021 permítese nos tres primeiros meses de embarazo se este causa ou agrava dificultades materiais, educativas, laborais ou morais.",
+        "eu": "Datu eguneratua: 2021etik haurdunaldiko lehen hiru hilabeteetan baimentzen da, haurdunaldiak zailtasun materialak, hezkuntzakoak, lanekoak edo moralak eragiten edo areagotzen baditu.",
+        "oc": "Dada actualizada: dempús der 2021 se permet pendent es tres prumèrs mesi d'embaràs s'aguest cause o agreuge dificultats materiaus, educatives, laboraus o moraus.",
+        "en": "Updated data: since 2021 it has been allowed in the first three months of pregnancy if the pregnancy causes or worsens material, educational, professional or moral distress."
+      }
     },
     "BFA": {
       "cat": "S",
@@ -1423,17 +1431,26 @@
       }
     },
     "KOR": {
-      "cat": "S",
+      "cat": "P",
       "vida": true,
       "salud": true,
       "violacion": true,
       "incesto": true,
       "malformacion": true,
-      "economicas": false,
-      "peticion": false,
+      "economicas": true,
+      "peticion": true,
       "padres": null,
-      "marido": true,
-      "nombreONU": "Republic of Korea"
+      "marido": null,
+      "nombreONU": "Republic of Korea",
+      "nota": {
+        "es": "Dato actualizado: en 2019 el Tribunal Constitucional declaró inconstitucional la prohibición y dio de plazo hasta finales de 2020 para cambiar la ley. Todavía no hay una ley nueva que regule el aborto.",
+        "ca": "Dada actualitzada: el 2019 el Tribunal Constitucional va declarar inconstitucional la prohibició i va donar de termini fins a finals del 2020 per canviar la llei. Encara no hi ha una llei nova que reguli l'avortament.",
+        "va": "Dada actualitzada: el 2019 el Tribunal Constitucional va declarar inconstitucional la prohibició i va donar de termini fins a finals del 2020 per a canviar la llei. Encara no hi ha una llei nova que regule l'avortament.",
+        "gl": "Dato actualizado: en 2019 o Tribunal Constitucional declarou inconstitucional a prohibición e deu de prazo ata finais de 2020 para cambiar a lei. Aínda non hai unha lei nova que regule o aborto.",
+        "eu": "Datu eguneratua: 2019an Auzitegi Konstituzionalak debekua konstituzioaren aurkakotzat jo zuen, eta 2020 amaiera arteko epea eman zuen legea aldatzeko. Oraindik ez dago abortua arautzen duen lege berririk.",
+        "oc": "Dada actualizada: en 2019 eth Tribunau Constitucionau declarèc inconstitucionau era proïbicion e balhèc de tèrme enquias finaus de 2020 entà cambiar era lei. Encara non i a ua lei naua que regule er avortament.",
+        "en": "Updated data: in 2019 the Constitutional Court ruled the ban unconstitutional and gave lawmakers until the end of 2020 to change the law. There is still no new law regulating abortion."
+      }
     },
     "BRN": {
       "cat": "R",
@@ -1583,17 +1600,25 @@
       }
     },
     "THA": {
-      "cat": "S",
+      "cat": "P",
       "vida": true,
       "salud": true,
       "violacion": true,
-      "incesto": false,
+      "incesto": true,
       "malformacion": true,
-      "economicas": false,
-      "peticion": false,
+      "economicas": true,
+      "peticion": true,
       "padres": null,
       "marido": null,
-      "nombreONU": "Thailand"
+      "nombreONU": "Thailand",
+      "nota": {
+        "es": "Dato actualizado: en 2021 pasó a ser legal hasta la semana 12 y en 2022 hasta la 20, previa consulta médica.",
+        "ca": "Dada actualitzada: el 2021 va passar a ser legal fins a la setmana 12 i el 2022 fins a la 20, amb consulta mèdica prèvia.",
+        "gl": "Dato actualizado: en 2021 pasou a ser legal ata a semana 12 e en 2022 ata a 20, previa consulta médica.",
+        "eu": "Datu eguneratua: 2021ean 12. astera arte legeztatu zen, eta 2022an 20. astera arte, aldez aurretik medikuarekin kontsulta eginda.",
+        "oc": "Dada actualizada: en 2021 passèc a èster legau enquias era setmana 12 e en 2022 enquias era 20, damb consulta medicau prealabla.",
+        "en": "Updated data: it became legal up to week 12 in 2021 and up to week 20 in 2022, after a medical consultation."
+      }
     },
     "TLS": {
       "cat": "S",
@@ -1712,12 +1737,12 @@
       "marido": true,
       "nombreONU": "Iran (Islamic Republic of)",
       "nota": {
-        "es": "El aborto se permite con fines terapéuticos (nota de la ONU).",
-        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU).",
-        "gl": "O aborto permítese con fins terapéuticos (nota da ONU).",
-        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra).",
-        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU).",
-        "en": "Abortion is allowed for therapeutic purposes (UN note)."
+        "es": "El aborto se permite con fines terapéuticos (nota de la ONU). Actualización: desde 2021, cuando hay malformación o riesgo para la vida, decide una comisión con miembros médicos y judiciales.",
+        "ca": "L'avortament es permet amb finalitats terapèutiques (nota de l'ONU). Actualització: des del 2021, quan hi ha malformació o risc per a la vida, decideix una comissió amb membres mèdics i judicials.",
+        "gl": "O aborto permítese con fins terapéuticos (nota da ONU). Actualización: desde 2021, cando hai malformación ou risco para a vida, decide unha comisión con membros médicos e xudiciais.",
+        "eu": "Abortua xede terapeutikoetarako baimentzen da (NBEren oharra). Eguneraketa: 2021etik, malformazioa edo bizirako arriskua dagoenean, medikuek eta epaileek osatutako batzorde batek erabakitzen du.",
+        "oc": "S'a permet er avortament damb fins terapeutics (nòta der ONU). Actualizacion: dempús der 2021, quan i a malformacion o risc entara vida, decidís ua comission damb membres medicaus e judiciaus.",
+        "en": "Abortion is allowed for therapeutic purposes (UN note). Update: since 2021, in cases of fetal anomaly or risk to life, a committee with medical and judicial members decides."
       }
     },
     "MDV": {
@@ -2079,14 +2104,22 @@
       "cat": "R",
       "vida": true,
       "salud": false,
-      "violacion": false,
-      "incesto": false,
+      "violacion": true,
+      "incesto": true,
       "malformacion": true,
       "economicas": false,
       "peticion": false,
       "padres": null,
       "marido": true,
-      "nombreONU": "United Arab Emirates"
+      "nombreONU": "United Arab Emirates",
+      "nota": {
+        "es": "Dato actualizado: desde 2024 también se permite en caso de violación o incesto, si se denuncia, lo aprueba un comité y el embarazo no supera los 120 días.",
+        "ca": "Dada actualitzada: des del 2024 també es permet en cas de violació o incest, si es denuncia, ho aprova un comitè i l'embaràs no supera els 120 dies.",
+        "gl": "Dato actualizado: desde 2024 tamén se permite en caso de violación ou incesto, se se denuncia, apróbao un comité e o embarazo non supera os 120 días.",
+        "eu": "Datu eguneratua: 2024tik bortxaketa edo intzestu kasuan ere baimentzen da, salaketa jarri, batzorde batek onartu eta haurdunaldia 120 egunetik gorakoa ez bada.",
+        "oc": "Dada actualizada: dempús der 2024 tanben se permet en cas de violacion o incèst, se se denóncie, ac apròve un comitat e er embaràs non depasse es 120 dies.",
+        "en": "Updated data: since 2024 it is also allowed in cases of rape or incest, if reported, approved by a committee and the pregnancy is no more than 120 days."
+      }
     },
     "YEM": {
       "cat": "R",
@@ -2195,12 +2228,20 @@
       "salud": true,
       "violacion": true,
       "incesto": true,
-      "malformacion": true,
+      "malformacion": false,
       "economicas": false,
       "peticion": false,
       "padres": true,
       "marido": null,
-      "nombreONU": "Poland"
+      "nombreONU": "Poland",
+      "nota": {
+        "es": "Dato actualizado: desde la sentencia de 2020 del Tribunal Constitucional ya no se permite por malformación grave del feto.",
+        "ca": "Dada actualitzada: des de la sentència del 2020 del Tribunal Constitucional ja no es permet per malformació greu del fetus.",
+        "gl": "Dato actualizado: desde a sentenza de 2020 do Tribunal Constitucional xa non se permite por malformación grave do feto.",
+        "eu": "Datu eguneratua: Auzitegi Konstituzionalaren 2020ko epaiaz geroztik, ez da baimentzen fetuaren malformazio larriagatik.",
+        "oc": "Dada actualizada: dempús dera senténcia de 2020 deth Tribunau Constitucionau ja non se permet per malformacion grèu deth fetus.",
+        "en": "Updated data: since the 2020 Constitutional Tribunal ruling it is no longer allowed on grounds of serious fetal impairment."
+      }
     },
     "MDA": {
       "cat": "P",
@@ -2357,25 +2398,24 @@
       }
     },
     "FIN": {
-      "cat": "E",
+      "cat": "P",
       "vida": true,
       "salud": true,
       "violacion": true,
       "incesto": true,
       "malformacion": true,
       "economicas": true,
-      "peticion": null,
+      "peticion": true,
       "padres": false,
       "marido": false,
       "nombreONU": "Finland",
       "nota": {
-        "es": "Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
-        "ca": "Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
-        "va": "Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
-        "gl": "Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
-        "eu": "Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
-        "oc": "Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
-        "en": "There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+        "es": "Dato actualizado: desde septiembre de 2023 se puede abortar a petición de la mujer hasta la semana 12 de embarazo, sin dar motivos.",
+        "ca": "Dada actualitzada: des del setembre del 2023 es pot avortar a petició de la dona fins a la setmana 12 d'embaràs, sense donar motius.",
+        "gl": "Dato actualizado: desde setembro de 2023 pódese abortar a petición da muller ata a semana 12 de embarazo, sen dar motivos.",
+        "eu": "Datu eguneratua: 2023ko irailetik, emakumeak eskatuta abortatu daiteke haurdunaldiko 12. astera arte, arrazoirik eman gabe.",
+        "oc": "Dada actualizada: dempús de seteme de 2023 se pòt avortar a peticion dera hemna enquias era setmana 12 d'embaràs, sense balhar motius.",
+        "en": "Updated data: since September 2023 abortion is available at the woman's request up to week 12 of pregnancy, without giving a reason."
       }
     },
     "ISL": {
@@ -2678,7 +2718,7 @@
     },
     "MLT": {
       "cat": "R",
-      "vida": false,
+      "vida": true,
       "salud": false,
       "violacion": false,
       "incesto": false,
@@ -2687,7 +2727,15 @@
       "peticion": false,
       "padres": null,
       "marido": null,
-      "nombreONU": "Malta"
+      "nombreONU": "Malta",
+      "nota": {
+        "es": "Dato actualizado: desde 2023 se permite si la vida de la mujer corre peligro inmediato, con condiciones muy estrictas. En el resto de casos sigue siendo ilegal.",
+        "ca": "Dada actualitzada: des del 2023 es permet si la vida de la dona corre perill immediat, amb condicions molt estrictes. En la resta de casos continua sent il·legal.",
+        "gl": "Dato actualizado: desde 2023 permítese se a vida da muller corre perigo inmediato, con condicións moi estritas. No resto de casos segue sendo ilegal.",
+        "eu": "Datu eguneratua: 2023tik baimentzen da emakumearen bizia berehalako arriskuan badago, oso baldintza zorrotzekin. Gainerako kasuetan legez kanpokoa da oraindik.",
+        "oc": "Dada actualizada: dempús der 2023 se permet se era vida dera hemna corre perilh immediat, damb condicions plan estrictes. Ena rèsta de casi contunhe en èster illegau.",
+        "en": "Updated data: since 2023 it has been allowed if the woman's life is at immediate risk, under very strict conditions. In all other cases it is still illegal."
+      }
     },
     "MNE": {
       "cat": "P",
@@ -2756,24 +2804,25 @@
       }
     },
     "SMR": {
-      "cat": "R",
+      "cat": "P",
       "vida": true,
-      "salud": false,
-      "violacion": false,
-      "incesto": false,
-      "malformacion": false,
-      "economicas": false,
-      "peticion": false,
-      "padres": null,
-      "marido": null,
+      "salud": true,
+      "violacion": true,
+      "incesto": true,
+      "malformacion": true,
+      "economicas": true,
+      "peticion": true,
+      "padres": true,
+      "marido": false,
       "nombreONU": "San Marino",
       "nota": {
-        "es": "En general el aborto es ilegal, pero se permite para salvar la vida de la mujer por el principio de necesidad (nota de la ONU).",
-        "ca": "En general l'avortament és il·legal, però es permet per salvar la vida de la dona pel principi de necessitat (nota de l'ONU).",
-        "gl": "En xeral o aborto é ilegal, pero permítese para salvar a vida da muller polo principio de necesidade (nota da ONU).",
-        "eu": "Oro har abortua legez kanpokoa da, baina emakumearen bizia salbatzeko baimentzen da, premia-printzipioagatik (NBEren oharra).",
-        "oc": "En générau er avortament ei illegau, mès se permet entà sauvar era vida dera hemna peth principi de necessitat (nòta der ONU).",
-        "en": "Abortion is generally illegal, but it is allowed to save the woman's life under the principle of necessity (UN note)."
+        "es": "Dato actualizado: desde 2022 (ley 127) es legal a petición hasta la semana 12. Después, si la vida corre peligro, por violación o incesto, o por malformaciones que pongan en riesgo la salud.",
+        "ca": "Dada actualitzada: des del 2022 (llei 127) és legal a petició fins a la setmana 12. Després, si la vida corre perill, per violació o incest, o per malformacions que posin en risc la salut.",
+        "va": "Dada actualitzada: des del 2022 (llei 127) és legal a petició fins a la setmana 12. Després, si la vida corre perill, per violació o incest, o per malformacions que posen en risc la salut.",
+        "gl": "Dato actualizado: desde 2022 (lei 127) é legal a petición ata a semana 12. Despois, se a vida corre perigo, por violación ou incesto, ou por malformacións que poñan en risco a saúde.",
+        "eu": "Datu eguneratua: 2022tik (127 legea) legezkoa da, eskatuta, 12. astera arte. Ondoren, bizia arriskuan badago, bortxaketa edo intzestu kasuetan, edo osasuna arriskuan jartzen duten malformazioak badaude.",
+        "oc": "Dada actualizada: dempús der 2022 (lei 127) ei legau a peticion enquias era setmana 12. Dempús, se era vida corre perilh, per violacion o incèst, o per malformacions que meten en risc era salut.",
+        "en": "Updated data: since 2022 (law 127) it has been legal on request up to week 12. After that, if her life is at risk, in cases of rape or incest, or for fetal anomalies that put her health at risk."
       }
     },
     "SRB": {
@@ -3604,13 +3653,13 @@
       "marido": false,
       "nombreONU": "United States of America",
       "nota": {
-        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge.",
-        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull.",
-        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull.",
-        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle.",
-        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira.",
-        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe.",
-        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include."
+        "es": "La ley puede ser distinta según la región o el estado del país (nota de la ONU). Suele haber un límite de semanas de embarazo y condiciones que esta tabla no recoge. Actualización: desde 2022 ya no hay derecho al aborto en todo el país; en diciembre de 2026, 13 estados lo prohíben, con excepción si la vida corre peligro.",
+        "ca": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que aquesta taula no recull. Actualització: des del 2022 ja no hi ha dret a l'avortament a tot el país; el desembre del 2026, 13 estats el prohibeixen, amb excepció si la vida corre perill.",
+        "va": "La llei pot ser diferent segons la regió o l'estat del país (nota de l'ONU). Sol haver-hi un límit de setmanes d'embaràs i condicions que esta taula no recull. Actualització: des del 2022 ja no hi ha dret a l'avortament a tot el país; el desembre del 2026, 13 estats el prohibixen, amb excepció si la vida corre perill.",
+        "gl": "A lei pode ser distinta segundo a rexión ou o estado do país (nota da ONU). Adoita haber un límite de semanas de embarazo e condicións que esta táboa non recolle. Actualización: desde 2022 xa non hai dereito ao aborto en todo o país; en decembro de 2026, 13 estados prohíbeno, con excepción se a vida corre perigo.",
+        "eu": "Legea herrialdeko eskualdearen edo estatuaren arabera desberdina izan daiteke (NBEren oharra). Normalean haurdunaldiko aste-muga bat eta taula honek jasotzen ez dituen baldintzak egoten dira. Eguneraketa: 2022tik ez dago abortatzeko eskubiderik herrialde osoan; 2026ko abenduan, 13 estatuk debekatzen dute, bizia arriskuan badago izan ezik.",
+        "oc": "Era lei pòt èster diferenta segontes era region o er estat deth país (nòta der ONU). Sol auer un limit de setmanes d'embaràs e condicions qu'aguesta taula non arrecuelhe. Actualizacion: dempús der 2022 ja non i a dret ar avortament en tot eth país; en deseme de 2026, 13 estats ac proïbissen, damb excepcion se era vida corre perilh.",
+        "en": "The law may differ depending on the region or state of the country (UN note). There is usually a limit on weeks of pregnancy and conditions that this table does not include. Update: since 2022 there is no longer a nationwide right to abortion; in December 2026, 13 states ban it, with an exception if the woman's life is at risk."
       }
     },
     "AUS": {
@@ -3636,17 +3685,25 @@
       }
     },
     "NZL": {
-      "cat": "S",
+      "cat": "P",
       "vida": true,
       "salud": true,
-      "violacion": null,
+      "violacion": true,
       "incesto": true,
       "malformacion": true,
-      "economicas": false,
-      "peticion": false,
+      "economicas": true,
+      "peticion": true,
       "padres": false,
       "marido": false,
-      "nombreONU": "New Zealand"
+      "nombreONU": "New Zealand",
+      "nota": {
+        "es": "Dato actualizado: desde 2020 el aborto es legal a petición de la mujer hasta la semana 20 de embarazo.",
+        "ca": "Dada actualitzada: des del 2020 l'avortament és legal a petició de la dona fins a la setmana 20 d'embaràs.",
+        "gl": "Dato actualizado: desde 2020 o aborto é legal a petición da muller ata a semana 20 de embarazo.",
+        "eu": "Datu eguneratua: 2020tik abortua legezkoa da, emakumeak eskatuta, haurdunaldiko 20. astera arte.",
+        "oc": "Dada actualizada: dempús der 2020 er avortament ei legau a peticion dera hemna enquias era setmana 20 d'embaràs.",
+        "en": "Updated data: since 2020 abortion has been legal at the woman's request up to week 20 of pregnancy."
+      }
     },
     "FJI": {
       "cat": "S",

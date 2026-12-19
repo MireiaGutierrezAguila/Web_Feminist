@@ -18,6 +18,9 @@ header.top { padding-block: 14px 0; position: relative; z-index: 5; }
 .logo { font-family: var(--logo); font-size: 2rem; text-decoration: none; display: flex; align-items: center; gap: 8px; letter-spacing: .04em; }
 .venus { width: 22px; height: 30px; flex: none; }
 .controles { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+/* Aviso «traducido con IA» bajo el selector de idioma (solo gl, eu y oc); a la derecha, como los botones */
+.aviso-ia-cab { margin: 8px 0 0; max-width: 360px; margin-left: auto; text-align: right; font-size: .8rem; line-height: 1.35; opacity: .85; }
+.aviso-ia-cab a { color: var(--oro-claro); }
 .idiomas { display: flex; gap: 6px; }
 .idiomas button, .idiomas a, .fx-btn { font: 700 .85rem var(--fuente-texto); min-width: 44px; min-height: 44px; border-radius: 10px; border: 2px solid var(--borde); color: var(--boton-texto); background: transparent; cursor: pointer; padding-inline: 12px; }
 .idiomas button[aria-pressed="true"], .idiomas a[aria-current="page"] { background: var(--borde); color: var(--boton-activo-texto); }
@@ -83,7 +86,7 @@ html .giro:focus-visible { filter: none; box-shadow: 0 0 14px 4px rgba(232, 206,
 .logro strong { display: block; color: var(--acento-texto); }
 details.quien { background: #fff; border-radius: 8px; padding: 4px 16px; }
 details.quien summary { cursor: pointer; font-weight: 700; padding: 12px 0; min-height: 44px; }
-details.quien p { max-width: 62ch; white-space: pre-line; }
+details.quien p { max-width: none; white-space: pre-line; }
 .fuentes-btn { display: inline-block; margin-top: 14px; padding: 10px 16px; min-height: 44px; border: 2px solid var(--placa-tinta); border-radius: 10px; text-decoration: none; font-weight: 700; color: var(--placa-tinta); }
 .pendiente { background: #FFE9A8; color: #3a2a00; padding: 0 6px; border-radius: 4px; font-size: .85em; }
 .error { background: #fff; color: #1a0e24; padding: 16px; border-radius: 8px; border-left: 8px solid var(--acento); }

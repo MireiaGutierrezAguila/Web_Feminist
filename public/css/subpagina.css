@@ -37,3 +37,10 @@ header.cab .cab-fila { position: relative; }
 /* «Más actividades»: es un enlace con aspecto de botón, algo más pequeño para que destaque «Jugar otra vez» */
 html a.mas-actividades { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; box-sizing: border-box; min-height: 52px; margin: 6px; padding: 0 4px; border-width: 16px 20px; border-image-width: 16px 20px; font-size: .9rem; line-height: 1.2; text-align: center; text-decoration: none; }
 html a.mas-actividades:focus-visible { filter: drop-shadow(0 0 8px rgba(232, 206, 134, .95)); }
+
+/* Texto «¿De qué va esto?» bajo cada actividad: columna estrecha para leer cómodo.
+   El padding de abajo deja sitio al encaje del pie, que sube sobre el contenido. */
+.acerca { position: relative; z-index: 1; padding: 30px 0 90px; }
+.acerca-txt { width: min(720px, 100% - 48px); margin-inline: auto; }
+.acerca h2 { margin: 0 0 12px; font-family: var(--fuente-titulos); font-size: 1.3rem; color: var(--oro-claro); }
+.acerca p { margin: 0 0 12px; line-height: 1.65; }

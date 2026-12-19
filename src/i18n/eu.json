@@ -4,7 +4,7 @@
     "tituloPortada": "Feminist · Historia egin zuten emakumeak",
     "descripcion": "Atzoko eta gaurko emakumeak, jarduera interaktiboak, glosarioa eta bideo-jokoa."
   },
-  "comun": {"masActividades": "Jarduera gehiago", "publicidad": "Publizitatea", 
+  "comun": {"avisoTraduccionIA": "Itzulpen hau AA bidez egin da. Akatsen bat ikusten baduzu, idatzi iezaguzu:", "masActividades": "Jarduera gehiago", "publicidad": "Publizitatea", 
     "pantallaCompleta": "Pantaila osoa", "pantallaSalir": "Irten pantaila osotik",
     "pestanaNueva": "(fitxa berri batean irekiko da)"
   },
@@ -68,7 +68,9 @@
   "informatica": {
     "titulo": "Emakume informatikari batek egina",
     "parrafo1": "Webgune hau eta joko hau emakume batek sortu ditu, gizonak argi eta garbi nagusi diren sektore batean. Mireiak urte batzuk eman zituen irakasle lanetan programaziora pasatu aurretik. Ikasketak aukeratzean, ez zuen inoiz aukera hori kontuan hartu —ez berak, ez bere lagunek—. Zergatik uste duzu ez zitzaiola bururatu ere egin?",
-    "parrafo2": "Eta zuk, inoiz pentsatu duzu informatika ikastea?"
+    "parrafo2": "Eta zuk, inoiz pentsatu duzu informatika ikastea?",
+    "parrafo3": "Jakin nahi duzu nola egin dudan?",
+    "enlaceComoSeHizo": "Ikusi nola egin den"
   },
   "pagina404": {"titulo": "Ez da orria aurkitu", "texto": "Orri hau ez da existitzen edo lekuz aldatu da.", "volver": "Joan hasierako orrira", "revisada": "no"},
   "pie": {
@@ -140,11 +142,154 @@
     "redDe": "{red}: {nombre} (fitxa berri batean irekiko da)",
     "salirWeb": "Bere profil ofizialetarako estekak: webgune honetatik kanpo irekitzen dira."
   },
+  "comoSeHizo": {
+    "tituloPagina": "Nola egin den · Feminist",
+    "titulo": "Nola egin den",
+    "introTitulo": "Webgunea eta jokoa",
+    "intro": "Webgune hau eta jokoa nik bakarrik egin ditut, AA bi modu oso desberdinetan erabiliz. Trukurik gabe kontatuko dizut: zer egin zuen AAk, zer egin nuen nik eta zer arazorekin topatu nintzen bidean, jakin-mina baduzu edo antzeko zerbait egitera animatzen bazara.",
+    "equipoAlt": "Feminist-eko protagonistak ukabilak elkartzen ditu robot laranja irribarretsu batekin, web orri bat duen pantaila baten aurrean.",
+    "juego": {
+      "titulo": "Jokoa",
+      "p1": "Feminist Unreal Engine-rekin egina dago, bideojokoak sortzeko programa batekin, eta dagoeneko deskarga dezakezu <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist&utm_source=emea_Med\" target=\"_blank\" rel=\"noopener\">Google Play</a>-n. % 100ean nik programatu dut: AAk ez du jokoaren kodea idatzi. Irakasle gisa erabili dut. Zerbait ateratzen ez zitzaidanean, galdetzen nion, gidatzen ninduen eta nik konpontzen nuen.",
+      "p2": "Marrazkiak eta irudiak, ordea, AAz sortuak dira. Ezagutzen dituzun AAren marrazki horiek ez ateratzeko, gakoa oso zehatza izatea da: dena xehetasunez azaldu eta nahi duzunaren adibideak erakutsi. Zenbat eta gehiago kontatu, orduan eta gutxiago ematen dio gainerako guztiari.",
+      "herrTitulo": "Tresna bakoitzak zati bat egin zuen",
+      "herr": {
+        "h1": {
+          "n": "Gemini",
+          "d": "Pertsonaien irudiak"
+        },
+        "h2": {
+          "n": "Meshy",
+          "d": "Pertsonaia horiek 3D bihurtzea"
+        },
+        "h3": {
+          "n": "Blender",
+          "d": "3D ereduak birsortzea"
+        },
+        "h4": {
+          "n": "Unreal Engine",
+          "d": "Jokoa muntatu eta programatzea"
+        },
+        "h5": {
+          "n": "Claude",
+          "d": "Nire irakaslea: azaltzen dit eta nire zalantzak argitzen ditu (kodea nik idazten dut)"
+        },
+        "h6": {
+          "n": "GitHub",
+          "d": "Nire kodea modu seguruan gordetzen du hodeian"
+        }
+      },
+      "escritorioAlt": "Feminist-eko protagonista pantaila batzuk dituen mahai baten aurrean eserita, Mireiaren benetako mahaiaren antzera, hormako SEGA kartel batekin."
+    },
+    "web": {
+      "titulo": "Webgunea",
+      "p1": "Webgunea Claude Code-rekin eraiki dut, kodea idazten duen AA batekin. Nik zuzendu eta erabakitzen dut; hark eraikitzen du. Talde-lana da, zeregin banaketa argi batekin. Nola egin nuen erakutsiko dizut:",
+      "yo": "Nik egiten dut",
+      "ia": "AAk egiten du",
+      "juntas": "Elkarrekin egiaztatzen dugu",
+      "fase1": "1. fasea · Prestatu",
+      "fase2": "2. fasea · Eraiki, urratsez urrats",
+      "fase3": "3. fasea · Berrikusi eta onartu",
+      "normasAlt": "Feminist-eko protagonistak «Proiektuaren arauak» izeneko orri bat dauka, baiezko gauzen (tick berdeak) eta ezezkoen (gurutze gorriak) zerrenda batekin.",
+      "bucle": "Ideia edo atal berria",
+      "megusta": "Gustatzen zait?",
+      "si": "Bai: aurrera jarraitzen dut",
+      "no": "Ez: aldaketak eskatzen ditut",
+      "bucleMovil": "Eta berriz hasi: ideia edo atal berri batekin, 2. fasera itzultzen naiz.",
+      "skillsAlt": "Feminist-eko protagonista hiru burbuilaz inguratuta, AAri ematen dizkion trebetasunekin: web programatzailea, web diseinatzailea eta testing eta kalitate kontrola.",
+      "pensarAlt": "Feminist-eko protagonista eserita eta pentsakor, burbuila batean gurutze gorri bat eta bestean tick berde bat dituela.",
+      "aprobadoAlt": "Feminist-eko protagonista erpuru altxatuarekin eta onartuaren zigilu berde batekin.",
+      "robotAlt": "Robot laranja grafikoak eta datuak dituzten pantailez inguratuta, informazioa egiaztatzen ari delarik.",
+      "bugAlt": "Kakalardo berde eta urre kolorekoa, probatzean bilatzen diren bug-en (akatsen) ikurra.",
+      "elegirAlt": "Feminist-eko protagonista, pentsakor, webgunearen bi diseinu desberdin dituzten bi burbuilaren artean.",
+      "pasos": {
+        "p1": {
+          "q": "yo",
+          "t": "Pentsatu",
+          "d": "Ezer sortzen hasi aurretik, dokumentu bat idatzi nuen helburuekin, zein publikori zuzenduta dagoen eta webgunearen ataletan. Lehen ideiak baino ez dira, eta beti alda daitezke. Adibidez, esaldien horma-irudi kolaboratibo bat baztertu genuen egunero moderatu beharko litzatekeelako, eta erabiltzaileen datuak behar zituzten jarduerak ere bai."
+        },
+        "p2": {
+          "q": "yo",
+          "t": "Arauak jarri",
+          "d": "Programatu aurretik, AArentzako arauak idatzita utzi nituen. Segurtasun gaietatik hasi (nire ordenagailuaren zati batzuetan sarbiderik edo edizio baimenik izan ez dezan) lan arauetaraino: nola hitz egitea nahi dudan niri eta zer hizkuntza mota erabili behar duen jardueretan. Eta beste arau zehatzago batzuk: datu bakoitzak bere iturria edo iturriak izatea, ezer asmatu ezin izatea (bai, laguna, hori egiten dute) edo ezer instalatu ezin izatea niri galdetu gabe."
+        },
+        "p3": {
+          "q": "yo",
+          "t": "Tresnak eta trebetasunak eman",
+          "d": "Alde batetik, jakinduriaz bete nuen hainbat skill instalatuz; skill-ak AAri zerbaitetan espezializatzen laguntzen dioten jarraibideen sorta bat dira. Adibidez, batek web programatzaile profesional gisa lan egiten irakats diezaioke. Zureak ere sor ditzakezu, errepikatuko duen funtzio zehatz bat argi izan dezan nahi baduzu. Gainera, baimenak dituzten benetako konexioak eman nizkion (MCP), adibidez nire Gmail edo Drive kudeatzeko. Horrek asko lagundu zidan antolaketan."
+        },
+        "p4": {
+          "q": "juntas",
+          "t": "Diseinatu",
+          "d": "AAk maketa batzuk proposatzen dizkit eta nik aukeratzen dut. Adibidez, azala hainbat proposamenen zatiak nahastuz atera zen."
+        },
+        "p5": {
+          "q": "ia",
+          "t": "Onartutako planarekin eraiki",
+          "d": "Jarduera bakoitza plan batekin hasten da. Nik onartu edo aldatzen dut, eta orduan bakarrik programatzen du AAk. Edozein komando exekutatu aurretik, zer egingo duen azaltzen dit eta baimena eskatzen dit."
+        },
+        "p6": {
+          "q": "juntas",
+          "t": "Datuak iturriekin bilatu",
+          "d": "Beti lehenengo orri ofizialetan edo erakunde publikoen orrietan bilatzen dugu, mapa eta glosarioarekin gertatu zen bezala. Han ez badago, beste orri batzuk erabiltzen ditugu, baina datu bakoitza fidagarriak diren bi iturrirekin baieztatu ahal badugu bakarrik. Zalantzazkoa ez da argitaratzen. Adibide erreal bat: Olympe de Gouges Londresen jaioa agertzen zen eta Montaubanen jaio zen. Detektatu eta zuzendu genuen."
+        },
+        "p7": {
+          "q": "juntas",
+          "t": "Probatu",
+          "d": "Mugikorrean, ordenagailuan eta JavaScript gabe probatzen dugu. Adibide bat: testu bat apaingarriari itsatsita agertzen zen eta konpondu genuen."
+        },
+        "p8": {
+          "q": "yo",
+          "t": "Berrikusi eta onartu",
+          "d": "Dena nire nabigatzailean ikusten dut eta gustatzen zaidan erabakitzen dut. Ez bada, aldaketak eskatzen ditut eta berriz eraikitzen dugu. Ezer ez da aurrera egiten konbentzitzen nauen arte."
+        },
+        "p9": {
+          "q": "yo",
+          "t": "Argitaratu",
+          "d": "Azken urratsa nik ematen dut: Git-ekin hodeira zer kode igotzen den erabakitzen dut, lanaren bertsio bakoitza gordetzen duen tresna horrekin. Onartzen dudanean, bere kabuz argitaratzen da internetean."
+        }
+      }
+    },
+    "pat": {
+      "titulo": "AA eta patriarkatua",
+      "intro": "AArekin lan egiteak bazekidan zerbait irakatsi dit: izan ere, mundu matxista batean bizi gara eta AAk hortik elikatzen da, beraz jarrera matxista berberak kopiatzen ditu. Egiaz gertatu zitzaizkidan hiru kasu kontatuko dizkizut. Ez ziren bakarrak izan: esanguratsuenak dira, baina horrelako gauzak etengabe gertatzen ziren.",
+      "c1": {
+        "t": "Sexualizazioa · La Molsosa",
+        "p1": "<a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>-erako, nire aurreko jokoa, mitologia katalanean oinarritua, emakumezko pertsonaia bat sortu nuen: La Molsosa. AAk eskote handiarekin marraztu zuen. Hainbat aldiz eskatu nion estaltzeko. Lepo altuko kamiseta bat jartzeko ere esan nion, eta hala ere zulo bat marraztu zuen eskotea erakusteko. Eta berriz sortzen zuen bakoitzean, bularra handiagoa ateratzen zitzaion.",
+        "p2": "Lortu nuen gehienez lepokoa izan zen, eta bularra agerian jarraitzen zuen. Zati hori eskuz margotzera iritsi nintzen, baina 3D eredua sortzean AAk eskotea berriz jarri zion. Horregatik irudiak zentsura-banda bat dauka.",
+        "pie": "La Molsosa, nik jarritako zentsura-banda batekin. Jatorrizko irudian eskote oso nabarmena zeukan.",
+        "alt": "La Molsosa, basoko arkulari bat, hostoz jantzia eta perretxiko-kapela batekin. Banda beltz batek bularra estaltzen dio eta dardo-zorroa pixelatuta dago."
+      },
+      "c2": {
+        "t": "Estereotipoak · Feminist-eko protagonista",
+        "p1": "Antzeko zerbait gertatu zitzaidan Feminist-eko protagonistarekin. Jatorrizko diseinuan aldaka zabalagoak zituen, baina bertsio berri bakoitzean AAk argalagoa egiten zuen, ez egiteko zehaztu arren. Eta bularra ere handitzen zion. Asko kostatu zitzaidan berriz nik nahi nuen bezala lortzea.",
+        "p2": "Bertsio ugari egon ziren azken emaitza baino lehen. Bi hauek prozesu horren parte izan ziren.",
+        "pie1": "Prozesuaren hainbat bertsioetako bat.",
+        "pie1b": "Prozesuaren beste bertsio bat.",
+        "pie2": "Azken emaitza.",
+        "alt1": "Feminist-eko protagonistaren tarteko bertsio bat, ile kizkur gorriarekin, kamiseta beltzarekin eta gerrikoko poltsa more batekin.",
+        "alt2": "Protagonistaren beste tarteko bertsio bat, kamiseta urdinarekin, galtza labur beltzekin eta lehoinabarreko gerrikoko poltsarekin, 3D ereduaren jarreran.",
+        "alt3": "Feminist-eko protagonista bere azken bertsioan."
+      },
+      "c3": {
+        "t": "Hizkuntza sexista · Claude Code",
+        "p1": "Eta webgune hau egiteko erabili dudan AAk, Claude Code-k, ere bai. Prozesu ia osoan maskulinoan hitz egin zidan, gizona banintz bezala. Arauetan idatzita utzi nuenean femenino generikoa nahi nuela eta gogorarazten joan nintzenean, aldatu zen. Femeninoan hitz egiten hasi zitzaidan eta, amaiera aldera, bere burua ere sartzen zuen «gu emakumeok» esanez.",
+        "p2": "Itxaropena ematen dit, eta zerbait berresten dit: AArekin dena idatzita utzi behar da."
+      },
+      "porque": "Zergatik gertatzen da? Ez dakit ziur. Azalpen posible bat da programa hauek gizarte matxista batean egindako milioika irudi eta testutatik ikasten dutela, eta ikusi dutena errepikatzen dutela. Badakidana da niri zer balio izan didan: oso zehatza izatea, errepikatzea eta AAk egiten duena beti berrikustea, honetan ere."
+    },
+    "trad": {
+      "titulo": "Itzulpenak",
+      "p1": "Webgunea zazpi hizkuntzatan dago. Itzulpen batzuk AAk egin ditu eta horregatik galegoz, euskaraz eta aranesez oharra dago. Akatsen bat ikusten baduzu, idatzi iezadazu eta konponduko dut."
+    },
+    "cierre": "Hona arte iritsi bazara, eskerrik asko irakurtzeagatik. Eta honetatik zerbaitek arreta deitzen badizu, animatu informatika ikastera edo adimen artifizialarekin garapenean espezializatzera. Mundu zirraragarria da, zure irudimenari hegoak emateko."
+  },
   "glosarioPagina": {
     "avisoPermiso": "Definizioak gaztelaniaz ageri dira: itzulpena egiteko Ajuntament de Barcelonaren (glosarioaren egilea) baimenaren zain gaude.",
     "tituloPagina": "Glosario feminista · Feminist",
     "titulo": "Glosario feminista",
     "subtitulo": "Ezagutzea komeni diren hitzak, profesionalek azalduak.",
+    "intro": "Hona hemen feminismoaz eta berdintasunaz hitz egitean askotan entzuten diren hitzen hiztegi bat: batzuk oso ezagunak, hala nola «sororitatea», «patriarkatua» edo «genero-soldata arrakala», eta beste batzuk agian inoiz entzun ez dituzunak. Sakatu letra bat harekin hasten diren hitzak ikusteko, edo idatzi bilatzailean interesatzen zaizun hitza. Definizioak ez dira gureak: Ajuntament de Barcelonako profesionalek idatzi dituzte eta dauden bezala erreproduzitzen ditugu; beraz, batzuek gai gogorrak jorratzen dituzte.",
     "buscar": "Bilatu hitz bat",
     "buscarPh": "Idatzi hitz bat edo haren zati bat…",
     "limpiar": "Ezabatu",
@@ -271,6 +416,9 @@
     "refFichas": "Ikusi fitxen erreferentziak"
   },
   "actividadFrases": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Esaldi bat eta historiako hiru emakume erakusten dizkizugu. Zure egitekoa da esaldia esan zuela uste duzuna ukitzea.",
+    "acercaP2": "Gero kontatuko dizugu benetan nork esan zuen eta nor izan zen emakume hori. Aro eta herrialde oso desberdinetako esaldiak daude: ziur zenbait harrigarri egingo zaizula, eta, bide batez, ezagutzen ez zenituen emakumeak ezagutuko dituzu.",
     "tituloPagina": "Nork esan zuen zer? · Feminist",
     "titulo": "Nork esan zuen zer?",
     "subtitulo": "Irakurri esaldia eta asmatu historiako zein emakumek esan zuen.",
@@ -306,6 +454,9 @@
     "alt": "Erretratua: {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Imajinatu denbora-lerro erraldoi bat eta data gabeko bi albiste feminista: eskubide bera bi herrialde desberdinetan, esate baterako, emakumeek noiz izan zuten botoa emateko aukera. Zure egitekoa da bakoitza gertatu zela uste duzun urtean jartzea.",
+    "acercaP2": "Ziurrenik oker ibiliko zara batean baino gehiagotan, eta hor dago grazia: benetako urtea ikusita, gaur normala dirudien zerbait iristeko zenbat denbora behar izan zuen jakingo duzu, eta ez zela toki guztietara batera iritsi. Uharteek historiako une handiak markatzen dizkizute orientatzeko, eta bideoa dute. Ez da ezer jakin beharrik aurretik: jolastuz ikasten da.",
     "tituloPagina": "Denbora-lerroa · Feminist",
     "titulo": "Denbora-lerroa",
     "hIntro": "Nola jokatzen da",
@@ -341,6 +492,9 @@
     "videoTit": "Memorias de Pez-en bideoa: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Txanda bakoitzean galdera bat ateratzen da, benetako datu batekin, lanaren eta diruaren, kirolaren edo musikaren gisako gaiei buruz, eta zifra asmatu behar duzu.",
+    "acercaP2": "Baina erantzun aurretik erruleta biratu behar duzu, eta hark erabakitzen du nola erantzun: kontagailu zoro batekin, kilometro-kontagailu batekin, jendea margotuz edo bi kartaren artean aukeratuz. Amaieran benetako zifra ikusten duzu, eta zenbat eta hurbilago egon, orduan eta puntu gehiago. Normalena lehen aldian ez asmatzea da, eta hor dago, hain zuzen, interesgarriena.",
     "tituloPagina": "Asmatu ehunekoa · Feminist",
     "titulo": "Asmatu ehunekoa",
     "subtitulo": "Asmatuko duzu ala ezustekoa hartuko duzu?",
@@ -411,6 +565,9 @@
     "fuentePie": "«Asmatu ehunekoa» jarduera: datuak Instituto de las Mujeres-etik (Espainiako Gobernua) aterata, «Mujeres en cifras»."
   },
   "actividadVinilos": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Hemen erronka da letraren zati bat irakurtzeko gelditzea eta zer mezu helarazten duen erabakitzea: emakumeei laguntzen dien, estereotipoak mantentzen dituen edo neutroa den (aurreratzen dizut, ordea, ezein abesti ez dela neutroa).",
+    "acercaP2": "Asmatzen baduzu, zein gairi buruz ari den aukeratzen duzu, eta abestiaren fitxa irekitzen da, azalpen batekin eta zatia entzuteko aukerarekin. Abesti batzuek hitz lotsagarriak dituzte: lehenespenez estalita ateratzen dira, eta zuk erabakitzen duzu hala ikusi nahi dituzun ala ez. Ez da zure gustuak epaitzea, beste belarri batzuekin entzutea baizik.",
     "tituloPagina": "Binilo Kritikoa · Feminist",
     "titulo": "Binilo Kritikoa",
     "subtitulo": "Zer transmititzen dizute letra hauek?",
@@ -478,6 +635,9 @@
     "resultadoAria": "Diskoaren emaitza"
   },
   "actividadMapa": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Hau munduko mapa bat da, emakumeen eskubideak herrialde bakoitzean nolakoak diren begirada batean ikusteko. Gai bat aukeratzen duzu (legeak abortuari buruz zer dioen, haurren ezkontza non den legezkoa edo non agindu duen emakume batek) eta mapa kolorez margotzen da, toki bakoitzean gertatzen denaren arabera.",
+    "acercaP2": "Sakatu herrialde bat, edo bilatu zerrendan, eta xehetasunak kontatuko dizkizu. Erronka bat nahi baduzu, jolas bat dago herrialde bakoitzaren legeak zer dioen ikusi aurretik asmatzeko. Ziur sorpresaren bat hartuko duzula: eskubideak ez dira toki guztietan berdinak, eta ez dira batera iritsi.",
     "tituloPagina": "Emakumea munduan · Feminist",
     "titulo": "Emakumea munduan",
     "subtitulo": "Begirada global bat",
@@ -540,6 +700,9 @@
     "fuentePie": "Natural Earth-ekin eta Equal Earth proiekzioarekin egindako mapa."
   },
   "actividadPancarta": {
+    "acercaTitulo": "Zertaz ari gara?",
+    "acercaP1": "Hemen zu zara diseinatzen duena. Sortu zure protesta-pankarta edo zure kamiseta feminista: eredua eta kolorea aukeratzen dituzu, eta gehien gustatzen zaizkizun irudiak eta esaldiak gehitzen dituzu, nahi duzun ordenan.",
+    "acercaP2": "Letra, tamaina, kolorea eta testuaren kurbadura bera ere alda ditzakezu, irudikatzen duzun bezala geratu arte. Amaitzen duzunean, diseinua irudi gisa deskargatzen duzu inprimatzeko eta manifestazio batera, eskolara edo nahi duzunean jantzita eramateko. Zure diseinua ez da webgunean gordetzen: zurea soilik da.",
     "tituloPagina": "Sortu zure pankarta edo kamiseta · Feminist",
     "titulo": "Sortu zure pankarta edo kamiseta",
     "subtitulo": "Diseinatu zure mezu propioa.",

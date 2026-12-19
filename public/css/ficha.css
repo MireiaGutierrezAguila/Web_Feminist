@@ -70,7 +70,7 @@
 .fa-perg { margin: 0 0 18px; padding: 13% 14%; text-align: center; font-family: var(--fa-fuente-pergamino); font-weight: 400; font-size: clamp(1rem, 4.2vw, 1.35rem); line-height: 1.15; color: var(--fa-tinta);
   background: url("/images/juego/carteles/pergamino.webp") center / 100% 100% no-repeat; }
 .fa-quien h4 { font-family: var(--fa-fuente-nombres); font-weight: 800; font-size: 1.25rem; margin: 0 0 8px; color: var(--fa-oro-claro); }
-.fa-quien p { margin: 0 0 14px; font-size: 1.02rem; max-width: 62ch; white-space: pre-line; } /* pre-line respeta los saltos de línea del texto de Mireia */
+.fa-quien p { margin: 0 0 14px; font-size: 1.02rem; white-space: pre-line; } /* pre-line respeta los saltos de línea del texto de Mireia */
 /* Franja de abajo, a todo el ancho de la ficha: fuentes y crédito de la imagen, con letra pequeña (decisión de Mireia, 28-11-2026) */
 .fa-pie { margin-top: 16px; border-top: 2px dashed rgba(217, 178, 95, .45); padding-top: 10px; font-size: .8rem; line-height: 1.45; }
 .fa-fuentes { font-size: inherit; color: #cfd6f2; margin: 0; }

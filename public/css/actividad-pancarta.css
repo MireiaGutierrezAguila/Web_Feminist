@@ -20,7 +20,7 @@ header.cab { padding: 18px 0 4px; }
 .logo { display: block; width: fit-content; font-family: var(--fuente-titulos); font-weight: 700; font-size: 1.4rem; color: var(--blanco); text-decoration: none; }
 h1 { display: inline-block; margin: 22px 0 8px; padding: .25em .7em; background: var(--morado); color: var(--blanco); transform: rotate(-1.2deg); box-shadow: 5px 5px 0 var(--blanco);
   font-family: var(--fuente-titulos); font-weight: 700; font-size: clamp(1.4rem, 5vw, 2.2rem); line-height: 1.25; }
-.sub { max-width: 62ch; color: #e6e0f0; margin: 6px 0 0; }
+.sub { max-width: none; color: #e6e0f0; margin: 6px 0 0; }
 h2 { font-family: var(--fuente-nombres); font-weight: 700; font-size: 1.15rem; margin: 0 0 10px; color: var(--oro-claro); }
 /* botón de pastilla rayada de la UI del videojuego */
 .btn { font: inherit; font-family: var(--fuente-nombres); font-weight: 700; letter-spacing: .04em; cursor: pointer; min-height: 64px; min-width: 130px; padding: 0 6px; color: #2b1805; text-shadow: 0 1px 0 rgba(255, 255, 255, .35);

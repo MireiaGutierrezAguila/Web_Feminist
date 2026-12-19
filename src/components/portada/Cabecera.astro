@@ -5,11 +5,13 @@
 import { usarTextos } from '../../i18n';
 import CaminoNeuronas from '../CaminoNeuronas.astro';
 import SelectorIdioma from '../SelectorIdioma.astro';
+import contacto from '../../data/contacto.json';
 interface Props {
   lang?: string;
 }
 const { lang = 'es' } = Astro.props;
 const t = usarTextos(lang);
+const avisoIA = ['gl', 'eu', 'oc'].includes(lang);
 ---
 <div class="wrap">
   <header class="top">
@@ -24,5 +26,10 @@ const t = usarTextos(lang);
         <SelectorIdioma lang={lang} />
       </div>
     </div>
+    {/* Aviso de traducción con IA: una sola vez y solo en las lenguas donde puede haber más errores
+        (gallego, euskera y aranés, pendientes de revisión por una persona que las hable) */}
+    {avisoIA && (
+      <p class="aviso-ia-cab">{t('comun.avisoTraduccionIA')} <a href={`mailto:${contacto.correo}`}>{contacto.correo}</a></p>
+    )}
   </header>
 </div>

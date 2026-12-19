@@ -34,7 +34,7 @@
 .resultado .btn { margin-top: 6px; }
 
 /* «Fin de la ronda» y «Resultado» llevan el adorno dorado normal de los títulos (actividad.css); la banda de encaje se quitó (Mireia, 01-12-2026) */
-.final { max-width: 70ch; }
+.final { max-width: none; }
 .puntos { font-family: var(--fuente-titulos); font-weight: 900; font-size: clamp(2rem, 9vw, 3rem); color: var(--oro-claro); line-height: 1.1; margin: 0 0 8px; }
 .repaso { margin: 14px 0 18px; padding: 0; list-style: none; display: grid; gap: 6px; }
 .repaso li { display: grid; grid-template-columns: auto 1fr; gap: 8px; align-items: start; padding: 8px 10px; border-radius: 10px; background: var(--panel); font-size: .92rem; }

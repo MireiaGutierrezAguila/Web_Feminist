@@ -1,0 +1,140 @@
+/* Página «Cómo se hizo»: texto de lectura con imágenes de la protagonista. Lo común está en subpagina.css. */
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--fondo); color: var(--blanco); font-family: var(--fuente-texto); font-size: 1rem; line-height: 1.65; }
+a { color: var(--oro-claro); }
+.envoltorio { width: min(1000px, 100% - 32px); margin-inline: auto; }
+header.cab { padding: 18px 0 4px; }
+h1 { display: inline-block; margin: 22px 0 8px; padding: .25em .7em; background: var(--morado); color: var(--blanco); transform: rotate(-1.2deg); box-shadow: 5px 5px 0 var(--blanco);
+  font-family: var(--fuente-titulos); font-weight: 700; font-size: clamp(1.4rem, 5vw, 2.2rem); line-height: 1.25; }
+.sub { max-width: none; color: #e6e0f0; margin: 6px 0 0; }
+main { padding: 20px 0 70px; }
+main section { margin: 0 0 44px; }
+main p { margin: 0 0 12px; }
+h2 { margin: 0 0 14px; font-family: var(--fuente-nombres); font-size: clamp(1.35rem, 4vw, 1.8rem); color: var(--oro-claro); }
+h3 { margin: 26px 0 10px; font-family: var(--fuente-nombres); font-size: 1.15rem; color: var(--blanco); }
+
+/* texto a un lado, imagen al otro; en pantallas estrechas la imagen baja */
+.bloque-img { display: grid; grid-template-columns: 1fr minmax(180px, 320px); gap: 22px; align-items: center; }
+.bloque-img img, .bloque-img figure { width: 100%; height: auto; }
+figure { margin: 0; }
+figcaption { margin-top: 6px; font-size: .88rem; color: var(--suave); text-align: center; }
+img { max-width: 100%; height: auto; border-radius: 12px; }
+.intro.bloque-img { grid-template-columns: 1fr minmax(180px, 380px); }
+@media (min-width: 721px) { #hJuego ~ .bloque-img { grid-template-columns: 1fr minmax(220px, 34%); align-items: start; } }
+#hJuego ~ .bloque-img img { max-width: 100%; }
+@media (max-width: 720px) { .bloque-img, .intro.bloque-img { grid-template-columns: 1fr; } .bloque-img img { max-width: 360px; margin-inline: auto; display: block; } }
+
+.herramientas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.herramientas li { padding: 12px 14px; background: var(--panel); border: 1px solid var(--linea); border-radius: 12px; }
+.herramientas strong { display: block; font-family: var(--fuente-nombres); color: var(--oro-claro); }
+.herramientas span { color: #e6e0f0; font-size: .95rem; }
+
+/* leyenda: tres colores según quién lo hace */
+.leyenda { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.leyenda li, .chip { display: inline-block; padding: 3px 12px; border-radius: 999px; font-size: .85rem; font-weight: 700; border: 2px solid; }
+.q-yo { --q: var(--rosa); } .q-ia { --q: var(--verdeazul); } .q-juntas { --q: var(--naranja); }
+.leyenda li, .chip { border-color: var(--q); color: var(--blanco); background: color-mix(in srgb, var(--q) 28%, transparent); }
+
+/* Diagrama de flujo: fases 1 y 2 en dos columnas, fase 3 debajo y, a la derecha, un bucle que vuelve a la fase 2.
+   Columnas: fase 1 | flecha | fase 2 | bucle. */
+.flujo { display: grid; grid-template-columns: 1fr 52px 1fr 46px; grid-template-rows: auto auto; row-gap: 0; }
+.fase { position: relative; padding: 16px 16px 18px; border: 2px solid var(--linea); border-radius: 18px; background: rgba(255, 255, 255, .02); }
+.fase h3 { margin: 0 0 14px; }
+.fase-1 { grid-column: 1; grid-row: 1; margin-bottom: 52px; align-self: start; }
+.fase-2 { grid-column: 3; grid-row: 1; margin-bottom: 52px; }
+.fase-3 { grid-column: 1 / 4; grid-row: 2; }
+.pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 34px; }
+.paso { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px 16px; background: var(--panel); border: 1px solid var(--linea); border-left: 6px solid var(--q); border-radius: 12px; }
+.paso h4 { margin: 0; font-family: var(--fuente-nombres); font-size: 1.05rem; }
+.paso .num { display: inline-grid; place-items: center; width: 1.7em; height: 1.7em; margin-right: 6px; border-radius: 50%; background: var(--q); color: #101010; font-size: .9rem; }
+.paso p { margin: 0; font-size: .96rem; }
+.paso .chip { margin-top: 2px; }
+.imgs-paso { display: flex; justify-content: center; gap: 8px; width: 100%; margin-top: 6px; }
+.imgs-paso img { width: auto; max-width: 70%; max-height: 380px; object-fit: contain; }
+.imgs-paso img.ancha { max-width: 100%; max-height: none; width: 100%; }
+.decision { padding: 6px 10px; background: rgba(0, 0, 0, .25); border-radius: 8px; }
+.decision .si { color: #8fe3a0; font-weight: 700; } .decision .no { color: #ff9ab0; font-weight: 700; margin-left: 8px; }
+/* flecha hacia abajo entre pasos de una misma fase */
+.pasos > .paso:not(:last-child)::after { content: ""; position: absolute; left: 50%; bottom: -27px; width: 0; height: 0; transform: translateX(-50%); border: 11px solid transparent; border-top: 16px solid var(--oro); border-bottom: 0; }
+.pasos > .paso:not(:last-child)::before { content: ""; position: absolute; left: 50%; bottom: -17px; width: 3px; height: 17px; transform: translateX(-50%); background: var(--oro); }
+/* flecha de la fase 1 a la fase 2 (horizontal) y de la fase 2 a la fase 3 (hacia abajo) */
+.flecha-h { grid-column: 2; grid-row: 1; align-self: start; margin-top: 64px; height: 3px; background: var(--oro); position: relative; }
+.flecha-h::after { content: ""; position: absolute; right: -2px; top: -9px; border: 10px solid transparent; border-left: 15px solid var(--oro); border-right: 0; }
+.fase-2::after { content: ""; position: absolute; left: 50%; bottom: -46px; width: 0; height: 0; transform: translateX(-50%); border: 13px solid transparent; border-top: 22px solid var(--oro); border-bottom: 0; }
+.fase-2::before { content: ""; position: absolute; left: 50%; bottom: -26px; width: 4px; height: 26px; transform: translateX(-50%); background: var(--oro); }
+/* fase 3: tres cartas en fila con flechas entre ellas */
+.fase-3 .pasos { grid-template-columns: repeat(3, 1fr); gap: 46px; align-items: stretch; }
+.fase-3 .pasos > .paso:not(:last-child)::before { left: auto; right: -34px; bottom: 50%; width: 22px; height: 3px; transform: none; }
+.fase-3 .pasos > .paso:not(:last-child)::after { left: auto; right: -41px; bottom: calc(50% - 8px); transform: none; border: 9px solid transparent; border-left: 14px solid var(--oro); border-right: 0; border-top-width: 9px; }
+/* bucle: sube por la derecha desde la fase 3 y entra en la fase 2 */
+.bucle-a { grid-column: 4; grid-row: 1; margin-top: 70px; position: relative; border: 3px dashed var(--oro); border-left: none; border-bottom: none; border-radius: 0 18px 0 0; }
+.bucle-a::before { content: ""; position: absolute; left: -3px; top: -11px; border: 9px solid transparent; border-right: 14px solid var(--oro); border-left: 0; }
+.bucle-et { position: absolute; right: 10px; bottom: 8px; writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--fuente-nombres); font-weight: 700; color: var(--oro-claro); white-space: nowrap; }
+.bucle-b { grid-column: 4; grid-row: 2; align-self: start; height: 50%; border: 3px dashed var(--oro); border-left: none; border-top: none; border-radius: 0 0 18px 0; }
+.bucle-movil { display: none; }
+@media (max-width: 860px) {
+  .flujo { grid-template-columns: 1fr; }
+  .fase-1, .fase-2, .fase-3 { grid-column: 1; grid-row: auto; margin-bottom: 52px; }
+  .fase-3 { margin-bottom: 0; }
+  .fase-3 .pasos { grid-template-columns: 1fr; gap: 34px; }
+  .fase-3 .pasos > .paso:not(:last-child)::before { left: 50%; right: auto; bottom: -17px; width: 3px; height: 17px; transform: translateX(-50%); }
+  .fase-3 .pasos > .paso:not(:last-child)::after { left: 50%; right: auto; bottom: -27px; transform: translateX(-50%); border: 11px solid transparent; border-top: 16px solid var(--oro); border-bottom: 0; }
+  .fase-1::after { content: ""; position: absolute; left: 50%; bottom: -46px; transform: translateX(-50%); border: 13px solid transparent; border-top: 22px solid var(--oro); border-bottom: 0; }
+  .fase-1::before { content: ""; position: absolute; left: 50%; bottom: -26px; width: 4px; height: 26px; transform: translateX(-50%); background: var(--oro); }
+  .flecha-h, .bucle-a, .bucle-b { display: none; }
+  .bucle-movil { display: block; margin: 16px 0 0; padding: 10px 14px; border: 3px dashed var(--oro); border-radius: 12px; color: var(--oro-claro); font-weight: 700; }
+}
+
+/* «La IA y el patriarcado»: caja con otro color y marco para que destaque del resto */
+.pat { padding: 24px clamp(16px, 4vw, 30px); border: 3px solid #b3173b; border-radius: 16px; background: linear-gradient(160deg, rgba(150, 18, 52, .30), rgba(40, 8, 22, .55)); box-shadow: 0 0 0 5px rgba(179, 23, 59, .16); }
+.pat h2 { color: #ffd2dc; }
+.pat h3 { color: #ffb3c4; }
+.pat a { color: #ffd2dc; }
+.pat article { margin: 26px 0 0; padding-top: 6px; border-top: 1px dashed rgba(255, 179, 196, .35); }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: start; margin-top: 8px; }
+.trio img { width: 100%; height: 340px; object-fit: contain; background: rgba(255, 255, 255, .06); }
+@media (max-width: 640px) { .trio { grid-template-columns: 1fr; } .trio img { max-width: 300px; margin-inline: auto; display: block; } }
+.porque { margin-top: 26px; padding: 12px 16px; border-left: 5px solid #ff7a9a; background: rgba(0, 0, 0, .25); border-radius: 0 12px 12px 0; }
+
+.cierre { font-family: var(--fuente-nombres); font-size: 1.1rem; color: var(--oro-claro); }
+
+/* En los casos, la imagen del personaje no ocupa toda la altura: texto arriba y figura más estrecha */
+@media (min-width: 721px) { .pat .bloque-img { grid-template-columns: 1fr minmax(300px, 380px); align-items: start; } }
+
+/* ---- cambios del 19-12 (tarde) ---- */
+/* introducción: texto arriba y la imagen debajo, centrada */
+.intro .intro-img { display: block; width: min(560px, 100%); height: auto; margin: 18px auto 0; border-radius: 16px; }
+/* herramientas con su logo dentro de la tarjeta */
+.herramientas li { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+.herramientas .logo-herr { flex: none; width: auto; height: 56px; width: 56px; object-fit: contain; border-radius: 10px; }
+.herramientas li div { min-width: 0; }
+/* el diagrama puede ser más ancho que el texto, sin invadir los huecos de anuncios de los lados (unos 210 px a cada lado) */
+.flujo-ancho { position: relative; left: 50%; width: max(100%, min(1240px, 100vw - 420px)); transform: translateX(-50%); }
+.imgs-paso img { max-height: 380px; }
+/* La Molsosa más pequeña, con el pie a la izquierda, junto a los pies */
+.fig-mol { display: flex; align-items: flex-end; gap: 12px; }
+.fig-mol img { flex: none; width: 190px; height: auto; }
+.fig-mol figcaption { flex: 1; margin: 0; text-align: right; }
+@media (max-width: 720px) { .fig-mol { justify-content: center; } .fig-mol figcaption { text-align: left; } }
+
+/* texto a todo el ancho de la caja, sin huecos a los lados */
+.pat p, .pat .porque, .cierre, .sub { max-width: none; }
+.pat .bloque-img:not(:has(figure)) { grid-template-columns: 1fr; }
+/* 6 herramientas: 3 por fila en escritorio, 2 en tablet, 1 en móvil pequeño */
+.herramientas { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 820px) { .herramientas { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 420px) { .herramientas { grid-template-columns: 1fr; } }
+/* herramientas: 4 en la primera fila y las 2 últimas centradas debajo */
+.herramientas { display: flex; flex-wrap: wrap; justify-content: center; }
+.herramientas li { flex: 0 0 calc((100% - 30px) / 4); }
+@media (max-width: 820px) { .herramientas li { flex-basis: calc((100% - 10px) / 2); } }
+@media (max-width: 420px) { .herramientas li { flex-basis: 100%; } }
+/* en la fase 3 las imágenes van abajo de cada tarjeta, alineadas entre sí */
+.fase-3 .imgs-paso { margin-top: auto; padding-top: 10px; }
+.fase-3 .imgs-paso img.ancha { max-width: 100%; max-height: 380px; width: auto; }
+
+/* Cierre: tarjeta centrada en violeta, distinta del pie de página (que es dorado y pequeño) */
+.cierre { margin: 36px auto 24px; padding: 26px 28px 22px; text-align: center; font-family: var(--fuente-texto); color: #fff; border-radius: 22px; border: 2px solid rgba(190, 150, 255, .55); background: radial-gradient(ellipse at top, rgba(120, 60, 190, .45), rgba(40, 18, 70, .55) 70%); box-shadow: 0 0 28px rgba(140, 80, 220, .25); }
+.cierre p { margin: 0 auto; max-width: 62ch; font-size: 1.15rem; line-height: 1.7; }
+.cierre-chispa { display: block; margin-bottom: 8px; font-size: 3.4rem; line-height: 1; color: var(--oro); }
+/* escarabajo: en medio del espacio libre de su tarjeta */
+.fase-3 .paso:first-child .imgs-paso { margin-block: auto; }

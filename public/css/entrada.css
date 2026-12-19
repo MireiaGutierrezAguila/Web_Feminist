@@ -1,7 +1,7 @@
 /* ==========================================================
    Entrada de la portada (components/portada/Entrada.astro + js/entrada.js)
    Segundos desde que empieza: 0,2 círculos · 1,2 las palabras · 2,4 la chica · 3,9 las estrellas ·
-   5 brillo violeta · 7,6 se abre la portada. Si cambian, revisar BRILLO y SALIDA en js/entrada.js.
+   5 brillo violeta · 6,2 se abre la portada. Si cambian, revisar BRILLO y SALIDA en js/entrada.js.
    ========================================================== */
 .entrada { display: none; }
 

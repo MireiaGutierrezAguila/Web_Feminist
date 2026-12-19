@@ -69,6 +69,14 @@ const a = (clave: string) => t(`actividadVinilos.${clave}`);
       </div>
     </section>
   </main>
+  {/* Texto fijo bajo la actividad: explica con palabras sencillas de qué va (se ve sin JavaScript y lo leen los buscadores). Estilos en subpagina.css */}
+  <section class="acerca" aria-labelledby="acercaTitulo">
+    <div class="acerca-txt">
+      <h2 id="acercaTitulo">{a('acercaTitulo')}</h2>
+      <p>{a('acercaP1')}</p>
+      <p>{a('acercaP2')}</p>
+    </div>
+  </section>
 
   <RefPie slot="pie" lang={lang} actividad="vinilos" />
 

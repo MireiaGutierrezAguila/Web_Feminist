@@ -39,7 +39,8 @@
     "salirWeb": "Enllaços als seus perfils oficials: s'obren fora d'esta web."
   },
   "glosarioPagina": {
-    "subtitulo": "Paraules que convé conéixer, explicades per professionals."
+    "subtitulo": "Paraules que convé conéixer, explicades per professionals.",
+    "intro": "Ací tens un diccionari de paraules que se senten molt quan es parla de feminisme i d'igualtat: algunes molt conegudes, com «sororitat», «patriarcat» o «bretxa salarial de gènere», i d'altres que potser no havies sentit mai. Prem una lletra per veure les paraules que comencen per ella, o escriu al cercador la que t'interesse. Les definicions no són nostres: les han escrit professionals de l'Ajuntament de Barcelona i les reproduïm tal qual, així que algunes parlen de temes durs."
   },
   "fuentesPagina": {
     "actividades": {"anuncios": "Quins anuncis et ixen?", "vinilos": "El Vinil Crític", "timeline": "La línia del temps", "porcentajes": "Endevina el percentatge", "mapa": "La dona al món", "frases": "Qui va dir què?", "glosario": "Glossari feminista"},
@@ -53,18 +54,27 @@
     "tituloPaginaHoy": "{nombre} · Dones de hui · Feminist"
   },
   "actividadFrases": {
+    "acercaTitulo": "De què va això?",
+    "acercaP1": "T'ensenyem una frase i tres dones de la història. La teua missió és tocar la que creus que la va dir.",
+    "acercaP2": "Després t'expliquem qui la va dir de veritat i qui va ser esta dona. Hi ha frases d'èpoques i països molt diferents: segur que alguna et sorprén, i de passada descobrixes dones que potser no coneixies.",
     "subtitulo": "Llig la frase i endevina quina dona de la història la va dir.",
     "fallo": "No era esta.",
     "mensaje0": "Ara ja coneixes un poc millor estes dones.",
     "mensaje2": "Increïble! Coneixes molt bé les veus d'estes dones."
   },
   "actividadTimeline": {
+    "acercaTitulo": "De què va això?",
+    "acercaP1": "Imagina una línia del temps enorme i dues notícies feministes sense data: el mateix dret en dos països diferents, com ara quan van poder votar les dones. La teua missió és posar cadascuna a l'any que creus que va passar.",
+    "acercaP2": "Segur que t'equivoques en alguna, i ací hi ha la gràcia: en veure l'any real descobrixes quant va tardar a arribar una cosa que hui sembla normal, i que no va arribar a tot arreu alhora. Les illes et marquen els grans moments de la història perquè t'hi orientes, i tenen vídeo. No cal saber res abans: s'aprén jugant.",
     "sueltaEnCamino": "Solta el punter sobre el camí de la línia del temps.",
     "punteroDe": "Punter: {t}. Prem Retorn per triar un any i utilitza les fletxes per moure'l.",
     "finalMensaje": "El que importa no és encertar a la primera: cada fet que col·loques deixa la seua empremta a la línia del temps.",
     "avisoVideo": "En reproduir-lo, YouTube pot guardar galetes en el teu navegador."
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "De què va això?",
+    "acercaP1": "Cada ronda ix una pregunta amb una dada real sobre temes com la feina i els diners, l'esport o la música, i has d'endevinar la xifra.",
+    "acercaP2": "Però abans de contestar has de girar la ruleta, que decideix com respons: amb un comptador boig, amb un comptaquilòmetres, pintant persones o triant entre dues cartes. Al final veus la xifra real, i com més a prop sigues, més punts t'emportes. El normal és no encertar a la primera, i just ací hi ha el més interessant.",
     "gancho": "Dades reals sobre dones i homes en diferents sectors. Fes girar la ruleta i descobrix com et toca respondre.",
     "intro1": "A cada ronda ix una pregunta amb una dada real.",
     "intro2": "Abans de respondre fas girar la ruleta, i la ruleta decidix <b>com</b> has de contestar. Al final de cada ronda veus la xifra real.",
@@ -80,6 +90,9 @@
     "fuentesResumen": "Infografies d'on ixen les dades d'esta partida"
   },
   "actividadVinilos": {
+    "acercaTitulo": "De què va això?",
+    "acercaP1": "Ací el repte és parar a llegir un tros de la lletra i decidir quin missatge transmet: si dona suport a les dones, si perpetua estereotips o si és neutra (encara que ja t'avance que cap cançó ho és).",
+    "acercaP2": "Si l'encertes, tries de quin tema parla i s'obri la fitxa de la cançó, amb una explicació i el fragment per escoltar-lo. Algunes cançons tenen paraulotes: per defecte ixen tapades, i tu decideixes si les vols veure tal qual. No es tracta de jutjar els teus gustos, sinó d'escoltar amb altres oïdes.",
     "subtitulo": "Què et transmeten estes lletres?",
     "intro1": "A vegades escoltem una cançó mil vegades i ni ens fixem en el que diu. La música sempre ha estat una manera d'explicar el que passa, de protestar o de fer-nos reflexionar.",
     "intro2": "Llig les lletres de les cançons i pensa quin missatge transmeten.",
@@ -92,6 +105,9 @@
     "finalMensaje": "El més important no són els encerts, sinó fixar-se en el missatge de les cançons que escoltem cada dia: qui decidix?, qui té cura de qui?, què es presenta com a amor?"
   },
   "actividadMapa": {
+    "acercaTitulo": "De què va això?",
+    "acercaP1": "Això és un mapa del món per veure d'una ullada com estan els drets de les dones a cada país. Tries un tema (què diu la llei sobre l'avortament, on és legal el matrimoni infantil o on ha manat una dona) i el mapa es pinta de colors segons el que passa a cada lloc.",
+    "acercaP2": "Toca un país, o busca'l a la llista, i t'explica els detalls. Si tens ganes d'un repte, hi ha un joc per endevinar què diu la llei de cada país abans de veure-ho. Segur que et dus alguna sorpresa: els drets no són iguals a tot arreu ni han arribat alhora.",
     "infoBoton": "Com funciona esta activitat",
     "sinDatosFicha": "No tenim dades d'este país.",
     "verFuentesPais": "Veure les fonts d'este tema (s'obre en una pestanya nova)",
@@ -101,6 +117,9 @@
     "fichaVacia": "Toca un país del mapa per veure aquí què diu la seua llei."
   },
   "actividadPancarta": {
+    "acercaTitulo": "De què va això?",
+    "acercaP1": "Ací eres tu qui dissenya. Crea la teua pròpia pancarta de protesta o la teua samarreta feminista: tries el model i el color, i hi afegixes les imatges i frases que més t'agraden, en l'ordre que vulgues.",
+    "acercaP2": "Pots canviar la lletra, la mida, el color i fins i tot la curvatura del text, fins que quede com t'ho imagines. Quan acabes, descarregues el disseny com a imatge per imprimir-lo i portar-lo a una manifestació, a l'escola o posar-te'l quan vulgues. El teu disseny no es guarda a la web: és només teu.",
     "tituloPagina": "Crea la teua pancarta o camiseta · Feminist",
     "titulo": "Crea la teua pancarta o camiseta",
     "infoBoton": "Com funciona esta activitat",

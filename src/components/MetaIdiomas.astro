@@ -1,0 +1,19 @@
+---
+// Etiquetas para los buscadores: «canonical» (la dirección oficial de esta página) y «hreflang» (la misma página en
+// los demás idiomas). Así Google entiende que /es/, /ca/, /gl/… son versiones de una misma página y no duplicados.
+// Todas las páginas existen en los 7 idiomas, con la misma ruta tras el idioma (comprobado el 19-12-2026).
+import { idiomas, etiquetaIdioma } from '../i18n';
+
+// Ruta actual, p. ej. «/es/actividades/mapa/» → idioma «es» y resto «actividades/mapa/»
+const [, idiomaActual, ...resto] = Astro.url.pathname.split('/');
+const rutaSinIdioma = resto.join('/');
+const esPaginaConIdioma = (idiomas as readonly string[]).includes(idiomaActual);
+const direccion = (l: string) => new URL(`/${l}/${rutaSinIdioma}`, Astro.site).href;
+---
+{esPaginaConIdioma && (
+  <>
+    <link rel="canonical" href={direccion(idiomaActual)} />
+    {idiomas.map((l) => <link rel="alternate" hreflang={etiquetaIdioma(l)} href={direccion(l)} />)}
+    <link rel="alternate" hreflang="x-default" href={direccion('es')} />
+  </>
+)}

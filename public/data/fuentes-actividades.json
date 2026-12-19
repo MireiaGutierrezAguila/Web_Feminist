@@ -4324,7 +4324,7 @@
       "donde": {
         "tipo": "actividad",
         "actividad": "mapa",
-        "etiqueta": "Actividad · La mujer en el mundo · Aborto: ¿qué dice la ley? (2017)",
+        "etiqueta": "Actividad · La mujer en el mundo · Aborto: ¿qué dice la ley? (2017, revisado en 2026)",
         "detalle": "",
         "mes": null,
         "orden": 7300
@@ -4338,13 +4338,13 @@
         "en": "Abortion laws by country (197 countries and territories): in which cases the law allows it"
       },
       "sub": {
-        "es": "Datos de 2017 de la ONU, agrupados en cuatro categorías para el mapa; Colombia y Argentina se han actualizado a mano con su ley o sentencia (nota en su ficha). La ficha de cada país muestra los motivos permitidos",
-        "ca": "Dades del 2017 de l'ONU, agrupades en quatre categories per al mapa; Colòmbia i l'Argentina s'han actualitzat a mà amb la seva llei o sentència (nota a la seva fitxa). La fitxa de cada país mostra els motius permesos",
-        "va": "Dades del 2017 de l'ONU, agrupades en quatre categories per al mapa; Colòmbia i l'Argentina s'han actualitzat a mà amb la seua llei o sentència (nota a la seua fitxa). La fitxa de cada país mostra els motius permesos",
-        "gl": "Datos de 2017 da ONU, agrupados en catro categorías para o mapa; Colombia e Arxentina actualizáronse a man coa súa lei ou sentenza (nota na súa ficha). A ficha de cada país amosa os motivos permitidos",
-        "eu": "NBEren 2017ko datuak, maparako lau kategoriatan bilduak; Kolonbia eta Argentina eskuz eguneratu dira, beren legearekin edo epaiarekin (oharra beren fitxan). Herrialde bakoitzaren fitxak baimendutako arrazoiak erakusten ditu",
-        "oc": "Donades de 2017 dera ONU, amassades en quate categories entath mapa; Colómbia e Argentina s'an actualizat a man damb era sua lei o senténcia (nòta ena sua ficha). Era ficha de cada país mòstre es motius permetudi",
-        "en": "UN data from 2017, grouped into four categories for the map; Colombia and Argentina were updated by hand with their law or ruling (note on their card). Each country's card shows the permitted grounds"
+        "es": "Datos de 2017 de la ONU, agrupados en cuatro categorías para el mapa. Los cambios de ley de algunos países se han revisado a mano (nota en su ficha); puede que falte alguno. La ficha de cada país muestra los motivos permitidos",
+        "ca": "Dades del 2017 de l'ONU, agrupades en quatre categories per al mapa. Els canvis de llei d'alguns països s'han revisat a mà (nota a la seva fitxa); en pot faltar algun. La fitxa de cada país mostra els motius permesos",
+        "va": "Dades del 2017 de l'ONU, agrupades en quatre categories per al mapa. Els canvis de llei d'alguns països s'han revisat a mà (nota a la seua fitxa); en pot faltar algun. La fitxa de cada país mostra els motius permesos",
+        "gl": "Datos de 2017 da ONU, agrupados en catro categorías para o mapa. Os cambios de lei dalgúns países revisáronse a man (nota na súa ficha); pode faltar algún. A ficha de cada país amosa os motivos permitidos",
+        "eu": "NBEren 2017ko datuak, maparako lau kategoriatan bilduak. Herrialde batzuetako lege-aldaketak eskuz berrikusi dira (oharra beren fitxan); baliteke baten bat falta izatea. Herrialde bakoitzaren fitxak baimendutako arrazoiak erakusten ditu",
+        "oc": "Donades de 2017 dera ONU, amassades en quate categories entath mapa. Es cambis de lei de quauqui païsi s'an revisat a man (nòta ena sua ficha); ne pòt mancar quauqu'un. Era ficha de cada país mòstre es motius permetudi",
+        "en": "UN data from 2017, grouped into four categories for the map. Changes in law in some countries were reviewed by hand (note on their card); some may be missing. Each country's card shows the permitted grounds"
       },
       "region": "",
       "fuentes": [
@@ -4367,13 +4367,109 @@
         {
           "nombre": "Argentina (dato actualizado): Presidencia de la Nación, acceso a la interrupción voluntaria del embarazo (ley 27.610, de 2021)",
           "url": "https://www.argentina.gob.ar/generos/acceso-la-interrupcion-voluntaria-del-embarazo-ive"
+        },
+        {
+          "nombre": "Nueva Zelanda (dato actualizado): Al Jazeera, 18-03-2020",
+          "url": "https://www.aljazeera.com/news/2020/3/18/new-zealand-passes-landmark-law-to-decriminalise-abortion"
+        },
+        {
+          "nombre": "Nueva Zelanda (dato actualizado): Wikipedia, Abortion in New Zealand",
+          "url": "https://en.wikipedia.org/wiki/Abortion_in_New_Zealand"
+        },
+        {
+          "nombre": "Tailandia (dato actualizado): Al Jazeera, 09-02-2021",
+          "url": "https://www.aljazeera.com/news/2021/2/9/thailand-legalises-early-abortions-pro-choice-groups-want-more"
+        },
+        {
+          "nombre": "Tailandia (dato actualizado): The Thaiger, 27-09-2022",
+          "url": "https://thethaiger.com/news/national/thailand-legalises-abortion-up-to-20-weeks"
+        },
+        {
+          "nombre": "Finlandia (dato actualizado): Ministerio de Asuntos Sociales y Salud",
+          "url": "https://stm.fi/en/termination-of-pregnancy"
+        },
+        {
+          "nombre": "Finlandia (dato actualizado): Gobierno de Finlandia",
+          "url": "https://valtioneuvosto.fi/en/-/1271139/amendments-to-the-abortion-act-approved"
+        },
+        {
+          "nombre": "San Marino (dato actualizado): Consiglio Grande e Generale, ley n.º 127 de 2022",
+          "url": "https://www.consigliograndeegenerale.sm/on-line/documento17134571.html"
+        },
+        {
+          "nombre": "San Marino (dato actualizado): Euronews, 01-09-2022",
+          "url": "https://www.euronews.com/2022/09/01/san-marino-legalises-abortion-one-year-after-landmark-referendum"
+        },
+        {
+          "nombre": "Corea del Sur (dato actualizado): Amnistía Internacional, 2026",
+          "url": "https://www.amnesty.org/en/latest/news/2026/07/south-korea-appeal-decision-for-abortion-case-exposes-legal-vacuum/"
+        },
+        {
+          "nombre": "Corea del Sur (dato actualizado): Human Rights Watch, 2026",
+          "url": "https://www.hrw.org/news/2026/10/25/south-korea-medication-abortion-rules-too-restrictive"
+        },
+        {
+          "nombre": "Benín (dato actualizado): Gobierno de Benín, 2021",
+          "url": "https://www.gouv.bj/article/1518/encadrement-avortementbenin-parlement-adopte-modificative/"
+        },
+        {
+          "nombre": "Benín (dato actualizado): Al Jazeera, 21-10-2021",
+          "url": "https://www.aljazeera.com/news/2021/10/21/benins-parliament-votes-to-legalise-abortion"
+        },
+        {
+          "nombre": "Angola (dato actualizado): Equality Now, leyes de familia en África (Angola)",
+          "url": "https://equalitynow.org/wp-content/uploads/2024/05/EN-Africa-Family-Laws-Angola.pdf"
+        },
+        {
+          "nombre": "Angola (dato actualizado): Wikipedia, Abortion in Angola",
+          "url": "https://en.wikipedia.org/wiki/Abortion_in_Angola"
+        },
+        {
+          "nombre": "Polonia (dato actualizado): Tribunal Constitucional de Polonia, sentencia de 2020",
+          "url": "https://trybunal.gov.pl/en/news/press-releases/after-the-hearing/art/11299-planowanie-rodziny-ochrona-plodu-ludzkiego-i-warunki-dopuszczalnosci-przerywania-ciazy"
+        },
+        {
+          "nombre": "Polonia (dato actualizado): Human Rights Watch, 22-10-2020",
+          "url": "https://www.hrw.org/news/2020/10/22/polands-constitutional-tribunal-rolls-back-reproductive-rights"
+        },
+        {
+          "nombre": "Malta (dato actualizado): Amnistía Internacional, 2023",
+          "url": "https://www.amnesty.org/es/latest/news/2023/06/malta-lives-put-at-risk-as-parliament-waters-down-bill-seeking-to-partially-decriminalize-abortion/"
+        },
+        {
+          "nombre": "Malta (dato actualizado): MaltaToday, 2023",
+          "url": "https://www.maltatoday.com.mt/news/national/123720/abortion_amendments_signed_into_law_ngo_offering_help_to_women_with_pregnancy_complications"
+        },
+        {
+          "nombre": "Emiratos Árabes Unidos (dato actualizado): The National, 20-06-2024",
+          "url": "https://thenationalnews.com/news/uae/2024/06/20/uae-to-permit-abortions-in-rape-and-incest-cases-in-landmark-legal-reform"
+        },
+        {
+          "nombre": "Emiratos Árabes Unidos (dato actualizado): Gulf News, 25-06-2024",
+          "url": "https://gulfnews.com/living-in-uae/ask-us/uae-introduces-new-abortion-resolution-heres-what-you-need-to-know-1.1719324525339"
+        },
+        {
+          "nombre": "Estados Unidos (dato actualizado): KFF, Abortion in the U.S. Dashboard",
+          "url": "https://www.kff.org/womens-health-policy/issue-brief/abortion-in-the-u-s-dashboard/"
+        },
+        {
+          "nombre": "Estados Unidos (dato actualizado): Guttmacher Institute, State Bans on Abortion",
+          "url": "https://www.guttmacher.org/node/300496"
+        },
+        {
+          "nombre": "Irán (dato actualizado): Al Jazeera, 16-11-2021",
+          "url": "https://www.aljazeera.com/news/2021/11/16/un-experts-call-on-iran-to-repeal-anti-abortion-population-law"
+        },
+        {
+          "nombre": "Irán (dato actualizado): Noticias ONU, 16-11-2021",
+          "url": "https://news.un.org/en/node/1105922"
         }
       ],
-      "comprobado": "2026-12-01",
+      "comprobado": "2026-12-12",
       "provisional": true,
       "interno": {
         "estado": "parcial",
-        "nota": "Datos de 2017 por decisión de Mireia (22-11-2026). Cita que pide la ONU: «United Nations, Department of Economic and Social Affairs, Population Division (2019). World Population Policies 2017: Abortion laws and policies.» Los datos se han agrupado en cuatro categorías y traducido (hay que indicarlo, es CC BY). Aviso: la ONU los etiqueta como 2017 pero alguna fila parece reflejar cambios posteriores (Irlanda, 2019); han cambiado leyes importantes desde entonces. Mireia decidió (22-11-2026) mostrar el tema a todas las edades y sin aviso aparte."
+        "nota": "Datos de 2017 por decisión de Mireia (22-11-2026). Cita que pide la ONU: «United Nations, Department of Economic and Social Affairs, Population Division (2019). World Population Policies 2017: Abortion laws and policies.» Los datos se han agrupado en cuatro categorías y traducido (hay que indicarlo, es CC BY). Aviso: la ONU los etiqueta como 2017 pero alguna fila parece reflejar cambios posteriores (Irlanda, 2019); han cambiado leyes importantes desde entonces. Mireia decidió (22-11-2026) mostrar el tema a todas las edades y sin aviso aparte. Revisión de cambios de ley del 12-12-2026 (12 países, aprobada por Mireia; ver docs/mapa-aborto-cambios.md)."
       }
     },
     {

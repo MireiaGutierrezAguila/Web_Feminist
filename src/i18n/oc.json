@@ -4,7 +4,7 @@
     "tituloPortada": "Feminist · Hemnes que heren istòria",
     "descripcion": "Hemnes d’ager e de uei, activitats interactives, glossari e videojòc."
   },
-  "comun": {"masActividades": "Mès activitats", "publicidad": "Publicitat", 
+  "comun": {"avisoTraduccionIA": "Aguesta traduccion ei hèta damb IA. S'i veges quauque error, escriu-mos:", "masActividades": "Mès activitats", "publicidad": "Publicitat", 
     "pantallaCompleta": "Pantalha completa", "pantallaSalir": "Gésser dera pantalha completa",
     "pestanaNueva": "(se daurís en un onglet nau)"
   },
@@ -68,7 +68,9 @@
   "informatica": {
     "titulo": "Hèta per ua hemna informatica",
     "parrafo1": "Aguest web e aguest jòc les a creat ua hemna, en un sector damb ua clara majoria masculina. Mireia trebalhèc ans coma mèstra abans de passar ara programacion. En causir carrèra, jamès considerèc aguesta opcion —ni era ni es sues amigues—. Per qué creds que ne li passèc peth cap?",
-    "parrafo2": "E tu, t'as plantejat bèth còp d'estudiar informatica?"
+    "parrafo2": "E tu, t'as plantejat bèth còp d'estudiar informatica?",
+    "parrafo3": "Vò saber com l'èi hèta?",
+    "enlaceComoSeHizo": "Descobrís com s'a hèt"
   },
   "pagina404": {"titulo": "Pagina non trobada", "texto": "Aguesta pagina non existís o a cambiat de lòc.", "volver": "Anar ara portada", "revisada": "no"},
   "pie": {
@@ -140,11 +142,154 @@
     "redDe": "{red} de {nombre} (se daurís en un onglet nau)",
     "salirWeb": "Ligams as sòns perfils oficiaus: se daurissen dehòra d'aguest web."
   },
+  "comoSeHizo": {
+    "tituloPagina": "Com s'a hèt · Feminist",
+    "titulo": "Com s'a hèt",
+    "introTitulo": "Era web e eth joc",
+    "intro": "Aguesta web e eth joc les è hèt jo solet, emplegant era IA de dues manères fòrça diferentes. T'ac conti sense trucs: qué hec era IA, qué èi hèt jo e damb quins problèmes me soi trobada peth camin, per se te dèsta curiositat o per se t'animes a hèr quauquaren parièr.",
+    "equipoAlt": "Era protagonista de Feminist tuque eth puenh damb un robòt irange e risolièr, dauant d'ua pantalha damb ua pagina web.",
+    "juego": {
+      "titulo": "Eth joc",
+      "p1": "Feminist ei hèt damb Unreal Engine, un programa entà crear videojòcs, e ja eth pòs descargar en <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist&utm_source=emea_Med\" target=\"_blank\" rel=\"noopener\">Google Play</a>. L'èi programat jo ath 100 %: era IA non a escrit eth còdi deth joc. L'èi emplegada coma ua professora. Quan quauquaren non me sortie, li ac demanavi, me guidavà e ac resolvia jo.",
+      "p2": "Es dessenhs e es imatges òc que son generats damb IA. Entà qu'on sortin aqueri dessenhs d'IA que ja coneishes, era clau ei èster fòrça concreta: explicar-li tot damb detalh e mostrar-li exemples deth qu'ues. Mentre mès li conties, mens s'aparelhe a tot eth demés.",
+      "herrTitulo": "Cada aisha a hèt ua part",
+      "herr": {
+        "h1": {
+          "n": "Gemini",
+          "d": "Es imatges des personatges"
+        },
+        "h2": {
+          "n": "Meshy",
+          "d": "Convertir aqueri personatges en 3D"
+        },
+        "h3": {
+          "n": "Blender",
+          "d": "Retocar es modèls en 3D"
+        },
+        "h4": {
+          "n": "Unreal Engine",
+          "d": "Montar e programar eth joc"
+        },
+        "h5": {
+          "n": "Claude",
+          "d": "Era mia professora: me explique e resòlv es mies dobtes (eth còdi l'escriu jo)"
+        },
+        "h6": {
+          "n": "GitHub",
+          "d": "Garde eth mèn còdi de forma segura ena nívol"
+        }
+      },
+      "escritorioAlt": "Era protagonista de Feminist sentada dauant d'ua taula damb vares pantalhes, coma era taula reau de Mireia, damb un cartèl de SEGA ena paret."
+    },
+    "web": {
+      "titulo": "Era web",
+      "p1": "Era web l'èi construida damb Claude Code, ua IA que escriu còdi. Jo dirigisqui e decidisqui; era la construís. Ei un trabalh en equipa damb ua repartición clara. T'ensenhi com l'èi hèta:",
+      "yo": "Ac hèsqui jo",
+      "ia": "Ac hè era IA",
+      "juntas": "Ac comprovam amassa",
+      "fase1": "Fasa 1 · Preparar",
+      "fase2": "Fasa 2 · Construir, pas a pas",
+      "fase3": "Fasa 3 · Revisar e aprovar",
+      "normasAlt": "Era protagonista de Feminist sostien ua huelha titolada «Normes deth Projècte», damb ua lista de causes que òc (tics verds) e que non (crotzes rojes).",
+      "bucle": "Ideia o seccion nauva",
+      "megusta": "Me agrade?",
+      "si": "Òc: seguisqui endauant",
+      "no": "Non: demani cambiaments",
+      "bucleMovil": "E tornam a començar: damb ua ideia o seccion nauva, tòrni ara fasa 2.",
+      "skillsAlt": "Era protagonista de Feminist arredolada de tres bomblhes damb es abilitats que balhe ara IA: programadora web, dessenhadora web e testing e contraròtle de qualitat.",
+      "pensarAlt": "Era protagonista de Feminist sentada e pensativa, damb ua crotz roja en ua bombilha e un tic vèrd en s'auta.",
+      "aprobadoAlt": "Era protagonista de Feminist damb eth poelh cap amunt e un sagèth vèrd d'aprovat.",
+      "robotAlt": "Eth robòt irange arredolat de pantalhes damb gràfics e donades entre que comprove informacion.",
+      "bugAlt": "Un escaravat vèrd e daurat, simbòl des bugs (errors) que se cerquen en provar.",
+      "elegirAlt": "Era protagonista de Feminist, pensativa, entre dues bomblhes damb dus dessenhs diferents dera web.",
+      "pasos": {
+        "p1": {
+          "q": "yo",
+          "t": "Pensar",
+          "d": "Abans de començar a crear arren, escriguèri un document damb es objectius, eth public ath qual va dirigida e es seccions dera web. Soles son es purmères ideies, e totjorn pòden cambiar. Per exemple, descartàrem un mural collaboratiu de frasis perque calherie moderar-lo toti es dies, o activitats que requerien donades d'usuàries."
+        },
+        "p2": {
+          "q": "yo",
+          "t": "Botar es normes",
+          "d": "Abans de programar, daishèri per escrit es règles entara IA. Van des tèmes de seguretat, entà qu'age pas accès ne permissi d'edicion en parts deth mèn ordenador, enjusqu'as normes de trabalh: com vòli qu'em parle a jo e quin tipe de lengatge a d'emplegar enes activitats. E d'autes mès concretes: qu'ada dada puerte era sua frònt o frònts, que non pòt inventar arren (òc, amiga, aquerò ac hèn) o que non pòt installar arren sense demanar-m'ac."
+        },
+        "p3": {
+          "q": "yo",
+          "t": "Balhar aisheres e abilitats",
+          "d": "Per ua part, l'emplíi de sabença installant vares skills, que son ua seria d'indicacions que ajuden ara IA a especializar-se en quauquaren. Per exemple, ua pòt ensenhar-li a trabalhar coma ua programadora web professionau. Tanben pòs crear es tues se vòs qu'age clara ua foncion concreta que va a repetir. Ath delà, li balhè connexions reaus damb permissi (MCP) entà gerir, per exemple, eth mèn Gmail o eth mèn Drive. Aquerò m'ajudèc fòrça damb era organizacion."
+        },
+        "p4": {
+          "q": "juntas",
+          "t": "Dessenhar",
+          "d": "Era IA me proposa vares maquetes e jo trèsqui. Per exemple, era portada sortic de mesclar parts de vares proposicions."
+        },
+        "p5": {
+          "q": "ia",
+          "t": "Construir damb plan aprovat",
+          "d": "Cada activitat comence damb un plan. Jo l'aprovi o lo cambii, e solet alavetz era IA programe. Abans d'executar quinsevolh comanda me explique qué va a hèr e me demane permissi."
+        },
+        "p6": {
+          "q": "juntas",
+          "t": "Cercar donades damb frònts",
+          "d": "Cercam totjorn purmèr en paginas oficiaus o d'organismes publics, coma passèc damb eth mapa e damb eth glossari. S'ei pas ath dedins, emplegam d'autes paginas, mès solet se podem confirmar cada dada damb dues frònts fiables. Eth dobtós non se publique. Un exemple reau: Olympe de Gouges apareishie nascuda a Londres e nasquèc a Montauban. L'avem detectat e l'avem corregit."
+        },
+        "p7": {
+          "q": "juntas",
+          "t": "Provar",
+          "d": "Provam ath mobil, ath ordenador e sense JavaScript. Un exemple: un tèxte apareishie apegat ara decoracion e l'avem arrenjat."
+        },
+        "p8": {
+          "q": "yo",
+          "t": "Revisar e aprovar",
+          "d": "Ac miri tot eth mèn navegador e decidisqui se me agrade. S'òc non, demani cambiaments e tornam a construir. Arren avance enquia que non me convenç."
+        },
+        "p9": {
+          "q": "yo",
+          "t": "Publicar",
+          "d": "Eth pas finau lo dongui jo: decidisqui quin còdi puge ena nívol damb Git, era aisha que garde cada version deth trabalh. Quan l'aprovi, se publique solet en internet."
+        }
+      }
+    },
+    "pat": {
+      "titulo": "Era IA e eth patriarcat",
+      "intro": "Trabalhar damb IA m'a ensenhat quauquaren que ja sospitavi: efectivament, vivem en un mon masclista e era IA s'i nurris, per çò tant copie es madeishes actituds masclistes. T'amiti tres casi que me passèren de vertat. Non èren es sols: son es mès significatius, mès aguest tipe de causes passaven constantament.",
+      "c1": {
+        "t": "Sexualizacion · Era Molsosa",
+        "p1": "Entà <a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>, eth mèn joc anterior, basat ena mitologia catalana, creèri un personatge femenin: Era Molsosa. Era IA la dessenhèc damb fòrça escòt. Li demanèri vares begades que l'acuedesse. Li diguèri tanben que li botèsse ua samarreta de còth nauth, e atau e tot dessenhèc un horat entà mostrar er escòt. E cada viatge que la tornava a crear, eth pitrau li sortie mès gran.",
+        "p2": "Eth maxim qu'aconseguiri siguec un colar, e eth pitrau seguie descuberit. Arribèri a pintar aguesta part a man, mès en crear eth modèl en 3D era IA i tornèc a botar er escòt. Per aquerò era imatge porte ua banda de censura.",
+        "pie": "Era Molsosa, damb ua banda de censura que l'èi botada jo. Ena imatge originau portave un escòt fòrça marcat.",
+        "alt": "Era Molsosa, ua arquera deth bòsc vestida de huelhes e damb un capèth de bolet. Ua banda negra li acuede eth pitrau e eth carcaix apareish pixelat."
+      },
+      "c2": {
+        "t": "Estereotips · Era protagonista de Feminist",
+        "p1": "Quauquaren parièr me passèc damb era protagonista de Feminist. Eth disseny originau auie es anques mès amples, mès en cada version nauva era IA la hège mès magra, e tot e quan li especificavi que non ac hesse. E tanben li aumentave eth pitrau. Me costèc fòrça tornar-la a aconseguir coma jo volie.",
+        "p2": "Que i auec fòrça versions abans deth resultat finau. Aguestes dues formèren part d'aguest procès.",
+        "pie1": "Ua des mantes versions deth procès.",
+        "pie1b": "Ua auta version deth procès.",
+        "pie2": "Eth resultat finau.",
+        "alt1": "Ua version intermèdia dera protagonista de Feminist, damb eth peu rissat e ros, samarreta negra e ronhonèra morada.",
+        "alt2": "Ua auta version intermèdia dera protagonista, damb samarreta blua, pantalon cort negre e ronhonèra de lheupard, en posicion de modèl 3D.",
+        "alt3": "Era protagonista de Feminist ena sua version finau."
+      },
+      "c3": {
+        "t": "Lengatge sexista · Claude Code",
+        "p1": "E era IA damb qu'èi hèt aguesta web, Claude Code, tanben. Pendent quasi tot eth procès me parlèc en masculin, coma se jo siguesse un òme. Quan daishèri per escrit enes normes que volia eth feminin generic e ac li anèi remembrant, cambièc. Comencèc a parlar-me en feminin e, cap ath finau, se i incluïe era madeisha en díder «a nosautes».",
+        "p2": "Me balhe esperança, e me confirme quauquaren: damb era IA cau daishar tot per escrit."
+      },
+      "porque": "Per qué passe? Non ac sai de segur. Ua explicacion possibla ei que aguesti programes aprenen de milions d'imatges e textes hèts en ua societat masclista, e repeteishen çò qu'an vist. Çò que de segur sai ei çò que m'a servit: èster fòrça concreta, repetir-ac e revisar tostemp çò que hè era IA, tanben en aquerò."
+    },
+    "trad": {
+      "titulo": "Es traduccions",
+      "p1": "Era web ei en sèt lengües. Quauques traduccions les a hèt era IA e per aquerò i a un avís en galèc, basc e aranés. Se veges quauque error, escriu-me e l'arrenji."
+    },
+    "cierre": "Se as arribat enquia aciu, gràcies per liéger-ac. E se quauquaren d'aquerò te crida era atencion, anima't a estudiar informatica o a especializar-te en desvolopament damb intelligéncia artificiau. Ei un mon apassionant ón balhar ales ara tua imaginacion."
+  },
   "glosarioPagina": {
     "avisoPermiso": "Es definicions apareishen en castelhan: era traduccion ei pendenta deth permís der Ajuntament de Barcelona, autor deth glossari.",
     "tituloPagina": "Glossari feminista · Feminist",
     "titulo": "Glossari feminista",
     "subtitulo": "Paraules que convien conéisher, explicades per professionaus.",
+    "intro": "Ací as un diccionari de paraulas que s'ausissen guaire quan se parle de feminisme e d'egalitat: qualques-unes plan conegudes, coma «sororitat», «patriarcat» o «bretxa salariau de gènere», e d'autes que benlèu non auss ausit jamès. Quilha ua letra entà veir es paraulas que comencen per era, o escriu eth cercaire era que t'interèsse. Es definicions non son nostes: les an escrit professionaus der Ajuntament de Barcelona e les reproduïm tau coma son, ensús qualques parlen de temes duris.",
     "buscar": "Cercar ua paraula",
     "buscarPh": "Escriu ua paraula o un tròç…",
     "limpiar": "Esborrar",
@@ -271,6 +416,9 @@
     "refFichas": "Veir referéncies des fiches"
   },
   "actividadFrases": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Te mostram ua frasa e tres hemnes dera istòria. Era tua mission ei tocar era que creds que la diguec.",
+    "acercaP2": "Dempús te condam qui la diguec de vertat e qui siguec aguesta hemna. I a frases d'epòques e païsi hèra diferents: segur que quauqua te sorprenerà, e de passada descuebrisses hemnes que benlèu ne conegues.",
     "tituloPagina": "Qui diguec qué? · Feminist",
     "titulo": "Qui diguec qué?",
     "subtitulo": "Lieg era frasa e devina quina hemna dera istòria la diguec.",
@@ -306,6 +454,9 @@
     "alt": "Retrat de {nombre}"
   },
   "actividadTimeline": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Imagina ua linha deth temps enòrma e dues noticies feministes sense data: eth madeish dret en dus païsi diferents, coma quan pogueren votar es hemnes. Era tua mission ei plaçar cada ua en er an que cròs que succedic.",
+    "acercaP2": "Segur que te trompes en ua, e aquiu ei era gràcia: en véder er an vertadèr descuebrissi quant trigèc a arribar quauquarren que uei sembla normau, e que non arribèc ath còp en tot lòc. Es isles te marquen es grans moments dera istòria entà qu'te orientes, e an vidèo. Non cau saber arren abans: s'aprén jogant.",
     "tituloPagina": "Era linha deth temps · Feminist",
     "titulo": "Era linha deth temps",
     "hIntro": "Com se jògue",
@@ -341,6 +492,9 @@
     "videoTit": "Vidèo de Memorias de Pez: {t}"
   },
   "actividadPorcentajes": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "A cada ronda gessís ua question damb ua donada reau sus tèmes coma eth trabalh e es sòs, er espòrt o era musica, e te cau devinar era chifra.",
+    "acercaP2": "Mès abans de respóner te cau virar era rodeta, que decidís com respones: damb un comptador hòl, damb un comptaquilomètres, pintant gent o causint entre dues cartes. Ara fin vedes era chifra reau, e mès a prèp siguis, mès punts te'n pòrtes. Çò normau ei non encertar ara purmèra, e just aquiu ei çò interessant.",
     "tituloPagina": "Devina eth percentatge · Feminist",
     "titulo": "Devina eth percentatge",
     "subtitulo": "Encertaràs o auràs ua suspresa?",
@@ -411,6 +565,9 @@
     "fuentePie": "Activitat «Devina eth percentatge»: donades extretes der Instituto de las Mujeres (Govèrn d'Espanha), «Mujeres en cifras»."
   },
   "actividadVinilos": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Ací eth repte ei aturar-se a liéger un tròç dera letra e decidir quin messatge transmet: se sosten as hemnes, se perpetue estereotips o s'ei neutra (encara qu'ja t'avance que cap cançon ac ei).",
+    "acercaP2": "S'ac encertes, causisses de quin tèma parle e s'oubrís era fitxa dera cançon, damb ua explicacion e eth fragment entà escotar-lo. Qualques cançons an paraulòtes: per defècte surten tapades, e tu decidisses se les vòs véder tau com son. Non se tracte de jutjar es tòns gosts, senon d'escotar damb autes aurelhes.",
     "tituloPagina": "Eth Vinil Critic · Feminist",
     "titulo": "Eth Vinil Critic",
     "subtitulo": "Qué te transmeten aguestes letres?",
@@ -478,6 +635,9 @@
     "resultadoAria": "Resultat deth disc"
   },
   "actividadMapa": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Aquerò ei un mapa deth mon entà véder d'ua ullada com èstan es dreths des hemnes en cada païs. Tries un tèma (qué ditz era lei sus er avortament, en quins païsi ei legau eth maridatge infantil o a on a manat ua hemna) e eth mapa se pinta de colors segontes çò qu'arribe en cada lòc.",
+    "acercaP2": "Toca un païs, o cèrque'c ena lista, e te condarà es detalhs. S'ac vòs coma un repte, i a un jòc entà devinar çò que ditz era lei de cada païs abans de véder-ac. Segur que t'enduerràs quauqua sorpresa: es dreths non son parelhs pertot ni an arribat ath còp.",
     "tituloPagina": "Era hemna en mon · Feminist",
     "titulo": "Era hemna en mon",
     "subtitulo": "Ua mirada globau",
@@ -540,6 +700,9 @@
     "fuentePie": "Mapa hèt damb Natural Earth e projeccion Equal Earth."
   },
   "actividadPancarta": {
+    "acercaTitulo": "De qué va aquerò?",
+    "acercaP1": "Ací ès tu eth que dissenhes. Cree era tua pròpia pancarta de protèsta o era tua samarreta feminista: causisses eth modèl e eth color, e apondes es imatges e frases que mès te agraden, en er orde que vulgues.",
+    "acercaP2": "Pòs cambiar era letra, eth tamanh, eth color e enquias era corbadura deth tèxte, enquia que quede com t'ac imagines. Quan acabes, descargues eth dissenh coma imatge entà imprimir-lo e portar-lo a ua manifestacion, ara escòla o botar-te'c quan vòlgues. Eth tòn dissenh non se garde ena web: ei sonque tòn.",
     "tituloPagina": "Crea era tua pancarta o samarreta · Feminist",
     "titulo": "Crea era tua pancarta o samarreta",
     "subtitulo": "Dissenha eth tòn pròpi messatge.",

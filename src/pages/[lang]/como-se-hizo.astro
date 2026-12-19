@@ -1,0 +1,170 @@
+---
+// Página «Cómo se hizo» (decisión de Mireia, 18-12-2026): cuenta cómo se han hecho el juego y la web, el reparto entre ella y la IA
+// y los casos de machismo que se encontró al trabajar con IA. Textos en src/i18n/*.json (sección comoSeHizo); imágenes en public/img/como-se-hizo/.
+import Subpagina from '../../layouts/Subpagina.astro';
+import { existsSync } from 'node:fs';
+import { idiomas, usarTextos } from '../../i18n';
+
+export function getStaticPaths() {
+  return idiomas.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = usarTextos(lang as string);
+const k = (c: string) => t(`comoSeHizo.${c}`);
+const img = (n: string) => `/img/como-se-hizo/${n}.webp`;
+// Logo oficial de cada herramienta: solo sale si Mireia ha dejado el archivo (svg, png o webp) en public/img/como-se-hizo/logos/
+const logoDe = (slug: string) => ['svg', 'png', 'webp'].map((e) => `/img/como-se-hizo/logos/${slug}.${e}`).find((r) => existsSync(`public${r}`));
+const slugs: Record<string, string> = { h1: 'gemini', h2: 'meshy', h3: 'blender', h4: 'unreal-engine', h5: 'claude', h6: 'github' };
+// Pasos de la web agrupados por fase (la etiqueta q dice quién lo hace: yo, ia o juntas)
+const fases = [
+  { titulo: 'web.fase1', pasos: [1, 2, 3] },
+  { titulo: 'web.fase2', pasos: [4, 5, 6] },
+  { titulo: 'web.fase3', pasos: [7, 8, 9] },
+];
+// Imágenes de cada paso (alt = clave del texto alternativo); ancha = imagen apaisada
+const imagenPaso: Record<number, { f: string; alt: string; w: number; h: number; ancha?: boolean }[]> = {
+  2: [{ f: 'normas-proyecto', alt: 'web.normasAlt', w: 900, h: 900 }],
+  3: [{ f: 'herramientas-habilidades', alt: 'web.skillsAlt', w: 640, h: 640 }],
+  7: [{ f: 'escarabajo', alt: 'web.bugAlt', w: 640, h: 640 }],
+  4: [{ f: 'elegir-diseno', alt: 'web.elegirAlt', w: 1100, h: 825, ancha: true }],
+  6: [{ f: 'robot-datos', alt: 'web.robotAlt', w: 1200, h: 675, ancha: true }],
+  8: [{ f: 'pensar-aprobar', alt: 'web.pensarAlt', w: 520, h: 520 }],
+  9: [{ f: 'aprobado', alt: 'web.aprobadoAlt', w: 520, h: 520, ancha: true }],
+};
+---
+<Subpagina title={k('tituloPagina')} lang={lang}>
+  <link slot="head" rel="stylesheet" href="/css/como-se-hizo.css" />
+
+  <Fragment slot="cabecera">
+    <h1 id="titulo">{k('titulo')}</h1>
+  </Fragment>
+
+  <main class="envoltorio">
+    <section class="intro" aria-labelledby="hIntro">
+      <h2 id="hIntro">{k('introTitulo')}</h2>
+      <p>{k('intro')}</p>
+      <img class="intro-img" src={img('equipo-claude')} width="1000" height="957" alt={k('equipoAlt')} loading="eager" />
+    </section>
+
+    <section aria-labelledby="hJuego">
+      <h2 id="hJuego">{k('juego.titulo')}</h2>
+      <div class="bloque-img">
+        <div>
+          <p set:html={k('juego.p1')} />
+          <p>{k('juego.p2')}</p>
+        </div>
+        <img src={img('escritorio')} width="900" height="1292" alt={k('juego.escritorioAlt')} loading="lazy" />
+      </div>
+      <h3>{k('juego.herrTitulo')}</h3>
+      <ul class="herramientas">
+        {['h5', 'h1', 'h2', 'h3', 'h4', 'h6'].map((h) => (
+          <li>
+            {logoDe(slugs[h]) && <img class="logo-herr" src={logoDe(slugs[h])} alt="" loading="lazy" />}
+            <div><strong>{k(`juego.herr.${h}.n`)}</strong> <span>{k(`juego.herr.${h}.d`)}</span></div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="hWeb">
+      <h2 id="hWeb">{k('web.titulo')}</h2>
+      <p>{k('web.p1')}</p>
+      <ul class="leyenda">
+        <li class="q-yo">{k('web.yo')}</li>
+        <li class="q-ia">{k('web.ia')}</li>
+        <li class="q-juntas">{k('web.juntas')}</li>
+      </ul>
+
+      {/* Diagrama de flujo: fases 1 y 2 en dos columnas, fase 3 debajo y un bucle que vuelve a la fase 2 */}
+      <div class="flujo-ancho"><div class="flujo">
+        {fases.map((f, i) => (
+          <div class={`fase fase-${i + 1}`}>
+            <h3>{k(f.titulo)}</h3>
+            <ol class="pasos" start={f.pasos[0]}>
+              {f.pasos.map((n) => (
+                <li class={`paso q-${k(`web.pasos.p${n}.q`)}`}>
+                  <h4><span class="num">{n}</span> {k(`web.pasos.p${n}.t`)}</h4>
+                  <p>{k(`web.pasos.p${n}.d`)}</p>
+                  {n === 8 && (
+                    <p class="decision"><strong>{k('web.megusta')}</strong> <span class="si">{k('web.si')}</span> <span class="no">{k('web.no')}</span></p>
+                  )}
+                  <span class="chip">{k(`web.${k(`web.pasos.p${n}.q`)}`)}</span>
+                  {imagenPaso[n] && (
+                    <div class="imgs-paso">
+                      {imagenPaso[n].map((im) => (
+                        <img src={img(im.f)} width={im.w} height={im.h} alt={k(im.alt)} loading="lazy" class={im.ancha ? 'ancha' : ''} />
+                      ))}
+                    </div>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
+        <div class="flecha-h" aria-hidden="true"></div>
+        <div class="bucle-a" aria-hidden="true"><span class="bucle-et">{k('web.bucle')} ↺</span></div>
+        <div class="bucle-b" aria-hidden="true"></div>
+      </div>
+      </div>
+      <p class="bucle-movil">↺ {k('web.bucleMovil')}</p>
+    </section>
+
+    <section class="pat" aria-labelledby="hPat">
+      <h2 id="hPat">{k('pat.titulo')}</h2>
+      <p>{k('pat.intro')}</p>
+
+      <article>
+        <h3>{k('pat.c1.t')}</h3>
+        <div class="bloque-img">
+          <div>
+            <p set:html={k('pat.c1.p1')} />
+            <p>{k('pat.c1.p2')}</p>
+          </div>
+          <figure class="fig-mol">
+            <figcaption>{k('pat.c1.pie')}</figcaption>
+            <img src={img('molsosa-censurada')} width="533" height="1100" alt={k('pat.c1.alt')} loading="lazy" />
+          </figure>
+        </div>
+      </article>
+
+      <article>
+        <h3>{k('pat.c2.t')}</h3>
+        <p>{k('pat.c2.p1')}</p>
+        <p>{k('pat.c2.p2')}</p>
+        <div class="trio">
+          <figure>
+            <img src={img('feminist-v1')} width="403" height="647" alt={k('pat.c2.alt1')} loading="lazy" />
+            <figcaption>{k('pat.c2.pie1')}</figcaption>
+          </figure>
+          <figure>
+            <img src={img('feminist-v2')} width="896" height="1200" alt={k('pat.c2.alt2')} loading="lazy" />
+            <figcaption>{k('pat.c2.pie1b')}</figcaption>
+          </figure>
+          <figure>
+            <img src={img('feminist-final')} width="760" height="1083" alt={k('pat.c2.alt3')} loading="lazy" />
+            <figcaption>{k('pat.c2.pie2')}</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article>
+        <h3>{k('pat.c3.t')}</h3>
+        <p>{k('pat.c3.p1')}</p>
+        <p>{k('pat.c3.p2')}</p>
+      </article>
+
+      <p class="porque">{k('pat.porque')}</p>
+    </section>
+
+    <section aria-labelledby="hTrad">
+      <h2 id="hTrad">{k('trad.titulo')}</h2>
+      <p>{k('trad.p1')}</p>
+    </section>
+
+    <aside class="cierre">
+      <span class="cierre-chispa" aria-hidden="true">✦</span>
+      <p>{k('cierre')}</p>
+    </aside>
+  </main>
+</Subpagina>
