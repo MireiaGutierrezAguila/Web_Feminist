@@ -118,6 +118,148 @@
     "redDe": "{red} de {nombre} (s'obre en una pestanya nova)",
     "salirWeb": "Enllaços als seus perfils oficials: s'obren fora d'aquest web."
   },
+  "comoSeHizo": {
+    "tituloPagina": "Com s'ha fet · Feminist",
+    "titulo": "Com s'ha fet",
+    "introTitulo": "La web i el joc",
+    "intro": "Aquesta web i el joc els he fet jo sola, fent servir la IA de dues maneres molt diferents. T'ho explico sense trucs: què va fer la IA, què vaig fer jo i amb quins problemes em vaig trobar pel camí, per si et fa curiositat o per si t'animes a fer alguna cosa semblant.",
+    "equipoAlt": "La protagonista de Feminist xoca el puny amb un robot taronja somrient, davant d'una pantalla amb una pàgina web.",
+    "juego": {
+      "titulo": "El joc",
+      "p1": "Feminist està fet amb Unreal Engine, un programa per crear videojocs, i ja el pots descarregar a <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist&utm_source=emea_Med\" target=\"_blank\" rel=\"noopener\">Google Play</a>. L'he programat jo al 100 %: la IA no ha escrit el codi del joc. L'he fet servir com una professora. Quan alguna cosa no em sortia, li ho preguntava, em guiava i ho resolia jo.",
+      "p2": "Els dibuixos i les imatges sí que estan generats amb IA. Perquè no surtin aquells dibuixos de IA que ja coneixes, la clau és ser molt concreta: explicar-li-ho tot amb detall i ensenyar-li exemples del que vols. Com més li expliques, menys s'assembla a tota la resta.",
+      "herrTitulo": "Cada eina va fer una part",
+      "herr": {
+        "h1": {
+          "n": "Gemini",
+          "d": "Les imatges dels personatges"
+        },
+        "h2": {
+          "n": "Meshy",
+          "d": "Convertir aquests personatges en 3D"
+        },
+        "h3": {
+          "n": "Blender",
+          "d": "Retocar els models en 3D"
+        },
+        "h4": {
+          "n": "Unreal Engine",
+          "d": "Muntar i programar el joc"
+        },
+        "h5": {
+          "n": "Claude",
+          "d": "La meva professora: m'explica i resol els meus dubtes (el codi l'escric jo)"
+        },
+        "h6": {
+          "n": "GitHub",
+          "d": "Guarda el meu codi de forma segura al núvol"
+        }
+      },
+      "escritorioAlt": "La protagonista de Feminist asseguda davant d'un escriptori amb diverses pantalles, com l'escriptori real de la Mireia, amb un cartell de SEGA a la paret."
+    },
+    "web": {
+      "titulo": "La web",
+      "p1": "La web l'he construït amb Claude Code, una IA que escriu codi. Jo dirigeixo i decideixo; ella construeix. És un treball en equip amb un repartiment clar. T'ensenyo com ho vaig fer:",
+      "yo": "Ho faig jo",
+      "ia": "Ho fa la IA",
+      "juntas": "Ho comprovem juntes",
+      "fase1": "Fase 1 · Preparar",
+      "fase2": "Fase 2 · Construir, pas a pas",
+      "fase3": "Fase 3 · Revisar i aprovar",
+      "normasAlt": "La protagonista de Feminist sosté un full titulat «Normes Projecte», amb una llista de coses que sí (tics verds) i que no (creus vermelles).",
+      "bucle": "Nova idea o secció",
+      "megusta": "M'agrada?",
+      "si": "Sí: segueixo endavant",
+      "no": "No: demano canvis",
+      "bucleMovil": "I tornem a començar: amb una nova idea o secció, torno a la fase 2.",
+      "skillsAlt": "La protagonista de Feminist envoltada de tres bombolles amb les habilitats que dona a la IA: programadora web, dissenyadora web i testing i control de qualitat.",
+      "pensarAlt": "La protagonista de Feminist asseguda i pensativa, amb una creu vermella en una bombolla i un tic verd a l'altra.",
+      "aprobadoAlt": "La protagonista de Feminist amb el polze cap amunt i un segell verd d'aprovat.",
+      "robotAlt": "El robot taronja envoltat de pantalles amb gràfics i dades mentre comprova informació.",
+      "bugAlt": "Un escarabat verd i daurat, símbol dels bugs (errors) que es busquen en provar.",
+      "elegirAlt": "La protagonista de Feminist, pensativa, entre dues bombolles amb dos dissenys diferents de la web.",
+      "pasos": {
+        "p1": {
+          "q": "yo",
+          "t": "Pensar",
+          "d": "Abans de començar a crear res, vaig escriure un document amb els objectius, el públic al qual va dirigit i les seccions de la web. Només són les primeres idees, i sempre poden canviar. Per exemple, vam descartar un mural col·laboratiu de frases perquè s'hauria de moderar cada dia, o activitats que requerien dades d'usuàries."
+        },
+        "p2": {
+          "q": "yo",
+          "t": "Posar les normes",
+          "d": "Abans de programar, vaig deixar per escrit les regles per a la IA. Van des de temes de seguretat, perquè no tingui accés ni permisos d'edició en parts del meu ordinador, fins a normes de treball: com vull que em parli a mi i quin tipus de llenguatge ha d'usar en les activitats. I d'altres de més concretes: que cada dada porti la seva font o fonts, que no pot inventar res (sí, amiga, això ho fan) o que no pot instal·lar res sense preguntar-me."
+        },
+        "p3": {
+          "q": "yo",
+          "t": "Donar eines i habilitats",
+          "d": "D'una banda, la vaig omplir de saviesa instal·lant diverses skills, que són una sèrie d'indicacions que ajuden la IA a especialitzar-se en alguna cosa. Per exemple, una pot ensenyar-li a treballar com una programadora web professional. També pots crear les teves si vols que tingui clara una funció concreta que repetirà. A més, li vaig donar connexions reals amb permisos (MCP) per gestionar, per exemple, el meu Gmail o el meu Drive. Això em va ajudar molt amb l'organització."
+        },
+        "p4": {
+          "q": "juntas",
+          "t": "Dissenyar",
+          "d": "La IA em proposa diverses maquetes i jo trio. Per exemple, la portada va sortir de barrejar parts de diverses propostes."
+        },
+        "p5": {
+          "q": "ia",
+          "t": "Construir amb pla aprovat",
+          "d": "Cada activitat comença amb un pla. Jo l'aprovo o el canvio, i només llavors la IA programa. Abans d'executar qualsevol comanda m'explica què farà i em demana permís."
+        },
+        "p6": {
+          "q": "juntas",
+          "t": "Buscar dades amb fonts",
+          "d": "Sempre busquem primer a pàgines oficials o d'organismes públics, com va passar amb el mapa i amb el glossari. Si no hi és, fem servir altres pàgines, però només si podem confirmar cada dada amb dues fonts fiables. El dubtós no es publica. Un exemple real: Olympe de Gouges apareixia nascuda a Londres i va néixer a Montauban. Ho vam detectar i ho vam corregir."
+        },
+        "p7": {
+          "q": "juntas",
+          "t": "Provar",
+          "d": "Provem al mòbil, a l'ordinador i sense JavaScript. Un exemple: un text apareixia enganxat a la decoració i ho vam arreglar."
+        },
+        "p8": {
+          "q": "yo",
+          "t": "Revisar i aprovar",
+          "d": "Ho miro tot al meu navegador i decideixo si m'agrada. Si no, demano canvis i tornem a construir. Res avança fins que no em convenç."
+        },
+        "p9": {
+          "q": "yo",
+          "t": "Publicar",
+          "d": "El pas final el dono jo: decideixo quin codi puja al núvol amb Git, l'eina que guarda cada versió del treball. Quan l'aprovo, es publica sol a internet."
+        }
+      }
+    },
+    "pat": {
+      "titulo": "La IA i el patriarcat",
+      "intro": "Treballar amb IA m'ha ensenyat una cosa que ja sospitava: efectivament, vivim en un món masclista i la IA s'hi nodreix, per tant copia les mateixes actituds masclistes. T'explico tres casos que em van passar de debò. No van ser els únics: són els més significatius, però aquest tipus de coses passaven constantment.",
+      "c1": {
+        "t": "Sexualització · La Molsosa",
+        "p1": "Per a <a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>, el meu joc anterior, basat en la mitologia catalana, vaig crear un personatge femení: La Molsosa. La IA la va dibuixar amb molt d'escot. Li vaig demanar diverses vegades que el tapés. Fins i tot li vaig dir que li posés una samarreta de coll alt, i tot i això va dibuixar un forat per ensenyar l'escot. I cada vegada que tornava a crear-la, el pit li sortia més gran.",
+        "p2": "El màxim que vaig aconseguir va ser un collaret, i el pit continuava descobert. Vaig arribar a pintar aquesta part a mà, però en crear el model en 3D la IA hi va tornar a posar l'escot. Per això la imatge porta una banda de censura.",
+        "pie": "La Molsosa, amb una banda de censura que he posat jo. A la imatge original portava un escot molt marcat.",
+        "alt": "La Molsosa, una arquera del bosc vestida de fulles i amb un barret de bolet. Una banda negra li tapa el pit i el buirac apareix pixelada."
+      },
+      "c2": {
+        "t": "Estereotips · La protagonista de Feminist",
+        "p1": "Alguna cosa semblant em va passar amb la protagonista de Feminist. Al disseny original tenia els malucs més amples, però a cada versió nova la IA la feia més prima, fins i tot quan li especificava que no ho fes. I també li augmentava el pit. Em va costar molt tornar a aconseguir-la com jo volia.",
+        "p2": "Hi va haver moltíssimes versions abans del resultat final. Aquestes dues van formar part d'aquest procés.",
+        "pie1": "Una de les moltes versions del procés.",
+        "pie1b": "Una altra versió del procés.",
+        "pie2": "El resultat final.",
+        "alt1": "Una versió intermèdia de la protagonista de Feminist, amb els cabells arrissats i vermells, samarreta negra i ronyonera lila.",
+        "alt2": "Una altra versió intermèdia de la protagonista, amb samarreta blava, pantaló curt negre i ronyonera de lleopard, en posició de model 3D.",
+        "alt3": "La protagonista de Feminist en la seva versió final."
+      },
+      "c3": {
+        "t": "Llenguatge sexista · Claude Code",
+        "p1": "I la IA amb què he fet aquesta web, Claude Code, també. Durant gairebé tot el procés em va parlar en masculí, com si jo fos un home. Quan vaig deixar per escrit a les normes que volia el femení genèric i li ho vaig anar recordant, va canviar. Va començar a parlar-me en femení i, cap al final, fins i tot s'incloïa ella mateixa dient «a nosaltres».",
+        "p2": "Em dona esperança, i em confirma una cosa: amb la IA cal deixar-ho tot per escrit."
+      },
+      "porque": "Per què passa? No ho sé del cert. Una explicació possible és que aquests programes aprenen de milions d'imatges i textos fets en una societat masclista, i repeteixen el que han vist. El que sí que sé és el que m'ha servit: ser molt concreta, repetir-ho i revisar sempre el que fa la IA, també en això."
+    },
+    "trad": {
+      "titulo": "Les traduccions",
+      "p1": "La web està en set llengües. Algunes traduccions les ha fet la IA i per això hi ha un avís en gallec, basc i aranès. Si veus algun error, escriu-me i ho arreglo."
+    },
+    "cierre": "Si has arribat fins aquí, gràcies per llegir-ho. I si alguna cosa d'això et crida l'atenció, anima't a estudiar informàtica o a especialitzar-te en desenvolupament amb intel·ligència artificial. És un món apassionant on donar ales a la teva imaginació."
+  },
   "glosarioPagina": {
     "tituloPagina": "Glossari feminista · Feminist",
     "titulo": "Glossari feminista",
