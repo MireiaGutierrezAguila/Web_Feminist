@@ -135,6 +135,6 @@ img { max-width: 100%; height: auto; border-radius: 12px; }
 /* Cierre: tarjeta centrada en violeta, distinta del pie de página (que es dorado y pequeño) */
 .cierre { margin: 36px auto 24px; padding: 26px 28px 22px; text-align: center; font-family: var(--fuente-texto); color: #fff; border-radius: 22px; border: 2px solid rgba(190, 150, 255, .55); background: radial-gradient(ellipse at top, rgba(120, 60, 190, .45), rgba(40, 18, 70, .55) 70%); box-shadow: 0 0 28px rgba(140, 80, 220, .25); }
 .cierre p { margin: 0 auto; max-width: 62ch; font-size: 1.15rem; line-height: 1.7; }
-.cierre-chispa { display: block; margin-bottom: 8px; font-size: 1.8rem; color: var(--oro); }
+.cierre-chispa { display: block; margin-bottom: 8px; font-size: 3.4rem; line-height: 1; color: var(--oro); }
 /* escarabajo: en medio del espacio libre de su tarjeta */
 .fase-3 .paso:first-child .imgs-paso { margin-block: auto; }

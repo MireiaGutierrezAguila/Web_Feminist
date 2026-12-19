@@ -6,6 +6,7 @@ interface Props {
 }
 const { lang = 'es' } = Astro.props;
 const t = usarTextos(lang);
+const nueva = t('comun.pestanaNueva');
 ---
 <section class="bloque" id="informatica">
   <div class="codigo" id="lluvia">
@@ -13,6 +14,8 @@ const t = usarTextos(lang);
       <h2>{t('informatica.titulo')}</h2>
       <p>{t('informatica.parrafo1')}</p>
       <p>{t('informatica.parrafo2')}</p>
+      <p>{t('informatica.parrafo3')}</p>
+      <div class="botones"><a class="btn" href={`/${lang}/como-se-hizo/`} target="_blank" rel="noopener" aria-label={`${t('informatica.enlaceComoSeHizo')} ${nueva}`}>{t('informatica.enlaceComoSeHizo')}</a></div>
     </div>
   </div>
 </section>

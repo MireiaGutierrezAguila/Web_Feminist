@@ -68,7 +68,9 @@
   "informatica": {
     "titulo": "Hèta per ua hemna informatica",
     "parrafo1": "Aguest web e aguest jòc les a creat ua hemna, en un sector damb ua clara majoria masculina. Mireia trebalhèc ans coma mèstra abans de passar ara programacion. En causir carrèra, jamès considerèc aguesta opcion —ni era ni es sues amigues—. Per qué creds que ne li passèc peth cap?",
-    "parrafo2": "E tu, t'as plantejat bèth còp d'estudiar informatica?"
+    "parrafo2": "E tu, t'as plantejat bèth còp d'estudiar informatica?",
+    "parrafo3": "Vò saber com l'èi hèta?",
+    "enlaceComoSeHizo": "Descobrís com s'a hèt"
   },
   "pagina404": {"titulo": "Pagina non trobada", "texto": "Aguesta pagina non existís o a cambiat de lòc.", "volver": "Anar ara portada", "revisada": "no"},
   "pie": {
