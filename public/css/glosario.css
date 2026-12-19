@@ -5,7 +5,7 @@ a { color: var(--oro-claro); }
 header.cab { padding: 18px 0 4px; }
 h1 { display: inline-block; margin: 22px 0 8px; padding: .25em .7em; background: var(--morado); color: var(--blanco); transform: rotate(-1.2deg); box-shadow: 5px 5px 0 var(--blanco);
   font-family: var(--fuente-titulos); font-weight: 700; font-size: clamp(1.4rem, 5vw, 2.2rem); line-height: 1.25; }
-.sub { max-width: 62ch; color: #e6e0f0; margin: 6px 0 0; }
+.sub { max-width: none; color: #e6e0f0; margin: 6px 0 0; }
 main { padding: 20px 0 28px; }
 
 /* ---------- Buscador ---------- */
@@ -62,7 +62,7 @@ footer .envoltorio { padding: 20px 0 26px; }
 @media (prefers-reduced-motion: reduce) { .abc button, .abc button img, .termino { transition: none; } .termino.destacado { animation: none; } .abc button:hover { transform: none; } }
 
 /* Aviso de traducción pendiente de permiso (gallego, euskera y aranés) */
-.aviso-permiso { max-width: 62ch; margin: 0 0 18px; padding: 12px 16px; border-left: 4px solid var(--oro); background: rgba(201, 162, 75, .08); border-radius: 0 12px 12px 0; }
+.aviso-permiso { max-width: none; margin: 0 0 18px; padding: 12px 16px; border-left: 4px solid var(--oro); background: rgba(201, 162, 75, .08); border-radius: 0 12px 12px 0; }
 
 /* Introducción propia del glosario: se ve sin JavaScript (las definiciones las pinta glosario.js) */
-.intro-glosario { max-width: 62ch; margin: 0 0 20px; line-height: 1.65; }
+.intro-glosario { max-width: none; margin: 0 0 20px; line-height: 1.65; }

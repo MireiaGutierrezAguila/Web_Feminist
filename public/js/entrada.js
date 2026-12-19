@@ -13,7 +13,7 @@
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || tipo === 'back_forward' ||
       (tipo !== 'reload' && (location.hash || interna))) { return; }
 
-  var BRILLO = 5000, SALIDA = 7600, SEGURIDAD = 15000;
+  var BRILLO = 5000, SALIDA = 6200, SEGURIDAD = 15000;
   var EVENTOS = ['keydown', 'pointerdown', 'wheel', 'touchstart'];
   var caja = null, saliendo = false, terminado = false, esperas = [], inertes = [];
   raiz.classList.add('entrada-activa');

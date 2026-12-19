@@ -2,6 +2,14 @@
 
 Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
+## 2026-12-19
+
+- **Buscadores:** todas las páginas llevan ahora `canonical` y `hreflang` (7 idiomas + `x-default` al castellano), con el componente `src/components/MetaIdiomas.astro`; el sitemap lista además las versiones de cada dirección por idioma. Así Google entiende que `/es/`, `/ca/`… son versiones de la misma página y no duplicados.
+- **Entrada animada:** la portada se abre a los 6,2 segundos (antes 7,6), poco después de que se ilumine en violeta.
+- **Textos a todo el ancho:** quitados los límites de ancho de los párrafos en actividades, glosario, fuentes, fichas y anuncios, que dejaban mucho hueco a un lado (se mantienen en las páginas legales).
+- **Página «Cómo se hizo»** (`/[lang]/como-se-hizo/`): nueva, con diagrama de flujo, herramientas con su logo y apartado «La IA y el patriarcado»; traducida a ca, en, gl, eu y oc (el valenciano usa el catalán; traducciones pendientes de revisión). Enlazada desde «Hecha por una mujer informática».
+- **AdSense («contenido de poco valor»):** textos «¿De qué va esto?» en las 6 actividades, introducción propia del glosario y aviso de traducción con IA en gallego, euskera y aranés.
+
 
 ## 2026-12-12
 
