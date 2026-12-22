@@ -151,8 +151,10 @@
     if (ft) { // crédito completo de la imagen del dorso, con enlaces al origen y a la licencia
       var cr = F.el('p', 'fa-credito'); cr.appendChild(F.el('strong', '', F.t('imagenDorso')));
       cr.appendChild(document.createTextNode(F.dato(ft.credito) + ' '));
-      cr.appendChild(enlace(F.t('origen'), ft.fuenteUrl)); cr.appendChild(document.createTextNode(' · '));
-      cr.appendChild(enlace(F.t('licencia'), ft.licenciaUrl)); pie.appendChild(cr);
+      // Las fotos cedidas por correo no tienen página de origen ni licencia que enlazar
+      if (ft.fuenteUrl) { cr.appendChild(enlace(F.t('origen'), ft.fuenteUrl)); }
+      if (ft.licenciaUrl) { cr.appendChild(document.createTextNode(' · ')); cr.appendChild(enlace(F.t('licencia'), ft.licenciaUrl)); }
+      pie.appendChild(cr);
     }
     // Botón «Compartir»: comparte la página propia de esta mujer en el idioma actual (js/compartir.js)
     if (window.botonCompartir) {

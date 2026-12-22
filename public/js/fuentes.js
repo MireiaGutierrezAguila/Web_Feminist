@@ -91,7 +91,8 @@
     var nombres = {}; mujeres.forEach(function (m) { nombres[m.slug] = enIdioma(m).nombre; });
     return Object.keys(fotos.fotos || {}).map(function (slug, i) {
       var f = fotos.fotos[slug];
-      var fu = [{ nombre: t('origenImagen'), url: f.fuenteUrl }];
+      // Las fotos cedidas por correo no tienen página de origen que enlazar
+      var fu = f.fuenteUrl ? [{ nombre: t('origenImagen'), url: f.fuenteUrl }] : [];
       if (f.licenciaUrl && f.licenciaUrl !== f.fuenteUrl) { fu.push({ nombre: t('licencia') + f.licencia, url: f.licenciaUrl }); }
       return {
         donde: { tipo: 'imagen', etiqueta: tipo('imagen') + ' · ' + (nombres[slug] || slug), detalle: '', mes: null, orden: 3000 + i },

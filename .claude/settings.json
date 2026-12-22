@@ -4,10 +4,10 @@
     "ask": [
       "Edit(./src/content/mujeres/**)",
       "Read(./docs/contactos-privado.xlsx)",
-      "Edit(./docs/contactos-privado.xlsx)"
+      "Edit(./docs/contactos-privado.xlsx)",
+      "Edit(./dist/**)"
     ],
     "deny": [
-      "Edit(./dist/**)",
       "Edit(./wrangler.jsonc)"
     ]
   }
