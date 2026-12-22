@@ -23,7 +23,7 @@
 ## 3. Especificaciones generales
 - **Responsive**, pensada primero para móvil y uso táctil.
 - **Idiomas:** castellano, catalán e inglés.
-  - *Decisión (Mireia, 2026-12-01):* añadir **todas las lenguas oficiales de España**: gallego, euskera, valenciano (como variante del catalán) y aranés. Por fases: 1) preparar la web para muchos idiomas; 2) gallego y euskera; 3) valenciano y aranés. En cada lengua, primero la interfaz y después los datos. Las traducciones son de Claude y quedan pendientes de revisión (euskera y aranés, mejor con una persona que los hable). Lo que falte se muestra en castellano.
+  - *Decisión (Mireia, 2026-12-01):* añadir **todas las lenguas oficiales de España**: gallego, euskera, valenciano (como variante del catalán) y aranés. Por fases: 1) preparar la web para muchos idiomas; 2) gallego y euskera; 3) valenciano y aranés. En cada lengua, primero la interfaz y después los datos. Las traducciones son de Claude y quedan pendientes de revisión (euskera y aranés, no van a tener revision, hay una frase en la web que lo juestifica e inica donde puedes mandar sugerencias o mejoras). Lo que falte se muestra en castellano.
   - *Selector de idioma:* desplegable. Fuera del desplegable se ven siempre el idioma seleccionado, castellano y catalán (decisión de Mireia). Un idioma no se ofrece hasta tener al menos la interfaz traducida.
   - *Lenguaje:* toda la web se dirige a quien la lee en **femenino genérico**, como reivindicación (también en las traducciones); solo la actividad «¿Qué anuncios te salen?» usa lenguaje neutro.
 - **Sin cuentas ni servidor.** El progreso se guarda en el navegador.
