@@ -58,7 +58,7 @@
 .fa-giro[aria-pressed="true"] .fa-giro-in { transform: rotateY(180deg); }
 .fa-cara { position: absolute; inset: 0; display: block; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
 .fa-cara-foto { transform: rotateY(180deg); }
-.fa-cara-foto .fa-foto-real { position: absolute; left: 11%; top: 7%; width: 78%; height: 86%; object-fit: cover; object-position: 50% 22%; }
+.fa-cara-foto .fa-foto-real { position: absolute; left: 5.5%; top: 4.5%; width: 89%; height: 91%; object-fit: cover; object-position: 50% 22%; }
 .fa-fondo, .fa-cara-foto .fa-foto-real { display: block; }
 .fa-giro-pista { margin: 6px 0 0; text-align: center; font-size: .8rem; color: #cfd6f2; }
 @media (prefers-reduced-motion: reduce) { .fa-giro-in { transition: none; } }

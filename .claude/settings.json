@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "ask": [
+      "Edit(./src/content/mujeres/**)",
+      "Read(./docs/contactos-privado.xlsx)",
+      "Edit(./docs/contactos-privado.xlsx)",
+      "Edit(./dist/**)"
+    ],
+    "deny": [
+      "Edit(./wrangler.jsonc)"
+    ]
+  }
+}

@@ -9,3 +9,5 @@ docs/*privado*
 .playwright-mcp/
 .claude/settings.local.json
 material-juego/
+# Vídeos para redes: pesan más de lo que admite GitHub, se quedan solo en el ordenador
+docs/promocion/videos/

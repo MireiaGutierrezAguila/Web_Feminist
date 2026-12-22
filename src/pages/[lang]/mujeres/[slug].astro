@@ -137,7 +137,7 @@ const redes: { red: string; url: string }[] = hoy && Array.isArray(m.redes) ? m.
             : <span class={/PENDIENTE/.test(m.fuentes) ? 'fa-pend' : ''}>{m.fuentes}</span>}
         </p>
         {/* Autor y licencia de la imagen que sale al girar el retrato (la licencia obliga a citarlos donde se enseña) */}
-        {foto && <p class="fa-credito"><strong>{t('scripts.imagenDorso')}</strong>{enIdioma(foto.credito, lang)} <a href={foto.fuenteUrl} target="_blank" rel="noopener noreferrer">{t('scripts.origen')}</a> · <a href={foto.licenciaUrl} target="_blank" rel="noopener noreferrer">{t('scripts.licencia')}</a></p>}
+        {foto && <p class="fa-credito"><strong>{t('scripts.imagenDorso')}</strong>{enIdioma(foto.credito, lang)}{/* Las fotos cedidas por correo no tienen página de origen ni licencia que enlazar */}{foto.fuenteUrl && <> <a href={foto.fuenteUrl} target="_blank" rel="noopener noreferrer">{t('scripts.origen')}</a></>}{foto.licenciaUrl && <> · <a href={foto.licenciaUrl} target="_blank" rel="noopener noreferrer">{t('scripts.licencia')}</a></>}</p>}
       </div>
     </article>
 

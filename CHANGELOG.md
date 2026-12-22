@@ -2,6 +2,13 @@
 
 Cambios importantes del proyecto, de lo más reciente a lo más antiguo.
 
+## 2026-12-22
+
+- **«Cómo se hizo»:** nuevo caso en «La IA y el patriarcado», «Estereotipos · Las profesiones», con cuatro dibujos (la introducción ya no dice cuántos casos son). Traducciones pendientes de revisión.
+- **Cristina Fallarás:** foto nueva, cedida por ella (pendiente saber quién la hizo). La ficha y la página de fuentes admiten fotos sin enlace de origen ni de licencia.
+- **Fichas:** la foto del dorso se ve más grande dentro del marco.
+- **Vídeos para redes:** `docs/promocion/videos/` queda fuera de git por su tamaño.
+
 ## 2026-12-19
 
 - **Buscadores:** todas las páginas llevan ahora `canonical` y `hreflang` (7 idiomas + `x-default` al castellano), con el componente `src/components/MetaIdiomas.astro`; el sitemap lista además las versiones de cada dirección por idioma. Así Google entiende que `/es/`, `/ca/`… son versiones de la misma página y no duplicados.

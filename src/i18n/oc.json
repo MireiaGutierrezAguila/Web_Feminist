@@ -252,7 +252,7 @@
     },
     "pat": {
       "titulo": "Era IA e eth patriarcat",
-      "intro": "Trabalhar damb IA m'a ensenhat quauquaren que ja sospitavi: efectivament, vivem en un mon masclista e era IA s'i nurris, per çò tant copie es madeishes actituds masclistes. T'amiti tres casi que me passèren de vertat. Non èren es sols: son es mès significatius, mès aguest tipe de causes passaven constantament.",
+      "intro": "Trabalhar damb IA m'a ensenhat quauquaren que ja sospitavi: efectivament, vivem en un mon masclista e era IA s'i nurris, per çò tant copie es madeishes actituds masclistes. T'amiti quauqui casi que me passèren de vertat. Non èren es sols: son es mès significatius, mès aguest tipe de causes passaven constantament.",
       "c1": {
         "t": "Sexualizacion · Era Molsosa",
         "p1": "Entà <a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>, eth mèn joc anterior, basat ena mitologia catalana, creèri un personatge femenin: Era Molsosa. Era IA la dessenhèc damb fòrça escòt. Li demanèri vares begades que l'acuedesse. Li diguèri tanben que li botèsse ua samarreta de còth nauth, e atau e tot dessenhèc un horat entà mostrar er escòt. E cada viatge que la tornava a crear, eth pitrau li sortie mès gran.",
@@ -270,6 +270,20 @@
         "alt1": "Ua version intermèdia dera protagonista de Feminist, damb eth peu rissat e ros, samarreta negra e ronhonèra morada.",
         "alt2": "Ua auta version intermèdia dera protagonista, damb samarreta blua, pantalon cort negre e ronhonèra de lheupard, en posicion de modèl 3D.",
         "alt3": "Era protagonista de Feminist ena sua version finau."
+      },
+      "c4": {
+        "t": "Estereotips · Es professions",
+        "p1": "Preparaua un nau nivèu entà <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist\" target=\"_blank\" rel=\"noopener\">Feminist</a>, eth mèn videojòc, sus era causida de profession, e creèri diuèrsi dessenhs dera protagonista damb trabalhs diferenti. Tostemp descriuí eth personatge en femenin.",
+        "p2": "En mostrar es imatges ara mia sòr me n'encuedè d'ua causa: enes professions que culturaument s'atribuïssen as òmes, coma policia, conductora, pilòt o pompièra, gessie seriosa. Per contra, enes que tradicionaument an auut mès hemnes, tostemp gessie en tot arrir.",
+        "p3": "Aguesti son sonque quauqui exemples, mès eth madeish patron se repetic en mès de 20 imatges.",
+        "pie1": "Pompièra: seriosa",
+        "alt1": "Era protagonista vestida de pompièra, damb casco, manga e hacha, damb expression seriosa.",
+        "pie2": "Policia: seriosa",
+        "alt2": "Era protagonista vestida de policia, damb gòrra e unifòrme, damb expression seriosa.",
+        "pie3": "Secretària: en tot arrir",
+        "alt3": "Era protagonista coma secretària, seiguda ena taula damb carpetes e un telefòn, en tot arrir.",
+        "pie4": "Cambrèra: en tot arrir",
+        "alt4": "Era protagonista coma cambrèra, portant ua sapata, en tot arrir."
       },
       "c3": {
         "t": "Lengatge sexista · Claude Code",

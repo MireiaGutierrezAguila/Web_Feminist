@@ -211,7 +211,7 @@
     },
     "pat": {
       "titulo": "La IA y el patriarcado",
-      "intro": "Trabajar con IA me ha enseñado algo que ya sospechaba: efectivamente, vivimos en un mundo machista y la IA se nutre de él, por lo tanto copia las mismas actitudes machistas. Te cuento tres casos que me pasaron de verdad. No fueron los únicos: son los más significativos, pero este tipo de cosas ocurrían constantemente.",
+      "intro": "Trabajar con IA me ha enseñado algo que ya sospechaba: efectivamente, vivimos en un mundo machista y la IA se nutre de él, por lo tanto copia las mismas actitudes machistas. Te cuento algunos casos que me pasaron de verdad. No fueron los únicos: son los más significativos, pero este tipo de cosas ocurrían constantemente.",
       "c1": {
         "t": "Sexualización · La Molsosa",
         "p1": "Para <a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>, mi juego anterior, basado en la mitología catalana, creé un personaje femenino: La Molsosa. La IA la dibujó con mucho escote. Le pedí varias veces que lo tapara. Le dije incluso que le pusiera una camiseta de cuello alto, y aun así dibujó un agujero para enseñar el escote. Y cada vez que volvía a crearla, el pecho le salía más grande.",
@@ -229,6 +229,20 @@
         "alt1": "Una versión intermedia de la protagonista de Feminist, con el pelo rizado y rojo, camiseta negra y riñonera morada.",
         "alt2": "Otra versión intermedia de la protagonista, con camiseta azul, pantalón corto negro y riñonera de leopardo, en posición de modelo 3D.",
         "alt3": "La protagonista de Feminist en su versión final."
+      },
+      "c4": {
+        "t": "Estereotipos · Las profesiones",
+        "p1": "Estaba preparando un nuevo nivel para <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist\" target=\"_blank\" rel=\"noopener\">Feminist</a>, mi videojuego, sobre la elección de profesión, y creé varios dibujos de la protagonista con distintos trabajos. Siempre describí al personaje en femenino.",
+        "p2": "Al enseñarle las imágenes a mi hermana me di cuenta de una cosa: en las profesiones que culturalmente se atribuyen a los hombres, como policía, conductora, piloto o bombera, salía seria. En cambio, en las que tradicionalmente han tenido más mujeres, siempre salía sonriendo.",
+        "p3": "Estos son solo algunos ejemplos, pero el mismo patrón se repitió en más de 20 imágenes.",
+        "pie1": "Bombera: seria",
+        "alt1": "La protagonista vestida de bombera, con casco, manguera y hacha, con expresión seria.",
+        "pie2": "Policía: seria",
+        "alt2": "La protagonista vestida de policía, con gorra y uniforme, con expresión seria.",
+        "pie3": "Secretaria: sonriendo",
+        "alt3": "La protagonista como secretaria, sentada en su mesa con carpetas y un teléfono, sonriendo.",
+        "pie4": "Camarera: sonriendo",
+        "alt4": "La protagonista como camarera, llevando una bandeja, sonriendo."
       },
       "c3": {
         "t": "Lenguaje sexista · Claude Code",
