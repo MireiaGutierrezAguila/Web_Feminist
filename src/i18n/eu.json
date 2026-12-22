@@ -252,7 +252,7 @@
     },
     "pat": {
       "titulo": "AA eta patriarkatua",
-      "intro": "AArekin lan egiteak bazekidan zerbait irakatsi dit: izan ere, mundu matxista batean bizi gara eta AAk hortik elikatzen da, beraz jarrera matxista berberak kopiatzen ditu. Egiaz gertatu zitzaizkidan hiru kasu kontatuko dizkizut. Ez ziren bakarrak izan: esanguratsuenak dira, baina horrelako gauzak etengabe gertatzen ziren.",
+      "intro": "AArekin lan egiteak bazekidan zerbait irakatsi dit: izan ere, mundu matxista batean bizi gara eta AAk hortik elikatzen da, beraz jarrera matxista berberak kopiatzen ditu. Egiaz gertatu zitzaizkidan kasu batzuk kontatuko dizkizut. Ez ziren bakarrak izan: esanguratsuenak dira, baina horrelako gauzak etengabe gertatzen ziren.",
       "c1": {
         "t": "Sexualizazioa · La Molsosa",
         "p1": "<a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>-erako, nire aurreko jokoa, mitologia katalanean oinarritua, emakumezko pertsonaia bat sortu nuen: La Molsosa. AAk eskote handiarekin marraztu zuen. Hainbat aldiz eskatu nion estaltzeko. Lepo altuko kamiseta bat jartzeko ere esan nion, eta hala ere zulo bat marraztu zuen eskotea erakusteko. Eta berriz sortzen zuen bakoitzean, bularra handiagoa ateratzen zitzaion.",
@@ -270,6 +270,20 @@
         "alt1": "Feminist-eko protagonistaren tarteko bertsio bat, ile kizkur gorriarekin, kamiseta beltzarekin eta gerrikoko poltsa more batekin.",
         "alt2": "Protagonistaren beste tarteko bertsio bat, kamiseta urdinarekin, galtza labur beltzekin eta lehoinabarreko gerrikoko poltsarekin, 3D ereduaren jarreran.",
         "alt3": "Feminist-eko protagonista bere azken bertsioan."
+      },
+      "c4": {
+        "t": "Estereotipoak · Lanbideak",
+        "p1": "<a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist\" target=\"_blank\" rel=\"noopener\">Feminist</a> nire bideojokorako maila berri bat prestatzen ari nintzen, lanbide-aukeraketari buruzkoa, eta protagonistaren hainbat marrazki sortu nituen, lan desberdinekin. Pertsonaia beti femeninoan deskribatu nuen.",
+        "p2": "Irudiak ahizpari erakustean gauza batez ohartu nintzen: kulturalki gizonei egozten zaizkien lanbideetan, hala nola polizia, gidari, pilotu edo suhiltzaile, serio agertzen zen. Aldiz, tradizioz emakume gehiago izan dituztenetan, beti irribarrez agertzen zen.",
+        "p3": "Hauek adibide batzuk besterik ez dira, baina eredu bera 20 irudi baino gehiagotan errepikatu zen.",
+        "pie1": "Suhiltzailea: serio",
+        "alt1": "Protagonista suhiltzaile jantzita, kaskoa, mahuka eta aizkora dituela, aurpegi serioz.",
+        "pie2": "Polizia: serio",
+        "alt2": "Protagonista polizia jantzita, txapela eta uniformea dituela, aurpegi serioz.",
+        "pie3": "Idazkaria: irribarrez",
+        "alt3": "Protagonista idazkari gisa, mahaian eserita karpetekin eta telefono batekin, irribarrez.",
+        "pie4": "Zerbitzaria: irribarrez",
+        "alt4": "Protagonista zerbitzari gisa, erretilu bat daramala, irribarrez."
       },
       "c3": {
         "t": "Hizkuntza sexista · Claude Code",

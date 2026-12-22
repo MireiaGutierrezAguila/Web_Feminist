@@ -230,7 +230,7 @@
     },
     "pat": {
       "titulo": "La IA i el patriarcat",
-      "intro": "Treballar amb IA m'ha ensenyat una cosa que ja sospitava: efectivament, vivim en un món masclista i la IA s'hi nodreix, per tant copia les mateixes actituds masclistes. T'explico tres casos que em van passar de debò. No van ser els únics: són els més significatius, però aquest tipus de coses passaven constantment.",
+      "intro": "Treballar amb IA m'ha ensenyat una cosa que ja sospitava: efectivament, vivim en un món masclista i la IA s'hi nodreix, per tant copia les mateixes actituds masclistes. T'explico alguns casos que em van passar de debò. No van ser els únics: són els més significatius, però aquest tipus de coses passaven constantment.",
       "c1": {
         "t": "Sexualització · La Molsosa",
         "p1": "Per a <a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>, el meu joc anterior, basat en la mitologia catalana, vaig crear un personatge femení: La Molsosa. La IA la va dibuixar amb molt d'escot. Li vaig demanar diverses vegades que el tapés. Fins i tot li vaig dir que li posés una samarreta de coll alt, i tot i això va dibuixar un forat per ensenyar l'escot. I cada vegada que tornava a crear-la, el pit li sortia més gran.",
@@ -248,6 +248,20 @@
         "alt1": "Una versió intermèdia de la protagonista de Feminist, amb els cabells arrissats i vermells, samarreta negra i ronyonera lila.",
         "alt2": "Una altra versió intermèdia de la protagonista, amb samarreta blava, pantaló curt negre i ronyonera de lleopard, en posició de model 3D.",
         "alt3": "La protagonista de Feminist en la seva versió final."
+      },
+      "c4": {
+        "t": "Estereotips · Les professions",
+        "p1": "Estava preparant un nou nivell per a <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist\" target=\"_blank\" rel=\"noopener\">Feminist</a>, el meu videojoc, sobre l'elecció de professió, i vaig crear diversos dibuixos de la protagonista amb feines diferents. Sempre vaig descriure el personatge en femení.",
+        "p2": "En ensenyar les imatges a la meva germana em vaig adonar d'una cosa: a les professions que culturalment s'atribueixen als homes, com policia, conductora, pilot o bombera, sortia seriosa. En canvi, a les que tradicionalment han tingut més dones, sempre sortia somrient.",
+        "p3": "Aquests són només alguns exemples, però el mateix patró es va repetir en més de 20 imatges.",
+        "pie1": "Bombera: seriosa",
+        "alt1": "La protagonista vestida de bombera, amb casc, mànega i destral, amb expressió seriosa.",
+        "pie2": "Policia: seriosa",
+        "alt2": "La protagonista vestida de policia, amb gorra i uniforme, amb expressió seriosa.",
+        "pie3": "Secretària: somrient",
+        "alt3": "La protagonista com a secretària, asseguda a la taula amb carpetes i un telèfon, somrient.",
+        "pie4": "Cambrera: somrient",
+        "alt4": "La protagonista com a cambrera, portant una safata, somrient."
       },
       "c3": {
         "t": "Llenguatge sexista · Claude Code",

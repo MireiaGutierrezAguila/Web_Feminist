@@ -230,7 +230,7 @@
     },
     "pat": {
       "titulo": "AI and the patriarchy",
-      "intro": "Working with AI has taught me something that didn't surprise me: indeed, we live in a sexist world and AI feeds on it, so it copies the same sexist attitudes. I'll tell you about three cases that really happened to me. They weren't the only ones: they are the most significant, but this kind of thing happened constantly.",
+      "intro": "Working with AI has taught me something that didn't surprise me: indeed, we live in a sexist world and AI feeds on it, so it copies the same sexist attitudes. I'll tell you about some cases that really happened to me. They weren't the only ones: they are the most significant, but this kind of thing happened constantly.",
       "c1": {
         "t": "Sexualisation · La Molsosa",
         "p1": "For <a href=\"https://mireiagutierrezaguila.github.io/Portfolio_Mireia/juegos/mitocat.html\" target=\"_blank\" rel=\"noopener\">MitoCat</a>, my previous game, based on Catalan mythology, I created a female character: La Molsosa. The AI drew her with a very low neckline. I asked it several times to cover it. I even told it to give her a high-neck T-shirt, and it still drew a hole to show the cleavage. And every time it recreated her, her chest came out bigger.",
@@ -248,6 +248,20 @@
         "alt1": "An intermediate version of the main character of Feminist, with curly red hair, a black T-shirt and a purple waist bag.",
         "alt2": "Another intermediate version of the main character, with a blue T-shirt, black shorts and a leopard-print waist bag, in a 3D model pose.",
         "alt3": "The main character of Feminist in her final version."
+      },
+      "c4": {
+        "t": "Stereotypes · Jobs",
+        "p1": "I was preparing a new level for <a href=\"https://play.google.com/store/apps/details?id=com.mireiaguila9.feminist\" target=\"_blank\" rel=\"noopener\">Feminist</a>, my video game, about choosing a profession, and I created several drawings of the main character doing different jobs. I always described the character as female.",
+        "p2": "When I showed the images to my sister I noticed something: in the jobs that our culture attributes to men, such as police officer, driver, pilot or firefighter, she looked serious. But in the ones that have traditionally had more women, she was always smiling.",
+        "p3": "These are just a few examples, but the same pattern was repeated in more than 20 images.",
+        "pie1": "Firefighter: serious",
+        "alt1": "The main character dressed as a firefighter, with helmet, hose and axe, looking serious.",
+        "pie2": "Police officer: serious",
+        "alt2": "The main character dressed as a police officer, with cap and uniform, looking serious.",
+        "pie3": "Secretary: smiling",
+        "alt3": "The main character as a secretary, sitting at a desk with folders and a telephone, smiling.",
+        "pie4": "Waitress: smiling",
+        "alt4": "The main character as a waitress, carrying a tray, smiling."
       },
       "c3": {
         "t": "Sexist language · Claude Code",

@@ -149,6 +149,22 @@ const imagenPaso: Record<number, { f: string; alt: string; w: number; h: number;
       </article>
 
       <article>
+        <h3>{k('pat.c4.t')}</h3>
+        <p set:html={k('pat.c4.p1')} />
+        <p>{k('pat.c4.p2')}</p>
+        {/* Primero las dos serias y después las dos sonrientes, para que se vea el contraste */}
+        <div class="cuarteto">
+          {['bombera', 'policia', 'secretaria', 'camarera'].map((n, i) => (
+            <figure>
+              <img src={img(`prof-${n}`)} height="700" alt={k(`pat.c4.alt${i + 1}`)} loading="lazy" />
+              <figcaption>{k(`pat.c4.pie${i + 1}`)}</figcaption>
+            </figure>
+          ))}
+        </div>
+        <p>{k('pat.c4.p3')}</p>
+      </article>
+
+      <article>
         <h3>{k('pat.c3.t')}</h3>
         <p>{k('pat.c3.p1')}</p>
         <p>{k('pat.c3.p2')}</p>
