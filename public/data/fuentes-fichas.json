@@ -55,7 +55,8 @@
       "provisional": false,
       "fuentes": [
         { "nombre": "MacTutor (Universidad de St Andrews): Ada Lovelace", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lovelace/" },
-        { "nombre": "MacTutor: Ada Lovelace en el Oxford Dictionary of National Biography", "url": "https://mathshistory.st-andrews.ac.uk/DNB/Lovelace.html" }
+        { "nombre": "MacTutor: Ada Lovelace en el Oxford Dictionary of National Biography", "url": "https://mathshistory.st-andrews.ac.uk/DNB/Lovelace.html" },
+        { "nombre": "Communications of the ACM: debate sobre si fue la primera programadora", "url": "https://cacm.acm.org/?p=127763" }
       ]
     },
     "lynn-margulis": {
