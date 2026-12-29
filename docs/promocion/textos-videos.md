@@ -1,28 +1,28 @@
 # Textos para los vídeos de redes
 
-Vídeos en `docs/promocion/videos/redes-final/`. Borrador del 22-12-2026, **sin revisar**.
+Vídeos con música en `docs/promocion/videos/con-musica/` (los que terminan en `-happy.mp4`). Borrador del 22-12-2026, **sin revisar**; calendario cambiado el 24-12-2026.
 Puntos que tienes que decidir o comprobar: marcados con 🌀.
 
-## Calendario propuesto
+## Calendario
 
-Lunes, miércoles y viernes, por la mañana (p. ej. a las 10:00), para evitar los ratos de fútbol en que la web puede caerse. Los martes y jueves quedan libres para los vídeos de frases. He saltado el 25 de diciembre, el 1 y el 6 de enero.
+Vista general (14) ya publicada. Ritmo desde el 28-12-2026: dos frases y un vídeo de la web. Un vídeo cada miércoles, por la mañana (p. ej. a las 10:00). El resto de la semana queda libre para los vídeos de frases o para historias sobre lo ya publicado.
 
-| Fecha | Vídeo (número del texto) |
+| Fecha (miércoles) | Vídeo (número del texto) |
 |---|---|
-| mié 23-12-2026 | vista general (14) |
-| lun 28-12-2026 | quién dijo qué: Woolf (1) |
-| mié 30-12-2026 | mujeres de la historia (5) |
-| lun 04-01-2027 | porcentaje Nobel (4) |
-| vie 08-01-2027 | vinilo crítico (7) |
-| lun 11-01-2027 | quién dijo qué: Goodall (2) |
-| mié 13-01-2027 | cómo se hizo (12) |
-| vie 15-01-2027 | anuncios (9) |
-| lun 18-01-2027 | mujeres de hoy (6) |
-| mié 20-01-2027 | línea del tiempo (10) |
-| vie 22-01-2027 | juego (13) |
-| lun 25-01-2027 | mundo: matrimonio (8) |
-| mié 27-01-2027 | glosario (11) |
-| vie 29-01-2027 | quién dijo qué: Goldman (3) |
+| 30-12-2026 | anuncios (9) |
+| 06-01-2027 | quién dijo qué: Woolf (1) |
+| 13-01-2027 | vinilo crítico (7) |
+| 20-01-2027 | quién dijo qué: Goodall (2) |
+| 27-01-2027 | cómo se hizo (12) |
+| 03-02-2027 | línea del tiempo (10) |
+| 10-02-2027 | porcentaje Nobel (4), víspera del 11F |
+| 17-02-2027 | juego (13) |
+| 24-02-2027 | libre |
+| 03-03-2027 | mujeres de la historia (5), semana del 8M |
+| 10-03-2027 | mundo: matrimonio (8) |
+| 17-03-2027 | glosario (11) |
+| 24-03-2027 | mujeres de hoy (6), 🌀 falta volver a grabarlo |
+| 31-03-2027 | quién dijo qué: Goldman (3) |
 
 ---
 
@@ -92,7 +92,7 @@ Di tu número en comentarios antes de ver el vídeo hasta el final. 👇
 
 En «Mujeres de hoy» están Cristina Fallarás, Victoria Martín, Raquel Córcoles, Inés Hernand y muchas más. ¿A quién añadirías tú? 👇
 
-📷 Fotos: Universitat de Girona, CC BY-SA 2.0 (Cristina Fallarás) y Patrimorrillo, CC BY-SA 4.0 (Inés Hernand).
+📷 Fotos: cedida por Cristina Fallarás y Patrimorrillo, CC BY-SA 4.0 (Inés Hernand).
 
 🔗 feministweb.com (enlace en el perfil)
 
